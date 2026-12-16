@@ -1,0 +1,1056 @@
+[
+ {
+  "title": "Editorial Fashion Portrait",
+  "body": "Editorial fashion portrait of a woman in a bold red outfit against a brutalist concrete wall, shot on Hasselblad medium format, soft diffused lighting, desaturated color palette --ar 4:5 --s 350 --v 7",
+  "cat_hint": "Portrait Photography",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/photography.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/photography/editorial-fashion.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/photography/editorial-fashion.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Cinematic Character Close-Up",
+  "body": "Cinematic portrait of an elderly fisherman with weathered hands and deep wrinkles, natural window light from left, warm morning atmosphere, background of a coastal harbor, documentary photography style --ar 4:5 --s 300 --v 7",
+  "cat_hint": "Portrait Photography",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/photography.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/photography/cinematic-fisherman.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/photography/cinematic-fisherman.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Hyper-Realistic Cinematic Portrait",
+  "body": "A hyper-realistic cinematic portrait of a handsome man with a rugged jawline and short, messy dark hair, wearing dark round sunglasses and a textured leather jacket, dramatic side lighting, shallow depth of field --ar 4:5 --s 250 --v 7",
+  "cat_hint": "Portrait Photography",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/photography.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/photography/prompt-3-hyper-realistic-cinematic-portrait.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/photography/prompt-3-hyper-realistic-cinematic-portrait.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Vintage Street Photography",
+  "body": "Man walking his dog on a street, you can see his full body, like an old vintage photograph, film fuji color --ar 16:9 --style raw --v 7",
+  "cat_hint": "Portrait Photography",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/photography.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/photography/vintage-street.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/photography/vintage-street.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Urban Night Rain",
+  "body": "Rainy night street scene in Tokyo, reflections on wet pavement, neon signs reflecting in puddles, lone figure with umbrella, shot on 35mm film, grain texture --ar 3:2 --s 200 --v 7",
+  "cat_hint": "Street Photography",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/photography.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/photography/prompt-5-urban-night-rain.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/photography/prompt-5-urban-night-rain.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Golden Hour Commuter",
+  "body": "A cyclist silhouetted against golden hour light on a bridge, city skyline in background, warm orange tones, documentary photography, shot on Leica M11 --ar 3:2 --s 250 --v 7",
+  "cat_hint": "Street Photography",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/photography.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/photography/prompt-6-golden-hour-commuter.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/photography/prompt-6-golden-hour-commuter.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Ocean Wave Detail",
+  "body": "Close-up of ocean wave crashing against rocks, frozen in time, water droplets suspended in air, backlight creating translucent green water, nature photography --ar 16:9 --s 200 --v 7",
+  "cat_hint": "Nature / Wildlife Photography",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/photography.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/photography/prompt-7-ocean-wave-detail.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/photography/prompt-7-ocean-wave-detail.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Misty Forest Morning",
+  "body": "Morning mist filtering through an ancient redwood forest, rays of sunlight piercing through canopy, ferns on forest floor, long exposure, nature photography --ar 16:9 --s 300 --v 7",
+  "cat_hint": "Nature / Wildlife Photography",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/photography.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/photography/prompt-8-misty-forest-morning.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/photography/prompt-8-misty-forest-morning.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Luxury Watch Studio",
+  "body": "Orbital product photography of a luxury chronograph watch on dark marble, single spotlight from above creating premium reflections, studio lighting, photorealistic --ar 1:1 --s 100 --c 0 --v 7",
+  "cat_hint": "Product Photography",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/photography.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/photography/prompt-9-luxury-watch-studio.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/photography/prompt-9-luxury-watch-studio.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Skincare Minimalist",
+  "body": "Minimalist product shot of a skincare serum bottle on white marble, soft natural light from left, single monstera leaf shadow, clean and modern aesthetic --ar 4:5 --s 150 --v 7",
+  "cat_hint": "Product Photography",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/photography.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/photography/prompt-10-skincare-minimalist.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/photography/prompt-10-skincare-minimalist.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "FPV Forest Flight",
+  "body": "FPV drone racing through redwood forest, morning mist, golden sunlight, photorealistic --ar 16:9 --s 300 --v 7",
+  "cat_hint": "cinematic",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/cinematic.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/cinematic/fpv-forest.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/cinematic/fpv-forest.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Aerial Alpine Valley",
+  "body": "Aerial drone shot of an alpine valley with snow-capped peaks and a winding river, dramatic side lighting creating long shadows, atmospheric haze in valley, golden hour --ar 16:9 --s 250 --c 20 --v 7",
+  "cat_hint": "cinematic",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/cinematic.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/cinematic/aerial-alpine-valley.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/cinematic/aerial-alpine-valley.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Cyberpunk Tokyo Tracking",
+  "body": "Tracking shot through neon-lit Tokyo streets at night, rain-slicked pavement reflecting cyberpunk signs, crowds of people with umbrellas, cinematic, film grain --ar 16:9 --s 400 --no crowds --v 7",
+  "cat_hint": "cinematic",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/cinematic.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/cinematic/cyberpunk-tokyo.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/cinematic/cyberpunk-tokyo.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Low Angle Hero Shot",
+  "body": "Low angle hero shot of a warrior standing on a cliff edge overlooking a vast fantasy landscape, dramatic rim lighting, windswept hair and cloak, golden hour --ar 9:16 --s 350 --c 5 --v 7",
+  "cat_hint": "cinematic",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/cinematic.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/cinematic/hero-shot.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/cinematic/hero-shot.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Push-In Coffee Craft",
+  "body": "Slow push-in on artisan hands crafting a latte, steam rising, warm morning light from cafe window, photorealistic, shallow depth of field --ar 9:16 --s 300 --v 7",
+  "cat_hint": "cinematic",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/cinematic.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/cinematic/push-in-coffee-craft.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/cinematic/push-in-coffee-craft.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Noir Detective Scene",
+  "body": "Film noir style detective standing in a doorway, venetian blind shadows across face, cigarette smoke, rain outside window, black and white, high contrast --ar 16:9 --s 400 --v 7",
+  "cat_hint": "cinematic",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/cinematic.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/cinematic/noir-detective-scene.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/cinematic/noir-detective-scene.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Sci-Fi Corridor",
+  "body": "Wide shot of a futuristic spacecraft corridor, emergency red lighting, steam vents, lens flare, Ridley Scott inspired, anamorphic lens --ar 21:9 --s 350 --v 7",
+  "cat_hint": "cinematic",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/cinematic.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/cinematic/sci-fi-corridor.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/cinematic/sci-fi-corridor.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Sustainable Forest Retreat",
+  "body": "A serene wellness retreat nestled in a redwood forest, architectural photography, built from cross-laminated timber and rammed earth walls, large panoramic windows framing the trees, dappled sunlight filtering through the canopy, geothermal heating, green roof, hyper-realistic, 8k --ar 16:9 --v 7",
+  "cat_hint": "Sustainable & Environmental Architecture",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/architecture.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/architecture/forest-retreat.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/architecture/forest-retreat.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Adaptive Reuse Warehouse",
+  "body": "Architectural visualization of a modern glass extension added to a historic brick warehouse, adaptive reuse, exposed original brickwork interior, cast iron columns, in a dense urban setting, dusk, cinematic lighting, photorealistic details --ar 4:3 --v 7",
+  "cat_hint": "Sustainable & Environmental Architecture",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/architecture.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/architecture/prompt-2-adaptive-reuse-warehouse.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/architecture/prompt-2-adaptive-reuse-warehouse.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Parametric Facade",
+  "body": "A stunning parametric facade on a corporate headquarters, algorithmic architecture, a complex woven structure of glass and white composite panels, reflecting a dynamic sky, highly detailed intricate patterns, futuristic, wide-angle lens, photorealistic render --ar 16:9 --v 7",
+  "cat_hint": "Contemporary & Futuristic Architecture",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/architecture.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/architecture/parametric-facade.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/architecture/parametric-facade.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Brutalist Library",
+  "body": "A monumental brutalist library, raw concrete texture (beton brut), powerful geometric shapes, dramatic shadow play from sharp morning light, monolithic, atmospheric, wide-angle shot, black and white photography, high contrast --ar 3:2 --v 7",
+  "cat_hint": "Contemporary & Futuristic Architecture",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/architecture.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/architecture/prompt-4-brutalist-library.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/architecture/prompt-4-brutalist-library.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Tadao Ando Style Gallery",
+  "body": "A small art gallery, architectural photography, in the style of Tadao Ando, masterful use of raw concrete and natural light, serene spatial composition, profound silence, minimalist, dramatic shadow play --ar 4:3 --v 7",
+  "cat_hint": "Specific Architectural Styles",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/architecture.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/architecture/tadao-ando-gallery.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/architecture/tadao-ando-gallery.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Luxury Resort Infinity Pool",
+  "body": "Luxury resort infinity pool overlooking a tropical coastline at sunset, contemporary tropical architecture, natural stone and rich teak wood, guests lounging, lush landscaping, panoramic ocean view, golden hour lighting, inviting and serene, professional photography --ar 16:9 --v 7",
+  "cat_hint": "Hospitality & Interior Architecture",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/architecture.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/architecture/prompt-6-luxury-resort-infinity-pool.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/architecture/prompt-6-luxury-resort-infinity-pool.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Sunken Living Room Interior",
+  "body": "Interior architectural photography of a sunken living room in a minimalist home, featuring a plush sectional sofa and a statement marble fireplace, warm ambient lighting, a large window overlooking a rainy garden, cozy atmosphere, photorealistic, lens flare, depth of field --ar 4:5 --v 7",
+  "cat_hint": "Hospitality & Interior Architecture",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/architecture.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/architecture/prompt-7-sunken-living-room-interior.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/architecture/prompt-7-sunken-living-room-interior.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Aerial Masterplan",
+  "body": "Aerial masterplan visualization of a sustainable residential community, bird's-eye view, showing clusters of houses with green roofs, winding pathways, a central park with a pond, integrated into a forested landscape, sunny day, photorealistic, map-like detail --ar 1:1 --v 7",
+  "cat_hint": "Urban Planning & Masterplan",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/architecture.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/architecture/prompt-8-aerial-masterplan.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/architecture/prompt-8-aerial-masterplan.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Futuristic Transport Hub",
+  "body": "Futuristic conceptual architecture, a transportation hub with aerodynamic carbon fiber arches and ethereal light tunnels, speculative design, bio-inspired structures, neon glow, foggy atmosphere, epic scale, concept art, Unreal Engine 5 render --ar 21:9 --v 7",
+  "cat_hint": "concept-art",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/concept-art.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/concept-art/transport-hub.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/concept-art/transport-hub.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Dark Fantasy Poster",
+  "body": "Create a dark fantasy poster with a young red-haired woman surrounded by mystical elements in a gloomy setting, gothic aesthetic, dramatic lighting --ar 16:9 --s 250 --v 7",
+  "cat_hint": "concept-art",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/concept-art.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/concept-art/dark-fantasy.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/concept-art/dark-fantasy.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "1970s Fantasy (Frazetta Style)",
+  "body": "1970s dark fantasy movie poster style, barbarian warrior on a throne, Frank Frazetta inspired, oil painting texture, warm amber tones, heavy shadows --ar 2:3 --s 400 --v 7",
+  "cat_hint": "concept-art",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/concept-art.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/concept-art/prompt-3-1970s-fantasy-frazetta-style.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/concept-art/prompt-3-1970s-fantasy-frazetta-style.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Character Consistency Test",
+  "body": "A young girl with short black hair and green eyes wearing a yellow raincoat, holding a lantern in a forest, children's book illustration style, soft magical lighting, detailed background --ar 4:5 --v 7",
+  "cat_hint": "concept-art",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/concept-art.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/concept-art/prompt-4-character-consistency-test.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/concept-art/prompt-4-character-consistency-test.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Cyberpunk Character Design",
+  "body": "Cyberpunk female hacker character design sheet, multiple poses, neon pink and blue color scheme, chrome cybernetic arm, holographic UI elements, concept art, clean white background --ar 16:9 --style raw --v 7",
+  "cat_hint": "concept-art",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/concept-art.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/concept-art/prompt-5-cyberpunk-character-design.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/concept-art/prompt-5-cyberpunk-character-design.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Ghibli Fishing Scene",
+  "body": "Close-up of a boy fishing in the river and catching a fish, captured with the finesse of Ghibli's storytelling, lush green background, soft lighting, detailed background --ar 16:9 --v 7",
+  "cat_hint": "anime-illustration",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/anime-illustration.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/anime/ghibli-fishing.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/anime/ghibli-fishing.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Anime Forest Girl with SREF",
+  "body": "A girl standing in a mystical forest, anime illustration style, vibrant colors, detailed eyes, cel shading, dynamic pose, studio ghibli inspired, soft lighting, detailed background --ar 16:9 --sref 7435 --v 7",
+  "cat_hint": "anime-illustration",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/anime-illustration.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/anime/anime-forest-girl.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/anime/anime-forest-girl.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Classic Cartoon Character",
+  "body": "A cartoon dog character in classic Hanna-Barbera style, bright colors, groovy 1970s aesthetic, retro animation cel look --ar 16:9 --v 7",
+  "cat_hint": "anime-illustration",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/anime-illustration.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/anime/prompt-3-classic-cartoon-character.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/anime/prompt-3-classic-cartoon-character.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Watercolor Storybook",
+  "body": "A cozy cottage in the woods with smoke coming from chimney, children's storybook illustration, soft watercolor style, warm pastel colors, whimsical atmosphere --ar 4:5 --s 400 --v 7",
+  "cat_hint": "anime-illustration",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/anime-illustration.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/anime/prompt-4-watercolor-storybook.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/anime/prompt-4-watercolor-storybook.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Manga Action Panel",
+  "body": "Dynamic manga action panel, samurai mid-strike with katana, speed lines, dramatic perspective, black and white with screentone, high contrast --ar 16:9 --style raw --v 7",
+  "cat_hint": "anime-illustration",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/anime-illustration.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/anime/prompt-5-manga-action-panel.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/anime/prompt-5-manga-action-panel.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Futuristic Vehicle 3D",
+  "body": "3D-Illustration of a futuristic vehicle with smooth surfaces and dynamic lines, illuminated under a starry sky, octane render, volumetric lighting --ar 16:9 --v 7",
+  "cat_hint": "3d-isometric",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/3d-isometric.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/3d/futuristic-vehicle.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/3d/futuristic-vehicle.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Isometric City Map",
+  "body": "Create an isometric representation of a complex, futuristic city map in which all buildings and streets are in perfect harmony with each other and visible from a bird's eye view --ar 16:9 --v 7",
+  "cat_hint": "3d-isometric",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/3d-isometric.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/3d/isometric-city.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/3d/isometric-city.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Pixel Art Fantasy",
+  "body": "Fantasy game, 16-bit pixel art --ar 16:9 --v 7",
+  "cat_hint": "3d-isometric",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/3d-isometric.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/3d/prompt-3-pixel-art-fantasy.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/3d/prompt-3-pixel-art-fantasy.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Cute Isometric Room",
+  "body": "Isometric cute miniature bedroom, pastel colors, kawaii aesthetic, cozy tiny furniture, soft shadows, clay render style --ar 1:1 --s 500 --v 7",
+  "cat_hint": "3d-isometric",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/3d-isometric.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/3d/prompt-4-cute-isometric-room.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/3d/prompt-4-cute-isometric-room.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Product Exploded View",
+  "body": "Exploded view of a running shoe, all components separated and floating, technical diagram style, pure white background, ultra-detailed, commercial product photography --ar 1:1 --s 150 --v 7",
+  "cat_hint": "3d-isometric",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/3d-isometric.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/3d/prompt-5-product-exploded-view.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/3d/prompt-5-product-exploded-view.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Misty Mountain Village",
+  "body": "Crane shot descending over a misty mountain village at sunrise, traditional stone buildings with slate roofs, narrow winding cobblestone streets, warm golden light breaking through fog layers, cinematic --ar 16:9 --s 300 --v 7",
+  "cat_hint": "nature-landscape",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/nature-landscape.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/nature/misty-village.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/nature/misty-village.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Ocean Wave Barrel",
+  "body": "POV shot from inside a massive ocean wave barrel, crystal clear turquoise water, sunlight refracting through the wave crest, wide angle, surf photography --ar 16:9 --s 350 --v 7",
+  "cat_hint": "nature-landscape",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/nature-landscape.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/nature/ocean-wave-barrel.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/nature/ocean-wave-barrel.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Aurora Borealis",
+  "body": "Aurora borealis time-lapse over a warm lit log cabin in the snowy wilderness, vivid green and purple lights dancing in the sky, reflection on a frozen lake, long exposure photography --ar 16:9 --s 500 --v 7",
+  "cat_hint": "nature-landscape",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/nature-landscape.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/nature/aurora-cabin.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/nature/aurora-cabin.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Desert Sand Dunes",
+  "body": "Endless sand dunes at sunset, Sahara desert, warm orange and deep purple gradient sky, lone camel caravan silhouette, National Geographic photography style --ar 16:9 --s 400 --v 7",
+  "cat_hint": "nature-landscape",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/nature-landscape.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/nature/desert-sand-dunes.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/nature/desert-sand-dunes.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Cherry Blossom Path",
+  "body": "Winding path through a cherry blossom tunnel in Kyoto, petals falling, soft morning light, dappled shadows, spring atmosphere, travel photography --ar 16:9 --s 350 --v 7",
+  "cat_hint": "nature-landscape",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/nature-landscape.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/nature/cherry-blossom-path.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/nature/cherry-blossom-path.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Perfume Bottle Elegance",
+  "body": "Elegant perfume bottle on a mirrored surface, scattered rose petals, soft side lighting creating depth and drama, luxury cosmetics photography, pastel pink and gold tones --ar 4:5 --s 300 --v 7",
+  "cat_hint": "Luxury Product Photography",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/product-commercial.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/product/perfume-bottle.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/product/perfume-bottle.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Electric Bike Concept",
+  "body": "An electric bicycle designed for city commuters, modern style, white and silver color palette, minimal background, industrial design concept --ar 16:9 --style raw --v 7",
+  "cat_hint": "Industrial & Concept Design",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/product-commercial.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/product/prompt-3-electric-bike-concept.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/product/prompt-3-electric-bike-concept.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Skincare Ad with Text",
+  "body": "A minimalist Instagram ad for a skincare brand, pastel color palette, with a bottle of serum and a short tagline \"Glow Daily\" --ar 4:5 --v 7",
+  "cat_hint": "Advertising & Marketing",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/product-commercial.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/product/prompt-4-skincare-ad-with-text.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/product/prompt-4-skincare-ad-with-text.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Sneaker Floating Display",
+  "body": "Floating sneaker display against gradient background, Nike-style athletic shoe, dramatic bottom lighting, product launch aesthetic, ultra-detailed texture --ar 4:5 --s 200 --v 7",
+  "cat_hint": "Advertising & Marketing",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/product-commercial.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/product/prompt-5-sneaker-floating-display.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/product/prompt-5-sneaker-floating-display.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Food Photography Flat Lay",
+  "body": "Artisan flat lay food photography, sourdough bread, aged cheese, fresh herbs, wooden cutting board, natural morning light from window, rustic aesthetic --ar 1:1 --s 250 --v 7",
+  "cat_hint": "Food & Lifestyle Photography",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/product-commercial.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/product/prompt-6-food-photography-flat-lay.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/product/prompt-6-food-photography-flat-lay.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Metallic Paint Collision",
+  "body": "Two streams of metallic paint colliding in mid-air, gold and teal, frozen in time, high-speed photography style, black background, abstract art",
+  "cat_hint": "Fluid & Dynamic",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/abstract-artistic.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/abstract/metallic-paint.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/abstract/metallic-paint.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Geometric Light Refraction",
+  "body": "Geometric light refraction through crystal prisms, creating rainbow spectrum patterns, top-down view, multiple light sources, album cover art",
+  "cat_hint": "Fluid & Dynamic",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/abstract-artistic.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/abstract/light-refraction.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/abstract/light-refraction.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Ink in Water Galaxy",
+  "body": "Macro photography of colored ink drops expanding in water, creating galaxy-like formations, deep purple and gold, cosmic aesthetic, ethereal, dreamlike",
+  "cat_hint": "Fluid & Dynamic",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/abstract-artistic.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/abstract/prompt-3-ink-in-water-galaxy.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/abstract/prompt-3-ink-in-water-galaxy.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Impressionist Garden",
+  "body": "A garden in full bloom painted in thick impasto brushstrokes, Claude Monet inspired, vibrant splashes of color, visible canvas texture, dappled light",
+  "cat_hint": "Painterly & Textural",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/abstract-artistic.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/abstract/prompt-4-impressionist-garden.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/abstract/prompt-4-impressionist-garden.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Digital Fractal Art",
+  "body": "Intricate fractal art pattern, sacred geometry, metallic gold lines on deep navy blue background, mandala symmetry, infinitely detailed, digital art",
+  "cat_hint": "Painterly & Textural",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/abstract-artistic.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/abstract/prompt-5-digital-fractal-art.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/abstract/prompt-5-digital-fractal-art.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Glitch Art Portrait",
+  "body": "Glitch art portrait of a woman, digital distortion, RGB color separation, pixel displacement, cyberpunk aesthetic, neon pink and cyan, contemporary digital art",
+  "cat_hint": "Experimental",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/abstract-artistic.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/abstract/prompt-6-glitch-art-portrait.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/abstract/prompt-6-glitch-art-portrait.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Jazz Night Poster",
+  "body": "A digital poster for a jazz night event with the words \"Smooth Sounds Tonight\" in glowing letters, moody lighting, neon aesthetic, dark background",
+  "cat_hint": "Event Posters",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/text-typography.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/text/jazz-night-poster.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/text/jazz-night-poster.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Minimalist Brand Logo",
+  "body": "Minimalist logo design for a coffee shop called \"Bloom\", clean sans-serif typography, single line art flower icon, black on cream background, modern brand identity",
+  "cat_hint": "Event Posters",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/text-typography.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/text/prompt-2-minimalist-brand-logo.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/text/prompt-2-minimalist-brand-logo.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Interior Design Moodboard",
+  "body": "Interior design moodboard for a modern Scandinavian living room, neutral tones, natural materials, clean lines, cozy textures, calm palette",
+  "cat_hint": "Moodboards & Layouts",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/text-typography.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/text/prompt-3-interior-design-moodboard.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/text/prompt-3-interior-design-moodboard.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Fashion Brand Lookbook",
+  "body": "Fashion brand lookbook layout page, featuring a model in oversized cream linen outfit, polaroid-style photo arrangement, handwritten notes aesthetic, editorial layout, minimal design",
+  "cat_hint": "Moodboards & Layouts",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/text-typography.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/text/prompt-4-fashion-brand-lookbook.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/text/prompt-4-fashion-brand-lookbook.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Neon Sign Typography",
+  "body": "Neon sign reading \"DREAM BIG\" mounted on a dark brick wall, warm glow reflecting on wet pavement below, atmospheric, urban photography style",
+  "cat_hint": "Typography Art",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/text-typography.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/text/neon-sign.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/text/neon-sign.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Four Seasons Comparison",
+  "body": "The same modern cabin with a cantilevered roof, shown in four seasonal variations: spring blossoms, summer lush greenery, autumn foliage, and winter snow. Consistent camera angle, photorealistic, documenting the changing environment",
+  "cat_hint": "Typography Art",
+  "source": "pixmind-midjourney-v7",
+  "source_url": "https://github.com/Pixmind-io/awesome-midjourney-v7-example-prompts/blob/main/prompts/text-typography.md",
+  "author": "Pixmind-io",
+  "model": "Midjourney",
+  "img": "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/text/prompt-6-four-seasons-comparison.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Pixmind-io/awesome-midjourney-v7-example-prompts/main/images/text/prompt-6-four-seasons-comparison.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ }
+]

@@ -1,0 +1,1655 @@
+[
+ {
+  "title": "Neon portrait",
+  "body": "A cinematic portrait of an adult woman in a rain-soaked neon city at night, amber and cyan light, natural skin texture, black jacket, no text.",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/Chang-Hai/awesome-gpt-image-2.5-prompts",
+  "author": "ImgKick",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/portrait.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/portrait.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "tested"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Bioluminescent coral",
+  "body": "An intricate bioluminescent coral spire in a dark underwater world, turquoise glow, delicate branching forms, suspended particles, cinematic composition.",
+  "cat_hint": "worlds",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/Chang-Hai/awesome-gpt-image-2.5-prompts",
+  "author": "ImgKick",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/coral.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/coral.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "tested"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Canyon garden station",
+  "body": "A futuristic garden station above a sunlit canyon, sandstone terraces, airy walkways, golden afternoon light, architectural photography, no text.",
+  "cat_hint": "architecture",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/Chang-Hai/awesome-gpt-image-2.5-prompts",
+  "author": "ImgKick",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/architecture.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/architecture.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "tested"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Dark studio sports car",
+  "body": "A sculptural black sports car in a dark studio, amber light trails, cyan rim lighting, low camera angle, no logos, no text.",
+  "cat_hint": "product",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/Chang-Hai/awesome-gpt-image-2.5-prompts",
+  "author": "ImgKick",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/car.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/car.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "tested"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Soft daylight packaging",
+  "body": "A plain unbranded cardboard skincare box on a pale stone surface, soft window light from the left, front three-quarter view, generous empty space, warm neutral palette, no lettering.",
+  "cat_hint": "product",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/Chang-Hai/awesome-gpt-image-2.5-prompts",
+  "author": "ImgKick",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/soft-daylight-packaging.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/soft-daylight-packaging.webp"
+  ],
+  "video": "",
+  "tags": [
+   "original"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Brushed metal detail",
+  "body": "A close-up product photograph of a brushed stainless steel desk lamp, visible fine grain, controlled soft reflections, charcoal background, clean side profile, no logos.",
+  "cat_hint": "product",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/Chang-Hai/awesome-gpt-image-2.5-prompts",
+  "author": "ImgKick",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/brushed-metal-detail.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/brushed-metal-detail.webp"
+  ],
+  "video": "",
+  "tags": [
+   "original"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Ceramic breakfast scene",
+  "body": "A handmade cream ceramic bowl with fresh berries on a linen tablecloth, morning window light, overhead editorial photograph, natural imperfections, restrained color palette.",
+  "cat_hint": "product",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/Chang-Hai/awesome-gpt-image-2.5-prompts",
+  "author": "ImgKick",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/ceramic-breakfast-scene.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/ceramic-breakfast-scene.webp"
+  ],
+  "video": "",
+  "tags": [
+   "original"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Editorial garden portrait",
+  "body": "An editorial portrait of an adult person in a linen jacket beside a garden wall, relaxed expression, chest-up framing, soft overcast daylight, subtle film grain, natural skin texture.",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/Chang-Hai/awesome-gpt-image-2.5-prompts",
+  "author": "ImgKick",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/editorial-garden-portrait.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/editorial-garden-portrait.webp"
+  ],
+  "video": "",
+  "tags": [
+   "original"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Warm studio headshot",
+  "body": "A professional headshot of an adult person against a warm gray background, shoulders visible, soft key light and gentle fill, natural expression, realistic texture, centered composition.",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/Chang-Hai/awesome-gpt-image-2.5-prompts",
+  "author": "ImgKick",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/warm-studio-headshot.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/warm-studio-headshot.webp"
+  ],
+  "video": "",
+  "tags": [
+   "original"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Night market character",
+  "body": "A cinematic portrait of an adult traveler at a night market, warm lanterns behind the subject, shallow depth of field, candid expression, documentary photography, no readable signage.",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/Chang-Hai/awesome-gpt-image-2.5-prompts",
+  "author": "ImgKick",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/night-market-character.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/night-market-character.webp"
+  ],
+  "video": "",
+  "tags": [
+   "original"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Quiet reading room",
+  "body": "A small reading room with oak shelves, one lounge chair and a large north-facing window, calm Scandinavian interior, realistic daylight, eye-level wide-angle architectural photograph, no people.",
+  "cat_hint": "architecture",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/Chang-Hai/awesome-gpt-image-2.5-prompts",
+  "author": "ImgKick",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/quiet-reading-room.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/quiet-reading-room.webp"
+  ],
+  "video": "",
+  "tags": [
+   "original"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Courtyard after rain",
+  "body": "A stone courtyard after rainfall, a single olive tree, pale plaster walls and a shallow reflecting pool, soft evening light, balanced architectural composition, realistic materials.",
+  "cat_hint": "architecture",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/Chang-Hai/awesome-gpt-image-2.5-prompts",
+  "author": "ImgKick",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/courtyard-after-rain.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/courtyard-after-rain.webp"
+  ],
+  "video": "",
+  "tags": [
+   "original"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Floating observatory",
+  "body": "A solitary observatory above a sea of clouds, slender bridges and weathered copper domes, dawn light, a tiny doorway for scale, wide cinematic environment, no text.",
+  "cat_hint": "worlds",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/Chang-Hai/awesome-gpt-image-2.5-prompts",
+  "author": "ImgKick",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/floating-observatory.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/floating-observatory.webp"
+  ],
+  "video": "",
+  "tags": [
+   "original"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Paper forest illustration",
+  "body": "A layered paper-cut illustration of a forest at dusk, deep green trees, a warm amber path, visible paper edges and soft cast shadows, simple central composition, no lettering.",
+  "cat_hint": "worlds",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/Chang-Hai/awesome-gpt-image-2.5-prompts",
+  "author": "ImgKick",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/paper-forest-illustration.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/paper-forest-illustration.webp"
+  ],
+  "video": "",
+  "tags": [
+   "original"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Replace the wall color",
+  "body": "Keep the room layout, furniture, camera angle and window light. Change only the back wall to warm off-white plaster. Preserve the floor and all visible objects.",
+  "cat_hint": "editing",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/Chang-Hai/awesome-gpt-image-2.5-prompts",
+  "author": "ImgKick",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/replace-the-wall-color.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/replace-the-wall-color.webp"
+  ],
+  "video": "",
+  "tags": [
+   "original"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Move a product outdoors",
+  "body": "Keep the reference product shape, color and camera angle. Place it on a weathered wooden table in soft outdoor shade. Add believable contact shadows and leave the product label unchanged.",
+  "cat_hint": "editing",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/Chang-Hai/awesome-gpt-image-2.5-prompts",
+  "author": "ImgKick",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/move-a-product-outdoors.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/move-a-product-outdoors.webp"
+  ],
+  "video": "",
+  "tags": [
+   "original"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Editorial poster",
+  "body": "Create one finished editorial poster about [subject]. Render the exact headline “[copy]” with clear hierarchy, generous negative space, a restrained [palette] palette, and [print texture]. Use one supporting visual metaphor. No extra text, mockups, or watermarks.",
+  "cat_hint": "design",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ef9e62c1e4070b578a9583b1325ca2249c67b4d9/docs/templates.md#1-editorial-poster",
+  "author": "LaplaceYoung",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-editorial-poster.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-editorial-poster.webp"
+  ],
+  "video": "",
+  "tags": [
+   "template"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Product campaign",
+  "body": "Create a premium product campaign image for [product]. Preserve exact proportions, materials, and label text “[copy]”. Use [camera] framing, [lighting], a clean [background], and one purposeful prop. No invented logos or warped lettering.",
+  "cat_hint": "product",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ef9e62c1e4070b578a9583b1325ca2249c67b4d9/docs/templates.md#2-product-campaign",
+  "author": "LaplaceYoung",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-product-campaign.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-product-campaign.webp"
+  ],
+  "video": "",
+  "tags": [
+   "template"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "UI screenshot",
+  "body": "Create one high-fidelity [platform] UI screenshot for [product]. Include [layout] and render these labels exactly: [copy]. Use consistent spacing, accessible contrast, realistic controls, and no gibberish, extra windows, or gradients.",
+  "cat_hint": "design",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ef9e62c1e4070b578a9583b1325ca2249c67b4d9/docs/templates.md#3-ui-screenshot",
+  "author": "LaplaceYoung",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-ui-screenshot.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-ui-screenshot.webp"
+  ],
+  "video": "",
+  "tags": [
+   "template"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Infographic",
+  "body": "Create a single [format] infographic about [subject] for [audience]. Use exactly [count] modules connected by [relationship]. Render supplied copy exactly, with clear reading order, restrained colors, and no invented data.",
+  "cat_hint": "design",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ef9e62c1e4070b578a9583b1325ca2249c67b4d9/docs/templates.md#4-infographic",
+  "author": "LaplaceYoung",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-infographic.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-infographic.webp"
+  ],
+  "video": "",
+  "tags": [
+   "template"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Character sheet",
+  "body": "Create a [format] character reference sheet for [character]. Show [views] with identical face, costume, proportions, and accessories. Use a clean [background], even studio lighting, and no labels, props, or extra characters.",
+  "cat_hint": "character",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ef9e62c1e4070b578a9583b1325ca2249c67b4d9/docs/templates.md#5-character-sheet",
+  "author": "LaplaceYoung",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-character-sheet.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-character-sheet.webp"
+  ],
+  "video": "",
+  "tags": [
+   "template"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Cinematic keyframe",
+  "body": "Create one cinematic [aspect ratio] keyframe of [subject] performing [action] in [location]. Specify foreground, midground, background, lens, lighting, atmosphere, and palette. Keep the silhouette readable and output one finished frame, not a storyboard.",
+  "cat_hint": "worlds",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ef9e62c1e4070b578a9583b1325ca2249c67b4d9/docs/templates.md#6-cinematic-keyframe",
+  "author": "LaplaceYoung",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-cinematic-keyframe.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-cinematic-keyframe.webp"
+  ],
+  "video": "",
+  "tags": [
+   "template"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Style transfer",
+  "body": "Use the attached image as the identity and composition lock. Restyle it as [style]. Preserve [locks] exactly, changing only surface treatment, palette, and texture. Do not alter face, pose, camera, or background geometry.",
+  "cat_hint": "editing",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ef9e62c1e4070b578a9583b1325ca2249c67b4d9/docs/templates.md#7-style-transfer",
+  "author": "LaplaceYoung",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-style-transfer.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-style-transfer.webp"
+  ],
+  "video": "",
+  "tags": [
+   "template"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Scoped edit",
+  "body": "Edit only [region] of the supplied reference. Make this change: [change]. Keep [locks] untouched and blend edges, lighting, grain, focus, and perspective with the original. Output one clean image.",
+  "cat_hint": "editing",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ef9e62c1e4070b578a9583b1325ca2249c67b4d9/docs/templates.md#8-scoped-edit",
+  "author": "LaplaceYoung",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-scoped-edit.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-scoped-edit.webp"
+  ],
+  "video": "",
+  "tags": [
+   "template"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Packaging / label system",
+  "body": "Design a [product] package in [format]. Show [views] with consistent branding, exact copy “[copy]”, clear hierarchy, realistic materials, and controlled studio light. No spelling errors, duplicate packages, or placeholder text.",
+  "cat_hint": "product",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ef9e62c1e4070b578a9583b1325ca2249c67b4d9/docs/templates.md#9-packaging--label-system",
+  "author": "LaplaceYoung",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-packaging-label-system.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-packaging-label-system.webp"
+  ],
+  "video": "",
+  "tags": [
+   "template"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Diagram / explainer",
+  "body": "Create a precise visual explainer about [subject]. Arrange [count] labeled components in a clear [flow] and use arrows only where relationships exist. Keep labels short and exact; use [style] with strong contrast and clean spacing.",
+  "cat_hint": "design",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ef9e62c1e4070b578a9583b1325ca2249c67b4d9/docs/templates.md#10-diagram--explainer",
+  "author": "LaplaceYoung",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-diagram-explainer.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-diagram-explainer.webp"
+  ],
+  "video": "",
+  "tags": [
+   "template"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Social card",
+  "body": "Create one social-media card for [message]. Use a clear hero image, readable headline “[copy]”, [format] crop, and [tone] art direction. Keep the layout simple, high contrast, and free of filler text or watermarks.",
+  "cat_hint": "design",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ef9e62c1e4070b578a9583b1325ca2249c67b4d9/docs/templates.md#11-social-card",
+  "author": "LaplaceYoung",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-social-card.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-social-card.webp"
+  ],
+  "video": "",
+  "tags": [
+   "template"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Miniature diorama",
+  "body": "Create a tactile miniature diorama of [subject] in [setting]. Use [materials], a fixed camera, shallow depth of field, believable scale cues, and soft directional light. Keep all small objects distinct and avoid duplicates or random lettering.",
+  "cat_hint": "worlds",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://github.com/LaplaceYoung/awesome-gpt-image-2.5/blob/ef9e62c1e4070b578a9583b1325ca2249c67b4d9/docs/templates.md#12-miniature-diorama",
+  "author": "LaplaceYoung",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-miniature-diorama.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/template-miniature-diorama.webp"
+  ],
+  "video": "",
+  "tags": [
+   "template"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Retro Eighties Mall Portrait",
+  "body": "A 1980s studio portrait of a smiling Black man with an afro and beard. He wears a teal, magenta, and blue retro nylon windbreaker, a white graphic tee, and a gold chain. Medium close-up composition. Background features a classic 80s laser backdrop with neon pink and blue lines, a blurred palm tree, and a retro boombox. Captured with vintage film camera style, soft studio lighting, subtle grain, and a warm, nostalgic color palette.",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+  "author": "AtlasCloudAI",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-gi25-001.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-gi25-001.webp"
+  ],
+  "video": "",
+  "tags": [
+   "reconstruction"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Bed Tidying",
+  "body": "Modify the messy bed to be neatly made with a smoothed-out white comforter. Arrange the pillows neatly and symmetrically against the headboard, and remove the pillows on the floor. Keep the room structure, bed frame, bedside tables, lamps, lighting, open door, window, and rug identical.",
+  "cat_hint": "editing",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+  "author": "AtlasCloudAI",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-gi25-003.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-gi25-003.webp"
+  ],
+  "video": "",
+  "tags": [
+   "reconstruction"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Cyberpunk Metropolis At Night",
+  "body": "A wide-angle shot of a futuristic cyberpunk metropolis at night. A lone silhouette stands on a wet, reflective balcony looking out at towering skyscrapers. A massive, pixelated blue hologram of a woman's face is projected on a building to the left. Elevated highways stretch across the chasm with flying vehicles drifting between buildings. Moody lighting with cool blue and warm amber tones, atmospheric haze, and wet textures.",
+  "cat_hint": "worlds",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+  "author": "AtlasCloudAI",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-gi25-004.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-gi25-004.webp"
+  ],
+  "video": "",
+  "tags": [
+   "reconstruction"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "San Francisco Palette Knife Painting",
+  "body": "An impressionistic oil painting of a steep San Francisco street looking down towards the bay, featuring the Golden Gate Bridge in the background and Coit Tower on the right hill. The medium is thick impasto oil with visible palette knife textures. A vibrant color palette is used, featuring a bright blue sky and water, an orange-red bridge, pastel-colored houses in pink, yellow, and orange, and lush green trees with pink bougainvillea. A small white sailboat floats in the bay under bright, clear daylight casting defined shadows on the descending street.",
+  "cat_hint": "architecture",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+  "author": "AtlasCloudAI",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-gi25-005.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-gi25-005.webp"
+  ],
+  "video": "",
+  "tags": [
+   "reconstruction"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Retro Futuristic Space Colony",
+  "body": "Create a retro-futuristic illustration in the style of 1970s NASA space colony concept art. Show a family of three—a man, a woman in a yellow dress, and a young boy—standing on a viewing deck, looking out of large circular windows. Through the left window, depict the dark void of space with a bright sun and a distant planet. Through the main, large window, reveal the interior of a massive O'Neill cylinder, featuring a curving landscape of green hills, a blue lake, scattered trees, and futuristic white architecture. Use a warm, optimistic color palette with soft lighting and the textured, painted quality of a vintage sci-fi matte painting.",
+  "cat_hint": "worlds",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+  "author": "AtlasCloudAI",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-gi25-006.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-gi25-006.webp"
+  ],
+  "video": "",
+  "tags": [
+   "reconstruction"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Cosmic Mosaic of Earth and Stars",
+  "body": "A detailed mosaic tile artwork depicting Earth from space. The lower half features the curved Earth crafted from blue, green, brown, and white tesserae. The upper half shows a deep blue cosmos filled with golden-yellow stars, a ringed planet, the moon, and a swirling spiral galaxy. Handcrafted ceramic or glass tile texture with visible grout. Vibrant, saturated colors with a glossy, reflective glaze finish.",
+  "cat_hint": "design",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+  "author": "AtlasCloudAI",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-gi25-008.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-gi25-008.webp"
+  ],
+  "video": "",
+  "tags": [
+   "reconstruction"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Retro Minimalist Motivational Poster Grid",
+  "body": "A 3x3 grid of nine minimalist graphic design posters with a mid-century modern aesthetic, set against a cream background. Each poster features bold, clean sans-serif typography and vibrant, flat geometric illustrations in a palette of primary blue, red, orange, yellow, forest green, pink, and black. The first poster shows the text \"Travel Farther\" above a colorful striped road receding toward a yellow semi-circle sun. The second poster features the word \"CREATE\" in bubbly blue psychadelic font above wavy colored ribbons. The third poster displays \"GROW TOGETHER\" with a geometric flower illustration. The fourth poster contains \"LISTEN MORE\" with layered, colorful silhouette profiles. The fifth poster shows \"FIND YOUR BALANCE\" above a stack of colorful semi-circles and a black circle. The sixth poster features \"DRINK MORE WATER\" in bold white letters on a solid blue background with an orange circle. The seventh poster contains \"LEARN SOMETHING NEW\" next to a pink geometric staircase leading to an archway. The eighth poster displays \"SEE THE BEAUTY\" over a halftone print of a human eye layered with colorful circles. The ninth poster has \"CHOOSE KINDNESS\" at the bottom, below a geometric abstract pattern featuring a pink heart shape.",
+  "cat_hint": "design",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+  "author": "AtlasCloudAI",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-gi25-009.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-gi25-009.webp"
+  ],
+  "video": "",
+  "tags": [
+   "reconstruction"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Elegant Lake Como Wedding Invitation",
+  "body": "An overhead flat lay photo of an elegant wedding invitation on heavy, textured ivory paper with deckled edges. The design features elaborate gold foil baroque framing with cherubs, lions, a crown, and a vintage Lake Como illustration at the bottom. Text on the invitation reads verbatim: 'TOGETHER WITH THEIR FAMILIES', 'Amelia Rose', '&', 'Ethan James', 'REQUEST THE HONOR OF YOUR PRESENCE AT THEIR MARRIAGE', 'SATURDAY, THE FOURTEENTH OF JUNE TWO THOUSAND TWENTY-FIVE AT FIVE O'CLOCK IN THE EVENING', 'Villa Eterna LAKE COMO, ITALY', and 'DINNER, DANCING, AND A LIFETIME OF LOVE TO FOLLOW'. Styled with a sage-green velvet ribbon containing the gold text 'A LOVE MORE BEAUTIFUL THAN TIME', a gold wax seal, white roses, and antique gold accessories. Soft, warm natural lighting emphasizing the rich metallic textures.",
+  "cat_hint": "design",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+  "author": "AtlasCloudAI",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-gi25-011.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-gi25-011.webp"
+  ],
+  "video": "",
+  "tags": [
+   "reconstruction"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Clothing Style Edit",
+  "body": "Change the boy's red sweater with a black collar into a formal white tuxedo with black lapels, a white dress shirt, and a black bow tie. The boy's face, hands, sitting pose, the blue studio backdrop, the overall lighting, and the hand with green nail polish holding the printed photograph must remain completely identical. Adjust the shadows and clothing folds naturally around his posture.",
+  "cat_hint": "editing",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+  "author": "AtlasCloudAI",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-gi25-002.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-gi25-002.webp"
+  ],
+  "video": "",
+  "tags": [
+   "reconstruction"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Inverted City Skyfall",
+  "body": "Cinematic wide-angle film still of a man in a dark suit floating horizontally, suspended in a deep blue, starry cosmos. Above him, a massive, glowing city skyline is inverted and curved like a canopy, showcasing dense skyscrapers with golden and warm lights, including a red-and-white radio tower. Below the man, the faint curvature of the Earth with wispy clouds is visible. The lighting is dominated by deep indigo space tones, sparkling stars, a prominent glinting star with a lens flare, and the warm, vibrant glow of the cityscape above. Captured on 35mm film, surreal atmosphere, grainy texture, and anamorphic lens distortion.",
+  "cat_hint": "worlds",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+  "author": "AtlasCloudAI",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-gi25-007.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-gi25-007.webp"
+  ],
+  "video": "",
+  "tags": [
+   "reconstruction"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Vintage US National Parks Postage Stamps Set",
+  "body": "A 2x4 grid of eight vintage postage stamps with perforated edges on a black background, designed as mid-century travel illustrations. Top row left to right: Stamp 1 labeled 'Yellowstone' 'NATIONAL PARK' 'WY, MT, ID' with a geyser, captioned 'AMERICA'S FIRST NATIONAL PARK'. Stamp 2 labeled 'Grand Canyon' 'NATIONAL PARK' 'ARIZONA' with canyon views, captioned 'A WORLD OF WONDER'. Stamp 3 labeled 'Acadia' 'NATIONAL PARK' 'MAINE' with a coastal lighthouse, captioned 'WHERE MOUNTAINS MEET THE SEA'. Stamp 4 labeled 'Zion' 'NATIONAL PARK' 'UTAH' showing red cliffs, captioned 'NATURE'S CATHEDRAL'. Bottom row left to right: Stamp 5 labeled 'Glacier' 'NATIONAL PARK' 'MONTANA' with snowy peaks and a lake, captioned 'CROWN OF THE CONTINENT'. Stamp 6 labeled 'Great Smoky Mountains' 'NATIONAL PARK' 'TENNESSEE / NORTH CAROLINA' with misty hills, captioned 'FOREVER WILD'. Stamp 7 labeled 'Denali' 'NATIONAL PARK' 'ALASKA' featuring a snowy mountain and caribou, captioned 'THE GREAT ONE'. Stamp 8 labeled 'Everglades' 'NATIONAL PARK' 'FLORIDA' showing a swamp sunset and a heron, captioned 'RIVER OF GRASS'.",
+  "cat_hint": "design",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+  "author": "AtlasCloudAI",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-gi25-010.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-gi25-010.webp"
+  ],
+  "video": "",
+  "tags": [
+   "reconstruction"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "ChatGPT Cat Sticker Poster",
+  "body": "A vintage advertising poster featuring a cute black cat with large golden eyes sitting and holding a white sticker sheet. The background is a distressed, folded blue paper texture. At the top, bold yellow text reads 'ChatGPT Stickers', with smaller Japanese text 'チャットGPT ステッカー' above it. Below, white text reads 'New sticker pack' flanked by yellow accent lines. On the left side, yellow Japanese text is written vertically: 'つたえよう、もっとたのしく。'. The sticker sheet contains colorful cartoon designs including a goldfish, a heart, a thumbs up, and bubbles with 'Nice!' and 'Wow!'.",
+  "cat_hint": "design",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+  "author": "AtlasCloudAI",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-gi25-012.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-gi25-012.webp"
+  ],
+  "video": "",
+  "tags": [
+   "reconstruction"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Google Slides Solar Flare Presentation Screenshot",
+  "body": "A UI screenshot of a Google Slides presentation open in a macOS Chrome browser window. The Chrome tab is labeled \"Our Dynamic Sun - Google Slides\". The active slide is dark-themed and titled \"What Causes Solar Flares?\" in large serif font with white and orange colors. On the right, a highly detailed graphic of the sun erupts with a bright orange solar flare. Beneath the header \"THE SUN'S ENERGY IN ACTION\", a horizontal process chart details four steps with circular minimalist icons, labeled \"1. MAGNETIC FIELD TWISTING\", \"2. SUNSPOT ACTIVITY\", \"3. MAGNETIC RECONNECTION\", and \"4. ENERGY RELEASE\" alongside brief paragraphs. The left sidebar displays six slide thumbnails. The overall design is professional, featuring deep black, orange, and white tones.",
+  "cat_hint": "design",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+  "author": "AtlasCloudAI",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-gi25-013.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-gi25-013.webp"
+  ],
+  "video": "",
+  "tags": [
+   "reconstruction"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Candid Travel Photo at Historic Wall",
+  "body": "A realistic candid travel photo of a young East Asian woman standing on an old stone walkway beside a historic city wall at night. Behind her is a beautiful traditional Chinese-style building glowing with warm golden lights and deep red accents",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/Aqsahere_/status/2097693634569396706",
+  "author": "Aqsa",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-17.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-17.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Premium Editorial Art Poster for a Location",
+  "body": "Create a premium contemporary editorial art poster for [LOCATION].\n\nFORMAT: Vertical 3:4 | High resolution | Fine-art print quality | Modern art-book aesthetic\n\nCreate a visually striking, instantly recognizable interpretation of [LOCATION].",
+  "cat_hint": "design",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/Goodmanprotocol/status/2097608627196744151",
+  "author": "Saul Goodman",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-46.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-46.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Cinematic Portrait on a Subway Platform",
+  "body": "cinematic, high-fidelity portrait of a young woman standing perfectly still on a subway platform as a train rushes behind her. She has warm brown hair with soft bangs and a few loose strands blowing in the wind created by the passing train.",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/weiinberg/status/2097539717973627013",
+  "author": "Weinberg",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-54.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-54.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "High-Angle Portrait in Qipao",
+  "body": "9:16, wearing a qipao, soft light bloom, dreamy blur, high-angle shot looking down, tall slender model figure, refined makeup, fox-like beauty face",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/BubbleBrain/status/2097513469172129825",
+  "author": "BubbleBrain",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-60.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-60.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "iPhone Portrait of Young Woman",
+  "body": "Ultra-realistic iPhone creative portrait, identity preserved exactly from reference image.  Young woman standing indoors in front of a glass storefront or reflective wall, photographed from a slightly high front angle.",
+  "cat_hint": "editing",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/AI__TSUBAKI/status/2097448516322988041",
+  "author": "TSUBAKI",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-74.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-74.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Cyberpunk Fluffy Wolf Ears Outfit",
+  "body": "サイバーパンクもふもふ衣装\nHeadwear: Headwear: neon pink and neon green fur wolf ears headband, cyberpunk hair clips, Neckwear: neon pink and neon green fur choker",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/towa_AIillust/status/2097467881432957313",
+  "author": "towa💎AIart",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-109.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-109.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "zh"
+ },
+ {
+  "title": "Vertical Luxury Watch Advertisement",
+  "body": "Create a vertical 3:4 luxury editorial advertisement inside a sophisticated dark emerald-green studio. Position an enormous luxury wristwatch on the right side of the frame.",
+  "cat_hint": "product",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/abs_uiux/status/2097293382577954907",
+  "author": "Abkr Sadiq",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-192.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-192.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Candid Portrait in Urban Park",
+  "body": "A photorealistic candid outdoor portrait of a young woman standing in a peaceful urban park on a sunny afternoon. She has long dark-brown hair styled in a loose low ponytail, with wispy face-framing strands gently falling across her face.",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/Aqsahere_/status/2095351414524608662",
+  "author": "Aqsa",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-201.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-201.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "3D Oversized T-Shirt Branding Mockup",
+  "body": "Create a premium 3D oversized T-shirt branding mockup inspired by the reference image. Display two floating T-shirts, one showing the front view and the other showing the back view",
+  "cat_hint": "product",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/abs_uiux/status/2097669333061177688",
+  "author": "Abkr Sadiq",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-228.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-228.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Facial Identity and Composition Reference",
+  "body": "Use the uploaded image as the facial identity and composition reference. Preserve the subject’s recognizable facial features, skin tone, facial proportions, and natural appearance",
+  "cat_hint": "editing",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/abs_uiux/status/2097491929990844513",
+  "author": "Abkr Sadiq",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-237.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-237.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Realistic Professional Studio Portrait",
+  "body": "Use the uploaded image as the facial identity and composition reference. Create a highly realistic professional studio portrait",
+  "cat_hint": "editing",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/abs_uiux/status/2097443434093064522",
+  "author": "Abkr Sadiq",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-239.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-239.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Restore Damaged Vintage Portrait",
+  "body": "Use the uploaded image as the main restoration and identity reference. Convert this severely damaged old portrait into a clean, fully restored modern-looking photo",
+  "cat_hint": "editing",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/abs_uiux/status/2097316540257309161",
+  "author": "Abkr Sadiq",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-244.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-244.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Confident Man Editorial Portrait",
+  "body": "Create an ultra-realistic close-up studio portrait of an adult man with a confident, thoughtful expression, photographed from the chest upward in a premium modern editorial style. Give him neatly short black hair.",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/abs_uiux/status/2097223313592316111",
+  "author": "Abkr Sadiq",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-249.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-249.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Sea Elf Fisherman Character Portrait",
+  "body": "森じゃなくて、海で生きるエルフ。\n\nTRPG人外図鑑 FILE.022｜リゼア\n種族：エルフ\n職業：沿岸漁師／潮目読み\n\n132年ぶんの記憶を頼りに、\n海面の色、風、鳥、波、匂いを読む。\n\n「魚を探すんじゃない。\n　海が変わるところを見るの。」\n\n《潮見浜》で今日も海を見る、ひとりの漁師です。",
+  "cat_hint": "character",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/uzuyanurp/status/2096898637347573919",
+  "author": "ぬる（温）",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-273.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-273.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "zh"
+ },
+ {
+  "title": "Confident Man In Luxurious Modern Interior",
+  "body": "Create an ultra-realistic premium lifestyle portrait of an adult man standing confidently inside a luxurious modern interior near a dark wooden doorway and a large floor-to-ceiling mirror.",
+  "cat_hint": "architecture",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/abs_uiux/status/2096670673426907209",
+  "author": "Abkr Sadiq",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-279.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-279.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Smartphone Selfie Identity Preservation",
+  "body": "3:4 vertical ultra-realistic smartphone selfie of the same adult woman from the reference image. Preserve her facial identity, facial structure, skin tone, hairstyle, and overall appearance so she remains unmistakably the same person.",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/mehvishs25/status/2096435250935091331",
+  "author": "Meem",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-291.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-291.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Stylish Man in Cozy Evening Library",
+  "body": "Create an ultra-realistic lifestyle portrait of a stylish adult man relaxing in a cozy upscale library lounge during the early evening. Position him seated comfortably in a vintage cognac-brown leather armchair, holding a book, with soft ambient lighting from a nearby floor lamp and a warm fireplace glow. The atmosphere is serene and sophisticated, with rich wood shelves filled with books in the background.",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/abs_uiux/status/2096199612251914354",
+  "author": "Abkr Sadiq",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-298.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-298.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Recolor Car to Neon Black",
+  "body": "Change the color of the car from its current color to Neon Black. Preserve the object’s original shape, texture, material.",
+  "cat_hint": "editing",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/abs_uiux/status/2096178379296747937",
+  "author": "Abkr Sadiq",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-300.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-300.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Landscape Where Fire Leaks from the Earth",
+  "body": "テーマ\n「大地から火が漏れる」\n\n乾いた荒野のあちこちで、\n\n大地が静かに脈打っていた。\n\n灰色の泥が湧き、\nゆっくりと斜面を流れ、\nまた新しい形をつくっていく。\n\n遠くには、\nカスピ海の青い帯。\n\n動かないように見える大地も、\nその奥ではずっと生きている。",
+  "cat_hint": "worlds",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/uzuyanurp/status/2095636063838666920",
+  "author": "ぬる（温）",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-319.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-319.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "zh"
+ },
+ {
+  "title": "Urban Observatory Daytime CCD Photo",
+  "body": "GPT Image 2生成日间高亮CCD生活照。\n\n摄影风格：日间清亮高光CCD生活照风\n写真方向：都市探索生活写真\n场景方向：城市天文观景平台 / 白色圆形护栏 / 小型观测望远镜 / 开阔蓝天 / 远处城市天际线\n服装方向：樱桃红色修身方领无袖针织上衣 + 冷白色高腰修身短裤",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/liyue_ai/status/2097237060616872150",
+  "author": "李岳",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-346.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-346.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "zh"
+ },
+ {
+  "title": "Daytime Bright CCD Urban Sports Life Photo",
+  "body": "摄影风格：日间清亮高光CCD生活照风\n写真方向：都市轻运动生活照\n场景方向：现代城市篮球公园外围休息区 / 蓝橙球场 / 白色长椅 / 金属围栏\n服装方向：葡萄柚橙修身无袖运动上衣 + 冷白色高腰运动百褶短裙\n气质标签：活力、明亮、健康、甜酷、自然",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/liyue_ai/status/2096163528042528819",
+  "author": "李岳",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-381.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-381.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "zh"
+ },
+ {
+  "title": "Full-Body Editorial Portrait of Young Woman",
+  "body": "Create a photorealistic editorial portrait. Full-body portrait, eye-level view. The subject is one 20-year-old Japanese or Korean female portrait subject with medium smooth hoop earrings, clean polished metal circular silhouette.",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/VIBEQUIRKLABS/status/2095437068520521823",
+  "author": "Nailai7981",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-400.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-400.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Polymer Clay Miniature Brand Store Scene",
+  "body": "Handmade polymer-clay miniature [STORE / BRAND] store. Signature architecture + logo preserved. Cozy sidewalk scene with lamp, bench, plants, bike and tiny brand props. Warm window glow, 1–2 clay people.",
+  "cat_hint": "worlds",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/MrDasOnX/status/2095792845370376218",
+  "author": "Mr Das",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-430.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-430.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Anime Style From Uploaded Subject",
+  "body": "Create a trending anime art style image from the uploaded subject. Use confident line-work with slight variation and minimal cel shading using flat shadow shapes. Use bright, saturated colors and clean graphic lighting.",
+  "cat_hint": "editing",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/MrDasOnX/status/2095429757060210753",
+  "author": "Mr Das",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-432.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-432.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Analog-Film Style Portrait with Tousled Hair",
+  "body": "A photorealistic analog-film style portrait of a young East Asian woman with pale skin and a slim figure. She has messy, slightly tousled shoulder-length black hair with long bangs falling over her right eye. She looks directly at the camera.",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/woleswoosh/status/2097384473432293679",
+  "author": "Feyber",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-494.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-494.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Portrait of Smiling Young Woman",
+  "body": "A young East Asian / Indonesian woman with a fair, smooth complexion and soft makeup (subtle blush, defined lashes, natural lip tint). She has a gentle, slightly shy smile and is looking toward the camera with a warm, friendly expression.",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/woleswoosh/status/2096206720586375364",
+  "author": "Feyber",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-522.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-522.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Portrait in Ancient Chinese Ritual Shrine",
+  "body": "9:16 photorealistic cinematic portrait of an adult East Asian woman inside a dark ancient Chinese ritual shrine, surrounded by old Nuo masks, candles, carved wooden altar objects and deep red decorations.",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/nicebabycat/status/2096779399899328788",
+  "author": "韦小宝",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-571.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-571.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Beer with Dense Foam Crown",
+  "body": "a dense foam crown spilling in two uneven, heavy cascades while the glass rim stays visibly sharp\nThe foam feels pressurized and creamy, but the silhouette still reads as a clean, premium pint glass.",
+  "cat_hint": "product",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/ou_zhen599/status/2097658492459135054",
+  "author": "Loriel.AI",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-578.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-578.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Product Packaging in Three Zones",
+  "body": "show the same carton in three proof zones: isolated hero pack, restrained ingredient context, then beside the finished steaming bowl",
+  "cat_hint": "product",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/ou_zhen599/status/2097657820955189645",
+  "author": "Loriel.AI",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-581.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-581.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Portrait of Woman by Bright Blue Harbor",
+  "body": "A sunlit, film-grain-style vertical 3:4 portrait of a young East Asian woman crouching casually beside a bright blue harbor on a sunny, breezy day.",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/nicolecreats/status/2097351504822935966",
+  "author": "Nicole",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-587.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-587.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Grid of Identical Coffee Menu Posters",
+  "body": "A menu becomes collectible when every flavor enters through the same frame. identical black poster fields, cup scale, title zone, bottom microcopy, and brass hanging clips across the full grid. The individual drinks feel like a designed edition, not four unrelated coffee.",
+  "cat_hint": "design",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/ou_zhen599/status/2097349953010212919",
+  "author": "Loriel.AI",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-588.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-588.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Candid Subway Portrait at Night",
+  "body": "9:16 photorealistic candid subway portrait of an adult East Asian woman sitting by the train window at night, long dark slightly messy hair loosely tied back with soft face framing strands, natural soft makeup, clear skin texture, muted pink lips.",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/boniusex/status/2097124005983535481",
+  "author": "王大锤",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-593.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-593.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Stacked Panels with Consistent Layout",
+  "body": "five stacked panels using the same upper-left logo position, left-side headline column, circular badge placement, and product-first right-side composition",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/ou_zhen599/status/2096946847793263088",
+  "author": "Loriel.AI",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-596.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-596.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Layered Bakery Spread with Depth",
+  "body": "a layered bakery spread with one oversized sliced loaf and one celebration cake in the front plane; croissants, rustic loaves, and pastries stepping back in distinct height tiers",
+  "cat_hint": "product",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/ou_zhen599/status/2096946455848136979",
+  "author": "Loriel.AI",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-597.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-597.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Compact Modern Apartment Kitchen Counter Scene",
+  "body": "Scene ID S1, location: a compact modern apartment kitchen breakfast counter. The image must clearly show a continuous kitchen countertop and a stainless steel sink, with a visible stovetop and frying pan deeper in the scene.",
+  "cat_hint": "architecture",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/boniusex/status/2096440257462079554",
+  "author": "王大锤",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-614.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-614.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Moody Cinematic Portrait in Darkness",
+  "body": "A mysterious man with messy textured hair emerging from darkness, dramatic side lighting, black background, intense expression, moody cinematic portrait, ultra-realistic skin texture, deep shadows, high contrast, editorial",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/AIqoro/status/2096043326659317787",
+  "author": "AI Qoro",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-629.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-629.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Golden Hour Portrait on Rustic Porch",
+  "body": "Warm, candid lifestyle portrait of a young man wearing a relaxed soft-beige linen shirt, sitting naturally on a rustic wooden porch during golden hour. He gently holds a steaming cup of tea in both hands, gazing peacefully",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/AIqoro/status/2095887975976776156",
+  "author": "AI Qoro",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-631.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-631.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Fantasy Scene with Eagle and Reference",
+  "body": "A powerful cinematic fantasy scene of the woman from the reference image standing in the center, surrounded by a gigantic majestic bald eagle spreading its enormous wings behind her.",
+  "cat_hint": "worlds",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/AIqoro/status/2095523447946285558",
+  "author": "AI Qoro",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-645.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-645.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Vertical Candid Portrait of Woman",
+  "body": "Vertical 9:16 candid photograph of an adult East Asian woman in her mid twenties with very fair natural skin, a slim tall figure, long slightly messy black hair, soft oval face, clear dark eyes",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/boniusex/status/2095469801179369880",
+  "author": "王大锤",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-646.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-646.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Apple Foldable Phone Concept Infographic",
+  "body": "Create a premium photorealistic Apple foldable-phone concept infographic, inspired by the clean visual language of official Apple product presentations. Use a pure white background with a subtle glossy white floor",
+  "cat_hint": "design",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/Naiknelofar788/status/2097877598118531379",
+  "author": "simeon-sanai",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-811.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-811.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Premium Smartphone Campaign Poster",
+  "body": "4:5 vertical premium smartphone campaign poster, ultra-high resolution (8K), global OOH + digital + social ready\nStyle: Apple-level art direction × contemporary product photography × bold editorial",
+  "cat_hint": "product",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/Diplomeme/status/2097978468642480487",
+  "author": "ᴍᴜʀᴘʜʏ",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-927.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-927.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Hyper-Realistic Cinematic Portrait on a Motorcycle",
+  "body": "A hyper-realistic cinematic portrait of a stylish young bearded man wearing dark sunglasses, a fitted white T-shirt, ripped dark jeans, rugged boots, and subtle accessories, sitting confidently on a dark custom motorcycle.",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/Xaroon_x/status/2098052790421713400",
+  "author": "Zar⭕on",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-1187.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-1187.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "High-Fashion Black and White Editorial Portrait",
+  "body": "Create a high-fashion black and white editorial portrait of a young man with thick naturally curly dark hair, wearing an oversized black T-shirt with a small minimalist “NOCTIS” logo centered on the chest, layered over a white long-sleeve shirt.",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/harboriis/status/2098051393538134448",
+  "author": "Harboris",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-1188.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-1188.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Hierarchical Book Cover Design",
+  "body": "Create a book cover that reflects the book’s content, genre, audience, and tone. Build strong hierarchy for title, author, supporting text, and imagery, and keep it readable at full size and thumbnail size.",
+  "cat_hint": "design",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/DeepBlueX0/status/2097724965437210694",
+  "author": "DeepBlue深藍",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-684.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-684.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Fictional Dating App Advertisement",
+  "body": "Create an advertisement for TilingiTinder an app, that connects people with lovers. Tagline is \"Cheps are for Kips\" use an image of two young African Kalenjin male and female as models",
+  "cat_hint": "design",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/Egline_Samoei/status/2097720789009109025",
+  "author": "Egline Samoei",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-692.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-692.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Night Rooftop Stairs Editorial Fashion Shot",
+  "body": "9:16 竖版，超写实真人摄影 × 夜晚天台楼梯时尚 Editorial × 都市夜景 × 冷调电影感。上传图片仅作为动作、身体方向与构图参考，保留腿部位置、身体重心、手部支撑方式及人物与摄影机的空间关系，不复制参考图的人物身份、服装与环境。",
+  "cat_hint": "portrait",
+  "source": "changhai-gpt-image-2-5",
+  "source_url": "https://x.com/AIVideoHub_/status/2095884267255644605",
+  "author": "AIVideoHub 🕊️",
+  "model": "GPT Image",
+  "img": "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-775.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/Chang-Hai/awesome-gpt-image-2.5-prompts/main/assets/examples/community-atlas-775.webp"
+  ],
+  "video": "",
+  "tags": [
+   "community"
+  ],
+  "likes": 0,
+  "lang": "zh"
+ }
+]

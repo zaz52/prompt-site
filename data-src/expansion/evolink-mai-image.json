@@ -1,0 +1,331 @@
+[
+ {
+  "title": "Editorial Fashion Portrait, Golden Hour",
+  "body": "{\n  \"meta\": {\n    \"active_style_trigger\": \"Editorial Fashion Mode\",\n    \"intent\": \"Forensic Replication v3.3.1 (Full Scan)\",\n    \"priorities\": [\"Anatomical Magnitude Locking\", \"High-Contrast Backlighting\", \"Material Iridescence\"]\n  },\n  \"frame\": {\n    \"aspect_ratio\": \"4:5\",\n    \"composition\": \"Low-angle medium shot, upward-tilt perspective\",\n    \"layout\": \"Subject centered, dominant verticality, lens flare bisecting the midground\"\n  },\n  \"subject\": {\n    \"core_identity\": {\n      \"demographics\": \"Caucasian female\",\n      \"biological_age_estimate\": \"22-25\",\n      \"body_composition\": \"Ectomorph (slender neck, narrow ribcage, lean limbs)\"\n    },\n    \"face_forensics\": {\n      \"hair_complex\": {\n        \"fiber_texture\": \"Straight to wavy, fine-strand high-fidelity fibers\",\n        \"color_variation\": \"Deep espresso roots transitioning to amber-translucent edges under intense light\"\n      },\n      \"facial_topography\": {\n        \"eyes_orbital\": \"Dark brown irises, almond-shaped, subtle cat-eye makeup\",\n        \"mouth_and_lips\": \"Full, plush lips; soft matte-pink finish with defined cupid's bow\",\n        \"skin_physics\": \"Luminous, structural-first lighting; minimal texture; editorial glow\"\n      }\n    },\n    \"pose_mechanics\": {\n      \"geometric_lock\": \"Slight shoulder rotation, chin elevated, gaze directed downward toward the lens\",\n      \"expression\": \"Relaxed, parted lips\"\n    }\n  },\n  \"wardrobe\": {\n    \"items\": [\n      { \"item\": \"Iridescent sequined/holographic crop top\", \"details\": \"Metallic mesh, thin straps, prismatic shifts (pink, gold, cyan)\" }\n    ]\n  },\n  \"environment\": { \"location\": \"Outdoor urban/carnival setting\", \"context\": \"Golden hour, high-contrast backlighting\" },\n  \"lighting\": { \"setup\": \"Natural backlighting (Golden Hour Sun)\", \"direction\": \"180-degree rear-angle\", \"quality\": \"Hard rim light with soft wrap-around fill via flare diffusion\" },\n  \"camera\": { \"lens\": \"35mm wide-angle equivalent\", \"aperture\": \"f/1.8\", \"focus_plane\": \"Subject's facial features (eyes/lips)\" },\n  \"style\": { \"aesthetic\": \"High-fashion editorial, cinematic sun-drenched photography\", \"color_grading\": \"Warm amber tones\", \"film_stock\": \"Modern digital sensor with intentional anamorphic-style flaring\" }\n}",
+  "cat_hint": "Portrait & Photography Cases",
+  "source": "evolink-mai-image",
+  "source_url": "https://x.com/atomtanstudio/status/2061905270025150679",
+  "author": "@atomtanstudio",
+  "model": "MAI-Image",
+  "img": "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/portrait_case1/output.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/portrait_case1/output.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Fashion Sense Battle, Character Consistency",
+  "body": "A 5x3 grid lookbook of the SAME young woman styled in fifteen different complete outfits — streetwear, formal evening, casual denim, athleisure, vintage, avant-garde, business, bohemian, etc. Keep her face, hairstyle and body identity perfectly consistent across every cell. Full-body fashion photography, neutral studio backdrop, soft even lighting, sharp focus, magazine styling. Each look distinct in color palette, silhouette and accessories while the person stays recognizably the same.",
+  "cat_hint": "Portrait & Photography Cases",
+  "source": "evolink-mai-image",
+  "source_url": "https://x.com/grmchn4ai/status/2061924642571559406",
+  "author": "@grmchn4ai",
+  "model": "MAI-Image",
+  "img": "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/portrait_case2/output.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/portrait_case2/output.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "90s OVA Retro-Cel Anime Style",
+  "body": "A character portrait in authentic late-1990s OVA anime style: hand-painted cel-shading, slightly grainy film texture, muted retro color palette, visible cel-paint banding, soft analog glow. Detailed but not hyper-clean — the imperfect, nostalgic look of vintage Japanese animation cels rather than modern high-resolution rendering. Dramatic anime lighting, expressive eyes, period-accurate character design.",
+  "cat_hint": "Portrait & Photography Cases",
+  "source": "evolink-mai-image",
+  "source_url": "https://x.com/doerstokyo342/status/2062060899935100935",
+  "author": "@doerstokyo342",
+  "model": "MAI-Image",
+  "img": "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/portrait_case3/output.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/portrait_case3/output.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Photorealistic Iceberg & Breaching Whale",
+  "body": "1. create an image of an iceberg in a beautiful ocean with stunning photorealistic way\n2. add a bluewhale jumping from the water near the iceberg\n3. show the sun setting in the horizon",
+  "cat_hint": "Portrait & Photography Cases",
+  "source": "evolink-mai-image",
+  "source_url": "https://x.com/annjose/status/2062032759993057737",
+  "author": "@annjose",
+  "model": "MAI-Image",
+  "img": "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/portrait_case4/output0.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/portrait_case4/output0.jpg",
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/portrait_case4/output1.jpg",
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/portrait_case4/output2.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Amateur iPhone Mirror Selfie",
+  "body": "Ultra-realistic amateur iPhone front-camera selfie inside a luxury hotel elevator. A stunning young blonde American woman in her mid-20s wearing a fashionable short designer cocktail dress stands casually inside the elevator before a night out. The image feels completely unplanned and spontaneous, not posed for social media. She is naturally beautiful with a charismatic smile, healthy skin texture, subtle makeup, and realistic imperfections. The elevator walls are mirrored on three sides, creating multiple reflections at different angles. The smartphone partially obscures part of her face. Some reflections are cropped by the edge of the frame. Bright ceiling LEDs create realistic glare streaks and reflections across the mirrors. Tiny fingerprints and smudges are visible on the mirror surface. Slight wide-angle front-camera distortion. Uneven framing. One shoulder partially cropped. Authentic smartphone HDR processing. Natural color science. No studio lighting. No influencer aesthetic. The image should feel like an accidental snapshot discovered in a camera roll. Shot on an iPhone front camera, extremely realistic optics, realistic skin pores, realistic fabric texture, subtle sensor noise, slight motion blur in one hand, genuine amateur photography, impossible to distinguish from a real smartphone photo.",
+  "cat_hint": "Portrait & Photography Cases",
+  "source": "evolink-mai-image",
+  "source_url": "https://x.com/SqueakAlGaib/status/2062292091418628270",
+  "author": "@SqueakAlGaib",
+  "model": "MAI-Image",
+  "img": "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/portrait_case5/output.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/portrait_case5/output.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Full-Body Office Portrait with Signage",
+  "body": "Full-body photorealistic portrait of a young woman walking through a modern tech-office corridor, wearing a lavender cropped tee, denim shorts, white crew socks and chunky white sneakers, an ID badge on a lanyard. Glass-walled meeting rooms with people working in the background, warm wood-panel accents, large windows with soft daylight, polished concrete floor. Wall signage reads \"MicrosoftAI HQ\". 9:16 vertical, natural lighting, sharp focus, realistic skin and fabric texture, candid editorial feel.",
+  "cat_hint": "Portrait & Photography Cases",
+  "source": "evolink-mai-image",
+  "source_url": "https://x.com/thesoragirls/status/2062384216210391340",
+  "author": "@thesoragirls",
+  "model": "MAI-Image",
+  "img": "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/portrait_case6/output.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/portrait_case6/output.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Sepia Chiaroscuro Fashion Portrait",
+  "body": "Prompt pt.1\n\nCinematic medium close-up, low center framing. Young woman with knife-sharp cheekbones and a severe platinum bob slicked back with geometric precision. She stares down into the lens from a slightly elevated chin, eyes narrowed in controlled hostility, lips parted in breathless stillness. A heavy black velvet coat with a fortress-like high collar wraps her throat in darkness, exposing only the antique silk blouse beneath - its ruffled collar erupts from the void like a broken wave of cream and shadow, each fold catching a dying amber light at its crest.\n\nThe background is a bottomless gradient from scorched earth brown to warm ash grey, seamless and infinite. Her face is split by a hard diagonal shadow: one side bathed in warm low light that carves the cheekbone into a blade, the other side falling into absolute black where the coat, the hair, and the lost eye become one continuous silhouette. The boundary between light and dark is sharp enough to cut. […]\n\nPrompt pt.2\n\n[…] Sepia-toned with molten archival depth, rich sooty blacks in the velvet, luminous warm highlights on the silk and skin. Fine film grain, restrained contrast that favors shadow detail over mid-tones, a sense of arrested time. No soft focus, no romantic haze, no visible illumination tools. No frame, no border, no vignette, no physical photo artifacts. Brutal elegance, silent accusation in the gaze, fabric as armor. Aspect ratio: 4:5",
+  "cat_hint": "Portrait & Photography Cases",
+  "source": "evolink-mai-image",
+  "source_url": "https://x.com/Chain_Loader/status/2063068538588541177",
+  "author": "@Chain_Loader",
+  "model": "MAI-Image",
+  "img": "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/portrait_case7/output0.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/portrait_case7/output0.jpg",
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/portrait_case7/output1.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Decopunk Morning Coffee with Cat",
+  "body": "decopunk cinematic photo of beautiful comfortcore woman with her cat in the kitchen getting coffee. Oversized sweater and leggings, long black hair with bangs. Illustration, streamlined design, retro-futurism, opulent fashion, high society, vintage futurism, sophisticated technology. 35mm photograph, film, professional, 4k, highly detailed",
+  "cat_hint": "Portrait & Photography Cases",
+  "source": "evolink-mai-image",
+  "source_url": "https://x.com/stevegilham1/status/2066446362938662992",
+  "author": "@stevegilham1",
+  "model": "MAI-Image",
+  "img": "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/portrait_case8/output.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/portrait_case8/output.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Sumi-e Ink Wash Illustration",
+  "body": "A traditional Japanese sumi-e ink-wash painting with a soft watercolor feel. Expressive black ink brushstrokes with controlled bleeding and gradient washes on textured washi paper, generous negative space, minimal restrained color accents. Calm, meditative composition in the style of classical East Asian ink art.",
+  "cat_hint": "Poster & Illustration Cases",
+  "source": "evolink-mai-image",
+  "source_url": "https://x.com/mk0600937254693/status/2062147536606126244",
+  "author": "@mk0600937254693",
+  "model": "MAI-Image",
+  "img": "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/poster_case1/output.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/poster_case1/output.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Anime Character Illustration",
+  "body": "A high-quality anime illustration of an original character, clean lineart, vibrant cel-style coloring, detailed eyes and hair shading, dynamic composition, soft background bokeh. Modern Japanese illustration aesthetic with crisp linework and polished color grading.",
+  "cat_hint": "Poster & Illustration Cases",
+  "source": "evolink-mai-image",
+  "source_url": "https://x.com/WaifuGacha/status/2062160277425283384",
+  "author": "@WaifuGacha",
+  "model": "MAI-Image",
+  "img": "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/poster_case2/output.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/poster_case2/output.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Pose Edit with Art-Style Preservation",
+  "body": "Change only the character's pose to [new pose] while keeping the original artwork's line style, coloring, character identity, and overall aesthetic completely unchanged. Do not redraw the face or alter the art style — preserve the source illustration's look and only restage the body position.",
+  "cat_hint": "Poster & Illustration Cases",
+  "source": "evolink-mai-image",
+  "source_url": "https://x.com/genel_ai/status/2062100730899763367",
+  "author": "@genel_ai",
+  "model": "MAI-Image",
+  "img": "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/poster_case3/output.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/poster_case3/output.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Romantic Sublime Cliff Scene",
+  "body": "Set in mid 19th-century, a solitary young woman standing on stormy cliff edge, waves crashing in sublime fury below turbulent sky. 19th-century Romantic sublime, dramatic blue, stormy gray, fiery orange, lush green, overwhelming nature. Raging turbulent storm lightning, heroic low-angle tempestuous windswept pan.",
+  "cat_hint": "Poster & Illustration Cases",
+  "source": "evolink-mai-image",
+  "source_url": "https://x.com/RockGrokAI/status/2062188994805281183",
+  "author": "@RockGrokAI",
+  "model": "MAI-Image",
+  "img": "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/poster_case4/output.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/poster_case4/output.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Historical Gummies & Chibi Emperors",
+  "body": "1) 2x2 grid, do this for 4 famous historical scenes in human history {Input = Subject}\nFunction Render_Jelly_Scatter ($ Subject)\nAnchor:[Gummy $ Subject] :: [Sub-Surface Scattering]::5\nMorphology:$Subject made of translucent gelatin or thick fruit flesh, soft wobbly geometry, glossy skin, condensation::4\nMaterial Physics: Sugar coating, sticky surface, light passing through the material to show inner seeds/structure, jelly physics::3\nIllumination: Backlight to highlight translucency, softbox reflections on the glossy surface, bright and colorful::2\nRender Stack: Macro product photography, 100mm lens, 8k, Ray-traced render::1\nNegative:[Opaque, matte, dry, metal, stone, sharp edges, dark]::-1\n\n2) 2x2 grid, do this for 4 famous historical emperors and their empires {Input = Subject}\nFunction Render_Nendoroid ($ Subject)\nAnchor:[Chibi $ Subject] :: [Anime Figure Style]::5\nMorphology: Head-to-body ratio 1:2, large eyes, small nose, jointed neck and arms, cute posing::4\nMaterial Physics: Smooth high-quality PVC, matte skin, glossy hair, magnetic stand::3\nIllumination: Bright anime studio lighting, vibrant colors, soft specular highlights::2\nRender Stack: Good Smile Company style, 8k, Figure Photography::1\nNegative:[Realistic proportions, scary, complex texture, dark, gritty]::-1",
+  "cat_hint": "Poster & Illustration Cases",
+  "source": "evolink-mai-image",
+  "source_url": "https://x.com/Gdgtify/status/2062463116852539651",
+  "author": "@Gdgtify",
+  "model": "MAI-Image",
+  "img": "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/poster_case5/output0.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/poster_case5/output0.jpg",
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/poster_case5/output1.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Cybernetic Horse in Luminous Hall",
+  "body": "Source prompt from parent tweet by @RobotCleopatra:\na formidable, highly detailed, [robotic horse] is depicted from a low vantage point, facing forward. its body is primarily silver and dark gray, accented by vibrant orange lights within its patterned metallic skin. the creature's legs are sturdy and segmented, with detailed hooves visible on the reflective, wet ground. the environment is an expansive, brightly illuminated hall featuring an intricate, geometric ceiling grid and distant architectural arches that fade into a bright, almost ethereal background.",
+  "cat_hint": "Poster & Illustration Cases",
+  "source": "evolink-mai-image",
+  "source_url": "https://x.com/RockGrokAI/status/2062529686480081285",
+  "author": "@RockGrokAI",
+  "model": "MAI-Image",
+  "img": "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/poster_case6/output0.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/poster_case6/output0.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "サイバーパンク女騎士",
+  "body": "オオアリクイにまたがり槍を構えて突進する中世の女騎士。サイバーパンク風",
+  "cat_hint": "Poster & Illustration Cases",
+  "source": "evolink-mai-image",
+  "source_url": "https://x.com/madonomori/status/2065343169529806875",
+  "author": "@madonomori",
+  "model": "MAI-Image",
+  "img": "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/poster_case7/output0.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/poster_case7/output0.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "zh"
+ },
+ {
+  "title": "Moonlit Volkswagen Bus Landscape",
+  "body": "Source prompt from parent tweet by @BeanieBlossom:\nthis artwork features a large, textured yellow full moon dominating the upper half of the frame against a distressed teal sky. wavy, textured purple hills form the middle ground. a white and purple volkswagen type 2 (bus) is centrally placed in the lower half, parked on a field of golden dry grass. a figure in dark attire is seated on the roof of the van, looking towards the right side of the image.",
+  "cat_hint": "Poster & Illustration Cases",
+  "source": "evolink-mai-image",
+  "source_url": "https://x.com/stevegilham1/status/2066187534401479033",
+  "author": "@stevegilham1",
+  "model": "MAI-Image",
+  "img": "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/poster_case8/output0.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/poster_case8/output0.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Object Removal Edit, Text & Car",
+  "body": "texts and car / remove",
+  "cat_hint": "Comparison & Community Examples",
+  "source": "evolink-mai-image",
+  "source_url": "https://x.com/WolfRiccardo/status/2061902205779632501",
+  "author": "@WolfRiccardo",
+  "model": "MAI-Image",
+  "img": "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/comparison_case1/input.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/comparison_case1/input.jpg",
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/comparison_case1/output.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Flooded Taiga Night Train Edit",
+  "body": "Edit the attached image of the aerial night shot of the red Trans-Siberian locomotive moving through the snowy Siberian taiga forest.\n\nTransform the landscape between all the trees into a vast, shallow floodwater surface. Every gap between trees — the ground, the snow-covered forest floor, all open spaces — is now covered in still, dark, mirror-flat water approximately 1–1.5 meters deep. The pine trees now stand in this water up to their first or second branches, their trunks disappearing into the black reflective surface below.\n\nThe water must be photorealistic and physically accurate. It is still and glassy — not turbulent — so it acts as a near-perfect dark mirror. It must reflect the following elements accurately and in correct perspective: the deep dark-blue night sky above, the white steam/smoke plume from the locomotive, the warm amber glow from the train's passenger car windows, and the cold white headlight beam from the engine. Each reflection should have a slight wavering distortion consistent with very shallow still water, not completely flat glass.\n\nThe train tracks must appear to run just at or slightly above the waterline — as if elevated on a low embankment that barely clears the flood level. The train itself is completely unchanged — same red livery, same position, same heading, same steam plume, same lights. Do not alter any aspect of the locomotive or its cars.\n\nThe snow on the branches of the trees remains — the flooding came from below, not precipitation. Upper branches are still snow-laden; the lower submerged trunks show waterlogged bark texture where they meet the flood surface.\n\nThe overall color palette shifts slightly — the ground, previously white snow, is now reflective black water, making the red train and amber windows pop even more dramatically as the only warm elements in a cold, flooded, nocturnal landscape. Maintain the aerial 45-degree drone perspective exactly. Do not alter the sky, the steam, the forest canopy silhouette, or the train in any way.",
+  "cat_hint": "Comparison & Community Examples",
+  "source": "evolink-mai-image",
+  "source_url": "https://x.com/SqueakAlGaib/status/2063043138034491659",
+  "author": "@SqueakAlGaib",
+  "model": "MAI-Image",
+  "img": "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/comparison_case7/output0.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/comparison_case7/output0.jpg",
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/comparison_case7/output1.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Nested Fruits Cutaway",
+  "body": "strawberry inside mango inside papaya inside gobi inside a potato",
+  "cat_hint": "Comparison & Community Examples",
+  "source": "evolink-mai-image",
+  "source_url": "https://x.com/aniruddhadak/status/2065132345741697157",
+  "author": "@aniruddhadak",
+  "model": "MAI-Image",
+  "img": "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/comparison_case8/output0.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/EvoLinkAI/awesome-mai-image-2.5-prompts/main/images/comparison_case8/output0.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ }
+]
