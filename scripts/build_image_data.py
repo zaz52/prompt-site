@@ -33,6 +33,7 @@ CATEGORIES = [
     ("v-ads", "产品广告", "video"), ("v-talk", "人物口播", "video"),
     ("v-scene", "风景场景", "video"), ("v-fx", "特效转场", "video"),
     ("v-character", "角色表演", "video"), ("v-other", "其他视频", "video"),
+    ("remake", "复刻模板", "template"),
 ]
 CAT_NAME = {slug: name for slug, name, _ in CATEGORIES}
 CAT_KIND = {slug: kind for slug, _, kind in CATEGORIES}
@@ -420,7 +421,7 @@ def load_normalized_dir(dir_path, require_source_url=False):
                 dropped[source + "-excluded"] += 1
                 continue
             add(r.get("title"), r.get("body"),
-                map_cat(r.get("cat_hint"), r.get("title"), r.get("body"), kind),
+                r["cat"] if r.get("cat") in CAT_NAME else map_cat(r.get("cat_hint"), r.get("title"), r.get("body"), kind),
                 source, r.get("source_url") or "",
                 img=r.get("img") or "", imgs=r.get("imgs") or None,
                 author=r.get("author") or "", model=r.get("model") or "",
@@ -432,6 +433,19 @@ load_normalized_dir(os.path.join(SRC, "expansion"))
 # Same normalized format; source is daily-x or daily-linuxdo, source_url is the
 # original post and is required. Dedup + GEO/adult/pure-text filters below apply.
 load_normalized_dir(os.path.join(SRC, "daily"), require_source_url=True)
+
+# ---- 10. Popost 复刻模板目录 (data-src/popost.json, catalog index only) ----
+# Songyu 2026-12-17: own-team use, no selling; entries are a directory index
+# (name/summary/use-case/platform) linking to Popost via his invite link.
+# Template files themselves are NOT hosted or downloadable here.
+_popost_path = os.path.join(SRC, "popost.json")
+if os.path.exists(_popost_path):
+    for r in json.load(open(_popost_path, encoding="utf-8")):
+        stats["popost"] += 1
+        add(r.get("title"), r.get("body"), "remake", "popost",
+            r.get("source_url") or "https://popost.ai/?ref=vpgoItxx",
+            author=r.get("author") or "Popost", tags=r.get("tags") or [],
+            lang="zh", kind="template")
 
 # ---- dedup: body hash, then image url; insertion order = source priority ----
 seen_h, seen_img, seen_vid, kept, dup = {}, set(), set(), [], Counter()
@@ -460,8 +474,10 @@ for e in kept:
 
 # Songyu 2026-12-16: no pure-text entries; image entries need an image,
 # video entries need a preview image or a playable video.
-no_img = [e for e in kept if not e["img"] and not e["video"]]
-kept = [e for e in kept if e["img"] or e["video"]]
+# Exception: Popost 复刻模板 catalog entries (kind=template) are a text
+# directory index by design and have no preview images.
+no_img = [e for e in kept if not e["img"] and not e["video"] and e["kind"] != "template"]
+kept = [e for e in kept if e["img"] or e["video"] or e["kind"] == "template"]
 print("dropped no-image:", len(no_img), Counter(e["source"] for e in no_img))
 
 # sort: with-image first, then likes desc (stable within source order otherwise)
@@ -537,6 +553,8 @@ SOURCES = [
      "https://github.com/f/prompts.chat"),
     ("daily-x", "每日搜集 · X 公开帖", "版权归原作者，逐条回链原帖", "https://x.com/ailyy888"),
     ("daily-linuxdo", "每日搜集 · L站 LINUX DO 公开帖", "版权归原作者，逐条回链原帖", "https://linux.do"),
+    ("popost", "Popost 复刻模板目录", "Popost License（Apache-2.0+附加条款）；本站只做目录索引，模板在 Popost 使用",
+     "https://popost.ai/?ref=vpgoItxx"),
 ]
 # unknown expansion sources: fall back to id as name (refine in SOURCES after audits)
 _known = {sid for sid, *_ in SOURCES}
@@ -562,6 +580,7 @@ meta = {
     "total": len(kept),
     "image_total": sum(1 for e in kept if e["kind"] == "image"),
     "video_total": sum(1 for e in kept if e["kind"] == "video"),
+    "template_total": sum(1 for e in kept if e["kind"] == "template"),
     "with_image": sum(1 for e in kept if e["img"]),
     "with_video": sum(1 for e in kept if e["video"]),
     "zh": sum(1 for e in kept if e["lang"] == "zh"),
@@ -574,7 +593,8 @@ meta = {
     "sources": [{"id": sid, "name": name, "license": lic, "url": url,
                  "count": source_counts.get(sid, 0),
                  "image": sum(1 for e in kept if e["source"] == sid and e["kind"] == "image"),
-                 "video": sum(1 for e in kept if e["source"] == sid and e["kind"] == "video")}
+                 "video": sum(1 for e in kept if e["source"] == sid and e["kind"] == "video"),
+                 "template": sum(1 for e in kept if e["source"] == sid and e["kind"] == "template")}
                 for sid, name, lic, url in SOURCES if source_counts.get(sid, 0)],
     "featured": featured,
     "featured_video": featured_video,

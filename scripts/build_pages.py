@@ -32,6 +32,19 @@ urls = [BASE + "/", BASE + "/about/"]
 for c in meta["categories"]:
     total = c["counts"]["zh"] + c["counts"]["en"]
     items = "".join(f"<li>{html.escape(t)}</li>" for t in titles.get(c["slug"], []))
+    if c.get("kind") == "template":
+        body = f"""<h1>{html.escape(c['name'])}目录 · Popost</h1>
+<p class="muted">共 {total:,} 条，来源 <a href="https://popost.ai/?ref=vpgoItxx">Popost</a>：把爆款视频和图文帖复刻成自己的内容。本站只做目录索引（名称、简介、适用场景、平台），模板本身在 Popost 使用，不在本站下载。</p>
+<a class="cta" href="/?kind=template&cat={c['slug']}">打开{c['name']}目录 →</a>
+<h2>精选条目</h2><ul>{items}</ul>"""
+        d = os.path.join(SITE, "c", c["slug"])
+        os.makedirs(d, exist_ok=True)
+        open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(page(
+            f"{c['name']}目录 · Popost · 做图做视频提示词聚合站",
+            f"Popost 复刻模板目录共 {total} 条，名称、简介、适用场景与平台分类索引，点开到 Popost 使用。",
+            body, f"{BASE}/c/{c['slug']}/"))
+        urls.append(f"{BASE}/c/{c['slug']}/")
+        continue
     kind_word = "做视频" if c.get("kind") == "video" else "生图"
     body = f"""<h1>{html.escape(c['name'])}{kind_word}提示词大全</h1>
 <p class="muted">共 {total:,} 条（中文 {c['counts']['zh']:,} · English {c['counts']['en']:,}），聚合自开源{kind_word}提示词库，带效果图{'与预览视频' if kind_word=='做视频' else ''}，注明来源，一键复制。</p>
@@ -56,7 +69,8 @@ about = f"""<h1>来源与许可</h1>
 <ul>{src_rows}</ul>
 <p class="muted">说明：跨源按规范化提示词文本去重，同一提示词的多张效果图会合并到一条里。
 纯文本无图条目不上站；视频条目带预览图或可播视频。效果图与视频均为热链原文件。</p>
-<p>全站共 {meta['total']:,} 条提示词：做图 {meta.get('image_total',0):,} 条、做视频 {meta.get('video_total',0):,} 条，{len(meta['categories'])} 个分类。</p>"""
+<p>「复刻模板」分类为 <a href="https://popost.ai/?ref=vpgoItxx">Popost</a> 模板的目录索引（名称、简介、适用场景、平台），本站不托管模板文件，点开到 Popost 使用。</p>
+<p>全站共 {meta['total']:,} 条：做图 {meta.get('image_total',0):,} 条、做视频 {meta.get('video_total',0):,} 条、复刻模板 {meta.get('template_total',0):,} 条，{len(meta['categories'])} 个分类。</p>"""
 os.makedirs(os.path.join(SITE, "about"), exist_ok=True)
 open(os.path.join(SITE, "about", "index.html"), "w", encoding="utf-8").write(page(
     "来源与许可 · 做图做视频提示词聚合站", "本站聚合的开源做图与做视频提示词库来源、许可与收录条数说明。", about, BASE + "/about/"))

@@ -15,9 +15,9 @@ GitHub：https://github.com/zaz52/prompt-site （页头右上角「GitHub 仓库
 完整数据源与许可表在本 README 与站内 /about/ 页，2026-12-16 Songyu 定。）
 2026-12-16 Songyu 在 github.com 建好空的公开仓库后已按下面「GitHub 同步」推送集入库。）
 
-## 数据（2026-12-16 扩容后实测）
+## 数据（2026-12-16 扩容后实测，2026-12-17 加 Popost 目录）
 
-全站 **14,818 条**：做图 10,626 / 做视频 4,192；
+全站 **15,022 条**：做图 10,626 / 做视频 4,192 / 复刻模板 204（Popost 目录索引，见下）；
 带效果图 14,799，带可播视频直链 1,185（其余视频条目带预览图）；
 中文 6,956 / English 7,862。跨源按规范化提示词文本去重，同一提示词多图合并。
 
@@ -57,6 +57,12 @@ GitHub：https://github.com/zaz52/prompt-site （页头右上角「GitHub 仓库
 | Civitai 公开 API（作者作品） | 版权归原作者，逐条回链 | 1,599 | 做图 1,599 / 做视频 0 |
 | YouMind GPT Image 2 提示词库（sitemap 公开页） | CC BY 4.0 | 708 | 做图 708 / 做视频 0 |
 | ai-boost/awesome-prompts（生图类） | GPL-3.0 | 3 | 做图 3 / 做视频 0 |
+| Popost 复刻模板目录 | Popost License（Apache-2.0+附加条款） | 204 | 复刻模板 204（目录索引） |
+
+Popost 条目（2026-12-17 Songyu 定：自己团队用、不卖钱）：顶部切换新增「🧩 复刻模板」，
+数据 `data-src/popost.json`（社区模板 199 + 通用模板 5，中文名/简介/适用场景/平台分类）。
+本站只做目录索引，不托管模板文件、不提供下载；每条链接走站长邀请链接
+https://popost.ai/?ref=vpgoItxx ，模板在 Popost 使用。页脚与 /about/ 已署名来源。
 
 说明与限制：
 - shuixian 成人向大类「（大凶）」853 条及边缘条目已过滤；各新源均做成人向关键词过滤。

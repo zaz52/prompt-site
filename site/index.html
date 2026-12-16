@@ -104,7 +104,7 @@ footer b{color:var(--text)}
   <p>聚合开源做图与做视频提示词库，看效果图和预览挑提示词，填个空、一键复制，粘进 GPT Image / Nano Banana / 即梦 / Seedance / 可灵 / Veo 就能出图出片。</p>
   <div class="stats" id="stats"></div>
   <div class="searchbar" style="margin-bottom:14px"><div class="seg" id="kindSeg" style="font-size:18px">
-    <button data-kind="all" class="on">全部</button><button data-kind="image">🎨 做图</button><button data-kind="video">🎬 做视频</button>
+    <button data-kind="all" class="on">全部</button><button data-kind="image">🎨 做图</button><button data-kind="video">🎬 做视频</button><button data-kind="template">🧩 复刻模板</button>
   </div></div>
   <div class="searchbar">
     <input type="search" id="q" placeholder="搜提示词：比如 证件照、海报、动漫、运镜、短剧、产品广告…" autocomplete="off">
@@ -127,14 +127,15 @@ footer b{color:var(--text)}
   <button class="more" id="moreBtn" hidden>加载更多</button>
 </section>
 <footer id="about">
-  <p><b>做图做视频提示词聚合站</b> · 共 <span id="footTotal">14,818</span> 条（做图 <span id="footImage">10,626</span> · 做视频 <span id="footVideo">4,192</span>），每天在 X 和 L 站搜集新的做图/做视频提示词往这里加。</p>
+  <p><b>做图做视频提示词聚合站</b> · 共 <span id="footTotal">14,818</span> 条（做图 <span id="footImage">10,626</span> · 做视频 <span id="footVideo">4,192</span> · 复刻模板 <span id="footTemplate">0</span>），每天在 X 和 L 站搜集新的做图/做视频提示词往这里加。</p>
+  <p>「复刻模板」目录来源：<a href="https://popost.ai/?ref=vpgoItxx" target="_blank" rel="noopener">Popost</a>，本站只做索引，模板在 Popost 使用。</p>
   <p>站长 X：<a class="xlink" href="https://x.com/ailyy888" target="_blank" rel="noopener">𝕏 @ailyy888</a> · <a class="ghlink" href="https://github.com/zaz52/prompt-site" target="_blank" rel="noopener">GitHub 仓库</a> · 来源与许可见<a href="/about/">关于页</a></p>
 </footer>
 </div>
 <dialog id="dlg"><div class="dlg" id="dlgBody"></div></dialog>
 <div class="toast" id="toast">已复制 ✓</div>
 <script>
-const ICONS={portrait:"📸",poster:"🖼️",anime:"🌸",illustration:"🎨",product:"🛍️",ui:"📱",character:"🧑‍🎨",snapshot:"🤳",landscape:"🏙️",style:"🪄",game:"🎮",other:"📦","v-film":"🎥","v-anime":"🌸","v-ads":"📣","v-talk":"🎙️","v-scene":"🏞️","v-fx":"✨","v-character":"🎭","v-other":"🎬"};
+const ICONS={portrait:"📸",poster:"🖼️",anime:"🌸",illustration:"🎨",product:"🛍️",ui:"📱",character:"🧑‍🎨",snapshot:"🤳",landscape:"🏙️",style:"🪄",game:"🎮",other:"📦","v-film":"🎥","v-anime":"🌸","v-ads":"📣","v-talk":"🎙️","v-scene":"🏞️","v-fx":"✨","v-character":"🎭","v-other":"🎬",remake:"🧩"};
 let meta=null,state={kind:"all",lang:"zh",cat:"all",q:"",src:"",model:"",favOnly:false,shown:60};
 let cache=new Map(),current=[],byId=new Map();
 const $=s=>document.querySelector(s);
@@ -172,10 +173,13 @@ function cardHTML(e){
   const f=favs();
   const badge=e.kind==="video"?`<span class="vbadge">▶ 视频</span>`:"";
   const img=e.img?`<div class="ph"><img loading="lazy" referrerpolicy="no-referrer" src="${esc(e.img)}" alt="${esc(e.title)}" onerror="this.parentNode.innerHTML='<div class=noimg>🎨</div>'">${badge}</div>`
-    :(e.video?`<div class="ph"><video muted preload="metadata" playsinline src="${esc(e.video)}#t=0.1"></video>${badge}</div>`:`<div class="noimg">🎨</div>`);
+    :(e.video?`<div class="ph"><video muted preload="metadata" playsinline src="${esc(e.video)}#t=0.1"></video>${badge}</div>`:`<div class="noimg">${e.kind==="template"?"🧩":"🎨"}</div>`);
+  const ops=e.kind==="template"
+    ?`<div class="ops"><a class="op copy" style="text-align:center;text-decoration:none" href="${esc(e.source_url)}" target="_blank" rel="noopener">去 Popost 用这个模板</a><button class="op fav ${f[e.id]?"on":""}" data-act="fav" title="收藏">★</button></div>`
+    :`<div class="ops"><button class="op copy" data-act="copy">复制提示词</button><button class="op fav ${f[e.id]?"on":""}" data-act="fav" title="收藏">★</button></div>`;
   return `<article class="card" data-id="${e.id}">${img}<div class="bd"><h3>${esc(e.title)}</h3><p>${esc(e.body.slice(0,220))}</p>
-  <div class="chips"><span class="chip c">${esc(catName(e.cat))}</span>${e.model?`<span class="chip m">${esc(e.model)}</span>`:""}<span class="chip s">${esc(srcName(e.source).split("（")[0].split("/")[0])}</span>${e.likes?`<span class="chip">♥ ${e.likes}</span>`:""}</div>
-  <div class="ops"><button class="op copy" data-act="copy">复制提示词</button><button class="op fav ${f[e.id]?"on":""}" data-act="fav" title="收藏">★</button></div></div></article>`;
+  <div class="chips"><span class="chip c">${esc(catName(e.cat))}</span>${e.model?`<span class="chip m">${esc(e.model)}</span>`:""}<span class="chip s">${esc(srcName(e.source).split("（")[0].split("/")[0])}</span>${(e.tags||[]).slice(0,2).map(t=>`<span class="chip">${esc(t)}</span>`).join("")}${e.likes?`<span class="chip">♥ ${e.likes}</span>`:""}</div>
+  ${ops}</div></article>`;
 }
 function render(){
   const list=current.slice(0,state.shown);
@@ -191,9 +195,9 @@ async function refresh(){
     current=Object.values(favs());current.forEach(e=>byId.set(e.id,e));
     $("#resTitle").textContent="我的收藏";render();return;
   }
-  const kindLabel=state.kind==="video"?"做视频":state.kind==="image"?"做图":"";
-  $("#resTitle").textContent=state.q?`搜索「${state.q}」`:(state.cat==="all"?`精选${kindLabel}提示词`:catName(state.cat));
-  if(!state.q&&state.cat==="all"&&!state.src&&!state.model&&state.lang==="zh"){
+  const kindLabel=state.kind==="video"?"做视频":state.kind==="image"?"做图":state.kind==="template"?"复刻模板":"";
+  $("#resTitle").textContent=state.q?`搜索「${state.q}」`:(state.cat==="all"?(state.kind==="template"?"复刻模板目录（来源 Popost）":`精选${kindLabel}提示词`):catName(state.cat));
+  if(!state.q&&state.cat==="all"&&!state.src&&!state.model&&state.lang==="zh"&&state.kind!=="template"){
     current=state.kind==="video"?(meta.featured_video||[]):state.kind==="image"?meta.featured:[...(meta.featured||[]).slice(0,36),...(meta.featured_video||[]).slice(0,36)];
     current.forEach(e=>byId.set(e.id,e));render();return;
   }
@@ -221,11 +225,11 @@ function openDlg(e){
     ${imgs.length?`<div class="imgs">${imgs.map(u=>`<img loading="lazy" referrerpolicy="no-referrer" src="${esc(u)}" alt="${esc(e.title)}" onerror="this.remove()">`).join("")}</div>`:""}
     ${vars.length?`<p style="color:var(--muted);margin:10px 0 0">这条带填空，填完再复制：</p><div class="vars">${vars.map(([token,v],i)=>`<label>${esc(v.label)}<input data-var="${i}" value="${esc(v.def)}" placeholder="${esc(v.label)}"></label>`).join("")}</div>`:""}
     <pre>${esc(e.body)}</pre>
-    <div class="ops"><button class="op copy" id="dlgCopy">复制提示词</button>
+    <div class="ops">${e.kind==="template"?"":`<button class="op copy" id="dlgCopy">复制提示词</button>`}
     <button class="op fav ${favs()[e.id]?"on":""}" id="dlgFav" style="flex:0 0 64px">★</button>
-    ${e.source_url?`<a class="op" style="flex:1 1 160px;text-align:center;text-decoration:none;background:rgba(255,255,255,.09);color:var(--text)" href="${esc(e.source_url)}" target="_blank" rel="noopener">看原文来源</a>`:""}</div>`;
+    ${e.source_url?`<a class="op" style="flex:1 1 160px;text-align:center;text-decoration:none;${e.kind==="template"?"background:linear-gradient(90deg,var(--a1),var(--a2));color:#2a1020":"background:rgba(255,255,255,.09);color:var(--text)"}" href="${esc(e.source_url)}" target="_blank" rel="noopener">${e.kind==="template"?"去 Popost 用这个模板":"看原文来源"}</a>`:""}</div>`;
   $("#dlg").showModal();
-  $("#dlgCopy").onclick=()=>{
+  const dlgCopy=$("#dlgCopy");if(dlgCopy)dlgCopy.onclick=()=>{
     let out=e.body;
     document.querySelectorAll("[data-var]").forEach(inp=>{
       const [token,v]=vars[+inp.dataset.var];
@@ -246,14 +250,16 @@ async function init(){
     <div class="stat"><b>${meta.total.toLocaleString()}</b><span>全部提示词</span></div>
     <div class="stat"><b>${(meta.image_total||0).toLocaleString()}</b><span>🎨 做图</span></div>
     <div class="stat"><b>${(meta.video_total||0).toLocaleString()}</b><span>🎬 做视频</span></div>
+    <div class="stat"><b>${(meta.template_total||0).toLocaleString()}</b><span>🧩 复刻模板</span></div>
     <div class="stat"><b>${meta.sources.length}</b><span>开源来源</span></div>`;
   $("#footTotal").textContent=meta.total.toLocaleString();
   $("#footImage").textContent=(meta.image_total||0).toLocaleString();
   $("#footVideo").textContent=(meta.video_total||0).toLocaleString();
+  $("#footTemplate").textContent=(meta.template_total||0).toLocaleString();
   const modelSel=$("#modelSel"),srcSel=$("#srcSel"),catGrid=$("#catGrid");
   function renderCats(){
     catGrid.innerHTML="";
-    const total=state.kind==="video"?meta.video_total:state.kind==="image"?meta.image_total:meta.total;
+    const total=state.kind==="video"?meta.video_total:state.kind==="image"?meta.image_total:state.kind==="template"?meta.template_total:meta.total;
     const allBtn=document.createElement("button");
     allBtn.className="cat"+(state.cat==="all"?" on":"");allBtn.dataset.cat="all";
     allBtn.innerHTML=`🔥 精选<span>${(total||0).toLocaleString()}</span>`;catGrid.appendChild(allBtn);
@@ -291,7 +297,7 @@ async function init(){
     renderCats();renderFilters();refresh();
   });
   const params=new URLSearchParams(location.search);
-  if(params.get("kind")==="video"||params.get("kind")==="image"){
+  if(["video","image","template"].includes(params.get("kind"))){
     state.kind=params.get("kind");
     $("#kindSeg").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x.dataset.kind===state.kind));
     renderCats();renderFilters();
@@ -314,6 +320,7 @@ async function init(){
   $("#favBtn").addEventListener("click",()=>{state.favOnly=!state.favOnly;$("#favBtn").classList.toggle("on",state.favOnly);refresh()});
   $("#moreBtn").addEventListener("click",()=>{state.shown+=60;render()});
   $("#grid").addEventListener("click",ev=>{
+    if(ev.target.closest("a"))return;
     const card=ev.target.closest(".card");if(!card)return;
     const e=byId.get(card.dataset.id);if(!e)return;
     const act=ev.target.closest("[data-act]")?.dataset.act;
