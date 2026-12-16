@@ -8,8 +8,11 @@ GEO 类提示词不收录，非生图/非视频文本提示词不收，纯文本
 （cc986acba44848b6bb3fa8fc8a9acf46），自定义域名 prompt.lyyhome.cv
 （Workers custom domain API 绑定，未改根域名 lyyhome.cv 的任何记录）。
 备用地址：https://prompt-site.504628394.workers.dev/
-站长 X：[@ailyy888](https://x.com/ailyy888)（页头导航、页脚、/about/ 均有链接）
-GitHub：https://github.com/zaz52/prompt-site （站点代码 + 脚本 + 规范化数据；原始抓取与生成产物不入库，见 .gitignore。
+站长 X：[@ailyy888](https://x.com/ailyy888)（页头右上角、页脚、/about/ 均有链接）
+GitHub：https://github.com/zaz52/prompt-site （页头右上角「GitHub 仓库」入口与页脚均有链接；
+站点代码 + 脚本 + 规范化数据；原始抓取与生成产物不入库，见 .gitignore。
+首页页脚只留站名/条数、站长 X、GitHub 仓库与「来源与许可见关于页」一句，
+完整数据源与许可表在本 README 与站内 /about/ 页，2026-12-16 Songyu 定。）
 2026-12-16 Songyu 在 github.com 建好空的公开仓库后已按下面「GitHub 同步」推送集入库。）
 
 ## 数据（2026-12-16 扩容后实测）
@@ -59,7 +62,8 @@ GitHub：https://github.com/zaz52/prompt-site （站点代码 + 脚本 + 规范�
 - shuixian 成人向大类「（大凶）」853 条及边缘条目已过滤；各新源均做成人向关键词过滤。
 - 效果图/视频全部热链原文件，前端图片带 `referrerpolicy="no-referrer"`
   （YouMind 图床带本站 Referer 会 403，不带可加载）。提示词与图片/视频版权归各自原作者，
-  每条标注来源/作者并可点回原文，页脚与 /about/ 有水仙源署名回链。
+  每条标注来源/作者并可点回原文；水仙源署名回链在 /about/ 页与本 README
+  （非商业+显著署名回链，页脚只留「来源与许可见关于页」链接，不罗列数据源）。
 - shuixian 为非商业+显著署名回链协议；molyin 仅结构/索引 MIT、内容归原作者；
   Civitai 为用户作品逐条回链；ai-boost 视频库 GPL-3.0。站点若变现需逐源确认授权。
 - YouMind 全量 18,149 条在 CMS 后面（需 API Key/登录，未绕）；本站收的是仓库 123 条

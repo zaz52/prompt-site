@@ -24,7 +24,7 @@ def page(title, desc, body, canonical):
 <meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:type" content="website"><style>{CSS}</style></head>
 <body><div class="wrap">{body}
-<footer><a href="/">← 回做图做视频提示词聚合站首页</a> · <a href="/about/">来源与许可</a> · 站长 X：<a href="https://x.com/ailyy888" target="_blank" rel="noopener">𝕏 @ailyy888</a></footer>
+<footer><a href="/">← 回做图做视频提示词聚合站首页</a> · <a href="/about/">来源与许可</a> · 站长 X：<a href="https://x.com/ailyy888" target="_blank" rel="noopener">𝕏 @ailyy888</a> · <a href="https://github.com/zaz52/prompt-site" target="_blank" rel="noopener">GitHub 仓库</a></footer>
 </div></body></html>"""
 
 shutil.rmtree(os.path.join(SITE, "c"), ignore_errors=True)
@@ -49,7 +49,7 @@ src_rows = "".join(
     f'<li><a href="{s["url"]}">{html.escape(s["name"])}</a> — 许可 {html.escape(s["license"])}，本站收录 {s["count"]:,} 条</li>'
     for s in meta["sources"])
 about = f"""<h1>来源与许可</h1>
-<p>站长 X：<a href="https://x.com/ailyy888" target="_blank" rel="noopener">𝕏 @ailyy888</a>。本站每天从 X 与 L 站（LINUX DO）公开帖搜集新的做图/做视频提示词增量入库，每条保留作者与原帖链接。</p>
+<p>站长 X：<a href="https://x.com/ailyy888" target="_blank" rel="noopener">𝕏 @ailyy888</a> · GitHub 仓库：<a href="https://github.com/zaz52/prompt-site" target="_blank" rel="noopener">github.com/zaz52/prompt-site</a>（数据源与许可在仓库 README 亦有完整说明）。本站每天从 X 与 L 站（LINUX DO）公开帖搜集新的做图/做视频提示词增量入库，每条保留作者与原帖链接。</p>
 <p>本站只聚合做图（AI 绘画）与做视频（AI 视频）提示词：公开授权的开源库去重、分类后提供效果图图库、视频预览、搜索与一键复制。
 付费与闭源站内容不收录，GEO 类提示词不收录。每条都标注来源，可点回原文；提示词与图片版权归各自原作者，请按各自许可使用。</p>
 <p>本项目基于「水仙的AI提示词」（<a href="https://github.com/BaYue-SYJ/shuixian-prompts">github.com/BaYue-SYJ/shuixian-prompts</a>）的数据二次开发整理，按其署名使用协议注明来源并回链；该源为非商业使用，商业用途需取得原作者书面授权。</p>

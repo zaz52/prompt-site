@@ -24,7 +24,9 @@ header.top{display:flex;align-items:center;gap:14px;padding:20px 0 6px;flex-wrap
 nav.top{margin-left:auto;display:flex;gap:16px;font-size:15px;align-items:center;flex-wrap:wrap}nav.top a{color:var(--muted);text-decoration:none}nav.top a:hover{color:#fff}
 nav.top a.xlink{color:#fff;background:#000;border:1px solid #555;border-radius:999px;padding:6px 14px;font-weight:800}
 nav.top a.xlink:hover{border-color:#fff}
-footer a.xlink{color:#fff;font-weight:800}
+nav.top a.ghlink{color:#fff;background:#24292f;border:1px solid #6e7681;border-radius:999px;padding:6px 14px;font-weight:800}
+nav.top a.ghlink:hover{border-color:#fff}
+footer a.xlink,footer a.ghlink{color:#fff;font-weight:800}
 .hero{text-align:center;padding:40px 0 8px}
 .hero h1{font-size:clamp(38px,7vw,72px);line-height:1.12;margin:0 0 14px;font-weight:950}
 .hero h1 .g{background:linear-gradient(92deg,var(--a1),var(--a2) 45%,var(--a3));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -95,7 +97,7 @@ footer b{color:var(--text)}
 <div class="wrap">
 <header class="top">
   <div class="logo">🎨🎬 <em>做图做视频提示词聚合站</em></div>
-  <nav class="top"><a href="#cats">分类</a><a href="#results">全部提示词</a><a href="/about/">来源与许可</a><a class="xlink" href="https://x.com/ailyy888" target="_blank" rel="noopener">𝕏 站长 @ailyy888</a></nav>
+  <nav class="top"><a href="#cats">分类</a><a href="#results">全部提示词</a><a href="/about/">来源与许可</a><a class="xlink" href="https://x.com/ailyy888" target="_blank" rel="noopener">𝕏 站长 @ailyy888</a><a class="ghlink" href="https://github.com/zaz52/prompt-site" target="_blank" rel="noopener">GitHub 仓库</a></nav>
 </header>
 <section class="hero">
   <h1>做图做视频的提示词<br><span class="g">带效果图和预览，一网打尽</span></h1>
@@ -125,12 +127,8 @@ footer b{color:var(--text)}
   <button class="more" id="moreBtn" hidden>加载更多</button>
 </section>
 <footer id="about">
-  <p><b>站长 X</b>：<a class="xlink" href="https://x.com/ailyy888" target="_blank" rel="noopener">𝕏 @ailyy888</a>，每天在 X 和 L 站搜集新的做图/做视频提示词往这里加。</p>
-  <p><b>来源与许可</b>：本站聚合公开授权的开源生图提示词库，每条都标注来源并可点回原文，效果图热链原图。
-  <span id="srcList"></span>
-  本项目基于「水仙的AI提示词」（<a href="https://github.com/BaYue-SYJ/shuixian-prompts">github.com/BaYue-SYJ/shuixian-prompts</a>）的数据二次开发整理。
-  提示词与图片版权归各自原作者，按各自许可使用；付费与闭源站内容不收录。</p>
-  <p>分类页：<span id="catLinks"></span></p>
+  <p><b>做图做视频提示词聚合站</b> · 共 <span id="footTotal">14,818</span> 条（做图 <span id="footImage">10,626</span> · 做视频 <span id="footVideo">4,192</span>），每天在 X 和 L 站搜集新的做图/做视频提示词往这里加。</p>
+  <p>站长 X：<a class="xlink" href="https://x.com/ailyy888" target="_blank" rel="noopener">𝕏 @ailyy888</a> · <a class="ghlink" href="https://github.com/zaz52/prompt-site" target="_blank" rel="noopener">GitHub 仓库</a> · 来源与许可见<a href="/about/">关于页</a></p>
 </footer>
 </div>
 <dialog id="dlg"><div class="dlg" id="dlgBody"></div></dialog>
@@ -249,8 +247,9 @@ async function init(){
     <div class="stat"><b>${(meta.image_total||0).toLocaleString()}</b><span>🎨 做图</span></div>
     <div class="stat"><b>${(meta.video_total||0).toLocaleString()}</b><span>🎬 做视频</span></div>
     <div class="stat"><b>${meta.sources.length}</b><span>开源来源</span></div>`;
-  $("#srcList").innerHTML=meta.sources.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>（${esc(s.license)}，${s.count.toLocaleString()} 条）`).join("、")+"。";
-  $("#catLinks").innerHTML=meta.categories.map(c=>`<a href="/c/${c.slug}/">${esc(c.name)}</a>`).join(" · ");
+  $("#footTotal").textContent=meta.total.toLocaleString();
+  $("#footImage").textContent=(meta.image_total||0).toLocaleString();
+  $("#footVideo").textContent=(meta.video_total||0).toLocaleString();
   const modelSel=$("#modelSel"),srcSel=$("#srcSel"),catGrid=$("#catGrid");
   function renderCats(){
     catGrid.innerHTML="";
