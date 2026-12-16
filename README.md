@@ -148,10 +148,11 @@ GitHub：https://github.com/zaz52/prompt-site （站点代码 + 脚本 + 规范�
 
 ### GitHub 同步（仓库就绪后）
 
-推送集（37 个文件、约 22.6 MiB；连接器单次快照上限 16 MiB，分两批推）：
+推送集（38 个文件、约 22.6 MiB；连接器实际请求体上限约 5 MB，分小批推）：
 `README.md`、`.gitignore`、`site/index.html`、`scripts/*.py`、
-`data-src/daily/seen-urls.txt`（及当日增量 JSON）、`data-src/expansion/*.json`（28 个规范化数据文件）。
-第一批推代码+小文件，第二批推三个大 JSON（molyin / ai-boost-video / learnprompt-seedance）。
+`data-src/daily/seen-urls.txt`（及当日增量 JSON）、`data-src/expansion/*.json`（29 个规范化数据文件；
+molyin 原单文件 6.45 MB 超连接器上限，已拆为 molyin-1.json + molyin-2.json，
+管线按目录加载、入库条数不变）。
 不推：原始抓取（data-src 各源目录、expansion/raw-*/、prompt-vault、prompts-chat.csv，约 110 MB，
 可从上游重拉）、生成产物（site/data、site/c、site/about、cat-titles.json，build 可重建）、
 任何 token/密码/凭据（推前 grep 自查，deploy.py 只用 surrogate、不含真实 token）。
