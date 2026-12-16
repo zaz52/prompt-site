@@ -1,0 +1,162 @@
+# 做图做视频提示词聚合站（prompt.lyyhome.cv）
+
+公开站，**只聚合做图（AI 绘画）+ 做视频（AI 视频）提示词**，带效果图图库与视频预览：
+全部/做图/做视频切换、分类/模型/来源筛选、全文搜索、一键复制、变量填空、收藏。
+GEO 类提示词不收录，非生图/非视频文本提示词不收，纯文本无图条目不上站，成人向过滤
+（2026-12-16 Songyu 定定位并要求扩容+加视频）。
+部署：Cloudflare Worker `prompt-site` + KV namespace `prompt-site-assets`
+（cc986acba44848b6bb3fa8fc8a9acf46），自定义域名 prompt.lyyhome.cv
+（Workers custom domain API 绑定，未改根域名 lyyhome.cv 的任何记录）。
+备用地址：https://prompt-site.504628394.workers.dev/
+站长 X：[@ailyy888](https://x.com/ailyy888)（页头导航、页脚、/about/ 均有链接）
+GitHub：https://github.com/zaz52/prompt-site （站点代码 + 脚本 + 规范化数据；原始抓取与生成产物不入库，见 .gitignore。
+2026-12-16 Songyu 在 github.com 建好空的公开仓库后已按下面「GitHub 同步」推送集入库。）
+
+## 数据（2026-12-16 扩容后实测）
+
+全站 **14,818 条**：做图 10,626 / 做视频 4,192；
+带效果图 14,799，带可播视频直链 1,185（其余视频条目带预览图）；
+中文 6,956 / English 7,862。跨源按规范化提示词文本去重，同一提示词多图合并。
+
+| 来源 | 许可 | 收录 | 拆分 |
+|---|---|---:|---|
+| 水仙的AI提示词 shuixian-prompts | 署名使用协议（非商业+署名回链） | 4,901 | 做图 4,901 / 做视频 0 |
+| freestylefly/awesome-gpt-image-2 | MIT | 522 | 做图 522 / 做视频 0 |
+| YouMind-OpenLab/awesome-gpt-image-2 | CC BY 4.0 | 123 | 做图 123 / 做视频 0 |
+| RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts | MIT | 327 | 做图 327 / 做视频 0 |
+| VigoZhao/AI-Visual-Prompt-Cookbook | MIT | 344 | 做图 344 / 做视频 0 |
+| EvoLinkAI/awesome-gpt-image-2-API-and-Prompts | CC0 1.0 | 441 | 做图 441 / 做视频 0 |
+| EvoLinkAI/Awesome-Nano-Banana-3-usecases-library | Apache-2.0 | 69 | 做图 69 / 做视频 0 |
+| EvoLinkAI/awesome-ideogram-4.0-prompts | CC BY 4.0 | 16 | 做图 16 / 做视频 0 |
+| EvoLinkAI/awesome-mai-image-2.5-prompts | CC BY 4.0 | 19 | 做图 19 / 做视频 0 |
+| Pixmind-io/awesome-gpt-image-2-prompts | MIT | 132 | 做图 132 / 做视频 0 |
+| Pixmind-io/awesome-midjourney-v7-example-prompts | CC0 1.0 | 62 | 做图 62 / 做视频 0 |
+| Pixmind-io/awesome-seedream-5-pro-prompts | MIT | 199 | 做图 199 / 做视频 0 |
+| nexu-io/awesome-nano-banana-3-prompts | CC BY 4.0 | 94 | 做图 94 / 做视频 0 |
+| ZeroLu/awesome-nanobanana-pro | MIT | 67 | 做图 67 / 做视频 0 |
+| YouMind-OpenLab/awesome-nano-banana-pro-prompts | CC BY 4.0 | 120 | 做图 120 / 做视频 0 |
+| PicoTrex/Awesome-Nano-Banana-images | Apache-2.0 | 157 | 做图 157 / 做视频 0 |
+| jamez-bondos/awesome-gpt4o-images | CC BY 4.0 | 92 | 做图 92 / 做视频 0 |
+| ImgEdify/Awesome-GPT4o-Image-Prompts | MIT | 76 | 做图 76 / 做视频 0 |
+| useneospark/awesome-gpt-image-2 | CC BY 4.0 | 90 | 做图 90 / 做视频 0 |
+| Chang-Hai/awesome-gpt-image-2.5-prompts | CC BY 4.0/MIT（逐条） | 87 | 做图 87 / 做视频 0 |
+| op7418/guizang-s-prompt | MIT | 87 | 做图 87 / 做视频 0 |
+| BeatAPI/awesome-flux-3-1-prompts | MIT（媒体权利归原作者） | 39 | 做图 39 / 做视频 0 |
+| fujc683/awesome-qwen-image-prompts | CC BY 4.0 | 252 | 做图 252 / 做视频 0 |
+| molyin-ai/awesome-ai-prompts | MIT（结构/索引，提示词与媒体归原作者） | 1,801 | 做图 0 / 做视频 1,801 |
+| ai-boost/awesome-image-video-prompts | GPL-3.0 | 1,264 | 做图 0 / 做视频 1,264 |
+| LearnPrompt/awesome-seedance | MIT | 701 | 做图 0 / 做视频 701 |
+| fujc683/awesome-seedance-2-5-flash-prompts | CC BY 4.0 | 140 | 做图 0 / 做视频 140 |
+| velokey-ai/awesome-seedance-2.5-prompts | CC BY 4.0（提示词归原作者） | 113 | 做图 0 / 做视频 113 |
+| YouMind-OpenLab/awesome-seedance-2-prompts | CC BY 4.0 | 102 | 做图 0 / 做视频 102 |
+| LichAmnesia/awesome-ad-video-prompts | CC BY 4.0 | 52 | 做图 0 / 做视频 52 |
+| ZeroLu/awesome-seedance | MIT | 19 | 做图 0 / 做视频 19 |
+| Civitai 公开 API（作者作品） | 版权归原作者，逐条回链 | 1,599 | 做图 1,599 / 做视频 0 |
+| YouMind GPT Image 2 提示词库（sitemap 公开页） | CC BY 4.0 | 708 | 做图 708 / 做视频 0 |
+| ai-boost/awesome-prompts（生图类） | GPL-3.0 | 3 | 做图 3 / 做视频 0 |
+
+说明与限制：
+- shuixian 成人向大类「（大凶）」853 条及边缘条目已过滤；各新源均做成人向关键词过滤。
+- 效果图/视频全部热链原文件，前端图片带 `referrerpolicy="no-referrer"`
+  （YouMind 图床带本站 Referer 会 403，不带可加载）。提示词与图片/视频版权归各自原作者，
+  每条标注来源/作者并可点回原文，页脚与 /about/ 有水仙源署名回链。
+- shuixian 为非商业+显著署名回链协议；molyin 仅结构/索引 MIT、内容归原作者；
+  Civitai 为用户作品逐条回链；ai-boost 视频库 GPL-3.0。站点若变现需逐源确认授权。
+- YouMind 全量 18,149 条在 CMS 后面（需 API Key/登录，未绕）；本站收的是仓库 123 条
+  + sitemap 公开详情页子集 708 条，不是全量。
+- 跳过：coldxiangyu163/prompt-vault（无 LICENSE、NSFW 混杂且文本过滤兜不住图像层、
+  10% 死链、作者占位过半，整源放弃）；cclank/lanshu 视频库与 jnMetaCode 短片库
+  （无预览图/视频，不符合带图规则）；astorie-ai/songguoxs/huntingrin 视频库
+  （无许可或明示不授予许可）；gaoren7716 是生图非视频。
+- fujc-qwen-image 提示词偏模板化（中位约 139 字），已收录，质量弱于其他源。
+- molyin 生图部分 1,633 条本轮未产出（只取了视频部分），后续可再扩。
+- 做图分类：人像写真 1,989 / 海报封面 1,964 / 动漫二次元 1,307 / 插画艺术 974 / 产品电商 674 / UI与信息图 678 / 角色设定 869 / 随手拍生活 556 / 风景建筑 655 / 风格模板 445 / 游戏 131 / 其他生图 384。
+- 做视频分类：电影感运镜 1,346 / 动漫短剧 560 / 产品广告 528 / 人物口播 380 / 风景场景 376 / 特效转场 286 / 角色表演 497 / 其他视频 219。
+- 模型筛选（主要）：Seedance 2,928 / GPT Image 2,778 / Flux 775 / Nano Banana 637 / Stable Diffusion 613 / 海螺 598 / Qwen-Image 252 / 即梦 213 / 可灵 210 / Wan 162 / Midjourney 104 / Claude Opus 5.5 72 / GPT-6 Astra 49 / Runway 28。
+
+## 重跑更新（手动）
+
+1. 更新 `data-src/` 各源数据文件（只拉数据文件，别整仓克隆图片仓）：
+   - 原有源：shuixian / freestylefly / youmind / raphael / cookbook（路径见 git 历史版 README 说明与 build 脚本注释）
+   - 扩容源：`data-src/expansion/<source-id>.json` 为规范化产出（字段 title/body/cat_hint/source/
+     source_url/author/model/img/imgs/video/tags/likes/lang），原始数据在 `raw-<source-id>/`；
+     视频源 id 在 build_image_data.py 的 VIDEO_SOURCES 里登记，新源许可在 SOURCES 里登记。
+2. `python3 scripts/build_image_data.py`（解析、过滤 GEO/成人向、分类、去重、剔除纯文本、写分片与 meta）
+3. `python3 scripts/build_pages.py`（预渲染分类页、/about/、sitemap、robots；清旧分类页）
+4. `python3 scripts/deploy.py`（上传 KV、删旧文件、更新 Worker、确认域名绑定）
+
+旧全品类管线 `scripts/build_data.py` 已停用（保留备查，不要再跑）。
+
+## 每日搜集 SOP（X + L 站增量，2026-12-16 Songyu 定）
+
+每天从 X 和 L 站搜集新的做图/做视频提示词，增量入库、部署、同步 GitHub、报告条数。
+定时任务负责触发，本节是执行 agent 的操作手册。
+
+### 硬规则（与全站一致）
+
+- 只收做图 + 做视频提示词；**GEO 不收**，非生图/非视频文本提示词不收。
+- 每条必须有效果图；视频条目必须有预览图或可播视频。纯文本不上站。
+- 成人向/NSFW 过滤；每条保留作者与原帖链接（`source_url` 必填，管线会拒绝无链接的每日条目）。
+- 单日新增上限 **60 条**，质量优先，宁缺毋滥；同一作者单日最多 5 条防刷屏。
+
+### 搜集渠道
+
+1. **X**：用 muse-xkit skill（`~/workspace/custom-skills/muse-xkit/SKILL.md`，只读不登录不发帖）
+   搜索新帖，关键词中英都搜、轮换组合：
+   `GPT Image prompt`、`Nano Banana prompt`、`Seedance prompt`、`Veo prompt`、`Kling prompt`、
+   `AI video prompt`、`image prompt`、`即梦提示词`、`可灵提示词`、`生图提示词`、`视频提示词`、
+   `AI绘画提示词`。优先带图/带视频、提示词写在正文或跟帖里的帖子；只有图没提示词的不要。
+2. **L 站（linux.do）**：只读公开帖、不登录。搜「提示词」「生图」「即梦」「可灵」「Seedance」
+   「Nano Banana」相关新帖，同样要求带效果图/视频预览 + 完整提示词 + 作者与原帖链接。
+
+### 去重台账（先查再抓）
+
+- 台账：`data-src/daily/seen-urls.txt`（一行一个原帖 URL，已用现有 8,205 个条目原帖链接初始化）。
+- 候选先查：`python3 scripts/daily_ledger.py check <URL...>`，只处理 `new` 的。
+- 本批处理完把所有评估过的原帖 URL（含被过滤的）登记：
+  `python3 scripts/daily_ledger.py add <URL...>`，避免明天重复评估。
+- 管线本身还会按提示词文本/图片 URL 跨源去重，台账是第一道防线。
+
+### 增量文件格式
+
+写 `data-src/daily/YYYY-MM-DD.json`（当天日期，已有则合并追加），JSON 数组，
+字段与 expansion 规范化格式一致：
+
+```json
+[{"title": "简短中文/英文标题", "body": "完整提示词原文",
+  "cat_hint": "人像/海报/动漫/电影感运镜/产品广告 等分类提示词",
+  "source": "daily-x 或 daily-linuxdo",
+  "source_url": "原帖链接（必填）", "author": "@作者 或 L站用户名",
+  "model": "GPT Image/Nano Banana/Seedance/即梦/可灵/Veo 等（不知道留空）",
+  "img": "效果图或视频预览图 URL", "imgs": ["多图时填"],
+  "video": "可播视频直链（没有留空）", "tags": [], "likes": 0,
+  "lang": "zh 或 en", "kind": "image 或 video"}]
+```
+
+### 入库、部署、同步、报告
+
+1. 记录入库前总数：`python3 -c "import json;print(json.load(open('site/data/meta.json'))['total'])"`
+2. `python3 scripts/build_image_data.py`（自动合并 daily、跨源去重、GEO/成人向/纯文本过滤）
+3. `python3 scripts/build_pages.py`
+4. `python3 scripts/deploy.py`（Worker + KV，根域名不动）
+5. 外部验证：抓 `https://prompt.lyyhome.cv/` 与 workers.dev 的 `data/meta.json`，确认新总数。
+6. 同步 GitHub 仓库 zaz52/prompt-site（仓库就绪时）：推送变更文件
+   （README、scripts、site/index.html、data-src/daily/ 当日增量与台账、data-src/expansion/*.json 规范化数据）。
+   绝不推送 token/密码/凭据；原始抓取与生成产物按 .gitignore 排除。
+7. 报告：今日新增条数（X 几条 / L 站几条）、过滤掉几条及原因、新总数（做图/做视频拆分）。
+   新增为 0 也要如实报告，不灌水。
+
+### GitHub 同步（仓库就绪后）
+
+推送集（37 个文件、约 22.6 MiB；连接器单次快照上限 16 MiB，分两批推）：
+`README.md`、`.gitignore`、`site/index.html`、`scripts/*.py`、
+`data-src/daily/seen-urls.txt`（及当日增量 JSON）、`data-src/expansion/*.json`（28 个规范化数据文件）。
+第一批推代码+小文件，第二批推三个大 JSON（molyin / ai-boost-video / learnprompt-seedance）。
+不推：原始抓取（data-src 各源目录、expansion/raw-*/、prompt-vault、prompts-chat.csv，约 110 MB，
+可从上游重拉）、生成产物（site/data、site/c、site/about、cat-titles.json，build 可重建）、
+任何 token/密码/凭据（推前 grep 自查，deploy.py 只用 surrogate、不含真实 token）。
+
+### 上游源同步
+
+除每日搜集外，可不定期拉各开源源数据文件更新（见「重跑更新」），
+注意 shuixian 等源的非商业/原作者权利限制，变现需逐源确认授权。

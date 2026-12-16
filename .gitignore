@@ -1,0 +1,35 @@
+# 密钥与凭据，绝不入库
+.env
+.env.*
+*.key
+*.pem
+credentials*
+*secret*
+*token*
+
+# 缓存与临时文件
+__pycache__/
+*.pyc
+.DS_Store
+*.tmp
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
+
+# 原始抓取（体积大、可从上游重拉；规范化 JSON 才入库）
+data-src/expansion/raw-*/
+data-src/prompt-vault/
+data-src/prompts-chat.csv
+data-src/yao/
+data-src/yao-tree.json
+data-src/ai-boost/
+data-src/shuixian/
+data-src/cookbook/
+data-src/raphael/
+data-src/freestylefly/
+data-src/youmind/
+
+# 生成产物（build 脚本可重建）
+site/data/
+site/c/
+site/about/
+cat-titles.json
