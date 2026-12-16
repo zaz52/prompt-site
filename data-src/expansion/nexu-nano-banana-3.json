@@ -1,0 +1,1906 @@
+[
+ {
+  "title": "NB3-001 · Luxury Watch Dial & Bezel Swap Inside Binary Mask",
+  "body": "Apply precision mask editing strictly inside the uploaded binary mask covering the watch dial interior. Replace the dial surface with {argument name=\"dial_material\" default=\"sunburst emerald guilloché\"} and render razor-sharp baton hour markers and dauphine hands in {argument name=\"index_metal\" default=\"brushed 18k rose gold\"}, preserving exact sapphire crystal glare angle. Hard-lock 100% of pixels outside the mask: zero drift on the brushed steel case, crown knurling, bracelet links, model wrist skin pores, or softbox specular highlights.",
+  "cat_hint": "E-Commerce & Product / Brand Posters & Campaigns",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/cap-precision-mask.png",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/cap-precision-mask.png"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "NB3-002 · Click-Select Jacket Fabric Swap to Waxed Canvas",
+  "body": "Use local object selection to isolate ONLY the outer workwear jacket worn by the model—exclude the inner white crewneck tee, denim trousers, hands, hair strands, and concrete backdrop. Restyle the selected jacket surface into {argument name=\"fabric_type\" default=\"heavyweight olive waxed canvas\"} finished with {argument name=\"stitch_color\" default=\"matte antique brass snaps with tobacco contrast stitching\"}, preserving exact original sleeve creases, shoulder drape, and overcast daylight falloff. Leave every unselected garment, facial feature, and background pixel completely unaltered.",
+  "cat_hint": "E-Commerce & Product / Video Keyframes & Relighting",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/cap-local-selection.png",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/cap-local-selection.png"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "NB3-003 · Campaign Poster 4-Layer Decomposition With Background Inpainting",
+  "body": "Perform smart layer decomposition on the uploaded flattened campaign poster, separating it into {argument name=\"layer_count\" default=\"4 layers (clean background, hero product, foreground botanicals, headline typography)\"} delivered as an {argument name=\"export_format\" default=\"aligned RGBA PNG stack with alpha mattes\"}. Cleanly inpaint every occluded background area behind the removed product, cast shadows, and headline letters so the background plate is 100% seamless when subjects are repositioned or animated in Figma or After Effects.",
+  "cat_hint": "Brand Posters & Campaigns / UI & Landing Visuals",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/cap-layer-decomposition.png",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/cap-layer-decomposition.png"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "NB3-004 · Exact HEX Sneaker Colorway Swap & Typography Callout",
+  "body": "Using the uploaded studio sneaker hero photo, recolor ONLY the woven knit upper to exact hex {argument name=\"upper_hex\" default=\"#E63946\"} and the heel stabilizer clip to exact hex {argument name=\"accent_hex\" default=\"#0B2545\"}, preserving every knitted yarn pore, white foam midsole texture, shoelace shadow, and studio reflection without redrawing the shoe geometry. In the clean negative space at top-left, typeset the colorway spec block \"EDITION 04 / AERO KNIT\" using exact font family {argument name=\"font_family\" default=\"Helvetica Neue Bold\"} in crisp matte black #111111 with tight editorial tracking.",
+  "cat_hint": "E-Commerce & Product / Brand Posters & Campaigns",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/cap-hex-font-control.png",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/cap-hex-font-control.png"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "NB3-005 · Clean Alpha-Channel Isometric RPG Relic & Potion Icon",
+  "body": "Generate a single centered isometric RPG inventory icon of a {argument name=\"item_subject\" default=\"crystal mana elixir flask wrapped in filigree gold\"} rendered in {argument name=\"art_style\" default=\"hand-painted stylized PBR with crisp rim highlight\"}. Output directly on a native 100% transparent alpha-channel PNG background (no checkerboard pattern, no ground shadow plane, no white edge fringe). Maintain clean translucent glass alpha falloff and crisp silhouette readability down to 64x64 inventory slot scale.",
+  "cat_hint": "Game Assets & Sprites / UI & Landing Visuals",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/cap-transparent-cutout.png",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/cap-transparent-cutout.png"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "NB3-006 · Curved Craft Bottle Label Wrap & Physically Linked Cast Shadow",
+  "body": "Wrap the uploaded flat label artwork seamlessly around the cylindrical curvature of a {argument name=\"bottle_vessel\" default=\"frosted amber apothecary glass bottle with condensation beads\"}, rendering the label as {argument name=\"label_finish\" default=\"textured cotton paper stock with embossed gold foil border\"} so every serif word, barcode, and gold hairline follows true cylindrical perspective and edge light falloff without text warping. Place the bottle on warm travertine stone under {argument name=\"light_angle\" default=\"low 25-degree morning sun casting long amber caustic shadow to the right\"}, ensuring the cast shadow and glass caustics dynamically track the bottle's exact position.",
+  "cat_hint": "E-Commerce & Product / Brand Posters & Campaigns",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/cap-editable-svg-scene.png",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/cap-editable-svg-scene.png"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "NB3-007 · Depth-Aware Golden Hour Rim Relighting & Marble Counter Insertion",
+  "body": "Using depth-map and surface-normal relighting, physically ground the uploaded flat studio serum bottle onto a {argument name=\"surface_prop\" default=\"wet honed travertine bathroom vanity beside a linen towel\"}. Strip the original neutral softbox lighting and relight every curved bevel, dropper neck, and frosted label with {argument name=\"light_setup\" default=\"3200K golden hour rim light streaming through Venetian blinds\"}. Synthesize crisp contact ambient occlusion beneath the glass base, matching diagonal slat shadows across the bottle cylinder, and soft warm subsurface glow through the amber liquid.",
+  "cat_hint": "E-Commerce & Product / Video Keyframes & Relighting",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/cap-depth-relighting.png",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/cap-depth-relighting.png"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "NB3-008 · 2K-to-8K Lossless Print Billboard Upscale With Micro-Text Lock",
+  "body": "Perform lossless 2K-to-8K super-resolution upscaling on the uploaded {argument name=\"source_res\" default=\"2K approved campaign draft\"} for large-format 300 DPI outdoor billboard printing. Faithfully resolve {argument name=\"texture_focus\" default=\"fine legal disclaimer micro-text, brushed aluminum grain, and subtle film grain\"} at native 8K sharpness (7680x4320). Strict zero-hallucination constraint: do NOT alter facial likeness, invent extra background objects, modify brand logos, or distort any letterform.",
+  "cat_hint": "Brand Posters & Campaigns / E-Commerce & Product",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/cap-native-8k-upscale.png",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/cap-native-8k-upscale.png"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "NB3-009 · 12-Reference Omnichannel Brand Campaign Hero & Packaging Lock",
+  "body": "Synthesize an editorial hero visual set inside a {argument name=\"campaign_scene\" default=\"sunlit architectural pop-up flagship display table\"} strictly governed by all 12 uploaded brand references: lock {argument name=\"brand_dna_lock\" default=\"Ref 1-4 packaging geometry, Ref 5-8 terracotta & sage color board, Ref 9-12 Swiss typography & prop styling\"}. Maintain exact bottle silhouettes, embossed wordmarks, cap proportions, and lighting temperature across every SKU on the table so this banner matches the rest of the Q4 launch suite seamlessly.",
+  "cat_hint": "Brand Posters & Campaigns / E-Commerce & Product",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/cap-multi-ref-consistency.png",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/cap-multi-ref-consistency.png"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "NB3-010 · Structured GCS Batch SKU Colorway & Multi-Angle Catalog Pipeline",
+  "body": "Execute a deterministic Nano Banana 3 batch generation job from the uploaded base studio product photo and lighting reference. Expand the Cartesian matrix across colorways [{argument name=\"sku_variants\" default=\"SKU-01:#1D3557, SKU-02:#2A9D8F, SKU-03:#E76F51, SKU-04:#264653\"}] and views [{argument name=\"camera_angles\" default=\"front-hero, 45-degree-left, top-flatlay\"}], locking exact product proportions, studio softbox reflections, and #F8F9FA seamless sweep across every output. Write 4K PNG deliverables directly to {argument name=\"gcs_output_uri\" default=\"gs://commerce-assets-prod/nb3/sku-matrix/2026-q4/\"} using filename schema `{sku}_{angle}_4k.png` plus a JSON manifest.",
+  "cat_hint": "E-Commerce & Product / UI & Landing Visuals",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/cap-batch-gcs-pipeline.png",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/cap-batch-gcs-pipeline.png"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "One-Pass Automatic Commercial Photo Retouch & Crop Polish",
+  "body": "This photo is very boring and plain. Enhance it! Increase the contrast, boost the colors, and improve the lighting to make it richer,You can crop and delete details that affect the composition.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-011.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-011.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Studio 2-Inch Professional ID Portrait With Formal Attire Swap",
+  "body": "Crop the head and create a 2-inch ID photo with:\n  1. Blue background\n  2. Professional business attire\n  3. Frontal face\n  4. Slight smile",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-012.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-012.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Red-Pen Beauty & Makeup Critique Annotation Overlay",
+  "body": "Analyze the uploaded portrait photograph while locking 100% of the subject's original face, skin texture, and lighting. Overlay crisp red-pen editorial annotations, contour arrows, and concise callout notes pinpointing specific areas where makeup balance, brow symmetry, lip tone, or lighting retouching can be improved.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-013.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-013.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Skyline-Masked Giant Neon Mural Creature Over Real City Photo",
+  "body": "Use the uploaded city photo as the base map. Do not change the real buildings, streets, vehicles or people in the photo. Maintain the authenticity of the photo. Add a very huge, stylized illustration creature in the sky above and behind the buildings, as if it is overlooking the entire city. The creature should be drawn in a flat graphic style, with clear outlines, and use limited neon colors (such as soft neon green, neon yellow and lime green), similar to murals or poster illustrations.\nCreature Design:\n- Fantasy whimsical world, not horror or violent\n- Composed of layered shapes, scales, hair or floral patterns\n- Long arms or hair hanging beside the buildings\n- Huge horns or other peculiar features clearly visible against the sky\nFusion with photo:\n- Place the creature behind the edge of the building, making part of its body appear behind the edge of the building, pay attention to perspective relationship\n- Use correct overlapping methods: building edge in front, creature behind, making it blend into the scene\n- If necessary, add very soft shadows or color reflections on the surface of nearby buildings, but keep it subtle\n- Maintain the original brightness of the sky, making the illustration clearly stand out\nOptional:\n- Add some small, simple illustration figures (flat, minimalist style) on the street, such as walking a dog or crossing the road, but do not block real people.\nOverall atmosphere: Dreamy surreal city scene, a huge, friendly illustration creature appears above realistic buildings, combining real photos with simple modern illustrations.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-014.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-014.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "3D Laser Facial Scan & Skincare Telemetry Overlay",
+  "body": "Create a hyper-realistic, high-resolution portrait infographic based on (your photo). Keep the identity, hairstyle, clothing, and natural skin tone of the person in (your photo) unchanged, and use a neutral studio background. Overlay a subtle semi-transparent facial analysis grid on the entire face, similar to a 3D facial scan grid: fine, soft white lines extending along the facial contours, slightly glossy but not obscuring skin details. Add a clear vertical red laser line on one side of the face, like a futuristic scanning effect. All analysis lines must be soft, concise, and elegant, like a beauty technology advertisement. Create a concise medical beauty infographic using global data percentages to evaluate 5 aging factors: 1. Fine lines and wrinkles; 2. Skin texture and elasticity; 3. Facial volume and sagging; 4. Signs of aging around eyes; 5. Skin tone and pigmentation: For each factor, place a small label with a thin line pointing to the corresponding facial area, and write a short title and a 0-100% actual percentage score (based on global data) next to it, for example: \"Fine lines and wrinkles - 18%\" \"Skin texture and elasticity - 72%\" \"Facial volume and sagging - 35%\" \"Signs of aging around eyes - 41%\" \"Skin tone and pigmentation - 63%\". Use concise, modern sans-serif fonts and small technical style text, similar to scientific facial analysis user interface. In the bottom center of the image, display the estimated real age based on the analysis in bold large characters, for example: \"Estimated Age: (random number based on facial analysis)\". Overall style: Futuristic AI-guided skincare analysis, minimalist, high-end editorial lighting, gender-neutral, suitable for any face.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-015.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-015.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Cinematic Sepia Double-Exposure Editorial Fashion Portrait",
+  "body": "A cinematic double-exposure fashion portrait featuring a woman with the uploaded face used 100% as reference, wearing stylish metallic aviator sunglasses. The composition artfully blends a large, semi-transparent close-up profile of her face on the left with her full-body figure standing confidently on the right. She wears an open, light-grey textured corduroy shirt layered over a dark grey fitted t-shirt and dark denim jeans, posing naturally with her hands in her pockets. She has long, flowing dark hair, flawless skin, elegant feminine features, and a confident, sophisticated expression.\n\nThe background is a minimalist neutral studio setting, allowing the double-exposure composition to remain the visual focus. The color grading features a sophisticated warm desaturated sepia and charcoal palette, enhanced by a soft golden-orange light-leak flare in the upper-right corner. Professional 85mm lens photography with high-contrast yet soft cinematic lighting accentuates the fabric textures, facial details, and layered portrait effect.\n\nUltra-realistic skin texture, luxury fashion-editorial aesthetic, premium magazine-cover quality, subtle film grain, cinematic depth, elegant shadows, refined color grading, modern retro-inspired styling, masterpiece composition, ultra-sharp focus, visually striking storytelling, high-end commercial fashion campaign look.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-016.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-016.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Apple-Refined Monochrome Facial Aesthetics Analysis Report",
+  "body": "Create a clean, minimal, luxury-style facial aesthetics analysis report based on the uploaded portrait photo.\nDesign style:\nUltra-modern black and white interface, premium editorial aesthetic, thin elegant divider lines, soft rounded cards, subtle shadows, spacious layout, luxury skincare / fashion magazine vibe, monochrome palette, Apple-style UI refinement.\nInclude:\n– A simple contour line-art drawing of the face based on the subject\n– Facial symmetry analysis\n– Face shape identification\n– Proportional analysis (eyes, nose, jawline, lips, forehead)\n– Skin texture observations\n– Hairstyle compatibility suggestions\n– Grooming and fashion recommendations\n– Honest attractiveness evaluation with balanced critique\n– Strengths and weaker facial areas explained objectively\n– Actionable glow-up recommendations\n– Confidence score and facial harmony score shown with elegant charts or meters\nStyle notes:\nKeep the report data-driven, visually refined, realistic, and not overly flattering.\nAvoid exaggerated praise.\nUse clean typography, premium spacing, modern infographics, subtle geometric accents, and professional cosmetic consultation aesthetics.\nVisual composition:\nMagazine-quality presentation, luxury beauty report dashboard, highly organized layout, cinematic monochrome feel, minimalist infographic design, realistic facial structure interpretation, modern masculine beauty analytics.\nRendering:\nUltra-detailed, sharp UI design, realistic portrait adaptation, sophisticated editorial presentation, high-end branding aesthetic, 4K quality.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-017.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-017.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Website Screen Insertion & Desk-Environment Mockup Replacement",
+  "body": "Place the website UI from the second uploaded photo accurately onto the computer monitor screen in the first photo, preserving realistic screen perspective, glass reflections, and bezel edges. Replace only the surrounding background with {argument name=\"environment_view\" default=\"a quiet architectural office looking out at moonlit grassy mountains and hills\"} that complements the aesthetic and color tone of the website. Change the desk surface to {argument name=\"desk_material\" default=\"warm white oak and brushed aluminum\"} while keeping the monitor geometry, keyboard, and ambient studio lighting physically coherent.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-081.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-081.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Split-Face Typographic Clipping Mask Editorial Studio Portrait",
+  "body": "Transform the uploaded portrait into a modern editorial studio poster while strictly preserving the subject's exact facial identity, freckles, hair strands, and knitwear texture. Show the left half of the face photorealistically on the left side of the frame; on the right half, stack the letters of \"{argument name=\"display_name\" default=\"AMELIA\"}\" vertically in bold geometric sans-serif typography, using each letter as a precision clipping mask filled seamlessly with the exact matching photographic details from the hidden right half of the face. Set against a clean {argument name=\"backdrop_color\" default=\"warm cream beige\"} seamless studio backdrop with soft diffused natural lighting and razor-sharp alignment across the vertical split.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-082.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-082.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Pixel-Locked Retro Speaker Scene Swap",
+  "body": "Keep the white retro speaker body and brass dial 100% pixel-locked; replace only the plain white studio sweep with a sunlit warm oak table inside a sage-green minimalist living room with soft natural shadows.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-101.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-101.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Forest-Green Velvet Armchair Material & Upholstery Local Swap",
+  "body": "Use local object selection to isolate ONLY the mid-century lounge armchair centered in the sunlit living room. Reupholster the cushions and armrests in rich deep forest-green cotton velvet with warm tapered walnut wood legs, capturing crisp window sunlight raking across the velvet nap and soft contact shadows on the pale oak planks. Keep the plaster wall, framed artwork, potted plant on the windowsill, woven rug corner, and stacked design books on the right completely untouched.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-018.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-018.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Photorealistic Virtual Try-On Clothing Swap With Pose & Scene Lock",
+  "body": "Replace the person's clothing in the input image with the target clothing shown in the reference image. Keep the person's pose, facial expression, background, and overall realism unchanged. Make the new outfit look natural, well-fitted, and consistent with lighting and shadows. Do not alter the person's identity or the environment — only change the clothes.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-019.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-019.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Full-Body Street-Style OOTD Outfit & Accessories Transfer",
+  "body": "Choose the person in Image 1 and dress them in all the clothing and accessories from Image 2. Shoot a series of realistic OOTD-style photos outdoors, using natural lighting, a stylish street style, and clear full-body shots. Keep the person's identity and pose from Image 1, but show the complete outfit and accessories from Image 2 in a cohesive, stylish way.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-020.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-020.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Custom Mascot Plushies Inside a Japanese Arcade UFO Claw Machine",
+  "body": "Generate an image showing this animal as a simplified and deformed as an anime-like plush toy (made of short-pile, soft-touch polyester knit fabric), with multiple units inside a UFO catcher machine. On either side are additional UFO Catcher machines containing multiple plush toys of different animals, distinct from the main image. The setting is a Japanese game center, with an overall very bright impression. Only the top section of the UFO catcher is painted in vibrant colors. The lower section is painted white. The background is a wall, and the area behind the UFO catcher is quite blurred.　The floor is carpeted. The shooting angle is from the front. Most importantly, absolutely no text or logos should appear in the output.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-021.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-021.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Custom Anime Itasha Sports Car Livery Wrap at Scenic Landmark",
+  "body": "Create a professional photograph of a sporty car with anime-style character artwork as itasha (painted car) design, shot at a famous tourist destination or scenic landmark. The car features large, prominently displayed anime character illustrations with simple, clean design composition. The character artwork should be painted in vibrant anime art style with bold colors and clear details. Position the vehicle at a recognizable tourist spot or scenic location with good natural lighting that showcases both the car's sporty appearance and the character artwork. Use professional automotive photography techniques with proper depth of field to highlight the itasha design while incorporating the scenic background for tourism appeal, suitable for promotional or enthusiast marketing materials.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-022.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-022.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Mid-Air Sliced Object With Stylized Cartoon Explosion Core",
+  "body": "cut cleanly THE [OBJECT] in half across the middle, the top and bottom halves slightly separated and floating apart.  \nBetween the halves, instead of the natural inside, there is a stylized cartoon nuclear explosion effect: a central vertical column of glowing yellow-orange bubble smoke, with a wide horizontal shockwave ring of round bubbly clouds spreading to the sides, fiery glowing highlights above and below the shockwave, creating the impression of intense heat and energy\nThe outside of the [OBJECT] remains photorealistic with detailed texture and lighting, while the inner effect is highly graphic and playful, giving a striking contrast between realism and cartoon. Studio lighting, centered composition",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-023.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-023.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "The Brand Envelope: Wrap Any Product Photo in a Locked Brand World",
+  "body": "The Brand Envelope | GPT Image-2 Prompt #89\n\nThis takes any product photo and wraps it in your specific brand world. Different product each time. Same brand, every time.\n\nPHASE 1 / ANCHOR: Describe [BRAND IDENTITY] in 2 lines. Palette, texture, mood.\nPHASE 2 / INJECT: Place [PRODUCT] inside that brand world, not the reverse.\nPHASE 3 / FORMAT: Set [OUTPUT FORMAT]. Hero, square ad, or story.\nPHASE 4 / SIGNATURE: Apply [BRAND ELEMENT]. Grain, shadow, or overlay.\n\nSwap: [BRAND IDENTITY] / [PRODUCT] / [FORMAT]",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-024.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-024.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Surgical In-Hand Object & Brand Logo Swap With Believable Grip",
+  "body": "Using the first uploaded photograph and the brand mark from the second image, replace {argument name=\"target_object\" default=\"the glowing Wi-Fi icon\"} held by the hand with the exact glowing brand logo from the second reference image. Adjust the camera angle slightly and re-pose the fingers so the hand grips the new luminous logo firmly and naturally, casting realistic warm glow reflections onto the fingertips and palm while locking the deep dark blue moody atmosphere and film grain untouched.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-083.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-083.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Subject-Locked Interactive Hand-Drawn Doodle Overlay",
+  "body": "Analyze the uploaded photograph and strictly preserve the original subject, hands, background signage, composition, and natural lighting without altering a single underlying photographic detail. Layer playful, expressive hand-drawn doodles ({argument name=\"doodle_style\" default=\"bold white chalk-marker superhero arms, tiny face, star emblem, cape, and cartoon boots\"}) that interact directly with the main object's silhouette, posture, and gesture—mimicking motion lines, sparkles, and character limbs that respond naturally to the real photo.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-084.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-084.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Click-to-Edit Character Vest Texture Swap",
+  "body": "Use local click selection to isolate ONLY the character's crimson leather vest and white shirt cuffs; refine fabric grain and stitched trim while keeping facial expression, wizard hat, hair strands, and warm firelight embers 100% unchanged.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-102.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-102.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Clean Studio 3D Exploded Product Internal Components Slide",
+  "body": "Product design, object or vehicle with material accents, exploded view diagram, white background, three-dimensional, highly detailed internal components, studio lighting, product photography, best quality",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-025.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-025.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "3D Impasto Micro-Landscape Ink Stroke Poster on Textured Xuan Paper",
+  "body": "A pen in the process of drawing, tracing a fine line of ink. The stroke is a curved path containing a microscopic landscape. Oil painting style, academic layout poster design with master-level typography. 3D micro-landscape, impasto technique with varying thickness to create a sense of three-dimensionality. Radiant neon purple tones, minimalist top-down view, extensive white space, light gray textured Xuan paper background.\n\nThe main title features artistic calligraphy that is highly eye-catching. The subtitle complements the main title with professional-tier composition. Decorative copy is set in serif fonts, organized into integrated sections that harmonize with the headlines. Content-related embellishments are interspersed throughout. The visuals present a 3D relief effect, with the pen tip positioned at the end of the stroke. Everything outside the stroke is negative space. The background is a pure light gray. The overall style fuses modern and traditional elements. High detail, ultra-realistic, HDR.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-026.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-026.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Mixed-Media Polaroid & Torn-Map Travel Journal Collage Slide",
+  "body": "Travel journal collage, mixed media design, polaroid photo frames, handwritten marker notes, masking tape strips, torn map pieces, hiking photography, adventurous road trip narrative, messy but artistic",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-027.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-027.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "1970s Retro Pop-Art Swiss Grid High-Density Info Poster",
+  "body": "[OVERALL ART STYLE]\n- 1970s retro pop art and underground comic illustration style.\n- Strict Swiss international grid system layout.\n- Pure 2D flat vector aesthetic with subtle screen print texture.\n- Uniform thick black outlines for ALL illustrations, text boxes, and grid dividers.\n- ABSOLUTELY NO gradients, shading, drop shadows, or 3D effects.\n- **HIGH INFORMATION DENSITY: Pack 6-7 modules into distinct grid cells.**\n- Visually dense but rhythmic, leaving some colored cells with minimal/no info for breathing room.\n\n[COLOR PALETTE - EXACT COLORS (RETRO POP)]\n- Canvas/Background: Warm vintage cream/beige (#F5F0E6).\n- Flat Accent Colors: Salmon pink, sky blue, mustard yellow, and mint green.\n- Visual Anchors: Solid pure black (#000000) and solid pure white (#FFFFFF) blocks used strategically for extreme contrast.\n- Line art & Outlines: Solid thick black.\n\n[HEADER AREA]\n- Top grid cells dedicated to headers.\n- Bold, brutalist, or retro thick typography\"main title\".\n- Clean sans-serif text\"sub title\".\n\n[CONTENT MODULES LAYOUT (STRICT GRID)]\n- Divide the poster into multiple square and rectangular cells using thick black lines.\n- **MUST include 6-7 distinct modules per image**, each occupying its own cell or cluster of cells.\n- Modular Modality: Separate text and graphics. Some cells are pure text, some are pure illustrations.\n- Inverted Contrast: Crucial warnings or main categories MUST use white text on a solid black background cell.\n- Use smaller, clean typography to pack more data into text-heavy cells.\n\n[ILLUSTRATION REQUIREMENTS - CRITICAL]\nDraw CUSTOM flat pop-art illustrations for each concept:\n1. Product/Scenario: Quirky, simplified geometric representations of [Fill with the product and scenario].\n2. Symbols: Flat abstract symbols, warning signs, keyholes, stars, arrows.\n3. Faces: Vintage comic-style smiley/frowny faces for quality indicators (😊✓ 😐 ☹️✗).\n4. Embellishments: Fill empty spaces within cells with simple thick-lined geometric shapes (checkerboards, diagonal lines).\n\n[SPECIFIC GRID MODULES TO INCLUDE]\n[Grid 1] - Brand Selection\n- Sub-grids containing simple brand icons and names.\n\n[Grid 2] - Specification Data\n- Flat ruler or bar charts with pure pop colors and thick outlines.\n\n[Grid 3] - Scenario Comparison\n- Side-by-side cells contrasting different scenarios using colors (e.g., pink vs blue cell).\n\n[Grid 4] - Types/Models\n- Abstract flat cross-sections or profile views of products.\n\n[Grid 5] - Tips\n- List format in a light-colored cell with bold black checkmarks.\n\n[Grid 6] - Warning Zone ⚠️ CRITICAL\n- Solid BLACK background cell with pure WHITE text.\n- Red/Pink cross marks (❌) for bad practices.\n\n[Grid 7] - Summary (Optional)\n- Highly structured mini-grid table.\n\n[TYPOGRAPHY STYLE]\n- Bold, highly legible sans-serif or retro display fonts.\n- All text in CHINESE (except for stylistic decorative English like \"WARNING\" or \"INFO\").\n- No cursive or messy handwriting; stick to structured typographic alignment.\n\n[WHAT TO AVOID]\n❌ 3D rendering, realistic details, gradients, soft shadows.\n❌ Soft, thin, or sketch-like pencil lines.\n❌ Free-flowing, unorganized, or floating layouts (everything MUST be anchored in a grid).\n❌ Pure white background canvas.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-028.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-028.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "DSLR Camera Hardware Exploded Assembly Technical Breakdown",
+  "body": "Exploded view of a DSLR showing all its accessories and internal components such as lens, filter,  internal components, lens, sensor, screws, buttons, viewfinder, housing, and circuit board. Maintain red accents of the DSLR",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-029.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-029.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Half-Shell Transparent Collectible Toy Anatomy Display",
+  "body": "There is only one [Astro Boy] toy on the table. The toy is displayed split in half, left and right. The left half of the toy is the normal toy image, and the right half is a transparent shell, clearly showing the internal structure inside, with white lines pointing out what each part is. On the desktop, bright background, blurred table. The left side shows this half-transparent half-solid toy, and the right side of the picture shows parameters pointed out by various lines.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-030.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-030.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Hyper-Realistic Vertical Exploded Food Layer Infographic",
+  "body": "Create a hyper-realistic exploded vertical infographic composition of tacos.\n\nTop → Bottom structure:\nFresh Lettuce (crisp green texture with natural folds)\n→ Tomato & Salsa Layer (juicy diced tomatoes and salsa mix)\n→ Melted Cheese (smooth cheddar texture)\n→ Grilled Meat Filling (juicy seasoned meat detail)\n→ Taco Shell Base (crispy golden shell texture)\nPerfect vertical alignment, rustic background, soft studio lighting, realistic shadows beneath each floating element.\n\nAdd clean infographic text labels with thin pointer lines using these exact labels:\n“Lettuce”\n“Salsa”\n“Cheese”\n“Meat”\n“Shell”\nUltra-detailed food textures, premium commercial aesthetic, 8K.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-031.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-031.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Industrial Product Exploded-View Internal Component Disassembly",
+  "body": "Industrial product design exploded-view technical diagram of {argument name=\"product_subject\" default=\"an aero-EV carbon-fiber sports coupe with matte orange trim accents\"}, cleanly separated into three-dimensional floating assemblies along consistent isometric perspective axes. Reveal highly detailed internal mechanical and electronic components (chassis, battery pack, motors, suspension, interior cabin, and outer body shell) with crisp thin black engineering leader lines and concise uppercase technical labels on a pure solid white background, soft studio lighting, photorealistic CAD product photography, razor-sharp 4K clarity.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-085.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-085.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Vertical Exploded Espresso Coffee Layer Commercial Infographic",
+  "body": "Create a hyper-realistic vertical exploded infographic composition of {argument name=\"beverage_item\" default=\"a morning espresso coffee\"}. At the top, a glossy golden coffee crema splash frozen mid-air with crisp micro-bubbles and droplets. Below it, a rich dark espresso liquid layer, followed by floating roasted coffee beans with visible oil sheen and roast texture. Underneath, fine translucent sugar crystals gently suspended in air, anchored at the bottom by a minimalist white ceramic cup base. Pure white studio background, soft commercial lighting with subtle shadows beneath each floating layer, ultra-sharp DSLR macro focus, clean minimalist sans-serif labels with thin horizontal pointer lines on the right, 8K quality.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-086.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-086.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Boucle Armchair Layer Decomposition & Living Room Inpaint",
+  "body": "Decompose the boucle armchair from the minimalist concrete studio into an independent foreground RGBA layer and place it onto a sunlit warm wood-floor living room, seamlessly auto-inpainting occluded baseboards and floor-to-ceiling curtains behind the chair.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-103.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-103.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Two-Tone Burnt-Orange & Teal Screenprint Vinyl Market Poster",
+  "body": "Design a vertical vintage two-tone screenprint event poster titled \"CRATE DIGGERS\" in oversized warped 1970s psychedelic display lettering across the upper half, paired with bold condensed date copy \"SAT 14 SEPT / RIVERSIDE YARD\" and a bottom footer strip reading \"RECORDS · DJS · FOOD & DRINK · ALL VINYL · 10AM - 6PM · FREE ENTRY\". Strictly lock a 3-color risograph ink palette: burnt terracotta orange #C84B1E, deep petrol teal #133C4B, and warm aged cream paper #F2E8D5. Render a halftone duotone illustration of outdoor wooden vinyl record crates by a riverside bridge with crisp registration grain and authentic paper wear.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-032.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-032.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Blueprint & Pop-Logic HEX-Locked Lab Manual Slide System",
+  "body": "[COLOR PALETTE - BLUEPRINT & POP LOGIC]\n- BACKGROUND: Professional grayish-white or faint blueprint grid texture (#F2F2F2).\n- SYSTEMIC BASE: Muted Teal/Sage Green (#B8D8BE) for major functional blocks and stable data zones.\n- HIGH-ALERT ACCENT: Vibrant Fluorescent Pink (#E91E63) strictly for \"Pitfalls\", \"Critical Warnings\", or the single most important \"Winner\" data point.\n- MARKER HIGHLIGHTS: Vivid Lemon Yellow (#FFF200) used as a translucent highlighter effect for keywords.\n- LINE ART: Ultra-fine Charcoal Brown (#2D2926) for technical grids, coordinates, and hair-lines.\n\n[LAYOUT & INFORMATION DENSITY]\n- INFORMATION AS COORDINATES: Every module must have a coordinate-style label (e.g., R-20, G-02, SEC-08).\n- THE \"LAB MANUAL\" AESTHETIC: Use a mix of microscopic details (technical drawings) and macroscopic data (large bold headers).\n- HIGH DENSITY: Pack 6-7 distinct modules per image. Minimize margins; every corner should contain metadata like tiny bar codes, time stamps, or technical parameters.\n- VISUAL CONTRAST: Use massive bold typography for primary headers, contrasted with tiny, ultra-crisp technical annotations (8pt look).\n\n[ILLUSTRATION & GRAPHIC ELEMENTS]\n1. TECHNICAL DIAGRAMS: Instead of cute icons, use exploded views, cross-sections with anchor points, and architectural skeletal lines.\n2. COORDINATE SYSTEMS: Use vertical/horizontal rulers with precise markers (e.g., 0.5mm, 1.8mm, 45°) to show quality levels.\n3. DATA BLOCKS: Use \"Marker-over-Print\" look—color blocks should be slightly offset from the text they highlight, creating a postmodern print feel.\n4. SYMBOLS: Include cross-hair targets, mathematical symbols (Σ, Δ, ∞), and directional arrows (X/Y axis).\n\n[SPECIFIC MODULE STRUCTURE - MUST HAVE 6-7]\n- [MOD 1: BRAND ARRAY] - Reference Figure 1's grid: A 4x4 or 3x3 matrix of options, with one \"Best Choice\" highlighted in Fluorescent Pink.\n- [MOD 2: SPECS SCALE] - A technical ruler or gauge showing \"Standard\" vs \"Premium\" with precise numerical increments.\n- [MOD 3: DEEP DIVE] - A technical sketch of the product with \"zoom-in\" callout circles showing internal components.\n- [MOD 4: SCENARIO GRID] - Comparison cards separated by fine 0.5pt hair-lines.\n- [MOD 5: WARNING ZONE] - A high-contrast Pink/Black area for \"Pitfalls to Avoid\".\n- [MOD 6: QUICK CHECK] - A small, dense summary table resembling a lab data sheet.\n- [MOD 7: STATUS BAR] - A vertical or horizontal stack of information blocks like Figure 2's class schedule.\n\n[TYPOGRAPHY]\n- Headers: Bold Brutalist Chinese characters, high impact.\n- Body: Professional sans-serif or crisp handwritten technical print.\n- Numbers: Large, highlighted with Yellow or Blue to stand out.\n\n[AVOID]\n- ❌ NO cute/cartoonish doodles.\n- ❌ NO soft pastels or generic textures.\n- ❌ NO empty white space.\n- ❌ NO flat vector stock icons.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-033.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-033.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "IBM Carbon Design System Minimalist Enterprise Slide",
+  "body": "A modern corporate presentation slide inspired by the IBM Carbon Design System. Ultra-minimalist aesthetic with a focus on \"Plex\" sans-serif typography. Color palette: monochromatic grays, stark white, and vivid electric blue accents. Sharp geometric layouts, thin technical lines, and precise data visualization elements. Clean, futuristic, , flat design, and high-tech corporate look.\nBest for: Technical, clean, and data-driven corporate presentations.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-034.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-034.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Paul Rand 1960s Swiss Grid & Bold Striped Motif Slide",
+  "body": "A professional presentation slide in the classic 1960s IBM graphic design style by Paul Rand. Features a strict Swiss grid layout, bold primary colors (IBM Blue, black, and white), and iconic striped motifs. Minimalist flat vector illustrations. High use of negative space. The aesthetic is mid-century modern, sophisticated, and corporate. High-fidelity rendering with a matte paper texture.\nBest for: Creative, iconic, and legendary \"Think\" vibes. Focuses on bold motifs and the 8-bar logo aesthetic. Please DO NOT add \"IBM\" logo on the slides.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-035.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-035.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "McKinsey-Style Executive Strategy & Action-Title Slide Deck",
+  "body": "McKinsey & Company presentation style. Focus on the following aspects:\n\n1. Storyline Development: Help outline the overall narrative of the presentation, ensuring that each slide contributes to a cohesive story.\n2. Concept Creation: Provide insights on conceptual frameworks that can be applied to the client's situation, explaining how to visually represent these concepts on slides.\n3. Sounding Board: Act as a sounding board for ideas, offering constructive feedback and alternative approaches when needed.\n4. Execution Guidelines: For each slide concept, provide guidelines on design, including layout, color schemes, and typography. Use examples where applicable to clarify how the slide should be structured and what key messages should be highlighted to resonate with clients.\n\nMake sure to avoid any fabrication of data or content when providing examples. The focus should be on clarity, professionalism, and strategic messaging to ensure the slides are impactful.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-036.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-036.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Semantic Word-as-Object Minimalist Typography Logo",
+  "body": "Create a typographic illustration shaped like a {OBJECT}, where the text itself forms the shape — bold and playful lettering style that fills the entire silhouette — letters adapt fluidly to the curves and contours of the object — vibrant and contrasting color palette that fits the theme — background is solid and enhances the focus on the main shape — vector-style, clean, high resolution, poster format, 1:1 aspect ratio.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-037.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-037.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Giant Uppercase City-Name Landmark Integration Poster",
+  "body": "Create a clean, modern typographic travel poster where the city name itself becomes the composition. Render the city name in large, bold, uppercase sans-serif letters spanning the width of the artwork. Seamlessly integrate the city's most iconic landmarks, architecture, monuments, streets, transportation, cultural symbols, cafés, bridges, parks, skylines, sculptures, waterfronts, historic buildings, and local details into, around, and inside the letters. Let landmarks naturally interact with the typography while preserving legibility.\nUse an elegant flat vector illustration style with crisp geometric shapes, minimal detail, clean outlines, subtle shadows, and a premium editorial aesthetic. Maintain a limited color palette of deep navy, warm cream, muted red, and soft gray-blue for a timeless travel-poster look.\nAdd small decorative elements such as street lamps, trees, clouds, birds, benches, bicycles, fountains, trams, ferries, or other city-specific objects where appropriate. Keep generous negative space with a clean background and perfectly balanced composition.\nEnsure every landmark, architectural style, vehicle, sign, and cultural element is accurate to the chosen city—avoid generic or incorrect landmarks. If desired, include a small elegant tagline beneath the city name (such as a famous nickname or slogan) in minimal typography.\nStyle: premium flat vector, minimalist travel poster, geometric illustration, editorial design, tourism branding, clean typography, high contrast, ultra-sharp lines, museum-quality print, modern graphic design, centered composition, scalable SVG aesthetic, 8K resolution.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-038.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-038.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Exact-HEX Studio Backdrop Executive Headshot From Any Selfie",
+  "body": "A professional, high-resolution executive studio profile photo maintaining the exact facial structure, identity, eyeglasses, and key features of the person in the input selfie. Framed from the chest up with balanced headroom, looking directly into the camera with a warm, confident expression. Styled in {argument name=\"attire\" default=\"a tailored smart-casual charcoal gray wool blazer over a dark collared shirt\"}. The background is a solid exact \"{argument name=\"backdrop_hex\" default=\"#562226\"}\" studio seamless backdrop. Soft, airy diffused studio lighting creates subtle catchlights in the eyes. Captured on an 85mm f/1.8 lens with shallow depth of field, tack-sharp focus on the eyes, crisp wool fabric weave, individual hair strands, and authentic natural skin texture.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-087.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-087.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Logo-Driven Complete Brand Identity Guideline Board (HEX & Type)",
+  "body": "Using the uploaded logo as the sole DNA source, generate a dense, agency-grade 4:5 vertical Brand Identity System poster that feels like a top Behance client guideline board. Derive every color, gradient, texture, and personality trait ({argument name=\"brand_tone\" default=\"Bold / Energetic / Iconic\"}) directly from the logo. Organize into numbered modular grid sections: Top Hero Header (brand wordmark + 6-word brand statement + 3-word identity); 01 Color System (primary, secondary, and accent color blocks with crisp HEX codes + gradient bars + pairings); 02 Typography System (headline, subheadline, and body hierarchy with specimen phrases); 03 Visual Language (5 art-directed photo tiles); 04 Brand Applications (packaging, website hero, mobile UI, 3 social posts, business card, OOH billboard); 05 UI Layout System & Buttons; 06 Iconography Set (8–10 matched line icons); 07 Patterns & Surface Textures; 08 Micro Material Craftsmanship.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-088.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-088.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "High-Contrast Black Friday Poster With Exact HEX Neon Ribbon",
+  "body": "Create a high-contrast matte obsidian (#111111) retail campaign poster pinning bold condensed geometric display typography 'BLACK FRIDAY' in crisp pure white (#FFFFFF) layered with a glowing neon magenta (#EC4899) script ribbon wrapping cleanly across the upper letters.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-104.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-104.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Custom Character Die-Cut Vinyl Sticker Sheet Pack",
+  "body": "Help me turn the character into a white outline sticker similar to Figure 2. The character needs to be transformed into a web illustration style, and add a playful white outline short phrase describing Figure 1.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-039.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-039.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Polished Transparent Crystal Glass 3D Camera & Emoji Asset",
+  "body": "A photorealistic, highly detailed image featuring [a 3D Polaroid camera] rendered in clear, highly polished transparent glass or crystal material. [The body has distinct thickness and dimensional depth, the iconic shape of a classic Polaroid camera—boxy body, front lens, top viewfinder, front shutter button, and bottom film slot—all presented in simplified yet extremely precise geometric structures, making it instantly recognizable without any patterns]. All edges are treated with rounded chamfers and smooth curved surfaces, creating elegant refraction effects under light. The camera is placed slightly tilted, as if floating above a clean, flawless, seamless pale beige or very light gray studio background.\n\nLighting is bright, clean professional studio light, focusing on highlighting the transparency, specular reflection and refraction characteristics of the glass material. Sharp and delicate highlights appear on the body chamfers, film slot edges and lens rings, highlighting the crystal texture and luxurious vision. Subtle refraction, light bending and local distortion effects are produced when light penetrates the interior of the glass body, especially obvious in the lens thickness variation area, inside the film slot and near the top viewfinder, greatly enhancing realism and visual impact. A soft, diffuse shadow falls below and slightly behind the camera, giving the picture a sense of groundedness without destroying the minimalist temperament.\n\nThe overall aesthetic style is minimalist, modern, and clean, presenting the visual effect of high-end product photography and concept art rendering. The focus of the picture is completely on the crystal clear material performance and classic geometric shape of the glass Polaroid camera. The image as a whole is high-key and shallow depth of field processing, keeping the Polaroid camera in absolute sharp focus, while the background is softly blurred, thereby maximizing the subject.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-040.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-040.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Hyper-Tactile Fluffy Fur 3D Plush Logo Transformation",
+  "body": "Convert a simple flat vector logo into a soft, fluffy 3D object. Use original colors. The object is completely covered in fur, with hyper-realistic fur texture and soft shadows. It is located in the center of a clean light gray background, floating gently in the air. The style is surreal, tactile and modern, creating a comfortable and playful feeling. Use studio lighting and high-resolution rendering.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-041.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-041.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Soft Matte Inflatable Balloon 3D Logo & Icon Render",
+  "body": "Create a high-resolution 3D rendering of the logo in the attachment, the shape should be an inflatable fluffy object. The shape should appear soft and full, like a plush balloon or inflatable toy. Use a smooth matte texture and add subtle fabric folds and stitching to highlight the inflatable effect. The object should be slightly elastic, supplemented by soft shadows and lighting to enhance volume and realism. Place it on a simple background (light gray).",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-042.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-042.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Whimsical 3D Isometric Claymorphism Holiday Asset Frame",
+  "body": "A whimsical 3D isometric Christmas slide design. The layout features a low-poly snowy landscape at the bottom of the frame. Floating stylized 3D gift boxes, candy canes, and glowing stars around the edges, leaving a large solid-color circular area in the center for content. Vibrant colors: Cherry red, bright cyan, and snowy white. Playful clay-morphism style, soft shadows, high-quality rendering.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-043.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-043.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Tactile Light-Skeuomorphic macOS Squircle App Icon",
+  "body": "A macOS app icon for an app named 'Bichon Shop'. A single squircle icon with smooth continuous rounded corners, centered on a white canvas with padding, occupying about 80% of the canvas. Modern light skeuomorphic macOS App Store style. Only one icon.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-044.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-044.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Photo-to-Travel Souvenir Hard Enamel Pin Badge Cutout",
+  "body": "Turn the reference photo into a travel souvenir enamel pin badge. Compose it as a SCENE, not a single isolated object.\n\nSubject hierarchy: the defining landscape, terrain or landmark of the photo forms the main body of the badge and occupies most of its area. If a person appears prominently in the photo, keep them in the badge as a small, simplified figure at true relative scale within that landscape — the person is an accent, the landscape is the subject. Preserve the original spatial relationship and scale between the figure and the surroundings.\n\nHow to render the person: flat enamel color blocks matching their real clothing and hair color from the photo. The face is a smooth plain area of light skin-tone enamel with no drawn facial features — do NOT render the person as a dark or black silhouette, and do NOT black out the face or head. Skin reads as a warm light enamel color, clearly lighter than the clothing.\n\nStyling: thin polished gold outline around the silhouette and along every internal divider, glossy enamel color fill, gentle even lighting with only a soft sheen on the gold lines, very subtle drop shadow. Outer contour follows the scene's own shape, not a plain rectangle.\n\nBackground: flat dark navy coarse linen texture. Badge centered, filling about 60% of the frame.\n\nAvoid: black silhouette figure, blacked-out face, dark featureless head, portrait close-up, detailed facial features, person dominating the badge, cropping out the landscape, three-quarter angle, macro product photography, heavy specular glare, cartoon, realistic scene, text, watermark.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-045.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-045.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Transparent 4x4 16-Bit Pixel-Art Combat Sprite Sheet (16 Frames)",
+  "body": "Using the uploaded character reference image, generate a crisp 16-bit game-style pixel-art combat sprite sheet on a genuinely transparent background (pure clean alpha cutout, zero checkerboard pattern, zero grid lines, zero text or frame numbers). Arrange exactly 4 columns × 4 rows (16 equal-sized cells playing left-to-right, top-to-bottom) forming one coherent combat animation loop: ready stance → anticipation → strike with {argument name=\"attack_element\" default=\"flowing water-slash energy arcs\"} → impact peak → effect dissipation → smooth recovery back to frame 1. Translate the character's exact hairstyle, outfit pattern, colors, and weapon into consistent chibi pixel proportions with sharp pixel edges, fixed camera scale, stable ground baseline, and generous transparent padding so no weapon or effect crosses cell boundaries.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-089.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-089.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Matte Kneaded-Clay 3D Toy Character Icon Cutout",
+  "body": "Cute 3D render of {argument name=\"subject\" default=\"a streetwear vinyl-toy character wearing a ribbed purple beanie, teal puffer vest, baggy denim, and pink sneakers\"}, {argument name=\"action_pose\" default=\"throwing playful rock-on hand signs with rosy cheeks and cheerful energy\"}. Matte kneaded-clay icon aesthetic with rounded designer-toy proportions, soft sculpted folds, tactile knitted wool and smooth vinyl contrast, vibrant lavender, mint teal, and bubblegum pink accents. Isolated centered on a clean minimal seamless studio backdrop with soft ambient global illumination and a gentle contact shadow underneath, polished collectible figurine finish, 4K.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-090.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-090.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Zero-Halo Transparent Cutout of Textured Boucle Armchair",
+  "body": "Extract the textured cream boucle armchair from the studio photograph onto a true alpha-transparent RGBA PNG canvas, preserving soft woven wool edge fibers with zero white halo or background color spill.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-105.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-105.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Clean 4-Step Technical Explainer Vector Infographic",
+  "body": "Design a clean, publication-ready 1:1 flat vector explainer infographic titled \"HOW A HEAT PUMP WORKS\" inside a bold rounded navy banner (#0C4A7A) with \"HEAT PUMP\" highlighted in warm amber (#F59E0B). Arrange four numbered circular steps (1 ABSORBS HEAT, 2 COMPRESSES THE HEAT, 3 RELEASES THE HEAT, 4 CYCLES BACK FOR MORE) horizontally across a pure white canvas, each pairing a crisp blue-and-orange vector mechanical diagram, directional arrows, and concise 3-line sans-serif copy. Anchor the bottom with a warm cream takeaway banner featuring a house icon and bold summary statement: \"A heat pump doesn't make heat — it moves heat.\"",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-046.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-046.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Orthographic Engineering Blueprint (Plan, Elevation & Section)",
+  "body": "Create a crisp orthographic engineering blueprint describing the uploaded object or structure in three strictly aligned architectural projections: top plan view, front elevation view, and detailed interior cross-section. Render clean white vector-precision technical linework, dimension ticks, scale bars, and centerlines on deep cyan blueprint paper with zero perspective distortion.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-047.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-047.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Apple-Style Minimalist Product Launch Keynote Slide System",
+  "body": "Build a product launch deck in Apple-style minimalism. Slides style can includes:\n- Black background with product hero image only;\n- Introducing [Product Name] big text;\n- One killer feature per slide with stunning visual or short demo with well-designed images;\n- Nice comparison table vs competitors;\n- Clear visuals with all-to-action.\nUse lots of white space, San Francisco font, black/white theme, apple gradient colours properly.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-048.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-048.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Saul Bass Mid-Century Geometric Corporate Network Vector Layout",
+  "body": "A minimalist widescreen presentation layout inspired by Saul Bass's mid-century modern corporate identity work. Clean geometric shapes, thick bold lines, and abstract circular motifs. Colors: Navy blue, mustard yellow, and white. Minimalist composition with plenty of negative space for text. 1960s modernist aesthetic, flat design, high quality.\nProfessional slides, charts, or structural layouts inspired by his logo work (like AT&T or United).",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-049.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-049.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Saul Bass Jagged Cut-Paper Crimson & Charcoal Title Poster",
+  "body": "A professional presentation slide background in the iconic graphic design style of Saul Bass. Features minimalist, jagged, hand-cut paper silhouettes. High-contrast color palette of deep crimson red, charcoal black, and off-white. Bold, irregular hand-drawn sans-serif typography. Flat 2D vector aesthetic with intentional imperfections and a slight paper texture. Very clean, symbolic, and modernist.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-050.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-050.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Academic Research Paper to Structured System Flowchart Diagram",
+  "body": "The diagram illustrates the process of constructing a Dyson swarm based on the paper Armstrong, S., & Sandberg, A. (2013). Eternity in six hours: Intergalactic spreading of intelligent life and sharpening the Fermi paradox. Acta Astronautica, 89, 1-13.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-051.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-051.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Neuro-AI Hybrid Cognitive System Technical Handbook Infographic",
+  "body": "Create a premium square “neuro-AI hybrid system infographic” designed as a scientific cognitive engineering handbook page.\n\nVisual Direction:\n• 1:1 composition\n• dark neutral background with glowing neural network overlays\n• palette: electric blue, violet, soft white, silver\n• elegant scientific typography and modular panels\n• central ultra-detailed human brain + AI circuit fusion render\n\nMain Subject:\nA realistic human brain merging with AI neural networks and digital circuitry.\n\nInclude callouts:\n• memory encoding system\n• AI augmentation layer\n• cognitive signal pathways\n• emotional response mapping\n• sensory integration nodes\n• neural data transfer system\n• learning adaptation loops\n\nModules:\n• Brain Function Overview\n• AI Enhancement Layers\n• Signal Flow Diagram\n• Cognitive Performance Metrics\n• Human vs AI Comparison Chart\n• Neural Safety Protocols\n• Future Evolution Path\n\nStyle:\n“neuroscience + AI engineering manual”, “high-end cognitive systems diagram”",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-052.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-052.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Minimalist Flat-Vector Architectural City Travel Poster",
+  "body": "Premium minimalist flat-vector travel poster for {argument name=\"city_name\" default=\"Istanbul, Türkiye\"}, 3:4 vertical format. Build an original, purpose-built architectural composition around five authentic local elements: 1) one iconic landmark skyline focal point, 2) a distinctive local transit vessel or vehicle, 3) 3–5 small-scale quiet lifestyle figures along a promenade, 4) native coastal flora, and 5) a spacious viewpoint natural to the city. Place \"{argument name=\"city_name\" default=\"Istanbul, Türkiye\"}\" and the understated tagline \"{argument name=\"tagline\" default=\"Where Two Worlds Meet\"}\" in refined editorial serif typography in the upper-left sky with generous clean negative space. Japanese stationery-inspired commercial flat-vector artwork with crisp uniform outlines, simple geometric forms, zero gradients or photorealism, cohesive palette of pale powder blue, warm ivory cream, muted terracotta, and dusty sage.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-091.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-091.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Engraved Crystal-Clear Holographic Acrylic Business Card",
+  "body": "A photorealistic macro cyber-aesthetic photograph of a left hand holding a horizontal, crystal-clear borderless acrylic business card (3.5\" × 2\" ratio) filling most of the frame. The card features smooth rounded edges glowing with soft cyan-blue, pink, and violet neon edge gradients against a dark bokeh tech background, casting subtle colored reflections onto the fingertips. All layout elements appear finely laser-engraved directly onto the clear glass surface with crisp hierarchy: clean brand icon + \"{argument name=\"company_name\" default=\"OpenAI\"}\" top-left; \"{argument name=\"person_name\" default=\"Sam Altman\"}\" and \"{argument name=\"role_title\" default=\"CEO\"}\" middle-left; structured contact icon rows (phone, email, web, X handle) on the right; and centered footer tagline \"{argument name=\"tagline\" default=\"Advancing safe AGI for humanity\"}\".",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-092.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-092.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Creator Holding Metallic Serum Bottle With Editable SVG Callouts",
+  "body": "Photorealistic dark-studio product review frame of a smiling tech/skincare creator holding a brushed silver cylindrical serum bottle under crisp softbox rim light, with realistic curved label wrap along the metallic bottle surface and clean negative space on the left for editable SVG headline callouts.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-106.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-106.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Sculptural Glass Fragrance E-Commerce Launch Kit",
+  "body": "Generate a cohesive luxury e-commerce launch kit for a translucent hand-blown sculptural glass fragrance object: dramatic caustic tabletop light reflections, clean alpha hero cutout, and matching minimalist layout with editable SVG product specification callouts.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-111.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-111.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Matte Black Cycling Bottle on Wet Basalt With Atmospheric Rim Light",
+  "body": "Commercial hero product photograph of a sleek matte-black insulated cycling bottle featuring a precision diamond-knurled mid-grip band and brushed gunmetal collar ring, standing on a wet dark volcanic basalt ledge. Relight the scene with dramatic cool studio backlighting cutting through drifting morning mist to carve a razor-sharp rim highlight along the bottle cylinder and condensation droplets, casting glossy reflections across the wet rock surface. Keep a matte-black road bike handlebar, ventilated cycling helmet, and technical pack softly out of focus in the right background.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-053.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-053.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Misty Dawn Terraced Rice Fields Cinematic Establishing Keyframe",
+  "body": "Cinematic wide-angle establishing film still at first light over layered hillside rice terraces veiled in drifting valley mist. Low-angle warm sunrise peeks over a distant mountain saddle at upper-left, skimming across dew-beaded foreground grass blades and turning flooded terrace pools into cool silver-blue mirrors. A lone farmer in a conical straw hat walks along a narrow earthen ridge in the midground silhouette, with hazy blue-grey mountain peaks receding into natural atmospheric Z-depth.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-054.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-054.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Directional Window-Lit Ceramic Artist Studio Editorial Portrait",
+  "body": "Naturalistic editorial portrait of a ceramic artist with short dark curly hair in her sunlit pottery studio, wearing a chunky charcoal wool sweater beneath a weathered raw-linen apron as her clay-dusted hands gently shape a small piece of wet stoneware. Soft directional daylight streams from a tall mullioned window on the left, modeling subtle cheek contours, natural skin pores, and rough linen fibers against a warm muted ochre plaster wall with blurred ceramic vessels on wooden shelves behind.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-055.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-055.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Moody Atmospheric Fog & Dark Pine Forest Hiker Keyframe",
+  "body": "Moody outdoor photography, heavy atmospheric fog, dark misty forest, desaturated blue and grey tones, silhouette of a hiker, cinematic lighting, mystery and solitude, high end technical gear",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-056.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-056.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Nostalgic 35mm Kodak Portra Analog Film Light-Leak Aesthetic",
+  "body": "Analog film photography aesthetic, 35mm film grain, outdoor lifestyle shot, slight light leak, vintage date stamp in corner, muted Kodak Portra color palette, candid hiking moment, nostalgic and authentic, soft focus.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-057.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-057.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Grand Gothic Hall Candlelight & Glowing Pillar Volumetric Relighting",
+  "body": "A highly detailed, cinematic wide shot of a grand, dark gothic hall with a {argument name=\"atmosphere\" default=\"dark fantasy\"} aesthetic. In the center, a single figure wearing a {argument name=\"clothing\" default=\"long white robe\"} kneels on a highly reflective stone floor, facing an ornate golden altar illuminated by a row of lit candles. To the right of the kneeling figure, a single {argument name=\"floor_object\" default=\"wooden violin\"} rests on the ground. The cavernous room is framed by massive dark stone pillars detailed with {argument name=\"accent_color\" default=\"glowing blue\"} ethereal cracks and veins. Suspended from the high ceiling are dozens of {argument name=\"floating_objects\" default=\"white porcelain theatrical masks\"} hanging on thin strings, filling the upper half of the space and creating a haunting, surreal atmosphere. The lighting is dramatic and moody, featuring a rich color palette of deep blacks, tarnished golds, and cool blue accents. Format 16:9.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-059.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-059.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Moody Black-Studio 35mm Softbox Automotive Fashion Relighting",
+  "body": "A realistic 35mm film photograph of a young woman standing confidently beside {argument name=\"vehicle_subject\" default=\"a brushed-steel Tesla Cybertruck\"} inside a cavernous matte-black photo studio with slightly reflective dark concrete flooring. Full-body shot, one hand casually in pocket, wearing {argument name=\"outfit_style\" default=\"a matte black puffer jacket, black cargo pants, and chunky black boots\"}. Precision studio lighting setup: large 5500K softbox key light visible at 45° front-left casting soft directional falloff, subtle opposite reflector fill, warm rim backlight behind the roofline creating specular edge glow across the vehicle's stainless steel body panels and the concrete floor. Shot on 35mm f/1.8 lens with Kodak Portra 400 color grading, organic fine film grain, rich tonal shadows, cinematic fashion-editorial realism, 8K.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-093.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-093.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Low-Key Charcoal Studio Rembrandt Rim-Light Menswear Campaign",
+  "body": "A high-end luxury menswear studio campaign portrait of a young European male model standing with calm authority against a seamless dark matte charcoal backdrop. He wears {argument name=\"garment_look\" default=\"a razor-sharp bespoke deep black wool suit, crisp white dress shirt, black silk tie with silver tie bar, and white pocket square\"}. Cinematic low-key lighting setup featuring a single directional softbox sculpting soft Rembrandt highlights across his cheekbones and crisp white collar, paired with a restrained rear rim light separating the black wool lapels from the dark background. Captured on 85mm f/1.8 DSLR lens, tack-sharp focus on natural skin pores and tailored fabric grain, deep rich shadows, editorial magazine cover color grading, RAW 8K photorealism.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-094.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-094.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Depth-Normal Relighting From Cool Studio to Golden-Hour Sidelight",
+  "body": "Infer depth map and surface normals of the boucle armchair interior and relight the scene from cool overcast diffuse light into dramatic low-angle golden-hour sunset sidelight entering from the right, casting physically accurate warm specular highlights and elongated soft shadows across the wall and floor.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-107.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-107.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Multi-Aspect Sci-Fi Editorial Ad Campaign Suite (1:1 / 9:16 / 16:9)",
+  "body": "Produce a high-detail cinematic sci-fi editorial ad campaign featuring dramatic directional rim lighting, reflective metallic visor surfaces, and crisp brand HEX color locking, adapted cleanly across 1:1 social square, 9:16 vertical story, and 16:9 widescreen hero compositions.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-113.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-113.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Qingming Shanghe Tu Ultra-Dense Silk Handscroll Modern City Panorama",
+  "body": "A magnificent, highly detailed traditional Chinese ink and color handscroll painting on ancient silk, perfectly mimicking the artistic style, brushwork, and scattered perspective of Zhang Zeduan's masterpiece \"Along the River During the Qingming Festival\".\nCenter Scene: Overlooking the bustling modern Chicago Riverwalk. The focus is the massive steel bascule bridge (DuSable Bridge/Michigan Avenue Bridge), with traffic, countless cars, yellow taxis, and Chicago Transit Authority (CTA) buses shuttling across, all depicted with precise traditional brushstrokes.\nEnvironmental Details: On the Chicago River below, modern architectural style cruise ships, water taxis, and kayaks shuttle back and forth. Skyscrapers of various styles line the riverbanks (resembling the Wrigley Building and Tribune Tower), painted using traditional \"Jiehua\" architectural painting techniques. Elevated railways and moving \"L\" trains are visible in the background.\nHuman Activity: The Riverwalk and sidewalks by the bridge are crowded with hundreds of small figures in modern casual wear. Some are jogging, some are taking photos with smartphones, some are queuing at street food stalls (hot dog stands), and some are walking dogs. The whole scene is rich in detail, slightly chaotic, and presented in soft retro earth tones.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-060.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-060.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Museum-Grade Carved Polished Marble Sculpture Transformation",
+  "body": "A photorealistic image of an ultra-detailed sculpture of the subject in image made of shining marble. The sculpture should display smooth and reflective marble surface, emphasizing its luster and artistic craftsmanship. The design is elegant, highlighting the beauty and depth of marble. The lighting in the image should enhance the sculpture's contours and textures, creating a visually stunning and mesmerizing effect",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-061.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-061.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "WPA Vintage National Park Screenprint Landscape Poster",
+  "body": "WPA National Park poster style, flat vector illustration, majestic mountain landscape, limited color palette of burnt orange, sage green, and navy blue, screen print texture, bold vintage typography, hazy atmospheric perspective, heroic and timeless",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-062.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-062.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "New Chinese Minimalist Ink-Wash & Gold-Leaf Zen Illustration",
+  "body": "New Chinese-style minimalist illustration, hierarchical composition of dark wall and winding white path. Color palette: Black, white, and gold accents. Textures: Soft light and shadow transitions, traditional ink wash rock textures (Cunfa technique). Elements: Ancient pines, hidden courtyard, tiny figures for scale. Vibe: Ethereal, tranquil, elegant, heavy use of negative space (Liubai), zen-like atmosphere.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-063.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-063.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Oversized Futuristic Comfort Clog Apple-Meets-Fashion Campaign",
+  "body": "Hyper-realistic premium product advertisement: an oversized futuristic comfort clog sits on a smooth glossy reflective floor. A modern model in soft neutral-toned athleisure (off-white / beige) leans casually against the giant shoe with a relaxed, confident posture.\n\nBackdrop: clean gradient flowing from soft sky blue into subtle lavender, with massive bold sans-serif typography reading \"STEP INTO EASE\" stretched vertically, partially tucked behind the subject.\n\nLighting: high-end studio lighting, soft highlights, gentle floor reflections, and a subtle rim light tracing the model and the product for depth.\n\nComposition: editorial magazine layout, subject perfectly centered, generous negative space, luxury campaign mood.\n\nSmall minimal copy at the bottom: \"Designed for all-day comfort. Made to move with you.\"\n\nStyle: ultra-clean Apple-style minimalism crossed with a fashion campaign, hyper-realistic, premium commercial photography, 8K, razor-sharp detail.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-064.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-064.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Cinematic Tilt-Shift Miniature Road Rising Out of a Printed City Map",
+  "body": "Create a highly detailed cinematic miniature tilt-shift travel scene of [CITY NAME] featuring a realistic [VEHICLE NAME] driving along a winding elevated road that emerges naturally from a printed vintage-style city map. The road should curve dramatically toward the background skyline and landmarks of [CITY NAME], while the vehicle remains the clear focal point in the foreground.\n\nBlend the real city seamlessly with the illustrated map surface so the road appears integrated into the map itself. Include recognizable local landmarks, waterways, architecture, vegetation, and atmosphere associated with [CITY NAME], but keep the composition clean and uncluttered.\n\nShow large bold typography of \"[CITY NAME]\" printed directly on the map in the foreground. Use warm golden-hour lighting, shallow depth of field, realistic textures, cinematic shadows, aerial perspective, and photorealistic detail. The overall aesthetic should feel like a premium Instagram travel poster mixed with a miniature diorama.\n\nAspect ratio 1:1.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-065.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-065.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "85mm Photorealistic Macro Miniature City Hidden Inside Human Hair",
+  "body": "Macro photograph of a miniature city hidden in human hair, clearly on a real human head, with part of the forehead and hairline visible, realistic skin texture with pores, tiny people walking through the streets between the hair strands, extremely small but realistic proportions, macro photography, 85mm lens, shallow depth of field, natural lighting, neutral colors, no warm tones, ultra realistic hair with visible roots, natural imperfections, slightly messy strands, realistic materials, slightly dirty buildings, no perfect surfaces, photorealistic, looks like a real photo, no illustration, no CGI, no glow",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-066.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-066.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "High-Fidelity Archival Photo Restoration & Native 4K Color Upscale",
+  "body": "Faithfully restore this damaged archival photograph with maximum fidelity to modern studio photograph quality in {argument name=\"color_treatment\" default=\"authentic full natural color with museum-grade portrait lighting\"}, upscaling natively to 4K/8K clarity. Completely remove all paper creases, cracks, scratches, water stains, dust, and sepia fading while strictly preserving the subject's exact historical facial structure, age lines, expression, hair parting, lace collar details, and wool jacket weave without modernizing or beautifying the face.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-095.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-095.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Geographic Map-to-3D Miniature City Relief Macro Diorama",
+  "body": "A realistic, ultra-detailed macro photograph of a vintage printed geographic map viewed from an elevated oblique angle, accurately depicting the coastline and street grid of {argument name=\"country\" default=\"California, United States\"}. Rising seamlessly out of the paper map surface at its true geographic coordinates is an intricately sculpted 3D miniature architectural diorama of {argument name=\"city\" default=\"San Francisco\"}, featuring recognizable bridges, skyscrapers, historic row houses, tiny cable cars, water bay resin, and lush miniature trees. Ultra-realistic physical model materials, crisp micro-architectural detail, shallow macro depth of field, warm directional studio daylight with soft contact shadows, square 1:1 composition, 8K clarity.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-096.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-096.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Native 8K Monochrome Macro Study of Grand Piano Strings",
+  "body": "Black-and-white architectural macro photograph of concert grand piano wound copper-steel strings, cast-iron harp pins, and felt damper hammers; perform lossless native 8K upscaling preserving razor-sharp metallic ridges, brushed grain, and shallow optical depth of field with zero hallucinated artifacts.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-108.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-108.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Deep-Sea Salvage Diver 3-View Turnaround & Expression Sheet",
+  "body": "Production-grade realistic character concept turnaround sheet for \"WREN — DEEP-SEA SALVAGE DIVER\" on a clean neutral #D8DADC studio backdrop. Left half displays three aligned full-body orthographic views labeled \"Front View\", \"Side View\", and \"Back View\" wearing a weathered black-and-olive neoprene diving suit, brass collar ring, leather cross-body harness with analog pressure gauge, utility pouches, carabiners, and mud-scuffed heavy boots. Upper-right displays a sharp \"Face Close-Up\" portrait with messy dark updo and light freckles; lower-right shows three aligned \"Expressions\" panels labeled \"Neutral\", \"Smirk\", and \"Angry\" maintaining 100% facial identity and gear continuity across every view.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-067.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-067.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Six-Panel 3:00 AM Artisan Bakery Cinematic Storyboard Sheet",
+  "body": "Create a clean 3x2 cinematic six-panel storyboard sheet on warm off-white paper with numbered shot captions and brief camera-composition notes beneath each 16:9 frame, telling the quiet morning story of a female artisan baker starting work at 3:00 AM. Panel 1: \"EMPTY BAKERY KITCHEN — 3:00 AM\" (static wide shot, cool blue moonlight through tall windows). Panel 2: \"SHAPING DOUGH\" (side medium shot, warm overhead lamp on hands and flour). Panel 3: \"SLIDING TRAYS INTO THE OVEN\" (over-shoulder medium shot, golden oven glow). Panel 4: \"WAITING BY THE WINDOW\" (calm profile holding a mug looking at rainy streetlamps). Panel 5: \"FIRST CUSTOMER AT THE DOOR\" (over-shoulder backlit silhouette at glass entry). Panel 6: \"WARM BREAD & SHUTTERS RISE\" (low close-up on steaming sourdough loaves beside a chalkboard reading \"Fresh Bread 3AM\"). Maintain strict character, apron, kitchen layout, and blue-amber color continuity across all six panels.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-068.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-068.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "All-in-One Character Concept Bible (Proportions, 3-View, Expressions & Poses)",
+  "body": "Generate character design for me (Character Design)\n\nProportion design (different height comparisons, head-to-body ratio, etc.)\n\nThree views (front, side, back)\n\nExpression design (Expression Sheet) → like the image you sent\n\nPose design (Pose Sheet) → various common poses\n\nCostume design (Costume Design)",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-069.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-069.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Multi-Reference Model, Vehicle, Garments & Pet Composite Scene",
+  "body": "A model is posing and leaning against a pink bmw. She is wearing the following items, the scene is against a light grey background. The green alien is a keychain and it's attached to the pink handbag. The model also has a pink parrot on her shoulder. There is a pug sitting next to her wearing a pink collar and gold headphones.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-070.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-070.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Hand-Drawn Fashion Character & Lifestyle Accessory Deconstruction",
+  "body": "Hand-drawn style fashion concept breakdown diagram.\n\nCenter: A full-body shot of a stylish, confident, slightly sexy (but not explicit) female character, with a natural and energetic pose.\n\nSurrounding: Structured layout of her key elements:\n\n• Clothing layers—showing coat, underwear, leggings (lace, tulle material), shapewear, and zooming in on detail patterns.\n\n• Expression sheet—3-4 facial expressions (neutral, shy, surprised, focused).\n\n• Close-up shots—fabric fold textures, skin details, hand gestures.\n\n• Lifestyle and accessories—opened handbag containing daily items: lipstick, perfume, compact powder, hand cream, diary, health supplements.\n\n• Material annotations—handwritten style notes next to each item (e.g., \"soft lace\", \"matte leather\", \"shade #520\").\n\nBackground: Soft beige or parchment texture, creating a design sketch atmosphere.\n\nLighting: Clean and soft shadows, making the image integrated.\n\nOutput: 4K HD 2D illustration, combining sexiness and fashion sense.\n\nLanguage: Chinese and English labels.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-071.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-071.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "RPG Character 4-Stage Level Evolution Progression Lineup",
+  "body": "Game design illustration. Based on the reference image, create four versions of the character: beginner, intermediate, advanced, and elite. Each version should have a unique appearance and be arranged in order. Character name: [ A ]",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-072.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-072.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Cyberpunk Anime Techwear Hacker Character Design Sheet",
+  "body": "Ultra-detailed cyberpunk anime character design sheet of a teenage genius hacker girl named “NEO // RIN”, full body turnaround (front, side, back) plus close-up portrait and accessory callouts. Short silver-white bob haircut with neon cyan and magenta gradient streaks, glowing translucent cyber visor over one eye, pale skin, sharp violet eyes, calm confident expression. Oversized techwear jacket with black tactical cargo pants, belts, straps, dangling utility tags, cropped top, futuristic sneakers, holographic accessories, barcode decals, warning symbols, “BYTE//NULL” typography, hacker aesthetic.\nColor palette: matte black, dark gray, white, neon cyan, neon pink.\nStyle inspired by high-end Japanese concept art, futuristic streetwear, cyberpunk fashion, Akira + Ghost in the Shell + modern anime key visual aesthetics.\nInclude clean character reference sheet layout with labeled details, logo designs, UI graphics, gadget closeups, and color palette on white background.\nHighly polished cel shading, crisp lineart, soft glow effects, intricate clothing folds, layered accessories, dynamic fashion silhouette, professional game concept art quality, 4k, ultra detailed.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-073.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-073.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "24-Panel Photorealistic Film-Production Character Consistency Bible",
+  "body": "Create a professional, ultra-photorealistic CHARACTER CONSISTENCY SHEET using the uploaded reference image as the ONLY definitive source for the character's identity. Do NOT redesign, beautify, or alter facial structure, eyes, nose, lips, skin tone, hairline, or body proportions. Organize cleanly on a neutral studio reference board with thin borders and minimal uppercase labels: 1) Large front portrait close-up, 2) Head views (front, 3/4 left, 3/4 right, left profile, right profile, back), 3) Full-body turnaround views (front, 3/4 left, side, 3/4 right, back), 4) Macro detail close-ups (eyes, eyebrows, nose, lips, jewelry/accessories, clothing details), 5) Isolated outfit & footwear flat-lay reference, 6) Hair parting/texture panels, 7) Expression strip (neutral, smile, soft smile, look left, look right), and 8) Color palette & skin-tone texture swatch. Soft realistic studio lighting, authentic pores, zero CGI or plastic skin.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-097.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-097.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "8-Angle 360° Product Turnaround Sheet (45° Clockwise 2x4 Grid)",
+  "body": "Create a 360° product turnaround reference sheet of the exact physical object in the uploaded reference image. Show eight full-object studio views arranged in a clean 2 × 4 grid, rotating the exact same object 45° clockwise per view: front (0°), front-right (45°), right side (90°), rear-right (135°), back (180°), rear-left (225°), left side (270°), and front-left (315°). Strictly preserve the object's exact silhouette, proportions, brand colors, metallic/matte materials, curved wraparound logos, nutrition facts, barcode, and micro-lettering across every angle. Keep the entire product centered at identical scale and camera height in every panel on a seamless light-gray studio background with consistent soft natural lighting, subtle contact shadows, and zero added text.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-098.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-098.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "14-Reference Cohesive Portrait, Sculpture & Architecture Trio",
+  "body": "Bind up to 14 brand art-direction references (warm editorial portrait lighting, matte ochre sculptural ceramic surfaces, and cool architectural slate-concrete steps) to generate a cohesive 3-panel luxury campaign showcase with unified color grading, grain structure, and tonal balance.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-109.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-109.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Fantasy Sunset Sky-Island Storyboard & Multilingual Posters",
+  "body": "Create an epic painterly sunset floating sky-island fantasy landscape keyframe with warm golden atmospheric haze, cascading waterfalls, and silhouetted airships; preserve identical composition across 3 localized campaign poster variants (EN / ZH / JA) with clean editable typography layers.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-112.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-112.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Article-to-Warm-Humanist Editorial PPT Deck Generation Pipeline",
+  "body": "Help me create a set of Chinese PPTs that middle school students can understand based on the article below.\n\nFirst write a PPT outline, planning the content of each PPT page.\n\nThen throw the content of each PPT page to Nana Banana pro to generate the corresponding PPT page, ensuring consistent style.\n\nThe specific style of the PPT should be \"Anthropic/Claude style\" \"Warm Academic Humanism\" design.\n\nBackground: Use warm beige/cream (# F3F0E9) as the base color, mimicking high-quality paper texture.\n\nFont: Use elegant Serif for titles, and modern Sans-serif for body text.\n\nColor Scheme: Main colors are Terracotta Red (# D67052) and Mustard Yellow (# F0B857), with Dark Navy Blue as accents. Avoid neon colors or pure black.\n\nVisual Elements: Use a typography-focused grid layout, illustration style should be abstract, organic black hand-drawn line art, placed on solid Terracotta Red blocks, some key information uses card layout.\n\nCharts: Flat, minimalist bar charts, emphasizing data contrast, removing excess borders.\n\nBoth text and images are generated by Nano Banana Pro, also do not turn the PPT into a single image, one image per page.\n\nArticle content is: []",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-074.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-074.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Parameterized Fantasy RPG Character Status Screen UI Template",
+  "body": "Use the character in the original image to create a character status screen for an RPG game.\nKeep the character design and style from the original image, but change the costume to one from a fantasy RPG. Also, change the pose to suit the situation.\nDisplay the character from the original image and the status screen side by side.\nThe status screen will list various parameters, skills, icons, etc.\nThe background should be a fantasy background that matches the style of the original image.\nThe status screen should be rich and stylish, like a game from 2025.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-075.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-075.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Ukiyoe Sumi-e Holographic Foil Collectible Trading Card Template",
+  "body": "Core Instruction: A Japanese Ukiyoe style collectible trading card design, vertical composition. The illustration style needs to closely mimic the visual aesthetics of \"Demon Slayer\", features include: ink outlines with varying thickness, traditional woodblock print color schemes, and dramatic dynamic composition.\n\nSubject Description: The card protagonist is {Character Name} (Title: {Hashira Name/Title}), in a dynamic fighting pose, holding {Weapon Description}. The character is performing {Breathing Style Move Name}, surrounded by {Visual Effect Description} (e.g., giant flames / water dragon / whirlwind), these effects need to be presented in Traditional Japanese Sumi-e style.\n\nBackground and Material: The background needs to blend textured Holographic Foil effect, shimmering beneath the traditional ink elements.\n\nBorder: The image should have a decorative border composed of Traditional Japanese Patterns (such as Seigaiha or Asanoha). At the bottom, there is a stylized banner with \"{Japanese Kanji Name}\" written in ancient Japanese calligraphy.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-076.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-076.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "2x2 Four-Season Packaging Campaign Grid With Locked Silhouette",
+  "body": "PHASE 1 - PRODUCT: [ITEM] in [MATERIAL] packaging, minimal label design\nPHASE 2 - GRID: 2x2 seasonal grid, four distinct brand worlds\nPHASE 3 - COMPOSITION: each quadrant a full campaign scene with props and environment\nPHASE 4 - CONSISTENCY: same product silhouette, four distinct palettes\n\nSwap: [ITEM] / [MATERIAL] / [LABEL STYLE]",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-077.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-077.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Full-System Lifestyle Brand Touchpoint & Packaging Presentation Board",
+  "body": "Create a premium “Matcha Brand Touchpoint System” visual board for a modern lifestyle brand called:\n\n“MATCHA MODE”\n\nBuild a full brand identity system, not a single image.\n\nHERO SCENE:\n\nA hyper-realistic matcha drink in a ceramic cup placed on a clean natural surface.\n\n– vibrant green matcha foam with micro-bubbles\n– bamboo whisk (chasen) nearby\n– soft natural light\n– slight matcha powder dust on the surface\n– minimal Japanese aesthetic\nATMOSPHERE:\n– calm, warm, soft daylight\n– clean background (off-white or beige)\n– subtle shadows and reflections\n– feeling of wellness and luxury\nFULL BRAND SYSTEM:\n– takeout cups (paper + glass bottles)\n– packaging boxes (minimalist design)\n– tote bags (premium lifestyle)\n– labels, stickers, seals\n– menu cards with pricing ($6.50, $8.90, etc.)\n– small typography everywhere\n– subtle imperfections (realism)\n\nDESIGN LANGUAGE:\n\n– modern minimalist typography\n– Japanese-inspired layout\n– soft green palette\n– elegant spacing\n\nINCLUDE:\n– matcha latte\n– iced matcha\n– matcha desserts\n– combo sets\n– lifestyle shots\nThe composition must feel like a high-end design agency presentation.\n\nUltra-detailed, realistic, clean, aesthetic, and highly shareable.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-078.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-078.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "2x2 Haute Horlogerie Mechanical Watch Technical Brochure Grid",
+  "body": "2x2 grid 16:9, do this for 4 most expensive strangest watches ever made:\n\nclass Haute_Horlogerie_DNA:\n    def __init__(self):\n        self.subject = \"[TIMEPIECE]\"\n        self.parents = {\n            \"composition_parent\": \"Exploded movement diagram with transparent case\",\n            \"material_parent\": \"Brushed titanium, sapphire crystal, rose gold gears, alligator leather\",\n            \"graphic_parent\": \"Swiss manufacture technical brochure with elegant data panels\",\n            \"atmosphere_parent\": \"Crisp daylight studio, pure white background, subtle reflection on polished surfaces\"\n        }\n        self.mutations = {\n            \"semantic_mutation\": \"The balance wheel reveals a miniature cosmos ticking inside\",\n            \"information_mutation\": \"Power reserve indicator, frequency, complication callouts, hand-finishing grades, assembly timeline\",\n            \"medium_mutation\": \"Smooth matte premium paper with embossed logo\",\n            \"scale_mutation\": \"Grain-level view of Côtes de Genève finishing and jewel bearings\"\n        }\n        self.style_mix = [0.30, 0.30, 0.25, 0.10, 0.05]\n\n    def generate_subject(self):\n        subject = \"\"\"\n        [TIMEPIECE] shown in its full mechanical glory. The dial, hands, movement,\n        and strap float in perfect alignment against a bright, clean background.\n        Every gear and spring is highlighted with exacting clarity.\n        \"\"\"\n        return render(\n            subject,\n            format=\"luxury watch advertisement with technical insert\",\n            title=\"[MODEL REFERENCE]\",\n            subtitle=\"[MANUFACTURE / COLLECTION]\",\n            constraints=\"bright white space, metallic brilliance, hyper-detailed, modern elegance\"\n        )",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-079.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-079.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "3x2 Dynamic Water-Sculpted Brand Logo Campaign Grid",
+  "body": "Create a premium 3x2 grid collage of iconic global brand logos recreated entirely from dynamic water formations, floating above a crystal-clear ocean under a vibrant blue sky. Each panel features a different logo sculpted from realistic transparent water, with detailed splashes, droplets, reflections, refractions, and flowing liquid textures. The water forms should look physically accurate, elegant, and instantly recognizable while remaining made completely of water.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-080.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-080.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "3x3 Tactile 3D Themed Icon & Emoji Pack Grid on White",
+  "body": "Create a cohesive collection of 9 distinct tactile 3D icons representing \"{argument name=\"icon_theme\" default=\"dogs with different emotions\"}\" so they clearly belong together as a single unified design system. Arrange them evenly in a clean, well-spaced 3×3 grid on a pure solid white background with generous padding between icons. Render every icon in a colorful, expressive, sculpted clay-and-matte-vinyl 3D style with soft diffused studio lighting, rich micro-texture, consistent front-facing scale, and subtle ambient occlusion. Zero text, zero grid lines, zero drop shadows bleeding across cells.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-099.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-099.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Single-SKU to 3x3 Multi-Scene Lifestyle & Commercial Ad Grid",
+  "body": "Using the uploaded reference photo of this {argument name=\"product_name\" default=\"azure glass eau de parfum bottle\"}, generate a crisp 3×3 grid collage displaying 9 distinct, photorealistic commercial product photography scenes while strictly locking the exact bottle shape, cap finish, glass color, and label typography across every frame. Include these nine dedicated frames: 1) Home shelf lifestyle use, 2) Outdoor nature stream scene, 3) Extreme macro label & cap detail shot, 4) Real hands-on usage by a person, 5) Minimal architectural studio plinth setup, 6) Premium botanical water-ripple advertising scene, 7) Everyday desk practical usage, 8) Creative overhead geometric flat-lay composition, and 9) Dramatic backlit product hero shot. Clean separated square tiles, consistent commercial DSLR lighting, natural shadows, ultra-realistic 4K advertising quality.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-100.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-100.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Archival Science & Space Documentary Macro Plate Batch",
+  "body": "Generate museum-grade archival space and science documentary visual plates inspired by Apollo 11 Hasselblad medium-format photography with authentic crisp lunar shadows and visor reflections; run as a structured batch job exporting directly to gs://brand-assets-bucket/nb3/archival-series/.",
+  "cat_hint": "All Prompts by Capability",
+  "source": "nexu-nano-banana-3",
+  "source_url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+  "author": "nexu-io",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-110.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/nexu-io/awesome-nano-banana-3-prompts/main/public/images/prompts/nb3-110.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en"
+ }
+]
