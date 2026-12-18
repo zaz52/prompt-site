@@ -1,0 +1,256 @@
+[
+ {
+  "title": "红雀精灵图+同步音频频谱图：一张图里对齐动画和声音",
+  "body": "Isolated on a transparent background with a true transparent alpha channel (no white background, no checkerboard pattern, no solid backdrop behind the sprites). Create a single 3:4 vertical composite image containing two tightly synchronized zones:  TOP 75% (EXACT 1:1 SQUARE SPRITE SHEET ON TRUE TRANSPARENT BACKGROUND): A vibrant crimson-red northern cardinal with a sharp black face mask and pointed crest, perched steadily on a small mossy pixel woodland twig with two tiny green leaves. Arrange exactly 9 sequential animation frames in a strict 3x3 grid of 9 equal invisible square cells, reading left-to-right, top-to-bottom (Row 1: Frames 1, 2, 3; Row 2: Frames 4, 5, 6; Row 3: Frames 7, 8, 9). Crisp 16-bit SNES/GBA pixel art with clean dark pixel outlines, sharp unblurred pixel clusters, rich retro colors, consistent sprite scale, fixed camera viewpoint, and identical invisible ground/anchor level across all 9 frames so the animation loops smoothly without jitter. Keep generous empty transparent margin (at least 15% padding on all four sides) inside every cell so sparks, wings, splashes, flames, or lightning never touch or cross cell boundaries. Zero grid lines, zero cell borders, zero divider rules, zero frame numbers, zero text, zero comic sound words, and zero floating musical note icons anywhere.  Frame-by-frame motion: - Frame 1 (top-left, 0-11% time): Cardinal perched quietly in crisp side profile, beak closed, feathers smooth. - Frame 2 (top-center, 11-22%): Cardinal puffs its chest slightly and tilts its head upward, preparing to sing, beak still closed. - Frame 3 (top-right, 22-33%): First whistled note—beak opens wide, throat puffed, wings lifted slightly. - Frame 4 (mid-left, 33-44%): Brief breath between notes—beak nearly closed, tail dipping lightly. - Frame 5 (mid-center, 44-56%): Second higher soaring note—beak wide open tilted skyward, wings fluttering excitedly. - Frame 6 (mid-right, 56-67%): Quick transition pause—wings tucking half-way in, head leveling. - Frame 7 (bottom-left, 67-78%): Third sweeping trill note—beak open wide, crest tall, gentle wing flutter. - Frame 8 (bottom-center, 78-89%): Beak snapping shut, wings folding neatly against body. - Frame 9 (bottom-right, 89-100%): Cardinal perched calmly and silently back in resting pose.  BOTTOM 25% (FULL-WIDTH 3:1 PURE BLACK STFT AUDIO SPECTROGRAM): The bottom 25% of the canvas is a seamless, full-width edge-to-edge pure #000000 solid black rectangular scientific STFT audio spectrogram plot (single continuous uninterrupted time-frequency image from the left edge to the right edge, NOT split into 9 boxes). Horizontal X-axis = linear time synchronized strictly to the 9 sprite frames from Frame 1 at the far left edge (0%) to Frame 9 at the far right edge (100%). Vertical Y-axis = logarithmic frequency from 250 Hz at the bottom edge to 9600 Hz at the top edge of the spectrogram strip. Render acoustic energy strictly in a scientific Inferno/Magma heat palette where pure #000000 black = silence, deep violet/indigo = very quiet, magenta/crimson = soft, bright orange = moderate, and glowing pale yellow-white = loudest peak. Keep silent regions pure #000000 black.  Exact time-frequency acoustic content aligned to Frames 1 through 9: - Far left (0-22%, Frames 1-2) and far right (78-100%, Frames 8-9): Pure #000000 black silence. - Three distinct separated melodic whistled bird-call phrases across 22-78% (Frames 3, 5, and 7) separated by narrow pure-black breath gaps at ~36-42% and ~58-64%:   1. First phrase (23-36%): Bright yellow-white smoothly down-sweeping then rising arched whistle fundamental ribbon between 1.5 kHz and 2.8 kHz.   2. Second phrase (43-57%): Bright glowing arched whistle fundamental sweeping cleanly from 1.8 kHz up to 3.8 kHz and curving gently down.   3. Third phrase (64-77%): Crisp two-part arched whistle fundamental curving smoothly between 1.2 kHz and 3.2 kHz. - Directly above each of the three bright fundamental curves, draw crisp fainter parallel orange-to-magenta 2nd harmonic and deep-violet 3rd harmonic overtone ribbons tracing the exact same smooth frequency contour against pure #000000 black silence. Zero background noise and zero musical note symbols.  STRICT PROHIBITIONS FOR THE SPECTROGRAM AND SEAM: NO axes, NO L-shaped border lines, NO tick marks, NO gridlines, NO baseline bar, NO horizontal border or divider line between the sprite zone and the spectrogram, NO panel dividers, NO text labels, NO frequency or time captions, NO colorbar, NO waveform line, and NO musical note icons anywhere inside the spectrogram.",
+  "cat_hint": "插画艺术 角色设定",
+  "source": "daily-x",
+  "source_url": "https://x.com/fofrAI/status/2130742061485711704",
+  "author": "@fofrAI",
+  "model": "Nano Banana",
+  "img": "https://pbs.twimg.com/media/HZHpKjdWgAAqHrK.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HZHpKjdWgAAqHrK.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZHpThjXAAAjwHi.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "sprite sheet",
+   "spectrogram",
+   "pixel art",
+   "Nano Banana 3"
+  ],
+  "likes": 4944,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "换个品牌名，AI 给品牌发明一个不存在的产品",
+  "body": "[BRAND NAME]: A high-end, glossy concept art magazine editorial photograph of a unique, unexpected functional object conceptualized and designed by the brand.  **1. The Concept & Object (AI Invention):** Based on the design philosophy, heritage, and material vocabulary of the specified brand, the AI must invent a novel utility product (NOT standard clothing, shoes, or bags). Examples could be home goods, tech accessories, tools, or sporting equipment, reinterpretated through the brand's lens. The object should feel sculptural yet functional.  **2. Materials & Details (Hyper-Premium):** The object is constructed from ultra-premium, highly tactile materials characteristic of the brand (e.g., patinated exotic leathers, brushed aerospace-grade titanium, sculpted matte ceramics, molded carbon fiber, or technical high-fashion textiles). Every detail is hyper-realistic: visible stitching, microscopic material grain, precision engravings, and complex texture contrasts.  **3. Photography & Lighting (Cinematic Studio):** Shot on a medium format Phase One camera with a 100mm macro lens. Extremely shallow depth of field, with sharp focus on the hero details of the object and a creamy, smooth bokeh background. The lighting is sophisticated studio softbox lighting: gentle, enveloping fill light with precise rim lighting to accentuate contours and material textures.  **4. Environment:** A seamless, impeccably clean studio cyclorama background in a pure, ultra-light pastel tone (e.g., desaturated mint, pale blush, or off-white), free of shadows.  **5. Layout & UI Elements (Strict Placement):** **Bottom Right Corner:** A small, understated, monochrome gray logo of the brand. **Bottom Left Corner:** Small, minimalist monochrome gray text describing the invented product. The font style looks like Manrope Regular with very tight tracking (kerning) and balanced line spacing. Example format: \"CONCEPT STUDY: [AI inserts invented product name]. MATERIAL: [AI inserts main materials]. SS25.\"",
+  "cat_hint": "产品电商 海报封面",
+  "source": "daily-x",
+  "source_url": "https://x.com/AmirMushich/status/2131158061243105457",
+  "author": "@AmirMushich",
+  "model": "Nano Banana",
+  "img": "https://pbs.twimg.com/media/HZNi2RpXQAAAzZH.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HZNi2RpXQAAAzZH.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZNjMmjWkAA87z6.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZNjY9uX0AAkXKZ.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZNji_EWcAANVO7.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZNktoUWMAAVep5.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "brand concept",
+   "product design",
+   "Nano Banana 3"
+  ],
+  "likes": 243,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "一张角色图批量做循环动态表情包 GIF",
+  "body": "请以我上传的角色图为参考，按「表情包主题」做一张可下载的动态 GIF。  【角色保持一致】锁发型/配色/标志道具，Q 版比例全帧不变 【自动设计动作】一个核心笑点，夸张一点，首尾能循环 【自动配字】2～8 个字网感短句，顶部粗圆体+白描边 【画面】正方形纯白底，2～3 秒循环，聊天表情包规格  表情包主题：【填你的梗，比如「周一不想上班」】",
+  "cat_hint": "角色设定 动漫二次元",
+  "source": "daily-x",
+  "source_url": "https://x.com/0xluffy_eth/status/2118235544459387112",
+  "author": "@0xluffy_eth",
+  "model": "GPT Image",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/tweet_video/HWV7862aEAAFTz1.mp4",
+  "tags": [
+   "表情包",
+   "动态GIF",
+   "GPT Image 2.6"
+  ],
+  "likes": 1103,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "UGC 两步：Nano Banana 定首帧，Wan 换脸成视频",
+  "body": "1. La first frame, avec Nano Banana 3 :  \"Using the exact woman from the uploaded reference sheet @ image1 (identical face, dark hair, freckles). Recreate the exact pose, framing, and background from @ image2.  Generate a single 9:16 vertical image. Extreme close-up selfie video frame, low camera angle looking up towards the ceiling. Her head is slightly tilted back, looking down into the camera lens with a raw, neutral expression. Her hand is resting softly near her chin and lower lip. Background is a blurry white ceiling with a metallic light fixture and a hint of a room behind her.  The image must look like a paused frame from an unedited iPhone front-facing video—authentic, slightly grainy, indoor overhead lighting, photorealistic skin texture. NO text, NO TikTok logos, NO watermarks.\"  2. Le face swap vidéo, avec Wan 4 :  \"Replace the person in @ video1 with the character in @ image1. Keep the reference character's face, hair and clothing. Follow the source performance's pose, gaze, expression and movement. Preserve the scene, the camera and the background.\"",
+  "cat_hint": "人物口播 角色表演",
+  "source": "daily-x",
+  "source_url": "https://x.com/brestho/status/2130967099887796440",
+  "author": "@brestho",
+  "model": "Wan",
+  "img": "https://pbs.twimg.com/media/HZK29AzbsAAYwLG.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HZK29AzbsAAYwLG.jpg?name=orig"
+  ],
+  "video": "https://video.twimg.com/amplify_video/2130946638466441216/vid/avc1/480x854/atMitrgUHgAfsHBQ.mp4?tag=29",
+  "tags": [
+   "UGC",
+   "face swap",
+   "Nano Banana 3",
+   "Wan 4"
+  ],
+  "likes": 208,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "牛角包撕掉面团层练出腹肌，开面包店搞减肥骗局",
+  "body": "Surreal Pixar-style 3D animated cinematic vertical video, 9:16, anthropomorphic croissant character and food characters in a kitchen, bakery, and street.  A fat anthropomorphic croissant man with a huge dough belly stands in a bright kitchen and angrily rips layers of pastry off his stomach, transforming into a shredded muscular version with defined abs. He flexes in the mirror smiling, then works in a bakery wearing a “BUTTER MORNING BAKERY” apron while pulling trays of golden croissants from the oven. Customers including a red bell pepper character happily eat croissant breakfast sandwiches. A news reporter interviews him as he holds up a sandwich saying the secret is in the layers. He argues with a blonde croissant woman who has strawberry jam on her head while she reaches into a tip jar full of money. Later he looks angry and sweaty, then smiles while posting a big red sign outside that says “EAT CROISSANTS. MELT AWAY THE POUNDS!”. A chubby Swiss-cheese-headed man holding coffee and a donut looks shocked at the sign. The muscular croissant man greets him at the bakery door, pats his belly, and leads him inside with a big grin.  Bright daylight and warm bakery lighting, highly detailed flaky pastry textures, fabric, exaggerated cartoon expressions, smooth cinematic animation, absurd body-transformation and scam comedy tone.",
+  "cat_hint": "动漫短剧 角色表演",
+  "source": "daily-x",
+  "source_url": "https://x.com/scarfta_/status/2132060099137171528",
+  "author": "@scarfta_",
+  "model": "",
+  "img": "https://media.oraclip.com/prompts/x-2132060099137171528/poster.jpg",
+  "imgs": [
+   "https://media.oraclip.com/prompts/x-2132060099137171528/poster.jpg"
+  ],
+  "video": "https://video.twimg.com/amplify_video/2132059937723604992/vid/avc1/720x720/0bhG3f_qPh48yCCp.mp4?tag=29",
+  "tags": [
+   "Pixar style",
+   "food characters",
+   "comedy"
+  ],
+  "likes": 870,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "西兰花和橙子博物馆盗宝，翻脸独吞进监狱",
+  "body": "Surreal Pixar-style 3D animated cinematic vertical video, 9:16, anthropomorphic orange cylindrical character and broccoli character in museum heist, luxury life, prison, and forest road chase.  At night inside a grand museum with marble floors and glass cases, an orange cylindrical-headed man in a black hoodie and a green broccoli-headed character in a black hoodie smash a glass display and steal a golden trophy labeled “Tung Tung Tung Sahur”. They run through the hall as green pickle-like police officers chase them with flashlights. The orange character falls and the broccoli takes the trophy and escapes.  In a luxury pawn shop the broccoli hands the golden trophy to a tattooed man behind the counter and receives a black duffel bag full of cash. Later the broccoli sits on a fancy couch in a mansion wearing a maroon velvet fur-trimmed coat, gold chains, and holds stacks of money while a black bag of cash sits on the table.  In a prison cell the orange character in an orange jumpsuit does push-ups and lifts dumbbells, getting very muscular. A wanted poster of the “EVIL BROCCOLI” hangs on the wall. He punches a hole through the brick wall and escapes.  At a luxury car dealership called http://Brainrot.TV the broccoli in his fur coat buys a yellow Lamborghini from an orange fruit character in a suit. He drives the sports car excitedly on a sunny forest road. The muscular orange escaped prisoner chops down a large tree with an axe so it falls across the road. The broccoli’s car approaches the fallen tree. The orange man stands over the broccoli who is lying on the asphalt, then gets in the yellow Lamborghini and drives away leaving tire marks. Police cars arrive and green police officers surround the unconscious broccoli on the road. Finally the broccoli is locked in a prison cell in an orange jumpsuit looking scared while a large eggplant character stands behind him.  Dramatic night museum lighting with red and blue reflections, warm luxury interior lighting, bright daytime forest road, and prison cell lighting. Highly detailed textures on gold, fur, metal car, wood, and vegetable characters, exaggerated cartoon expressions, smooth cinematic animation, absurd comedy heist tone.",
+  "cat_hint": "动漫短剧 角色表演",
+  "source": "daily-x",
+  "source_url": "https://x.com/scarfta_/status/2131696676180222439",
+  "author": "@scarfta_",
+  "model": "",
+  "img": "https://media.oraclip.com/prompts/x-2131696676180222439/poster.jpg",
+  "imgs": [
+   "https://media.oraclip.com/prompts/x-2131696676180222439/poster.jpg"
+  ],
+  "video": "https://video.twimg.com/amplify_video/2131696400681558017/vid/avc1/576x1010/j_pfOXD2p_3K4WvM.mp4?tag=29",
+  "tags": [
+   "Pixar style",
+   "heist",
+   "food characters"
+  ],
+  "likes": 902,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "程序员深夜工位桌面实拍（小字细节测试场景）",
+  "body": "场景一（16:9）：程序员深夜工位桌面实拍，自然台灯暖光，桌上有一台打开代码编辑器的深色显示器、一把客制化机械键盘、鼠标、一杯带挂壁冰块的冰美式、一本封面写着“深入理解计算机系统”的实体书和几张便签纸。真实生活感，自然景深，轻微杂乱，不要渲染图质感。",
+  "cat_hint": "随手拍生活",
+  "source": "daily-linuxdo",
+  "source_url": "https://linux.do/t/topic/3378964",
+  "author": "ansusu",
+  "model": "Nano Banana",
+  "img": "https://cdn3.ldstatic.com/original/4X/3/5/4/354bed5d816054c6de26d5ee269b0bc9cdc1aa82.jpeg",
+  "imgs": [
+   "https://cdn3.ldstatic.com/original/4X/3/5/4/354bed5d816054c6de26d5ee269b0bc9cdc1aa82.jpeg",
+   "https://cdn3.ldstatic.com/original/4X/1/3/7/137902f02324a3249f39787f77526f0dc1b275a1.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "实拍感",
+   "桌面",
+   "Nano Banana 3",
+   "Seedream"
+  ],
+  "likes": 6,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "街边咖啡馆黑板价目表实拍（中文小字测试场景）",
+  "body": "场景二（16:9）：白天中国城市街边精品咖啡馆吧台实拍，广角镜头，木质吧台上摆着意式咖啡机、手冲壶和玻璃甜品柜。背后墙上挂着黑板菜单写着“手冲咖啡”，下面清晰列着中文价目表“美式18元 拿铁24元 澳白26元 抹茶拿铁28元”。窗外是城市街道和绿树，真实手机拍摄质感，细节丰富。",
+  "cat_hint": "随手拍生活 风景建筑",
+  "source": "daily-linuxdo",
+  "source_url": "https://linux.do/t/topic/3378964",
+  "author": "ansusu",
+  "model": "Nano Banana",
+  "img": "https://cdn3.ldstatic.com/original/4X/6/d/e/6de4501a827a9a95c029293a742e021504cf301a.jpeg",
+  "imgs": [
+   "https://cdn3.ldstatic.com/original/4X/6/d/e/6de4501a827a9a95c029293a742e021504cf301a.jpeg",
+   "https://cdn3.ldstatic.com/original/4X/0/8/3/0839ce98a6a0e9b9d41ca966d7324f9c98434738.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "实拍感",
+   "咖啡馆",
+   "中文小字",
+   "Nano Banana 3"
+  ],
+  "likes": 6,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "就差一针：真丝绣线绣出的少女吹泡泡糖",
+  "body": "生成原创现代日系二次元美少女艺术肖像，横幅。整幅画是一件用真丝绣线和一点薄纱做出的时装刺绣小品，垂直正对绣面，画面铺满温暖的象牙白细亚麻，无绣绷、无边框。左侧近景是一位俏丽的二十岁姑娘，利落的墨紫色短波波头，露出耳垂，一枚红色小珠耳钉。她朝右，几乎全侧脸，轻抬下巴，睫毛微扬，漂亮的酒红杏眼有点得意地盯着唇边正在吹大的粉红泡泡糖。脸、眼、唇的轮廓有现代少女漫画干净优美的线条。巧思在于材质：脸是留出来的原色亚麻，眼尾是几针根根分明的黑线，头发整片由顺着短发弧度紧密铺开的长短缎面绣组成，丝线转向的地方自然泛出鸢尾紫光泽；耳边两三根丝线真的松出布面，弯成碎发，在线下投出细小阴影。圆泡泡约半张脸大，单独一片半透明蔷薇粉欧根纱微微鼓起，边缘用一圈细粉线缝合，一小弯白丝高光，能隐约透见下面的布纹。底边仅露一截罂粟红翻领。画面清爽，明快俏皮，无背景物件，人物好看，绣线和织物纤维在放大时清晰可辨。是用针线本身画出的二维日漫，不是穿刺绣衣服的人，不是真人照片，不是贴滤镜的数码插图。无文字、无标志、无花卉装饰、无拼图。",
+  "cat_hint": "动漫二次元 插画艺术",
+  "source": "daily-linuxdo",
+  "source_url": "https://linux.do/t/topic/3348523",
+  "author": "abao",
+  "model": "GPT Image",
+  "img": "https://cdn3.ldstatic.com/original/4X/8/4/2/842ddc89d782e95e5e767fde751df9c73fff30ec.jpeg",
+  "imgs": [
+   "https://cdn3.ldstatic.com/original/4X/8/4/2/842ddc89d782e95e5e767fde751df9c73fff30ec.jpeg",
+   "https://cdn3.ldstatic.com/original/4X/e/d/c/edca2e4fc2aad374fc64139f05cf86cbe1fc0dc0.png"
+  ],
+  "video": "",
+  "tags": [
+   "刺绣",
+   "二次元",
+   "材质巧思"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "各怀心事：一头黑发同时是少女侧颜和黑猫",
+  "body": "一张无字的当代日本视觉传达海报原稿，竖幅满版，原创 2D 动漫时尚女像。作品的核心是一个一眼就能读出、又能反复看的图底双关：一头黑发，两双眼睛朝相反方向看。远看是一个极漂亮的短黑发年轻女子向右的侧颜；再看，她的整个后脑勺恰好是一只向左看的黑猫。The woman's sleek black bob and the black cat are THE SAME SINGLE BLACK SHAPE. An elegant reversible graphic mark, not a pet sitting on a girl. 从画布左边缘往右读：大块极亮的柿子橘红底，在左侧靠中间咬出一只向左探看的黑猫侧脸，清晰的小三角鼻、短吻、下巴、两三根极纤细的乳白胡须、一只金黄竖瞳，两枚微微转向的三角猫耳从发冠的后半部立起；黑猫的额头、后颈向右连绵成光洁的黑色发冠，猫的下颌向下收成齐耳短发在少女后颈的几缕刀锋尖角。在黑形的右半边，几何精裁的斜刘海和耳边一绺弯发之间，用明亮的象牙奶白色切出女子完整美丽的脸颊。她是二十二岁东亚女性，大特写，右向的接近纯侧面，微微抬下巴，眼角带一点机灵清冷的笑意，单只细长漂亮的蜂蜜金动漫眼睛与左边猫眼恰在同一条水平轴，墨色纤长上睫、鼻尖微翘、两瓣小小的柿红唇，几根青黑散发逆着风，耳垂一尾极小的赤色游鱼耳坠。修长的脖颈延伸到下边缘，黑色挺括立领则从下方斜切入画。两张脸之间没有分界线，猫的形只靠最外轮廓与眼睛暗示；不要画猫的身体、爪子、第二颗分开的猫头或猫耳发箍。海报级构成：这对背向侧影整体像一枚有重量的符号占宽度约87%，上缘留一点红，左右鼻尖外留干净红地；背景连续平整朱柿色 #ff4a30。大色块全平面，远处像无比简洁的商标，近处才读到瞳孔里极小的乳白切光、发尾几处俏丽的细线与耳饰。极深紫黑色块，奶白皮肤，朱红底，只有眼睛两滴金。高辨识度现代二次元五官、极致精确的曲线和粗细收笔，丝滑不机械，非写实；排除体积渲染、毛发照片、纹理特效、立体阴影、装饰图案、任何文字标志、边框与样机。Just the flat edge-to-edge finished print.",
+  "cat_hint": "海报封面 动漫二次元",
+  "source": "daily-linuxdo",
+  "source_url": "https://linux.do/t/topic/3348523",
+  "author": "abao",
+  "model": "GPT Image",
+  "img": "https://cdn3.ldstatic.com/original/4X/1/8/7/18779949aeb372a10d52f3baa3455b08b8039d5e.jpeg",
+  "imgs": [
+   "https://cdn3.ldstatic.com/original/4X/1/8/7/18779949aeb372a10d52f3baa3455b08b8039d5e.jpeg",
+   "https://cdn3.ldstatic.com/original/4X/3/0/d/30d199bdaa62429deb492c7ca7d93d352e8aff6d.png"
+  ],
+  "video": "",
+  "tags": [
+   "图底双关",
+   "海报",
+   "黑猫"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "下来吗？整座游泳池是一个蓝色问号",
+  "body": "一张很有当代感的二次元夏季招贴设计原稿。竖版满幅。整个画面从远处看就是一枚巨大的蓝色问号「?」，下方的点是柠檬黄的。走近看才发现，问号的弯钩本身是一整座装满清澈碧蓝池水的游泳池，一个灿烂的年轻女孩正在这里游仰泳，仰脸笑着向镜头招手，好像在问岸上的你要不要也下来游泳。没有任何另外的文字。A visual pun at architectural scale. A question you can swim in. Pure 90-degree overhead bird's-eye view. One giant question-mark-shaped swimming pool on an unbroken warm eggshell white pool deck, with a single round lemon-yellow beach ball on the dry deck serving as the detached lower dot of the question mark. Design the silhouette meticulously: one very bold grotesk sans-serif question mark with an extra thick rounded hook of blue water dominating the sheet, complete outer curve with breathing room, bending to the right from the open upper left, curling down and back toward the middle and stopping with a short blunt vertical stem; a small gap of white deck then the yellow beach ball precisely centered below the stem. NOT a mirrored question mark, NOT a ring, NOT a letter S. The entire blue area IS the pool. The rest is sunlit ivory negative space, no horizon. 镜头的趣味全在尺度错觉：粗蓝笔画沿画幅的上部和右侧鼓开，几乎贴边，约占画宽四成的笔画宽度，人物也要画得足够大。一个且仅一个原创日本动画美少女，二十出头的女游泳者，固定在问号右侧蓝色的大弯里。她整个人斜斜舒展着面向正上方漂浮，身长约占整幅画高度一半。脸位于右上弯的最宽处，戴着一副推上额头的透明柠黄泳镜，短短蜜栗色湿发在水里散开，阳光下笑弯眼，面颊上的几滴水明亮发光。她抬起一只手向我们轻松招手，手掌打破池沿的图形边界，另一手自然划水。穿深海军蓝与白色拼接的运动款连体泳衣。躯干、轻轻打水的双腿顺着泳道的弧线伸向左下，小腿在折射中淡去，身后留一道流动的乳白泡沫。人物画法为清透、精美、富有表情的现代日本夏日动画广告，轻柔的彩色轮廓线，令人喜欢的纯二次元五官，色泽鲜亮，毫无真人摄影感。光学细节全部收在蓝色笔画以内：惠蓝、薄荷青到深邃钴蓝的清凉变化，阳光在池底细小浅蓝瓷砖上织出灵动的不规则水纹光网，人物下方幽蓝投影同身体略微错开，池壁极薄的白色高光切边，宽松有呼吸。岸上除了那只柠黄球与它投到右下方短促、偏蓝紫的圆影，保持干净。强烈的平面构成与透明的动画电影空间奇妙共存，缩成邮票依旧是一个清楚的蓝黄问号。只画海报图本身。No captions, no alphabet or extra punctuation, no border, no logos, no ladders, no palm trees, no buildings, no other people, no swimming ring, no realistic photo, no 3D figurine.",
+  "cat_hint": "海报封面 动漫二次元",
+  "source": "daily-linuxdo",
+  "source_url": "https://linux.do/t/topic/3348523",
+  "author": "abao",
+  "model": "GPT Image",
+  "img": "https://cdn3.ldstatic.com/original/4X/5/6/e/56e9b981ca17cdae9e13635298bd05a7c553ab97.jpeg",
+  "imgs": [
+   "https://cdn3.ldstatic.com/original/4X/5/6/e/56e9b981ca17cdae9e13635298bd05a7c553ab97.jpeg",
+   "https://cdn3.ldstatic.com/original/4X/0/9/2/09258ab8a5c6e181bedbbffa6def3670aa991375.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "视觉双关",
+   "游泳池",
+   "海报"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ }
+]
