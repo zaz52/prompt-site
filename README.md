@@ -97,10 +97,12 @@ https://popost.ai/?ref=vpgoItxx ，模板在 Popost 使用。页脚与 /about/ �
 
 旧全品类管线 `scripts/build_data.py` 已停用（保留备查，不要再跑）。
 
-## 每日搜集 SOP（X + L 站增量，2026-12-16 Songyu 定）
+## 每日搜集 SOP（多渠道增量，2026-12-16 Songyu 定，2026-12-19 扩渠道）
 
-每天从 X 和 L 站搜集新的做图/做视频提示词，增量入库、部署、同步 GitHub、报告条数。
+每天搜集新的做图/做视频提示词，增量入库、部署、同步 GitHub、报告条数。
 定时任务负责触发，本节是执行 agent 的操作手册。
+2026-12-19 Songyu 明确：不要再抓 @airekeblz 的提示词（整体跳过，已上站保留、待配图不再追）；
+来源多找其他地方，不要只盯 X 和 L 站。每天至少覆盖 3 个渠道、轮换。
 
 ### 硬规则（与全站一致）
 
@@ -118,6 +120,16 @@ https://popost.ai/?ref=vpgoItxx ，模板在 Popost 使用。页脚与 /about/ �
    `AI绘画提示词`。优先带图/带视频、提示词写在正文或跟帖里的帖子；只有图没提示词的不要。
 2. **L 站（linux.do）**：只读公开帖、不登录。搜「提示词」「生图」「即梦」「可灵」「Seedance」
    「Nano Banana」相关新帖，同样要求带效果图/视频预览 + 完整提示词 + 作者与原帖链接。
+   （2026-12-19 实测：search.json 公开接口 403，靠网页搜索找帖；聚合站转述的原帖链接必须
+   用 xkit/FxEmbed 回读原帖核对，聚合站有张冠李戴的先例。）
+3. **GitHub**：搜新的提示词合集仓库与已有合集的新增内容，写前核实许可证
+   （非商业/署名照办、无许可整源不用），挑带效果图/视频的条目，`source` 用 `daily-github`，
+   `source_url` 填原帖链接（合集里标注的 X 原帖），tags 记合集仓库名。
+4. **Civitai 公开 API / YouMind 公开页**：抓带预览图、提示词完整的公开条目。
+   （2026-12-19 实测：Civitai `/api/v1/images` 匿名不再返回 meta 提示词，该渠道暂无可用条目。）
+5. **其他公开提示词社区轮换**：Lexica、OpenArt、SeaArt、Liblib、即梦/可灵社区公开页、
+   Reddit 相关版块公开帖、HuggingFace 公开数据集。只读公开内容、不登录、不绕付费墙；
+   来源页面打不开就换下一个，不要卡住。
 
 ### 去重台账（先查再抓）
 
@@ -135,7 +147,7 @@ https://popost.ai/?ref=vpgoItxx ，模板在 Popost 使用。页脚与 /about/ �
 ```json
 [{"title": "简短中文/英文标题", "body": "完整提示词原文",
   "cat_hint": "人像/海报/动漫/电影感运镜/产品广告 等分类提示词",
-  "source": "daily-x 或 daily-linuxdo",
+  "source": "daily-x / daily-linuxdo / daily-github 等（按渠道）",
   "source_url": "原帖链接（必填）", "author": "@作者 或 L站用户名",
   "model": "GPT Image/Nano Banana/Seedance/即梦/可灵/Veo 等（不知道留空）",
   "img": "效果图或视频预览图 URL", "imgs": ["多图时填"],
@@ -153,7 +165,7 @@ https://popost.ai/?ref=vpgoItxx ，模板在 Popost 使用。页脚与 /about/ �
 6. 同步 GitHub 仓库 zaz52/prompt-site（仓库就绪时）：推送变更文件
    （README、scripts、site/index.html、data-src/daily/ 当日增量与台账、data-src/expansion/*.json 规范化数据）。
    绝不推送 token/密码/凭据；原始抓取与生成产物按 .gitignore 排除。
-7. 报告：今日新增条数（X 几条 / L 站几条）、过滤掉几条及原因、新总数（做图/做视频拆分）。
+7. 报告：每个渠道各找到几条（写明渠道名）、实际新增几条（做图/做视频拆分）、过滤掉几条及原因、新总数、GitHub 是否同步成功。某渠道查不了如实说明，不编造条数。
    新增为 0 也要如实报告，不灌水。
 
 ### GitHub 同步（仓库就绪后）

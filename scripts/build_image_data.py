@@ -476,8 +476,12 @@ for e in kept:
 # video entries need a preview image or a playable video.
 # Exception: Popost 复刻模板 catalog entries (kind=template) are a text
 # directory index by design and have no preview images.
-no_img = [e for e in kept if not e["img"] and not e["video"] and e["kind"] != "template"]
-kept = [e for e in kept if e["img"] or e["video"] or e["kind"] == "template"]
+# Songyu 2026-12-18 exception: @airekeblz 破甲系列生图被工具安全拦截的条目
+# 先上提示词、标「待配图」，图由 Songyu 生成后补上；其余纯文本仍不上站。
+no_img = [e for e in kept if not e["img"] and not e["video"] and e["kind"] != "template"
+          and "待配图" not in e["tags"]]
+kept = [e for e in kept if e["img"] or e["video"] or e["kind"] == "template"
+        or "待配图" in e["tags"]]
 print("dropped no-image:", len(no_img), Counter(e["source"] for e in no_img))
 
 # sort: with-image first, then likes desc (stable within source order otherwise)
@@ -553,6 +557,8 @@ SOURCES = [
      "https://github.com/f/prompts.chat"),
     ("daily-x", "每日搜集 · X 公开帖", "版权归原作者，逐条回链原帖", "https://x.com/ailyy888"),
     ("daily-linuxdo", "每日搜集 · L站 LINUX DO 公开帖", "版权归原作者，逐条回链原帖", "https://linux.do"),
+    ("daily-github", "每日搜集 · GitHub 提示词合集", "合集仓库 MIT/CC 等许可照办；提示词与媒体版权归原作者，逐条回链原帖",
+     "https://github.com/ZeroLu/awesome-seedance-2.5"),
     ("popost", "Popost 复刻模板目录", "Popost License（Apache-2.0+附加条款）；本站只做目录索引，模板在 Popost 使用",
      "https://popost.ai/?ref=vpgoItxx"),
 ]
