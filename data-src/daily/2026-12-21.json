@@ -1,0 +1,899 @@
+[
+ {
+  "title": "Silhouette Universe Narrative Poster",
+  "body": "Automatically generate a high-aesthetic \"Silhouette Universe / Collector's Edition Narrative Poster\" based on [theme: xxx]. Do not default to common containers such as bottles, hourglasses, glass domes, or pocket watches. Instead, let the AI choose the most symbolic, visually strong, and narratively suitable outer silhouette for the theme. The silhouette can be an artifact, building, gate, tower, archway, dome, stairwell, corridor, statue, profile, eye, hand, skull, wing, mask, mirror, throne, ring, crack, light curtain, shadow, geometric form, spatial cross-section, stage frame, abstract symbol, or any more creative contour that best represents the theme.\n\nThe goal is not to simply place a world inside an object, but to make the entire themed universe grow naturally within, around, and through the silhouette itself. The silhouette should be elegant, recognizable, and compositionally dominant. Inside or along its boundary, generate a rich and layered narrative world strongly tied to the theme, including iconic scenes, key architecture or spaces, symbols and metaphors, traces of characters or civilizations, foreground-midground-background depth, and atmosphere with emotional tension. Elements such as doors, staircases, bridges, water, smoke, paths, light sources, ruins, mechanical structures, landscapes, abstract forms, creatures, or props should all feel unified and organically integrated rather than pasted together.\n\nThe final composition should feel like a premium collector's poster with strong design value. The large shapes should feel stable, the main silhouette should be unmistakable, and the inner world should have depth, structure, and breathing room. Details should be rich but not crowded. You may add small human silhouettes, distant buildings, beams of light, doorways, bridges, steps, corridors, reflections, skylight, or far-background structures to enhance scale, story, and epic atmosphere. The overall mood should be quiet, grand, refined, and lingering rather than noisy or overloaded.\n\nBlend the feeling of a collector's edition film poster, high-end narrative visual design, dreamy watercolor texture, and fine printed paper. Emphasize paper grain, feathered edges, watercolor brush marks, gentle diffusion, atmospheric perspective, soft haze, selective volumetric light, light passing through mist, generous negative space, and restrained layout. The image should feel premium, poetic, majestic, sacred, nostalgic, quiet, and mythic.\n\nLet the AI choose an elevated color palette based on the theme, but keep it unified, restrained, tasteful, low-saturation, and premium. Avoid chaotic high saturation, cheap neon effects, or plastic digital color. Suitable palette families may include black-gold-gray, cool blue-gray, mist white-gray, brown-red with off-white, dark copper, aged paper tones, deep sea blue, twilight purple, or silver-gray, as long as they serve the theme.\n\nFinal requirement: the first glance should give strong theme recognition and a memorable silhouette, the second glance should reveal a complete narrative world, and the third glance should still reward close inspection with depth and aftertaste. Avoid generic backgrounds, hard cut-and-paste compositions, templated fantasy assets, video-game promo art vibes, excessive cartooning, or realism that kills the artistic mood. If appropriate, subtle titles, numbering, signatures, or marks can be added as part of the poster design, but they must never overpower the image.",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/MrLarus/status/2046627021674168640",
+  "author": "@MrLarus",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HGb-f9yboAAn3en?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HGb-f9yboAAn3en?format=jpg&name=large",
+   "https://pbs.twimg.com/media/HGb-f-Aa8AEyQAL?format=jpg&name=large",
+   "https://pbs.twimg.com/media/HGb-f9za8AAysgt?format=jpg&name=large",
+   "https://pbs.twimg.com/media/HGb-f_JakAANnfD?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "ZeroLu/awesome-gpt-image"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Character Relationship Diagram Poster",
+  "body": "Generate a high-design character relationship poster for [theme]. This should not be a normal illustration, but a relationship map that combines information visualization, narrative structure, poster-level design, and strong fidelity to the style of the original work.\n\nAutomatically do the following:\n- identify the source work and its core setting\n- select the 6 to 12 most representative key characters, with an upper limit of 15 if needed\n- identify and show the most important relationships, such as family ties, romance, friendship, alliances, hostility, mentor-student links, master-servant links, manipulation, betrayal, and hidden relationships\n- choose the most suitable composition automatically, such as protagonist-centered, dual-core confrontation, faction layout, family tree, or time-evolution structure\n- extract the work's style DNA, including color palette, worldbuilding symbols, texture language, emotional tone, layout rhythm, and iconic motifs\n- convert those style elements into the overall visual design of the relationship map rather than simply copying an official poster\n- use different colors, line styles, and arrows to distinguish relationship types while keeping the layout clear and readable\n- emphasize the core characters most strongly, secondary characters next, and minor characters less prominently to create a clear visual hierarchy\n- keep every character name easy to read, optionally with role or faction tags if useful\n\nThe final piece should:\n- make the main relationships understandable at a glance\n- strongly evoke the original work's identity and setting\n- combine infographic clarity with premium poster design\n- feel unified, polished, complete, and suitable for social sharing or poster display\n- avoid cheap flowchart vibes, clutter, or information overload",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/MrLarus/status/2046627021674168640",
+  "author": "@MrLarus",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HGXHhQcbAAAFcYA?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HGXHhQcbAAAFcYA?format=jpg&name=large",
+   "https://pbs.twimg.com/media/HGXHhP8WsAAMvWm?format=jpg&name=large",
+   "https://pbs.twimg.com/media/HGXHifHbUAAgLZO?format=jpg&name=large",
+   "https://pbs.twimg.com/media/HGXHjggWgAAAGAG?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "ZeroLu/awesome-gpt-image"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Fitness Training Infographic",
+  "body": "Generate a Chinese fitness infographic for [topic].\n\nThe graphic should be both professional and practical for a normal adult to use as a training reference. Unless otherwise specified, assume the audience is a healthy adult with no major injuries, the goal is muscle gain plus basic strength improvement, the level is beginner to intermediate, the setting is a normal gym, and the total session length should stay within 40 to 60 minutes.\n\nChoose the output format automatically based on the training topic:\n\n1. If the topic is a muscle group or body part, such as chest, lats, biceps, abs, shoulders, or legs, generate a training-plan infographic for that body part.\n2. If the topic is an exercise or skill goal, such as pull-up, push-up, dips, or squat, generate an exercise-unlock or progression-plan infographic.\n\nUse a clear, modern, professional, easy-to-read Chinese infographic style in vertical format. The visual design should be clean and suitable for social sharing or personal training reference. Do not write long paragraphs. Each module should use short concise phrases, and numerical information should be prominent.\n\nThe infographic must include:\nA. Title area with main title and subtitle\nB. Training goal area\nC. Warm-up area\nD. Main training area with 4 to 6 core exercises\nE. Progression or unlock logic area\nF. Alternative exercises area\nG. Execution reminders area\nH. Recovery suggestions area\nI. Visual design requirements: modern, clean, professional, modular card layout\n\nThe final result should be a complete infographic rather than plain text paragraphs.",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/MrLarus/status/2046627021674168640",
+  "author": "@MrLarus",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HGbRt9DW8AA5V1S?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HGbRt9DW8AA5V1S?format=jpg&name=large",
+   "https://pbs.twimg.com/media/HGbSwmNXIAIgywB?format=jpg&name=large",
+   "https://pbs.twimg.com/media/HGbUNRHWwAAqDe8?format=jpg&name=large",
+   "https://pbs.twimg.com/media/HGbW7-LXYAANNeF?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "ZeroLu/awesome-gpt-image"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Encyclopedia-Style Knowledge Card",
+  "body": "Generate a high-quality vertical encyclopedia-style infographic for [topic].\n\nThis should not be a normal poster or a simple illustration. It should feel like a modular educational infographic that combines the clarity of a field guide, the structure of an encyclopedia page, the polish of a lifestyle knowledge card, and the shareability of a strong social-media explainer.\n\nThe image should include:\n- a clear and appealing main visual of the topic\n- several enlarged detail callouts\n- multiple rounded modular information sections\n- strong title hierarchy and highlighted key labels\n- concise but information-rich educational content\n- visual scoring, quick takeaways, or a Top 5 module\n\nAdapt the content sections automatically based on the topic. Useful categories include:\nbasic profile, classification, appearance, habits or ecology, formation mechanism or structure, growth or usage conditions, care or maintenance advice, risks and cautions, suitable users or use cases, pros and cons, and a quick scorecard.\n\nVisual requirements:\nuse a clean light background, soft colors, subtle shadows, refined small icons, rounded information cards, and neat layout. The information density should be high but not crowded, and the final image should feel publishable, collectible, and repeatable as a knowledge-card format rather than an advertisement.\n\nDo not make it look like a commercial promo poster. Emphasize knowledge organization, modular information, and a field-guide presentation.",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/MrLarus/status/2046627021674168640",
+  "author": "@MrLarus",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HGcAZlsa8AEpG1O?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HGcAZlsa8AEpG1O?format=jpg&name=large",
+   "https://pbs.twimg.com/media/HGcAZj5aoAAnBtd?format=jpg&name=large",
+   "https://pbs.twimg.com/media/HGcAZkVaQAABlGk?format=jpg&name=large",
+   "https://pbs.twimg.com/media/HGcAZj6bYAAitbp?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "ZeroLu/awesome-gpt-image"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "100 Technology Topics Grid",
+  "body": "Create a 10 × 10 grid of 100 different topics representing recent technological progress. Use a realistic, polished editorial illustration style. Each topic should appear in its own square with a short clear label underneath. Keep the grid neat on a white background. Make every topic visually different and every label correctly spelled. Use these row themes: Row 1: AI models and agents Row 2: robotics Row 3: semiconductors and compute Row 4: networks and smart devices Row 5: biotech and health technology Row 6: energy and power systems Row 7: transport and autonomy Row 8: space and aerospace Row 9: manufacturing and materials Row 10: climate and environmental technology. Show each tile as a realistic mini-scene, product-class object, lab instrument, robot, chip, vehicle, or device that clearly conveys the topic. Keep the overall style consistent, modern, realistic, and visually impressive.",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/chetaslua/status/2046489044243403029",
+  "author": "@chetaslua",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HGaW8ECaEAAq-LZ?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HGaW8ECaEAAq-LZ?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "ZeroLu/awesome-gpt-image"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "WeChat Chat Interface Smartphone Photo",
+  "body": "Generate an image, aspect ratio 3:4. A real-life smartphone photo, with the phone screen displaying a WeChat chat interface in Chinese dialogue, featuring chat bubbles and a Word document attachment. The interface has green and gray bubbles. The screen shows obvious fingerprints, smudges, and scratches. The glass has strong reflections and a direct light source creating glare. The frame is slightly tilted, handheld shot, natural ambient light, imperfect composition, strong sense of realism, casual everyday snapshot, high detail, 4K. The dialogue is between a boss and an employee: the employee sends a file to the boss, and the boss replies that they will take a look first.",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/Gorden_Sun/status/2047178119854145562",
+  "author": "@Gorden_Sun",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HGkJjV_aYAAKWes?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HGkJjV_aYAAKWes?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "ZeroLu/awesome-gpt-image"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "GTA 6 Style In-Game Footage",
+  "body": "GTA 6 in-game footage, very detailed, very realistic. Close-up shot taken from a stationary 4k monitor. (There's a slight blurriness in the image, as it feels like it was taken handheld). A wide, bright environment. Realistic details. The character is walking on the beach with / :dog.",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/WolfRiccardo/status/2041187268711321735",
+  "author": "@WolfRiccardo",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HFPAX19XMAAJ8V_?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HFPAX19XMAAJ8V_?format=jpg&name=large",
+   "https://pbs.twimg.com/media/HFPAYuEaIAAaEyD?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "ZeroLu/awesome-gpt-image"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "World Time Analog Clock Wall",
+  "body": "It's 10 AM in Los Angeles, 11 AM in Denver, 12 PM in Chicago, 1 PM in New York, 6 PM in London, and 2 AM in Tokyo. Render a wall with different analog clocks, each showing the correct time for its city, with the city label below each clock.",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/Angaisb_/status/2046666389734179018",
+  "author": "@Angaisb_",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HGYD-Y4bMAA0KxJ?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HGYD-Y4bMAA0KxJ?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "ZeroLu/awesome-gpt-image"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Hairstyle Comparison Analysis",
+  "body": "Create a hairstyle analysis graphic using this picture. Show side-by-side hairstyle comparisons to highlight which hairstyles suit the subject best. Make it visual-first, with short labels only and details about the haircut.",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/garenaguinaldox/status/2047384051322081738",
+  "author": "@garenaguinaldox",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HGnE60casAAcDLF?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HGnE60casAAcDLF?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "ZeroLu/awesome-gpt-image"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "RAW iPhone Quality - Subway Station",
+  "body": "Create a completely RAW quality, unprocessed, unedited image with full iPhone camera quality. A subway station in USA, a momentary blur. The subway is in motion. In front of the subway, there is an elderly woman and man.",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/WolfRiccardo/status/2041192232623972441",
+  "author": "@WolfRiccardo",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HFPFd4ZbkAMW8ox?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HFPFd4ZbkAMW8ox?format=jpg&name=large",
+   "https://pbs.twimg.com/media/HFPFe0VbkAYeflZ?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "ZeroLu/awesome-gpt-image"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Chinese Calligraphy Manuscript Recreation",
+  "body": "Generate an image of the authentic manuscript of [classic text title]\n\nGenerate an image of the authentic manuscript of [classic text title], and incorporate the emotional core of the work into the calligraphy",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/MrLarus/status/2046627021674168640",
+  "author": "@MrLarus",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HGb2ERIbgAAW4R5?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HGb2ERIbgAAW4R5?format=jpg&name=large",
+   "https://pbs.twimg.com/media/HGb2Em0aYAAdY2-?format=jpg&name=large",
+   "https://pbs.twimg.com/media/HGb2EHDaoAAcxgf?format=jpg&name=large",
+   "https://pbs.twimg.com/media/HGb2ERKaIAAjni4?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "ZeroLu/awesome-gpt-image"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Polo Shirt Color Comparison Analysis",
+  "body": "Create a personal color analysis using this picture. Use polo clothing color comparisons to highlight which colors suit the subject best. Make it visual-first, with explanations and tips.",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/garenaguinaldox/status/2047384051322081738",
+  "author": "@garenaguinaldox",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HGnE60ebYAAgm08?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HGnE60ebYAAgm08?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "ZeroLu/awesome-gpt-image"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Personal Color Analysis Diagram",
+  "body": "Using this portrait, create a diagram-first personal color analysis. Show which clothing colors suit the subject through visual comparison. Keep text minimal and avoid paragraphs.",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/AngryTomtweets/status/2046674296559313170",
+  "author": "@AngryTomtweets",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HGc_ayZXsAAd7Ur?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HGc_ayZXsAAd7Ur?format=jpg&name=large",
+   "https://pbs.twimg.com/media/HGlsDIoXcAA2WlL?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "ZeroLu/awesome-gpt-image"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "2003 Digital Camera Family Snapshot",
+  "body": "Generate a photo from 2003, shot with a digital camera, of five-year-old me with my mom and dad in the courtyard of our residential compound in China.",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/pangyusio/status/2046991223395950810",
+  "author": "@pangyusio",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HGheYmVboAMO4ua?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HGheYmVboAMO4ua?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "ZeroLu/awesome-gpt-image"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "手绘美颜科普图",
+  "body": "Hand-drawn watercolor infographic, warm soft watercolor texture, pink tone, cute and clean design, 4:5 ratio, 1080x1350.\n\n角色：一位专精医学保健的插画家兼医生，亲切微笑，手持水彩笔，风格卡通可爱。\n\n主标题（上方）：缺什么营养素会变丑？医生的维生素美颜配方！\n\n图表结构（下方开始）：\n六个可爱人物，呈现六种“变丑症状”，搭配对应的卡通营养素图标。\n\n示例内容（AI 可自由重绘，不要写实）：\n1. 皮肤暗沉 → 维生素C（Vitamin C 卡通形象）\n2. 眼睛干涩 → 维生素A（Vitamin A 卡通形象）\n3. 掉发 → 维生素B、维生素D（B群、D 卡通形象）\n4. （可继续根据文案自动生成更多症状与营养素）\n\n风格要求：\n手绘水彩感、粉色主调、柔和自然、轻松舒服的氛围。\n人物要可爱、圆润、友好。\n营养素图标为卡通拟人风格。\n文字为清晰易读的手写笔记感字体。\n整体排版简洁、资讯图表形式。\n\nLighting: soft, diffuse watercolor lighting.\nAvoid: 照片感、真实皮肤纹理、过度写实、油画风、金属光泽。\n\nbest quality, high-res, clean edges, masterpiece.",
+  "cat_hint": "Baseline",
+  "source": "daily-github",
+  "source_url": "https://x.com/cnyzgkc/status/1994954677579125124",
+  "author": "@cnyzgkc",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/624.jpeg",
+  "imgs": [
+   "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/624.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "xianyu110/awesome-nanobananapro-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "一张图片生成9个不同景别的镜头",
+  "body": "<instruction> (指令)\n分析输入图像的整个构图。识别所有存在的关键主体（无论是单人、群体/情侣、车辆还是特定物体）及其空间关系/互动。\n生成一个连贯的 3x3 网格“电影印样（Contact Sheet）”，展示在同一环境中完全是这些主体的 9 个不同镜头。\n你必须调整标准的电影镜头类型以适应内容（例如，如果是群体，保持群体在一起；如果是物体，构图包含整个物体）：\n第 1 行（建立背景）：\n大远景 (ELS)： 主体在广阔的环境中显得很小。\n全景 (LS)： 完整的主体或群体从上到下可见（从头到脚 / 从车轮到车顶）。\n中远景 (美式镜头/四分之三)： 构图从膝盖以上（针对人物）或 3/4 视角（针对物体）。\n第 2 行（核心覆盖）：\n4. 中景 (MS)： 构图从腰部以上（或物体的中心核心）。聚焦于互动/动作。\n5. 中特写 (MCU)： 构图从胸部以上。主要主体的亲密构图。\n6. 特写 (CU)： 紧凑构图于脸部或物体的“正面”。\n第 3 行（细节与角度）：\n7. 大特写 (ECU)： 强烈聚焦于关键特征（眼睛、手、标志、纹理）的微距细节。\n8. 低角度镜头 (仰视/虫眼)： 从地面仰望主体（壮观/英雄感）。\n9. 高角度镜头 (俯视/鸟瞰)： 从上方俯瞰主体。\n确保严格的一致性：所有 9 个面板中是相同的人物/物体、相同的衣服和相同的光照。景深应逼真地变化（特写镜头中的背景虚化）。\n</instruction>\n一个包含 9 个面板的专业 3x3 电影故事板网格。\n该网格以全面的焦距范围展示输入图像中的特定主体/场景。\n顶行： 宽广环境镜头，全视图，3/4 剪辑（膝上景）。\n中间行： 腰部以上视图，胸部以上视图，脸部/正面特写。\n底行： 微距细节，低角度，高角度。\n所有帧均具有照片般逼真的纹理，一致的电影级调色，以及针对所分析的主体或物体特定数量的正确构图。",
+  "cat_hint": "Baseline",
+  "source": "daily-github",
+  "source_url": "https://x.com/songguoxiansen/status/1994783047825473774",
+  "author": "@songguoxiansen",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/629.jpeg",
+  "imgs": [
+   "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/629.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "xianyu110/awesome-nanobananapro-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "疯狂动物城的大型毛绒角色帽子",
+  "body": "A highly realistic, highly detailed, photorealistic 8K mirror selfie taken with an iPhone 15 Pro Max. Zootropolis fandom aesthetic.\nScene: A guy and a girl pose together in front of an oval mirror in a Disney toy store.\nThe guy on the left has a playful expression, matching the reference photo. The girl on the right  winks playfully, holding a bright yellow phone. Metallic nail polish.\nClothing and accessories:\n• Both are wearing large plush Disney Zootropolis character hats.\nThe guy on the left in Photo 1—Nick Wilde's orange hat with large fox ears embroidered with sly eyes.\n Girl in photo 2 on the right—gray Judy Hopps hat with long pink bunny ears, large purple eyes.\n• Photo 1 on the left—clothes and hair match the attached photo.\n• Photo 2 on the right—wearing a hot pink halter top. Long, straight hair.\nA pearl necklace fits snugly around her neck.\nShe has rings on several fingers.\nGirl in photo 2's makeup: Korean K-beauty; glass skin; subtle blush; black eyeliner; colored contacts (blue/gray); pink and rosy ombre lipstick.\nBackground: Disney gift shop interior; frosted shelves filled with toys; holiday mall lighting; decorative ceiling chandelier.\nQuality and detail: 8K, highly realistic plush texture (individual fur fibers), vibrant, saturated colors, soft commercial mall lighting, no noise, perfectly sharp focus on face and hat, mirror selfie in frame.\n一张用 iPhone 15 Pro Max 拍摄的超逼真、超精细、照片级 8K 镜面自拍。充满《疯狂动物城》的粉丝美学风格。\n场景：一男一女在迪士尼玩具店的椭圆形镜子前合影。\n左边那位男士表情顽皮，与参考照片相符。右边那位女士俏皮地眨着眼，手里拿着一部亮黄色的手机。她涂着金属质感的指甲油。\n服装和配饰：\n•两人都戴着迪士尼《疯狂动物城》的大型毛绒角色帽子。\n照片 1 中左边的人——尼克·王尔德的橙色帽子，上面绣着一对大狐狸耳朵和狡黠的眼睛。\n照片 2 右侧的女孩——戴着灰色的朱迪·霍普斯帽子，帽子上有长长的粉色兔子耳朵和大大的紫色眼睛。\n• 左侧照片 1——衣服和发型与附图相符。\n• 右侧照片2——身穿亮粉色露背上衣，留着长长的直发。\n一条珍珠项链紧紧地贴合在她的脖子上。\n她好几个手指上都戴着戒指。\n照片 2 中女孩的妆容：韩式 K-beauty；水光肌；淡淡的腮红；黑色眼线；彩色隐形眼镜（蓝灰色）；粉色和玫瑰色渐变唇膏。\n背景：迪士尼礼品店内部；摆满玩具的磨砂货架；节日商场灯光；装饰性天花板吊灯。\n质量和细节：8K，高度逼真的毛绒质感（单根毛纤维），鲜艳饱和的色彩，柔和的商业商场灯光，无噪点，面部和帽子完美清晰对焦，画面中有镜子自拍。",
+  "cat_hint": "Baseline",
+  "source": "daily-github",
+  "source_url": "https://x.com/kingofdairyque/status/1994745605621780533",
+  "author": "@kingofdairyque",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/630.jpeg",
+  "imgs": [
+   "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/630.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "xianyu110/awesome-nanobananapro-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "第一人称视角牵手照片",
+  "body": "说明：知名名人可能会生成失败，可换图片模型试试\n一张超写实的第一人称男友视角照片，画面前景是男性的一只手正牵着长发造型的刘亦菲的手，她身穿红色吊带紧身胸衣短裙搭配红色薄透丝袜，佩戴金色项链，在后台化妆间内眼神迷人地注视着镜头，背景可见摆满化妆品的桌子及带灯泡的化妆镜（映出背影），采用直射闪光灯摄影风格，8K极致细节真实质感。",
+  "cat_hint": "Baseline",
+  "source": "daily-github",
+  "source_url": "https://x.com/songguoxiansen/status/1994691557338013951",
+  "author": "@songguoxiansen",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/628.jpeg",
+  "imgs": [
+   "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/628.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "xianyu110/awesome-nanobananapro-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "女生背对着观众坐在编织沙发上",
+  "body": "{\n  \"image_generation\": {\n    \"identity\": {\n      \"preserve_original\": true,\n      \"reference_match\": true,\n      \"description\": \"Facial features must remain exactly identical to the provided reference photo.\"\n    },\n\n    \"photo_style\": {\n      \"type\": \"hyperrealistic lifestyle photo\",\n      \"camera_vibe\": \"Olympus MJU II aesthetic\",\n      \"lighting\": \"warm dim indoor lighting OR 35mm film-style flash\",\n      \"tone\": \"warm vintage VSCO vibe\",\n      \"texture\": \"soft grain, subtle film rendering\",\n      \"framing\": \"wide shot showing interior room details\"\n    },\n\n    \"subject\": {\n      \"pose\": {\n        \"body\": \"sitting on a woven sofa with back turned to the viewer\",\n        \"legs\": \"folded comfortably\",\n        \"hands\": \"one hand resting on the sofa\",\n        \"head\": \"looking over shoulder at the camera\",\n        \"expression\": \"playful, soft, naturally charming\"\n      },\n\n      \"appearance\": {\n        \"hair\": {\n          \"length\": \"long\",\n          \"style\": \"loose with a side part\",\n          \"accessory\": \"simple small hair clip\"\n        },\n        \"makeup\": {\n          \"style\": \"light Korean glass-skin makeup\",\n          \"details\": {\n            \"skin\": \"glowy, dewy finish\",\n            \"lips\": \"soft pink\",\n            \"eyes\": \"minimal eyeshadow, natural lashes\"\n          }\n        }\n      },\n\n      \"clothing\": {\n        \"top\": {\n          \"type\": \"cream oversized vintage T-shirt\",\n          \"print\": \"bold graphic text 'FRISTO' on the back\"\n        },\n        \"bottom\": {\n          \"type\": \"light high-waisted denim shorts\"\n        },\n        \"shoes\": {\n          \"type\": \"white sneakers\"\n        }\n      }\n    },\n\n    \"environment\": {\n      \"setting\": \"cozy messy room\",\n      \"elements\": [\n        \"woven sofa\",\n        \"white pillows\",\n        \"scattered clothes in the foreground\",\n        \"soft indoor clutter for authentic lifestyle atmosphere\"\n      ],\n      \"lighting_effects\": [\n        \"warm dim glow\",\n        \"or direct compact film camera flash\",\n        \"soft warm shadows enhancing vintage mood\"\n      ]\n    },\n\n    \"aesthetic\": {\n      \"style\": \"vintage lifestyle editorial\",\n      \"vibe\": \"warm, nostalgic, candid\",\n      \"features\": [\n        \"rich room detail\",\n        \"natural textures of fabric and skin\",\n        \"soft grain and warm tones\"\n      ]\n    }\n  }\n}\n{\n\"image_generation\": {\n“身份”： {\n\"preserve_original\": true,\n\"reference_match\": true,\n“描述”：“面部特征必须与提供的参考照片完全一致。”\n},\n\n\"photo_style\": {\n“类型”：“超写实生活方式照片”，\n\"camera_vibe\": \"Olympus MJU II 美学\"\n“照明”：“温暖昏暗的室内照明或 35 毫米胶片式闪光灯”，\n\"色调\": \"温暖复古的VSCO氛围\",\n“质感”：“柔和的颗粒感，细腻的胶片质感”，\n“构图”：“展现室内细节的广角镜头”\n},\n\n“主题”： {\n\"姿势\": {\n“身体”：“背对着观众坐在编织沙发上”，\n“腿”：“舒适地折叠起来”，\n“双手”：“一只手放在沙发上”，\n“头部”：“回头看向镜头”，\n“表情”：“活泼、温柔、自然迷人”\n},\n\n“外貌”： {\n“头发”： {\n\"length\": \"长\",\n“发型”：“侧分披肩”，\n“配饰”：“简单的小发夹”\n},\n“化妆品”： {\n“风格”：“清透韩式水光肌妆容”，\n“细节”： {\n“肌肤”：“光泽、水润妆效”，\n“嘴唇”：“柔和的粉红色”，\n“眼妆”：“淡眼影，自然睫毛”\n}\n}\n},\n\n“衣服”： {\n“顶部”： {\n“类型”：“奶油色超大复古T恤”，\n“印刷”：“背面印有粗体字‘FRISTO’”\n},\n“底部”： {\n类型：轻薄高腰牛仔短裤\n},\n“鞋”： {\n类型：白色运动鞋\n}\n}\n},\n\n“环境”： {\n“场景”: “温馨凌乱的房间”\n“元素”：[\n“编织沙发”，\n“白色枕头”，\n“前景中散落的衣物”，\n“营造真实生活氛围的柔和室内杂物”\n],\n\"lighting_effects\": [\n“温暖昏暗的光芒”，\n“或直接使用小型胶片相机闪光灯”，\n“柔和温暖的阴影增强了复古氛围”\n]\n},\n\n“审美的”： {\n“风格”：“复古生活方式专题报道”，\n“氛围”：“温暖、怀旧、坦诚”，\n“特征”： [\n“丰富的房间细节”，\n“织物和皮肤的自然纹理”，\n“柔和的纹理和温暖的色调”\n]\n}\n}\n}",
+  "cat_hint": "Baseline",
+  "source": "daily-github",
+  "source_url": "https://x.com/chatgptpaglu/status/1994689429487734995",
+  "author": "@chatgptpaglu",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/616.jpeg",
+  "imgs": [
+   "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/616.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "xianyu110/awesome-nanobananapro-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "对作品进行评价",
+  "body": "Analyze this work in depth and critique it. In the image, mark the points that need correction and the points that are well done in red. Critique with unreserved opinions like a top art university lecturer.\n请深入分析并点评这部作品。在图像中用红色文字标注出需要修改的地方和做得好的地方。请像一流美术大学的讲师那样，毫无顾忌地发表意见进行点评。",
+  "cat_hint": "Baseline",
+  "source": "daily-github",
+  "source_url": "https://x.com/SSSS_CRYPTOMAN/status/1994613956007039007",
+  "author": "@SSSS_CRYPTOMAN",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/623.jpeg",
+  "imgs": [
+   "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/623.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "xianyu110/awesome-nanobananapro-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "相机拆解",
+  "body": "Knolling photography, disassembled parts of a vintage film camera neatly arranged on a flat surface, high angle shot, flat lay, technical aesthetic, sharp focus, clean background.\n扁平化摆拍摄影：将一台复古胶片相机的拆解部件整齐排列在平面上，采用俯拍角度，呈现扁平化构图风格，兼具技术美感，画面对焦清晰，背景简洁干净。",
+  "cat_hint": "Baseline",
+  "source": "daily-github",
+  "source_url": "https://x.com/songguoxiansen/status/1994604456969998397",
+  "author": "@songguoxiansen",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/585.jpeg",
+  "imgs": [
+   "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/585.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "xianyu110/awesome-nanobananapro-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "iPhone 16 Pro Max拆解",
+  "body": "最新款iPhone 16 Pro Max的解构对比摄影，分割布局。画面左侧 1/3 是一部完美的、屏幕亮起的钛金属iPhone；画面右侧 2/3 是拆解后的内部组件，包括A18芯片、三摄模组、电池和排线，采用Knolling风格几何排列。干净的深灰色背景，高角度俯视，极简工业美学，锐利对焦，--ar 16:9",
+  "cat_hint": "Baseline",
+  "source": "daily-github",
+  "source_url": "https://x.com/songguoxiansen/status/1994602402276938242",
+  "author": "@songguoxiansen",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/587.jpeg",
+  "imgs": [
+   "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/587.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "xianyu110/awesome-nanobananapro-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "自信成熟女性室内电影肖像",
+  "body": "{\n  \"image_description\": {\n    \"face\": {\n      \"preserve_original\": true,\n      \"reference_match\": true,\n      \"description\": \"Use the same facial features and identity from the uploaded image without altering any structure, proportions, or expression.\"\n    },\n\n    \"photo_style\": {\n      \"type\": \"indoor cinematic portrait\",\n      \"camera_angle\": \"mid-shot, straight-on\",\n      \"lighting\": \"soft warm indoor lighting with gentle highlights on skin and satin fabric\",\n      \"mood\": \"elegant, confident, sophisticated\",\n      \"depth_of_field\": \"shallow with lightly blurred background\"\n    },\n\n    \"subject\": {\n      \"pose\": \"standing with relaxed posture, one hand resting on a wooden surface, body slightly turned forward\",\n      \"expression\": \"calm, confident, slightly serious with bold red lips\",\n      \"hair\": {\n        \"style\": \"messy elegant bun with loose face-framing strands\",\n        \"color\": \"dark brown\"\n      },\n      \"clothing\": {\n        \"type\": \"deep red satin button-up blouse\",\n        \"details\": \"luxurious sheen, slightly open neckline, sleeves loosely rolled\"\n      },\n      \"accessories\": {\n        \"necklaces\": [\n          {\n            \"type\": \"gold chain\",\n            \"pendant\": \"large emerald green stone\"\n          },\n          {\n            \"type\": \"gold chain\",\n            \"pendant\": \"black square pendant\"\n          }\n        ],\n        \"earrings\": \"crystal drop earrings\",\n        \"watch\": \"light-tone watch on left wrist\"\n      }\n    },\n\n    \"environment\": {\n      \"setting\": \"elegant indoor room\",\n      \"background\": [\n        \"decorative tapestry or framed wall art featuring pastoral scene\",\n        \"warm-toned walls\",\n        \"soft, classic interior elements\"\n      ],\n      \"atmosphere\": \"warm, refined, cinematic\"\n    },\n\n    \"aesthetic\": {\n      \"style\": \"luxury editorial portrait\",\n      \"features\": [\n        \"warm tones\",\n        \"rich textures\",\n        \"glowing satin reflections\",\n        \"elegant jewelry highlights\",\n        \"balanced cinematic composition\"\n      ]\n    }\n  }\n}\n{\n\"image_description\": {\n“脸”： {\n\"preserve_original\": true,\n\"reference_match\": true,\n“描述”：“使用上传图像中相同的面部特征和身份，但不得改变任何结构、比例或表情。”\n},\n\n\"photo_style\": {\n“类型”：“室内电影肖像”，\n\"camera_angle\": \"mid-shot, straight on\",\n“照明”：“柔和温暖的室内照明，在皮肤和缎面织物上营造柔和的高光效果”，\n“情绪”：“优雅、自信、成熟”，\n\"depth_of_field\": \"浅景深，背景略微模糊\"\n},\n\n“主题”： {\n“姿势”：“站立姿势放松，一只手放在木质表面上，身体略微前倾”，\n“表情”：“冷静、自信、略带严肃，配以鲜艳的红唇”，\n“头发”： {\n“发型”：“凌乱优雅的发髻，垂落几缕碎发修饰脸型”，\n颜色：深棕色\n},\n“衣服”： {\n“类型”: “深红色缎面纽扣衬衫”\n细节：奢华光泽，略微敞开的领口，袖子随意卷起。\n},\n“配件”： {\n“项链”：[\n{\n“类型”：“金链”，\n“吊坠”： “大颗祖母绿宝石”\n},\n{\n“类型”：“金链”，\n“吊坠”： “黑色方形吊坠”\n}\n],\n“耳环”: “水晶吊坠耳环”\n“手表”： “左手腕上的浅色手表”\n}\n},\n\n“环境”： {\n“场景”：“优雅的室内房间”，\n“背景”： [\n“以田园风光为主题的装饰挂毯或装裱墙饰”\n“暖色调的墙壁”，\n“柔和、经典的室内元素”\n],\n“氛围”：“温暖、精致、电影感”\n},\n\n“审美的”： {\n“风格”: “奢华的编辑肖像”\n“特征”： [\n“暖色调”，\n“丰富的质感”，\n“闪亮的缎面反射”，\n“优雅的珠宝亮点”，\n“均衡的电影构图”\n]\n}\n}\n}",
+  "cat_hint": "Baseline",
+  "source": "daily-github",
+  "source_url": "https://x.com/ZaraIrahh/status/1994586672504181025",
+  "author": "@ZaraIrahh",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/622.jpeg",
+  "imgs": [
+   "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/622.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "xianyu110/awesome-nanobananapro-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "年轻女性的时尚自拍肖像",
+  "body": "\"A full-body, high-fashion portrait of a stunning young woman. She is wearing a black satin mini slip dress with a draped cowl neckline and thin spaghetti straps, paired with black strappy stiletto high-heels. She has long, wavy dark hair with full bangs and subtle, elegant makeup. The mood is glamorous and luxurious.\",   \"pose\": {     \"description\": \"The subject is sitting sideways on a wide, light-wood stair step. Her left leg is crossed over her right knee, clearly showcasing the stiletto sandals. Her right hand (holding a dark smartphone) is lifted near her face, actively taking a high-angle selfie. She is looking directly at the phone camera.\",     \"keywords\": [\"sitting pose\", \"crossed legs\", \"selfie pose\", \"elegant posture\", \"hand holding phone\"]   },   \"setting\": {     \"environment\": \"Modern, minimalist luxury home interior. The background features a wide, symmetrical staircase made of light-colored wood (e.g., maple or oak) with treads that are individually backlit by warm linear LED lights. Clear glass railings secured by black metal posts frame the subject.\",     \"aesthetic\": \"Architectural, contemporary design, clean lines.\"   },   \"camera\": {     \"shot_type\": \"Full-Body Portrait Shot\",     \"angle\": \"Slightly low angle (worm's-eye view) to emphasize her height and the structure of the staircase.\",     \"lens\": \"85mm prime lens\",     \"depth_of_field\": \"Shallow DoF, with the subject in crisp focus and the background elements (railings, far steps) slightly softened.\",     \"composition\": \"The subject is perfectly centered within the frame.\"   },   \"lighting\": {     \"key_light\": \"Soft, diffused studio light (softbox) from the front-left, providing flattering, smooth illumination on her face and skin.\",     \"accent_light\": \"Dramatic, warm (3000K) linear under-lighting built directly into the wooden stair treads, creating horizontal lines of glow that define the background.\",     \"shadows\": \"Medium contrast, well-defined shadows that still preserve detail in the black dress.\",     \"exposure\": \"Perfectly exposed, emphasizing the sheen of the satin material.\"   },   \"style_and_quality\": {     \"style\": \"Editorial Fashion Photography | Cinematic Realism | Intimate\",     \"details\": [\"High-fidelity satin texture\", \"Reflections on glass railings\", \"Manicured red fingernails\", \"Flawless skin texture\"],     \"quality\": [\"8K resolution\", \"masterpiece\", \"hyper-detailed\", \"photorealistic\"]   }\n“一张惊艳年轻女性的全身时尚肖像。她身着黑色缎面迷你吊带裙，垂褶领口和细吊带设计，搭配黑色细带高跟鞋。她留着长长的波浪卷发，齐刘海，妆容精致优雅。整体氛围充满魅力，尽显奢华。”, “姿势”: { “描述”: “拍摄对象侧坐在宽阔的浅色木质台阶上。她的左腿搭在右膝上，清晰地展示了细高跟凉鞋。她的右手（拿着一部深色智能手机）举到脸旁，正积极地进行高角度自拍。她直视着手机摄像头。”, “关键词”: [\"坐姿\", \"交叉双腿\", \"自拍姿势\", \"优雅姿态\", \"手持手机\"] }, “场景”: { “环境”: “现代简约的豪华家居内饰。背景是宽阔对称的……”由浅色木材（例如枫木或橡木）制成的楼梯，踏板由暖色调的线性 LED 灯单独背光照明。透明玻璃栏杆由黑色金属柱固定，将拍摄对象框入其中。\", \"美学\": \"建筑风格，现代设计，线条简洁。\" }, \"相机\": \"拍摄类型\": \"全身肖像照\", \"角度\": \"略微低角度（仰视）以突出她的身高和楼梯的结构。\", \"镜头\": \"85mm 定焦镜头\", \"景深\": \"浅景深，拍摄对象清晰对焦，背景元素（栏杆、远处台阶）略微柔化。\", \"构图\": \"拍摄对象完美地位于画面中心。\" }, \"照明\": { \"主光\": \"来自左前方的柔和漫射影棚灯（柔光箱），为她的脸部和肌肤提供柔和的光线。\", \"辅助光\": \"戏剧性的暖色调（3000K）线性底光，直接嵌入木质楼梯踏板，营造出勾勒背景的水平光晕。\", \"阴影\": \"中等对比度，清晰的阴影，同时保留了黑色连衣裙的细节。\", \"曝光\": \"曝光完美，突出了缎面材质的光泽。\" }, \"style_and_quality\": { \"style\": \"时尚大片 | 电影写实 | 私密\", \"details\": [\"高保真缎面质感\", \"玻璃栏杆上的倒影\", \"精心修饰的红色指甲\", \"无瑕肌肤纹理\"], \"quality\": [\"8K分辨率\", \"杰作\", \"超细节\", \"照片级写实\"] }",
+  "cat_hint": "Baseline",
+  "source": "daily-github",
+  "source_url": "https://x.com/IqraSaifiii/status/1994521805076451818",
+  "author": "@IqraSaifiii",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/609.jpeg",
+  "imgs": [
+   "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/609.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "xianyu110/awesome-nanobananapro-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "女子坐在地板上准备喝可乐",
+  "body": "{\n  \"scene\": {\n    \"subject\": {\n      \"demographics\": \"Young woman\",\n      \"pose\": \"Sitting on the floor, facing forward\",\n      \"expression\": \"Slightly serious or pensive, direct eye contact\",\n      \"appearance_constraints\": \"Maintain original facial features\",\n      \"hair\": {\n        \"color\": \"Dark\",\n        \"style\": \"Long, straight, middle part\",\n        \"accessory\": \"White bandana with red accents\"\n      },\n      \"makeup\": {\n        \"eyes\": \"Defined with eyeliner\",\n        \"lips\": \"Soft pink\"\n      },\n      \"apparel\": {\n        \"top\": \"Off-white or cream tank top with small dark cherry embroidery\",\n        \"bottom\": \"Distressed denim shorts\",\n        \"hosiery\": \"Knee-high white socks\",\n        \"footwear\": \"Black open-toed sandals or clogs\"\n      }\n    },\n    \"action\": {\n      \"right_hand\": \"Holding up a Coca-Cola can\"\n    },\n    \"environment\": {\n      \"main_fixture\": \"Open, retro-style refrigerator\",\n      \"fridge_contents\": [\n        \"Coca-Cola cans\",\n        \"Ramune bottles\",\n        \"Colorful beverages\",\n        \"Macaron themed book or magazine (top shelf)\"\n      ],\n      \"foreground_floor\": \"Two Ramune bottles containing pink liquid\",\n      \"setting_type\": \"Kitchen or studio with vintage aesthetic\"\n    },\n    \"style_and_mood\": {\n      \"lighting\": \"Warm, slightly muted\",\n      \"aesthetic\": \"Cool, casual, retro\",\n      \"theme\": \"Beverage focus\"\n    }\n  }\n}\n{\n“场景”： {\n“主题”： {\n“人口统计信息”：“年轻女性”，\n“姿势”：“坐在地板上，面向前方”，\n“表情”：“略显严肃或沉思，直视对方的眼睛”，\n\"appearance_constraints\": \"保持原始面部特征\",\n“头发”： {\n“颜色”: “深色”\n“发型”：“长直中分”，\n“配饰”：“带有红色点缀的白色头巾”\n},\n“化妆品”： {\n“眼睛”：“用眼线勾勒轮廓”，\n“嘴唇”： “柔和的粉红色”\n},\n\"服装\": {\n“上衣”： “米白色或奶油色背心，带有小颗深樱桃刺绣”，\n“下装”： “破洞牛仔短裤”\n“丝袜”: “及膝白袜”\n“鞋类”：黑色露趾凉鞋或木屐\n}\n},\n“行动”： {\n“右手”： “举起一罐可口可乐”\n},\n“环境”： {\n\"main_fixture\": \"开放式复古风格冰箱\",\n\"fridge_contents\": [\n“可口可乐罐”\n“拉姆内汽水瓶”，\n“色彩缤纷的饮料”，\n“马卡龙主题书籍或杂志（上层书架）”\n],\n\"前景_楼层\" \"两瓶装有粉红色液体的弹珠汽水瓶\",\n\"setting_type\": \"具有复古美学的厨房或工作室\"\n},\n\"style_and_mood\": {\n“灯光”：“温暖，略微柔和”，\n“美学”：“酷炫、休闲、复古”，\n主题： 聚焦饮品\n}\n}\n}",
+  "cat_hint": "Baseline",
+  "source": "daily-github",
+  "source_url": "https://x.com/lexx_aura/status/1994446756978020701",
+  "author": "@lexx_aura",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/613.jpeg",
+  "imgs": [
+   "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/613.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "xianyu110/awesome-nanobananapro-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "人和机器人的温馨时刻",
+  "body": "{\n  \"prompt\": \"hyperrealistic ultra-detailed 8k photo of YOU (Upload Your Photo) standing in a bright cozy living room, same location as the reference: cream-colored sofa, large white curtains with soft daylight shining through, warm neutral walls, several green houseplants, minimal decor, natural sunlight and soft shadows. Use the uploaded photo as the main subject of the image, preserving the face, hairstyle, body type, clothing, and overall style exactly as in the uploaded photo. The subject is standing in front of the sofa, body slightly angled to the side, legs close together, one hip slightly popped, holding a smartphone in one hand at chest height, screen facing them, as if taking a mirror selfie, with a relaxed confident expression and slight smile, eyes toward the phone. Behind them, their partner is standing very close, a tall, attractive humanoid robot with a highly muscular, athletic build, entirely robotic with no human skin, detailed mechanical anatomy inspired by a futuristic cyborg: layered silver and gunmetal plates, visible bundles of flexible cables as muscles, complex joints, smooth armor around shoulders, chest, arms, and legs, elegant angular robotic face with a strong jawline, glowing blue eyes, subtle wear and micro-scratches on metal for realism. The robot’s torso is broad and V-shaped, narrow waist, perfect proportions, clearly fit and powerful but aesthetically beautiful. The robot stands just behind the subject with one sleek metallic arm wrapped gently and protectively around the front of their neck and shoulders, hand resting softly near the collarbone in an affectionate pose, the other arm relaxed at its side. Their bodies are close, giving a sense of intimacy and comfort. Extremely realistic skin texture on the subject, natural hair strands, detailed fabric texture and wrinkles on their clothing, realistic reflections and specular highlights on the robot’s metal surfaces, accurate global illumination and depth of field, sharp focus on both characters, slight background blur. Photoreal, cinematic lighting, no fantasy effects, looks like a real candid photo taken on a phone in this apartment.\",\n  \"negative_prompt\": \"cartoon, anime, illustration, painting, 3d render, CGI, low resolution, blurry, grainy, oversaturated, unrealistic proportions, extra limbs, deformed hands, distorted face, visible mirror edges, text, watermark, logo, armor covering the subject, human skin on the robot, grotesque, horror, gore\"\n}\n{\n“提示”：拍摄一张超逼真、细节丰富的8K照片，照片中的人物（上传您的照片）站在明亮舒适的客厅中，地点与参考照片相同：米色沙发，白色大窗帘透进柔和的日光，暖色调的墙面，几盆绿色植物，简约的装饰，自然光和柔和的阴影。使用上传的照片作为图像的主体，保留照片中人物的面部、发型、体型、服装和整体风格。人物站在沙发前，身体略微侧倾，双腿并拢，一侧臀部微微翘起，一手拿着智能手机，屏幕朝向自己，仿佛在自拍，表情轻松自信，略带微笑，目光注视着手机。人物身后站着一位身材高挑、外形俊朗的人形机器人，肌肉线条流畅，体格健壮，完全由机械构成，没有人类皮肤，拥有未来主义赛博格风格的精细机械结构：层叠的银色和枪灰色金属板，以及清晰可见的柔性电缆束。肌肉线条分明，关节复杂，肩部、胸部、手臂和腿部的盔甲光滑流畅，优雅的棱角分明的机械面孔，下颚线条硬朗，湛蓝的双眼闪闪发光，金属表面细微的磨损和划痕更添真实感。机器人的躯干宽阔呈V字形，腰部纤细，比例完美，既健壮有力又不失美感。机器人站在拍摄对象身后，一只光滑的金属手臂温柔地环绕着拍摄对象的颈肩，一只手轻轻地放在锁骨附近，姿态亲昵，另一只手臂自然垂于身侧。两人身体靠近，营造出亲密舒适的氛围。拍摄对象的皮肤纹理极其逼真，头发自然垂落，衣物上的织物纹理和褶皱也十分细致，机器人金属表面的反射和高光效果逼真，整体光照和景深控制精准，两个人物都清晰对焦，背景略微虚化。照片级的真实感，电影级的灯光效果，没有任何奇幻特效，看起来就像是用手机在公寓里随手拍下的真实照片。\n\"negative_prompt\": \"卡通、动画、插画、绘画、3D渲染、CGI、低分辨率、模糊、颗粒感强、过度饱和、比例失调、多余肢体、畸形手、扭曲面部、可见镜像边缘、文字、水印、标志、盔甲覆盖主体、机器人身上覆盖人类皮肤、怪诞、恐怖、血腥\"\n}",
+  "cat_hint": "Baseline",
+  "source": "daily-github",
+  "source_url": "https://x.com/Samann_ai/status/1994444395525832898",
+  "author": "@Samann_ai",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/615.jpeg",
+  "imgs": [
+   "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/615.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "xianyu110/awesome-nanobananapro-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "夜间拖影快门曝光",
+  "body": "A visual explosion in the middle of a fast-moving street. Frozen faces, sweeping movements, and a palpable \"noir\" atmosphere. Everything is planned, yet the results are always wild and raw.\n在车水马龙的街道中央，一场视觉风暴骤然爆发。凝固的面孔，凌厉的动作，以及弥漫的黑色电影氛围。一切都经过精心策划，但最终呈现的效果却总是狂野而原始。",
+  "cat_hint": "Baseline",
+  "source": "daily-github",
+  "source_url": "https://x.com/oggii_0/status/1994424983477715007",
+  "author": "@oggii_0",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/604.jpeg",
+  "imgs": [
+   "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/604.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "xianyu110/awesome-nanobananapro-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "一个 男人被相框套娃了",
+  "body": "A man with wide, horrified eyes holds a large, ornate picture frame. Inside the frame is a perfect photograph of him holding the same frame with the same horrified expression. Inside that frame is a smaller version, spiraling inward. He is falling forward into the picture, tumbling endlessly into smaller and smaller iterations of his own trapped moment, shrinking into infinity with no bottom to hit.\nThe Trap: He is caught in Visual Recursion. He has become a \"strange loop\" where he is simultaneously the container and the content, doomed to repeat the same moment at exponentially diminishing scales.\n一个男人双眼惊恐地睁大，手里拿着一个硕大的华丽相框。相框里是一张完美的照片，照片上他正拿着同样的相框，脸上带着同样的惊恐表情。在那张照片里，还有一个缩小版的他，呈螺旋状向内延伸。他正向前坠入照片中，无休止地翻滚，陷入越来越小的、重复的、他自己被困的瞬间，最终缩小到无穷无尽的境地，没有尽头。\n陷阱：他陷入了视觉递归的陷阱。他变成了一个“奇怪的循环”，既是容器又是内容，注定要以指数级递减的规模重复同一时刻。",
+  "cat_hint": "Baseline",
+  "source": "daily-github",
+  "source_url": "https://x.com/maxescu/status/1994420399497490915",
+  "author": "@maxescu",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/612.jpeg",
+  "imgs": [
+   "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/612.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "xianyu110/awesome-nanobananapro-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "9种照片专业打光效果",
+  "body": "Editorial 3x3 grid in a cool-grey seamless backdrop. Character (face characteristics 100% same as uploaded image) wearing a charcoal sleeveless dress. Lighting: large overhead softbox, faint side bounce. Shots include: 1. tight cheek + neck close-up with blurred finger foreground (85mm, f/1.8); 2. eyes locked to lens, top-light reflection visible (85mm, f/2.0); 3. monochrome chin-on-hand portrait with strong frame fill (50mm, f/2.2); 4. half-obscured over-shoulder shot through blurred dress strap (85mm, f/2.0); 5. head-on close-up with intersecting shadows across face (50mm, f/2.5); 6. angled raw portrait with tousled hair (85mm, f/2.2); 7. tight detail of hands resting near collarbone (50mm, f/3.2); 8. seated half-body profile with blurred frame edges (35mm, f/4.5); 9. profile macro with single water droplet highlight (85mm, f/1.9). RAW, smooth contrast, editorial softness.\n编辑场景，3x3网格布局，冷灰色无缝背景。人物（面部特征与上传图片完全一致）身穿炭灰色无袖连衣裙。灯光：大型顶置柔光箱，轻微侧向反射光。照片包括：1. 脸颊和颈部特写，前景手指虚化（85mm，f/1. 8) ；2. 目光锁定镜头，可见顶部反光（85mm，f/2. 0) ；3. 单色下巴托手肖像，画面填充强烈（50mm，f/2.2）；4. 透过模糊的肩带拍摄的半遮肩照（85mm，f/2. 0) ；5. 正面特写，面部阴影交错（50mm，f/2.5）；6. 斜角拍摄的原始人像，头发蓬乱（85mm，f/2.2）；7. 双手置于锁骨附近的特写（50mm，f/3.2）；8. 坐姿半身侧面照，画面边缘虚化（35mm，f/4.5）；9. 侧面微距照，单颗水滴高光（85mm，f/1.9）。原始素材，平滑对比度，编辑柔化效果。",
+  "cat_hint": "Baseline",
+  "source": "daily-github",
+  "source_url": "https://x.com/MonetizeXWithAb/status/1994419258789663115",
+  "author": "@MonetizeXWithAb",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/607.jpeg",
+  "imgs": [
+   "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/607.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "xianyu110/awesome-nanobananapro-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "一位自信优雅的年轻女子",
+  "body": "[Prompt]\ntype = image_generation\nstyle = ultra-realistic\n\n[Setting]\ntype = studio portrait\nbackground = minimalist studio background\nprops = a single metal chair\n\n[Subject]\ndescription = A young woman\nmood = Confident, elegant, intimate\n\n[Hair]\ncolor = black\nstyle = long, wavy, tousled, tied in a high, messy ponytail\n\n[Appearance.Attire]\ndress = elegant black dress with thin straps and a low back\nfootwear = thigh-high patent leather boots\n\n[PoseAndComposition]\nposition = Sitting sideways in the metal chair\nlegs = Legs crossed\nhands = Slightly raised\ngaze = Looking intimately at the camera\nframing = Full-body or three-quarter shot\n\n[Lighting]\ndescription = Professional studio lighting\nquality = Soft yet defined, creating subtle shadows that enhance her features and the texture of the dress and boots\n[提示]\n类型 = 图像生成\n风格 = 超写实\n\n[环境]\n类型 = 影棚肖像\n背景 = 极简主义工作室背景\n道具 = 一把金属椅子\n\n[主题]\n描述 = 一位年轻女子\n情绪 = 自信、优雅、亲密\n\n[发型]\n颜色 = 黑色\n发型：长卷发，蓬松凌乱，扎成高高的凌乱马尾辫\n\n[外观.服装]\n连衣裙 = 优雅的黑色连衣裙，细肩带，露背设计\n鞋履 = 过膝漆皮靴\n\n[姿势与构图]\n姿势 = 侧身坐在金属椅上\n双腿交叉\n双手微微抬起\n凝视 = 深情地看着镜头\n构图 = 全身像或四分之三身像\n\n[灯光]\n描述 = 专业影棚灯光\n质感 = 柔和而又不失立体感，营造出微妙的光影效果，突显了她的五官以及连衣裙和靴子的质感。",
+  "cat_hint": "Baseline",
+  "source": "daily-github",
+  "source_url": "https://x.com/lexx_aura/status/1994397944209142213",
+  "author": "@lexx_aura",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/610.jpeg",
+  "imgs": [
+   "https://raw.githubusercontent.com/xianyu110/awesome-nanobananapro-prompts/main/gpt4o-image-prompts-master/images/610.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "xianyu110/awesome-nanobananapro-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "照片画质修复：只修清晰度不改内容",
+  "body": "Edit the uploaded photo to improve its quality. Sharpen soft details, reduce noise and compression marks, and balance the exposure and color. Keep everything else exactly the same: faces, expressions, skin texture, composition, background, and any text or logos. Do not add, remove or restyle anything. No over-sharpening and no plastic skin. The result should look like the same photo taken with a better camera.",
+  "cat_hint": "照片修复",
+  "source": "daily-openart",
+  "source_url": "https://openart.ai/blog/ai-prompts-to-enhance-image-quality/",
+  "author": "OpenArt",
+  "model": "Nano Banana 3",
+  "img": "https://cdn.openart.ai/cdn-cgi/image/format=auto,width=960,fit=scale-down,dpr=2,quality=80,metadata=none,sharpen=1/openart-strapi-assets/nb_01_soft_p1_28e7f9e153/nb_01_soft_p1_28e7f9e153.webp",
+  "imgs": [
+   "https://cdn.openart.ai/cdn-cgi/image/format=auto,width=960,fit=scale-down,dpr=2,quality=80,metadata=none,sharpen=1/openart-strapi-assets/nb_01_soft_p1_28e7f9e153/nb_01_soft_p1_28e7f9e153.webp"
+  ],
+  "video": "",
+  "tags": [
+   "image quality",
+   "photo enhancement",
+   "OpenArt"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "宋代水墨一镜到底：墨滴成山红伞过桥",
+  "body": "A single unbroken 30-second continuous surrealist Chinese ink-wash (shuimohua) animated film, shot with museum-grade Song Dynasty landscape aesthetics. Strictly monochrome jet-black, charcoal, and misty gray sumi ink floating inside an expanse of pristine, crisp, unbleached off-white raw Xuan rice paper negative space (liubai). Strictly ONE isolated color accent in the entire film: a deep cinnabar vermilion red oiled-paper umbrella. Authentic fibrous ink-on-paper texture, dry-brush feibai strokes, and wet ink bleed — strictly NO yellow-sepia filter, NO neon colors, NO glossy 3D CGI plastic rendering, NO Westernized kung-fu clichés. [0:00–0:06] Overhead macro shot of a blank, textured raw white Xuan paper surface. The tip of a traditional wolf-hair calligraphy brush enters from the top edge and releases one heavy drop of jet-black liquid ink. The drop strikes the dry paper and blooms organically along raw paper fibers into five subtle shades of ink, while the surrounding white paper stays immaculate and clean. [0:06–0:13] Defying gravity, the wet ink bloom rises vertically off the flat paper in crisp calligraphic brush strokes, sculpting itself into a monumental floating Song Dynasty cliff peak and a narrow, graceful arched stone bridge suspended in pure white void. Thick black liquid ink pours down the cliff face as a silent suspended waterfall, shattering into drifting ink mist below. [0:13–0:22] The camera glides smoothly down to eye level beside the arched ink bridge. A solitary traditional ink-wash figure — a slender robed scholar wearing a bamboo rain hat and flowing wide-sleeved black-and-ash robes — walks calmly from left to right across the stone arch with steady, natural human gait. As the wind blows, the trailing hem of the scholar's dark sleeves continuously frays and dissolves into wispy dry-brush calligraphic ink trails without breaking human anatomy. In one hand, the scholar holds open the film's sole burst of color: a vivid cinnabar vermilion oiled-paper umbrella. Halfway across the bridge, the scholar pauses and tilts the umbrella slightly upward as a massive translucent liquid-ink koi fish glides cleanly through the open arch beneath the bridge, arcs gracefully overhead through the mist, and sheds floating beads of black liquid ink that bounce crisply off the red umbrella canopy without staining the red color. [0:22–0:30] The camera sweeps 180 degrees behind the umbrella-holding figure and pulls smoothly far back and upward in one unbroken motion — revealing that the entire floating ink mountain, arched bridge, waterfall, and miniature red-umbrella walker are suspended just inches above the dark wet pool of a black stone inkstone resting on a minimalist wooden scholar's desk. The wolf-hair brush and the stained Xuan paper corner from the opening second remain untouched beside the inkstone in quiet daylight. Native Diegetic Audio (minimalist, spacious, zero background music): [0:00–0:06] Near-silence, one crisp soft wet drop hitting dry paper and faint paper-fiber rustle. [0:06–0:13] Soft hollow wind through open void and gentle liquid ink trickle. [0:13–0:22] Delicate quiet footsteps on stone, soft rustle of silk sleeves, tiny crisp pat-pat taps of ink droplets striking the taut oiled-paper umbrella, followed by ONE single, clear, resonant guqin harmonic note echoing into stillness. [0:22–0:30] Sound softly recedes into calm quiet room tone. Strictly NO orchestral music, NO electronic synth, NO narration.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-x",
+  "source_url": "https://x.com/vastxie/status/2133357705024942120",
+  "author": "@vastxie",
+  "model": "Muse Video 2 / Kling",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2133357566466150400/vid/avc1/1888x1072/sh6EpkefkrltQ0QM.mp4?tag=29",
+  "tags": [
+   "水墨",
+   "一镜到底",
+   "国风"
+  ],
+  "likes": 15,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "牵手带你穿过六个世界：第一人称一镜到底",
+  "body": "Seedance 2.5, a mythos level video model, is finally here. Coming soon to Higgsfield. Here's the full prompt: image_1 is the first frame. The woman from image_1 — straight black hair, white short-sleeve collared shirt, navy pleated skirt, brown belt, braided bracelet — is holding the camera operator's hand and pulling him forward through the world. Camera is first-person POV, loose handheld, her hand visible in the lower right of frame gripping the operator's wrist, pulling. She walks ahead, glancing back over her shoulder occasionally. She walks, then runs, then sprints as the scale of the world gets bigger and more overwhelming. Every few seconds a vertical floor-to-ceiling insert appears ahead floating in open air — no border, no frame, no door, no arch, just a hard rectangular cut in space where one world ends and another begins — and she pulls him straight through it into the next world. Six locations total, one continuous uncut shot. Location 1 — 1970s apartment party interior from image_1: warm amber light, sequin curtain, strangers in background, she turns and pulls him out of the room forward. Location 2 — Petra, Jordan, midday: the narrow Siq canyon walls rising hundreds of meters on both sides, sunlight cutting down in a single strip, she runs pulling him through the corridor of ancient rock. Location 3 — Shibuya crossing, Tokyo, rush hour: hundreds of people crossing in every direction, she weaves pulling him through the crowd, neon signs and screens overhead in daylight. Location 4 — Sahara desert at golden hour: vast open dunes, no horizon line visible, wind moving the sand, she runs pulling him up a dune face, her skirt and hair flying. Location 5 — Venice, Italy, acqua alta flooding: St Mark's Square underwater, ankle-deep reflective water, pigeons displaced onto benches, she splashes forward pulling him across the flooded piazza. Location 6 — top of a mountain at dawn, clouds below: nothing ahead but open sky and light. She slows to a walk. Then stops. Still holding his hand. She turns and looks directly into the camera — directly at him — for the first time. Silence. Sound: party ambience fading, then canyon echo of running footsteps, then Tokyo crowd noise and distant traffic, then open desert wind, then Venice water splash and bells, then pure silence and wind at altitude. Her breathing gets heavier location by location. Style: photorealistic cinematic, 2.39:1 Cinemascope, warm film grain consistent across all six spaces, first-person handheld POV, one unbroken take from start to finish.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-x",
+  "source_url": "https://x.com/adilinthewild/status/2083120787737972851",
+  "author": "@adilinthewild",
+  "model": "Seedance 2.5",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2083120647191031809/vid/avc1/1280x720/xokMUdi5WkiqImMi.mp4?tag=29",
+  "tags": [
+   "POV",
+   "一镜到底",
+   "转场"
+  ],
+  "likes": 70,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "雪地斗北极熊，摘下VR头显回到现实",
+  "body": "Prompt (I used a first frame, you don't have to): FORMAT: 15s / free rhythm / 1 MATCH CUT / CONTINUOUS MOVE UNTIL MATCH CUT + IMMEDIATE ACTION FROM FIRST FRAME SUBJECTS: A lone sword-bearing woman in weathered fur and leather fights a massive polar bear with desperate, two-handed survival movement. The same woman is later revealed at home in loose indoor clothes, where a VR headset appears only after the match cut and is pulled off in one clear motion. ENVIRONMENT: Frozen wilderness under hard daylight, wind dragging snow across blue-white ice, then a modest lived-in home reached through a precise visual match. Winter glare and visible breath give way to soft clutter, indoor daylight, and a faint game-lit glow. MOOD: Visceral survival tension snaps into grounded reality without breaking physical continuity. COLOR LOGIC: Naturalistic Film Print Emulation TIMELINE: 0:00-0:07: One unbroken handheld move, WS collapsing into MCU as the woman backpedals across the ice and the bear launches through blowing snow. The camera runs beside the leap at eye level, 28mm shifting to 35mm, slightly unstable and close enough to keep both bodies heavy and readable. The bear closes fast while she plants, recoils, and keeps the blade between them. SFX: (howling wind, boots grinding ice, low animal roar, cloth strain, blade cutting air, snow scrape). Hard winter sun side-lights the ice and throws sharp blue shadows. 0:07-0:11: Same unbroken move, no cut, tightening into a dead-on CU as the bear surges into the last inches, claws near her shoulders, jaws filling the frame edge. Right in the middle of the attack, a man's voice calls, Karla... then sharper, KARLA. She answers with a tired off, and on that reaction the world drops into slow motion. Snow drifts almost still, the bear hangs in its strike, and only she keeps moving at normal speed as the camera orbits into her face. Bored, not afraid, she drops the sword and brings both empty hands toward her temples in one smooth interrupt gesture. No headset, visor, or device is visible in the frozen world. Stay continuous until the match cut, keeping the same face size, hand height, head angle, lens distance, and clockwise drift. SFX: (cloth strain building to near impact, a man's voice calling Karla... KARLA, her tired off, then stretched wind fading toward silence). Hard winter sun catches the slowed snow around her face. 0:11-0:15: MATCH CUT. CU to MS. Seamless mid-motion transition as her rising hands cross the same screen position and the frozen close-up becomes the home interior with the same framing and clockwise drift. The motion continues uninterrupted, and now a VR headset is visibly strapped over her eyes for the first time. She grips both sides, pulls it fully off her face, and the camera opens into a medium shot as she drops it above her forehead and steps into a small living room in loose home clothes. The handheld orbit continues, revealing couch edges, scattered blankets, and cold window light as her posture falls into mild annoyance. She turns toward the voice, rolls her eyes upward, and says, What is it. 35mm natural lens, spherical. SFX: (headset strap stretch, plastic rub, quiet room tone, socked foot scrape, faint game audio, her breath settling, her dry voice saying What is it). Indoor daylight replaces the winter contrast.",
+  "cat_hint": "电影感运镜 角色表演",
+  "source": "daily-x",
+  "source_url": "https://x.com/aimikoda/status/2039380650109649085",
+  "author": "@aimikoda",
+  "model": "Seedance 2.0",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2039380425349419008/vid/avc1/1280x720/Ps0B6i2mp_L7slFL.mp4?tag=21",
+  "tags": [
+   "匹配剪辑",
+   "反转",
+   "VR"
+  ],
+  "likes": 1488,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "悬崖跃上飞毯，躲导弹冲向城市天际线",
+  "body": "Copy & paste this prompt 👇 Style: Gritty Cine Verité, real footage, 35mm handheld lens with subtle natural shake. Camera: Single continuous 3rd-person POV tracking shot (no cuts). Lighting: Harsh, high-contrast Mediterranean noon sunlight; dramatic volumetric haze over the city. Audio: Immersive spatial sound; heavy wind howling, fabric of the carpet flapping violently at high speeds, distant missile whizzes and muffled explosions. [IMAGE REFERENCES / LEGEND]: The main character and setting. Maintain the exact man in blue swim trunks, his physical build, and the ornate flying carpet as seen in the starting frame. [TIMELINE SECOND BY SECOND] 0-3s: [Wide Shot] man takes a heavy leap from the limestone cliff onto the floating carpet. He makes a commanding forward gesture with his right arm. Physics: The carpet dips slightly under his weight before stabilizing. 3-8s: [Dynamic Tracking] The camera follows immediately behind his back at high velocity. High-speed travel toward the Beirut skyline. The carpet ripples intensely in the wind. The ocean surface below blurs with motion. 8-12s: [Action Sequence] Two missiles enter the frame from the city side. The man leans left and right, banking the carpet to dodge them in a single fluid motion. Missiles leave thick white smoke trails that the camera flies through. 12-15s: [Closing Action] Approaching the tallest skyscraper in the Beirut skyline. The man stands up and leaps from the carpet mid-air, landing firmly on the concrete rooftop. The camera maintains the 3rd-person tracking until he hits the ground. [STYLE & QUALITY BOOSTERS] Photorealistic 8K, movie-level stable facial features and body shape, ultra-detailed fabric textures on the carpet, cinematic lighting, perfect motion blur, high dynamic range, no artifacts, coherent physics.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-x",
+  "source_url": "https://x.com/techhalla/status/2038922299152212250",
+  "author": "@techhalla",
+  "model": "Seedance 2.0",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2038921453220007936/vid/avc1/900x1200/6l7SXUma3Z_vX0J3.mp4?tag=21",
+  "tags": [
+   "飞毯",
+   "追踪镜头",
+   "动作"
+  ],
+  "likes": 902,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "水彩风珠海5天行程插画时间轴",
+  "body": "水彩风珠海 5 天行程插画，横向时间轴，依次绘制：\n- Day1 日月贝歌剧院，场景旁标注手写体 “Day1 珠海日月贝” + 小字推荐：“渔民佬鹈鹕海鲜街”；\n- Day2 长隆鲸鲨馆企鹅馆，场景旁标注手写体 “Day 2 长隆海洋王国” + 小字推荐：“企鹅情景餐厅”；\n- Day3 外伶仃岛沙滩伶仃峰，场景旁标注手写体 “Day3 外伶仃岛” + 小字推荐：“文天祥大排档”；\n- Day4 唐家湾骑楼 + 珠海博物馆，场景旁标注手写体 “Day4 唐家湾古镇” + 小字推荐：“榕树头农家乐”；\n- Day5 淇澳红树林，场景旁标注手写体 “Day5 淇澳红树林” + 小字推荐：“跳跳鱼茶馆”；\n点缀淡蓝云朵、椰子树、粉色海浪、贝壳、小太阳，清新文艺，通透水彩晕染，日月贝白渐变、海水淡蓝过渡、骑楼暖黄晕开，适合打印和手机屏保。",
+  "cat_hint": "插画艺术 风格模板",
+  "source": "daily-linuxdo",
+  "source_url": "https://linux.do/t/topic/3325946",
+  "author": "AAOKOK",
+  "model": "Nano Banana 3",
+  "img": "https://cdn3.ldstatic.com/original/4X/3/f/9/3f9b9147aaf872925b2f52c774fc898e26bd1253.jpeg",
+  "imgs": [
+   "https://cdn3.ldstatic.com/original/4X/3/f/9/3f9b9147aaf872925b2f52c774fc898e26bd1253.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "水彩",
+   "行程图",
+   "文字排版"
+  ],
+  "likes": 22,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "法式复古书房人像：三杯水与挂钟三点整",
+  "body": "写实电影摄影，温暖精致的法式复古室内书房场景，奶油白墙面、胡桃木书桌、黄铜台灯、柔软织物与少量鲜切小花点缀，柔和暖调室内灯光，一位丰满的气质优雅的年轻中国美女坐在木质书桌前，身着米白色针织开衫，双手自然放在桌面边缘，手指舒展、姿态放松，十只手指完整清晰可见，指甲涂有精致亮蓝色指甲油，但一只手食指指甲油是红色，另外一只手中指是指甲油是白底红点波点，形成细微层次，手部皮肤自然、关节结构准确、指节比例真实。背景墙面上有一个圆形挂钟，挂钟位于人物背后，清晰显示时间为三点整。桌面摆放一只大半杯拿铁的白色瓷杯，一只半杯清水的玻璃杯，以及一只空的透明玻璃杯，三个杯子都清晰可见，位于双手侧边，物件层次清楚，不遮挡双手。浅景深，细腻皮肤质感，针织织物、瓷器、木质桌面和黄铜材质清晰，柔和通透色调，胶片质感，细腻颗粒，电影剧照构图，高级写实，自然光影。",
+  "cat_hint": "人像写真",
+  "source": "daily-linuxdo",
+  "source_url": "https://linux.do/t/topic/3325946",
+  "author": "AAOKOK",
+  "model": "Nano Banana 3",
+  "img": "https://cdn3.ldstatic.com/original/4X/3/7/4/37485a38402b2130b510cda405f08bbd970b6260.jpeg",
+  "imgs": [
+   "https://cdn3.ldstatic.com/original/4X/3/7/4/37485a38402b2130b510cda405f08bbd970b6260.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "写实人像",
+   "手部逻辑",
+   "多细节指令"
+  ],
+  "likes": 22,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "落地镜后置自拍：背影与镜中正面同框",
+  "body": "超写实室内摄影：一个亚洲优雅美女站在落地镜前面对着落地镜举手机用后置摄像头进行自拍，主视角从她身后拍摄，她的背影在画面左下，镜中清晰映出女孩的正面，女孩的卫衣图案、马尾。镜外手机屏幕上的取景画面清晰可见。室内暖色自然光，浅景深。",
+  "cat_hint": "人像写真",
+  "source": "daily-linuxdo",
+  "source_url": "https://linux.do/t/topic/3325946",
+  "author": "AAOKOK",
+  "model": "Nano Banana 3",
+  "img": "https://cdn3.ldstatic.com/original/4X/7/3/9/739becd190896c227d6b0344816a1f91b3caf1f4.jpeg",
+  "imgs": [
+   "https://cdn3.ldstatic.com/original/4X/7/3/9/739becd190896c227d6b0344816a1f91b3caf1f4.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "镜像反射",
+   "空间构图",
+   "自拍"
+  ],
+  "likes": 22,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "便利店热敏小票：密集文字逐行对齐",
+  "body": "一张写实的俯拍照片，一张便利店热敏收银小票平放在深色木质桌面上。自然室内柔和侧光，小票边缘有轻微自然卷曲和柔和阴影，整体构图居中，留有适度桌面背景，手机抓拍的真实生活质感，高清锐利，浅景深。\n\n纸张与印刷质感：\n热敏纸呈现出特有的淡灰偏蓝微光泽底色，纸面有细微的折痕纹理和轻微不均匀的褪色感。所有文字均为热敏打印机针打/点阵风格的等宽黑色字体，墨色略微深浅不一，顶部和底部边缘有锯齿状撕口，横线用虚线 ------------------------ 分隔。\n\n小票排版与精确文字内容（严格从上到下按列对齐）：\n（居中加粗）GOOD DAY 便利店\n（居中）体育西路店\n（居中）TEL: 020-3876 5521\n------------------------\n单号：20261114-0837   收银员：03\n日期：2026-11-14 09:42\n------------------------\n商品                数量    金额\n农夫山泉550ML         2     4.00\n三明治火腿芝士        1    12.50\n雀巢速溶咖啡15条      1    29.90\n抽纸3层100抽          1     8.90\n口香糖薄荷味          2     6.00\n------------------------\n小计：                     61.30\n优惠抵扣：                 -5.00\n应付：                     56.30\n微信支付                   56.30\n------------------------\n会员积分：本月累计328分\n凭此小票7日内可退换商品\n（居中放置一个清晰的一维黑白条形码）\n（居中）6901234567890\n（居中）谢谢惠顾",
+  "cat_hint": "风格模板",
+  "source": "daily-linuxdo",
+  "source_url": "https://linux.do/t/topic/3325946",
+  "author": "AAOKOK",
+  "model": "Nano Banana 3",
+  "img": "https://cdn3.ldstatic.com/original/4X/6/9/2/6928a805241a44fb1898305f5681b029f362e425.jpeg",
+  "imgs": [
+   "https://cdn3.ldstatic.com/original/4X/6/9/2/6928a805241a44fb1898305f5681b029f362e425.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "文字渲染",
+   "真实材质",
+   "小票"
+  ],
+  "likes": 22,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "新海诚式高透明天空光影+色卡：女主感受风",
+  "body": "女主在感受风；女主在海边漫步\n2D 手绘动画风格，高透明天空光影动画，清晰而干净的赛璐璐上色，空气层次清晰，高亮边缘透亮，高反射表面的反射清澈，蓝青大面积基调配暖色高光，饱和度中高但控制整洁，逆光与边缘透光明显，人物皮肤干净明亮，细节锐利却不脏，整体通透、青春、抒情\n色卡：主色 #7CB6E8、辅助色 #8AA0E3、暗部色 #1B2752、高光色 #F6D98D、肤色区 #E0A28B、环境反射色 #B3D8F2、点缀色 #F07F5A",
+  "cat_hint": "动漫二次元 海报封面",
+  "source": "daily-linuxdo",
+  "source_url": "https://linux.do/t/topic/3339356",
+  "author": "goone",
+  "model": "GPT Image",
+  "img": "https://cdn3.ldstatic.com/original/4X/1/0/9/10958767f765cc66078a744fdaaf5caac311ee86.jpeg",
+  "imgs": [
+   "https://cdn3.ldstatic.com/original/4X/1/0/9/10958767f765cc66078a744fdaaf5caac311ee86.jpeg",
+   "https://cdn3.ldstatic.com/original/4X/4/b/b/4bb3ca2c0253c2356aa5ab4d8f84757d683f6cc5.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "风格词",
+   "色卡",
+   "新海诚"
+  ],
+  "likes": 16,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "国漫风3D电影感+色卡：紫衣女宗主坐王座",
+  "body": "穿着梦幻的紫色衣服的女宗主正在王座上\n3D 国漫电影风格，东方奇幻国漫 3D 渲染，人物体块俊朗，衣料与发丝有适度写实细节但整体统一于影视化风格，明暗层次清晰，冷暖对比克制，雾气与环境光共同塑造空间纵深，硬质与自然材质偏写意而不塑料，皮肤自然细腻，整体庄重、流动、带东方史诗氛围\n色卡：主色 #61738A、辅助色 #B18E66、暗部色 #171B21、高光色 #E8D0A0、肤色区 #C88F74、环境反射色 #8DA9B3、点缀色 #C53D35",
+  "cat_hint": "动漫二次元 海报封面",
+  "source": "daily-linuxdo",
+  "source_url": "https://linux.do/t/topic/3339356",
+  "author": "goone",
+  "model": "GPT Image",
+  "img": "https://cdn3.ldstatic.com/original/4X/8/9/e/89e463d51f72fa33c4c0a8f4509690c8a6a8832c.jpeg",
+  "imgs": [
+   "https://cdn3.ldstatic.com/original/4X/8/9/e/89e463d51f72fa33c4c0a8f4509690c8a6a8832c.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "风格词",
+   "色卡",
+   "国漫3D"
+  ],
+  "likes": 16,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "蓝白寒感雪地写实+色卡：女主等公交",
+  "body": "女主在等公交车\n真人写实风格，电影叙事摄影，低饱和蓝白寒感电影，冷色高反射环境，蓝白冷光，暗部保留，真实电影摄影，低饱和寒冷基调，小面积暖光点亮，高亮表面反射柔和，暗部保留层次\n色卡：主色 #C9D8E4、辅助色 #6F8496、暗部色 #0D1720、高光色 #F4F7EE、肤色区 #C28E7A、环境反射色 #9DB8CB、点缀色 #D1523B",
+  "cat_hint": "人像写真",
+  "source": "daily-linuxdo",
+  "source_url": "https://linux.do/t/topic/3339356",
+  "author": "goone",
+  "model": "GPT Image",
+  "img": "https://cdn3.ldstatic.com/original/4X/e/b/1/eb113a8d82c9ecd0c6d01fcb741ba2df2a97f4f9.jpeg",
+  "imgs": [
+   "https://cdn3.ldstatic.com/original/4X/e/b/1/eb113a8d82c9ecd0c6d01fcb741ba2df2a97f4f9.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "风格词",
+   "色卡",
+   "雪地写实"
+  ],
+  "likes": 16,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "东方古装柔雾实拍+色卡：女主晾衣服",
+  "body": "女主正在晾衣服\n真人写实风格，东方古装与类型，低饱和暖灰东方叙事摄影，柔雾，低饱和暖灰，真人东方叙事摄影，柔雾低饱和，暖灰色调，自然材质纹理，柔和侧逆光\n色卡：主色 #C8B8A0、辅助色 #8C7558、暗部色 #2F2A24、高光色 #EAD6AA、肤色区 #C7977D、环境反射色 #B3C1B3、点缀色 #9B3E32",
+  "cat_hint": "人像写真",
+  "source": "daily-linuxdo",
+  "source_url": "https://linux.do/t/topic/3339356",
+  "author": "goone",
+  "model": "GPT Image",
+  "img": "https://cdn3.ldstatic.com/original/4X/8/5/3/853adb3ebf685773c6e155c8f57790808fdba9da.jpeg",
+  "imgs": [
+   "https://cdn3.ldstatic.com/original/4X/8/5/3/853adb3ebf685773c6e155c8f57790808fdba9da.jpeg"
+  ],
+  "video": "",
+  "tags": [
+   "风格词",
+   "色卡",
+   "古装柔雾"
+  ],
+  "likes": 16,
+  "lang": "zh",
+  "kind": "image"
+ }
+]
