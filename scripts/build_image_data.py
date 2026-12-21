@@ -33,6 +33,12 @@ CATEGORIES = [
     ("v-ads", "产品广告", "video"), ("v-talk", "人物口播", "video"),
     ("v-scene", "风景场景", "video"), ("v-fx", "特效转场", "video"),
     ("v-character", "角色表演", "video"), ("v-other", "其他视频", "video"),
+    ("t-writing", "写作文案", "text"), ("t-coding", "编程开发", "text"),
+    ("t-office", "办公效率", "text"), ("t-marketing", "营销商业", "text"),
+    ("t-education", "学习教育", "text"), ("t-roleplay", "角色扮演", "text"),
+    ("t-life", "生活助手", "text"), ("t-data", "数据分析", "text"),
+    ("t-language", "翻译语言", "text"), ("t-creative", "创意娱乐", "text"),
+    ("t-prompting", "提示词技巧", "text"), ("t-other", "其他文字", "text"),
     ("remake", "复刻模板", "template"),
 ]
 CAT_NAME = {slug: name for slug, name, _ in CATEGORIES}
@@ -100,7 +106,7 @@ def add(title, body, cat, source, source_url, img="", imgs=None, author="",
     if kind is None:
         kind = CAT_KIND.get(cat, "video" if video else "image")
     if cat not in CAT_NAME or CAT_KIND.get(cat) != kind:
-        cat = "v-other" if kind == "video" else "other"
+        cat = {"video": "v-other", "text": "t-other"}.get(kind, "other")
     entries.append({
         "id": norm_hash(source + title + body)[:12],
         "title": title, "body": body, "cat": cat, "kind": kind,
@@ -434,6 +440,14 @@ load_normalized_dir(os.path.join(SRC, "expansion"))
 # original post and is required. Dedup + GEO/adult/pure-text filters below apply.
 load_normalized_dir(os.path.join(SRC, "daily"), require_source_url=True)
 
+# ---- 9b. text prompts (data-src/text/*.json, kind=text) ----
+# Songyu 2026-12-22: 文字提示词 as a fourth kind, from GitHub collections
+# (prompts.chat CC0 en + CHENJIAMIAN zh translation CC0 + ai-boost zh
+# text categories GPL-3.0). Normalized by scripts/fetch_text_prompts.py.
+# Text entries have no image by design; GEO/adult/jailbreak filtered there
+# and by EXCLUDE_TITLE here.
+load_normalized_dir(os.path.join(SRC, "text"))
+
 # ---- 10. Popost 复刻模板目录 (data-src/popost.json, catalog index only) ----
 # Songyu 2026-12-17: own-team use, no selling; entries are a directory index
 # (name/summary/use-case/platform) linking to Popost via his invite link.
@@ -449,6 +463,10 @@ if os.path.exists(_popost_path):
 
 # ---- dedup: body hash, then image url; insertion order = source priority ----
 seen_h, seen_img, seen_vid, kept, dup = {}, set(), set(), [], Counter()
+# entries that survive the no-image filter go first, so a no-image image-kind
+# row cannot block (then itself be dropped over) a text/with-image duplicate
+entries = sorted(entries, key=lambda e: 0 if (e["img"] or e["video"]
+                 or e["kind"] in ("template", "text") or "待配图" in e["tags"]) else 1)
 for e in entries:
     if e["_h"] in seen_h or (e["img"] and e["img"] in seen_img) or (e["video"] and e["video"] in seen_vid):
         dup[e["source"]] += 1
@@ -478,9 +496,10 @@ for e in kept:
 # directory index by design and have no preview images.
 # Songyu 2026-12-18 exception: @airekeblz 破甲系列生图被工具安全拦截的条目
 # 先上提示词、标「待配图」，图由 Songyu 生成后补上；其余纯文本仍不上站。
-no_img = [e for e in kept if not e["img"] and not e["video"] and e["kind"] != "template"
-          and "待配图" not in e["tags"]]
-kept = [e for e in kept if e["img"] or e["video"] or e["kind"] == "template"
+# Songyu 2026-12-22: kind=text entries are pure text by design and stay.
+no_img = [e for e in kept if not e["img"] and not e["video"]
+          and e["kind"] not in ("template", "text") and "待配图" not in e["tags"]]
+kept = [e for e in kept if e["img"] or e["video"] or e["kind"] in ("template", "text")
         or "待配图" in e["tags"]]
 print("dropped no-image:", len(no_img), Counter(e["source"] for e in no_img))
 
@@ -553,8 +572,12 @@ SOURCES = [
     ("youmind-cms", "YouMind GPT Image 2 提示词库（sitemap 公开页）", "CC BY 4.0", "https://github.com/YouMind-OpenLab/awesome-gpt-image-2"),
     ("ai-boost", "ai-boost/awesome-prompts（生图类）", "GPL-3.0",
      "https://github.com/ai-boost/awesome-prompts"),
-    ("prompts.chat", "prompts.chat（IMAGE 类）", "CC0 1.0",
+    ("prompts.chat", "prompts.chat（f/awesome-chatgpt-prompts，文字类）", "CC0 1.0（提示词内容）",
      "https://github.com/f/prompts.chat"),
+    ("prompts-chat-zh", "CHENJIAMIAN/awesome-chatgpt-prompts-zh-CN（中文译本）", "CC0 1.0",
+     "https://github.com/CHENJIAMIAN/awesome-chatgpt-prompts-zh-CN"),
+    ("ai-boost-text", "ai-boost/awesome-prompts（文字类·中文）", "GPL-3.0",
+     "https://github.com/ai-boost/awesome-prompts"),
     ("daily-x", "每日搜集 · X 公开帖", "版权归原作者，逐条回链原帖", "https://x.com/ailyy888"),
     ("daily-linuxdo", "每日搜集 · L站 LINUX DO 公开帖", "版权归原作者，逐条回链原帖", "https://linux.do"),
     ("daily-github", "每日搜集 · GitHub 提示词合集", "合集仓库 MIT/CC 等许可照办；提示词与媒体版权归原作者，逐条回链原帖",
@@ -581,12 +604,22 @@ def pick_featured(kind, limit):
     return out
 featured = pick_featured("image", 72)
 featured_video = pick_featured("video", 72)
+# featured text: zh, spread across categories, readable length first
+featured_text, _per_cat = [], Counter()
+for e in sorted((e for e in kept if e["kind"] == "text" and e["lang"] == "zh"),
+                key=lambda e: abs(len(e["body"]) - 600)):
+    if _per_cat[e["cat"]] < 8:
+        featured_text.append(e)
+        _per_cat[e["cat"]] += 1
+    if len(featured_text) >= 72:
+        break
 
 meta = {
     "total": len(kept),
     "image_total": sum(1 for e in kept if e["kind"] == "image"),
     "video_total": sum(1 for e in kept if e["kind"] == "video"),
     "template_total": sum(1 for e in kept if e["kind"] == "template"),
+    "text_total": sum(1 for e in kept if e["kind"] == "text"),
     "with_image": sum(1 for e in kept if e["img"]),
     "with_video": sum(1 for e in kept if e["video"]),
     "zh": sum(1 for e in kept if e["lang"] == "zh"),
@@ -594,16 +627,20 @@ meta = {
     "categories": meta_cats,
     "models": [{"name": k, "count": v,
                 "image": sum(1 for e in kept if e["model"] == k and e["kind"] == "image"),
-                "video": sum(1 for e in kept if e["model"] == k and e["kind"] == "video")}
+                "video": sum(1 for e in kept if e["model"] == k and e["kind"] == "video"),
+                "text": sum(1 for e in kept if e["model"] == k and e["kind"] == "text"),
+                "template": sum(1 for e in kept if e["model"] == k and e["kind"] == "template")}
                for k, v in Counter(e["model"] for e in kept if e["model"]).most_common() if v >= 5],
     "sources": [{"id": sid, "name": name, "license": lic, "url": url,
                  "count": source_counts.get(sid, 0),
                  "image": sum(1 for e in kept if e["source"] == sid and e["kind"] == "image"),
                  "video": sum(1 for e in kept if e["source"] == sid and e["kind"] == "video"),
-                 "template": sum(1 for e in kept if e["source"] == sid and e["kind"] == "template")}
+                 "template": sum(1 for e in kept if e["source"] == sid and e["kind"] == "template"),
+                 "text": sum(1 for e in kept if e["source"] == sid and e["kind"] == "text")}
                 for sid, name, lic, url in SOURCES if source_counts.get(sid, 0)],
     "featured": featured,
     "featured_video": featured_video,
+    "featured_text": featured_text,
 }
 with open(os.path.join(OUT, "meta.json"), "w", encoding="utf-8") as f:
     json.dump(meta, f, ensure_ascii=False, separators=(",", ":"))
@@ -617,7 +654,7 @@ print("raw:", dict(stats))
 print("dropped:", dict(dropped))
 print("duplicates removed:", dict(dup), "total dup:", sum(dup.values()))
 print("kept:", len(kept), dict(source_counts))
-print("with_image:", meta["with_image"], "image_total:", meta["image_total"], "video_total:", meta["video_total"], "with_video:", meta["with_video"], "zh:", meta["zh"], "en:", meta["en"])
+print("with_image:", meta["with_image"], "image_total:", meta["image_total"], "video_total:", meta["video_total"], "with_video:", meta["with_video"], "text_total:", meta["text_total"], "zh:", meta["zh"], "en:", meta["en"])
 print("models:", meta["models"])
 for c in meta_cats:
     print(c["slug"], c["name"], c["counts"], "sum", c["counts"]["zh"] + c["counts"]["en"])

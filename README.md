@@ -1,9 +1,9 @@
-# 做图做视频提示词聚合站（prompt.lyyhome.cv）
+# 提示词聚合站（prompt.lyyhome.cv）
 
-公开站，**只聚合做图（AI 绘画）+ 做视频（AI 视频）提示词**，带效果图图库与视频预览：
-全部/做图/做视频切换、分类/模型/来源筛选、全文搜索、一键复制、变量填空、收藏。
-GEO 类提示词不收录，非生图/非视频文本提示词不收，纯文本无图条目不上站，成人向过滤
-（2026-12-16 Songyu 定定位并要求扩容+加视频）。
+公开站，聚合**做图（AI 绘画）+ 做视频（AI 视频）+ 文字提示词**，做图带效果图图库、做视频带预览、文字分好类：
+全部/做图/做视频/文字/复刻模板切换、分类/模型/来源筛选、全文搜索、一键复制、变量填空、收藏。
+GEO 类提示词不收录；做图/做视频类纯文本无图条目不上站（文字类为纯文本，2026-12-22 Songyu 要求新增）；
+成人向与越狱类过滤（2026-12-16 定定位扩容+加视频，2026-12-22 加文字类）。
 部署：Cloudflare Worker `prompt-site` + KV namespace `prompt-site-assets`
 （cc986acba44848b6bb3fa8fc8a9acf46），自定义域名 prompt.lyyhome.cv
 （Workers custom domain API 绑定，未改根域名 lyyhome.cv 的任何记录）。
@@ -15,11 +15,23 @@ GitHub：https://github.com/zaz52/prompt-site （页头右上角「GitHub 仓库
 完整数据源与许可表在本 README 与站内 /about/ 页，2026-12-16 Songyu 定。）
 2026-12-16 Songyu 在 github.com 建好空的公开仓库后已按下面「GitHub 同步」推送集入库。）
 
-## 数据（2026-12-16 扩容后实测，2026-12-17 加 Popost 目录）
+## 数据（2026-12-22 加文字类后实测）
 
-全站 **15,022 条**：做图 10,626 / 做视频 4,192 / 复刻模板 204（Popost 目录索引，见下）；
-带效果图 14,799，带可播视频直链 1,185（其余视频条目带预览图）；
-中文 6,956 / English 7,862。跨源按规范化提示词文本去重，同一提示词多图合并。
+全站 **20,965 条**：做图 10,697 / 做视频 4,228 / 文字 5,836 / 复刻模板 204（Popost 目录索引，见下）；
+带效果图 14,890，带可播视频直链 1,217（其余视频条目带预览图）；
+中文 10,247 / English 10,718。跨源按规范化提示词文本去重，同一提示词多图合并。
+（注：文字类入管线后去重顺序改为能留下的条目优先，3 条做图/做视频重复条目归到带视频的版本，
+做图 10,700→10,697、做视频 4,225→4,228，总量不变。）
+
+文字类来源（2026-12-22 新增，规范化数据在 `data-src/text/*.json`，
+由 `scripts/fetch_text_prompts.py` 抓取分类，每日构建自动合并、不会被清掉）：
+prompts.chat 英文 TEXT 类 2,810 条（CC0）+ CHENJIAMIAN 中文译本去重后 668 条（CC0；
+与 ai-boost 中文版同文的 1,484 条按 ai-boost 计）+ ai-boost 中文文字类 2,358 条（GPL-3.0）。
+文字分类：编程开发 1,229 / 其他文字 1,057 / 营销商业 654 / 创意娱乐 634 / 写作文案 395 /
+数据分析 362 / 学习教育 342 / 生活助手 341 / 办公效率 301 / 角色扮演 282 / 翻译语言 130 /
+提示词技巧 109。跳过：prompts.chat STRUCTURED 类（混生图提示词、质量参差）；
+CHENJIAMIAN 仓内 AIPRM 快照（AIPRM 内容权利不清）；L1Xu4n 中文合集（无 LICENSE）；
+ai-boost 英文镜像（与中文版同文，避免跨语言重复）。
 
 | 来源 | 许可 | 收录 | 拆分 |
 |---|---|---:|---|
@@ -57,6 +69,9 @@ GitHub：https://github.com/zaz52/prompt-site （页头右上角「GitHub 仓库
 | Civitai 公开 API（作者作品） | 版权归原作者，逐条回链 | 1,599 | 做图 1,599 / 做视频 0 |
 | YouMind GPT Image 2 提示词库（sitemap 公开页） | CC BY 4.0 | 708 | 做图 708 / 做视频 0 |
 | ai-boost/awesome-prompts（生图类） | GPL-3.0 | 3 | 做图 3 / 做视频 0 |
+| prompts.chat（f/awesome-chatgpt-prompts，文字类） | CC0 1.0（提示词内容） | 2,810 | 文字 2,810 |
+| CHENJIAMIAN/awesome-chatgpt-prompts-zh-CN（中文译本） | CC0 1.0 | 668 | 文字 668（去重后） |
+| ai-boost/awesome-prompts（文字类·中文） | GPL-3.0 | 2,358 | 文字 2,358 |
 | Popost 复刻模板目录 | Popost License（Apache-2.0+附加条款） | 204 | 复刻模板 204（目录索引） |
 
 Popost 条目（2026-12-17 Songyu 定：自己团队用、不卖钱）：顶部切换新增「🧩 复刻模板」，
@@ -91,9 +106,10 @@ https://popost.ai/?ref=vpgoItxx ，模板在 Popost 使用。页脚与 /about/ �
    - 扩容源：`data-src/expansion/<source-id>.json` 为规范化产出（字段 title/body/cat_hint/source/
      source_url/author/model/img/imgs/video/tags/likes/lang），原始数据在 `raw-<source-id>/`；
      视频源 id 在 build_image_data.py 的 VIDEO_SOURCES 里登记，新源许可在 SOURCES 里登记。
-2. `python3 scripts/build_image_data.py`（解析、过滤 GEO/成人向、分类、去重、剔除纯文本、写分片与 meta）
-3. `python3 scripts/build_pages.py`（预渲染分类页、/about/、sitemap、robots；清旧分类页）
-4. `python3 scripts/deploy.py`（上传 KV、删旧文件、更新 Worker、确认域名绑定）
+2. 文字类更新（不定期）：`python3 scripts/fetch_text_prompts.py`（抓 prompts.chat / 中文译本 / ai-boost 中文文字类，分类后写 `data-src/text/*.json`）
+3. `python3 scripts/build_image_data.py`（解析、过滤 GEO/成人向、分类、去重、做图/做视频剔除纯文本、写分片与 meta）
+4. `python3 scripts/build_pages.py`（预渲染分类页、/about/、sitemap、robots、llms.txt；清旧分类页）
+5. `python3 scripts/deploy.py`（上传 KV、删旧文件、更新 Worker、确认域名绑定）
 
 旧全品类管线 `scripts/build_data.py` 已停用（保留备查，不要再跑）。
 
@@ -106,8 +122,9 @@ https://popost.ai/?ref=vpgoItxx ，模板在 Popost 使用。页脚与 /about/ �
 
 ### 硬规则（与全站一致）
 
-- 只收做图 + 做视频提示词；**GEO 不收**，非生图/非视频文本提示词不收。
-- 每条必须有效果图；视频条目必须有预览图或可播视频。纯文本不上站。
+- 每日搜集只收做图 + 做视频提示词；**GEO 不收**。（文字类已于 2026-12-22 上站，
+  来自 GitHub 合集批量导入；每日搜集是否加文字类等 Songyu 定，未定前不要往 daily 里写文字条目。）
+- 每条必须有效果图；视频条目必须有预览图或可播视频。纯文本不上站（指每日搜集的做图/做视频类）。
 - 成人向/NSFW 过滤；每条保留作者与原帖链接（`source_url` 必填，管线会拒绝无链接的每日条目）。
 - 单日新增上限 **60 条**，质量优先，宁缺毋滥；同一作者单日最多 5 条防刷屏。
 
@@ -170,9 +187,10 @@ https://popost.ai/?ref=vpgoItxx ，模板在 Popost 使用。页脚与 /about/ �
 
 ### GitHub 同步（仓库就绪后）
 
-推送集（38 个文件、约 22.6 MiB；连接器实际请求体上限约 5 MB，分小批推）：
+推送集（连接器实际请求体上限约 5 MB，分小批推）：
 `README.md`、`.gitignore`、`site/index.html`、`scripts/*.py`、
-`data-src/daily/seen-urls.txt`（及当日增量 JSON）、`data-src/expansion/*.json`（29 个规范化数据文件；
+`data-src/daily/seen-urls.txt`（及当日增量 JSON）、`data-src/expansion/*.json`（规范化数据文件）、
+`data-src/text/*.json`（文字类规范化数据，单文件已拆到 5 MB 以下；
 molyin 原单文件 6.45 MB 超连接器上限，已拆为 molyin-1.json + molyin-2.json，
 管线按目录加载、入库条数不变）。
 不推：原始抓取（data-src 各源目录、expansion/raw-*/、prompt-vault、prompts-chat.csv，约 110 MB，
