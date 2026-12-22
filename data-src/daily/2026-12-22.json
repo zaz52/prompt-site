@@ -1,0 +1,625 @@
+[
+ {
+  "title": "Midjourney V9 宋式微缩工笔画：横向山水长卷、景大人小的统一视觉风格提示词（宋式短片静帧）",
+  "body": "Traditional Chinese horizontal handscroll composition, elegant lateral arrangement from left to right, balanced asymmetric composition, distant frontal viewpoint, restrained perspective, spacious uncluttered foreground, tiny human figures, poetic Jiangnan, Song dynasty landscape aesthetics, refined Chinese painterly realism, traditional gongbi detailing blended with classical landscape oil painting, subtle impressionistic lighting, layered atmospheric perspective, generous negative space, muted mineral pigments, desaturated blue-gray and celadon green, soft ivory snow, earthy ochre and subtle champagne gold highlights, luminous humid winter air, delicate mist, exquisite fine brushwork, delicate pigment layering, matte painterly finish, serene, nostalgic, timeless, lyrical Chinese pastoral beauty --ar 16:9 --stylize 150 --v 9",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/fadeaway2024/status/2134981804453245141",
+  "author": "@fadeaway2024",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2134980952279646208/img/8ZIXfIs05PovH8mv.jpg",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2134980952279646208/vid/avc1/3840x2160/WRtGdNVjmisSqi0s.mp4?tag=29",
+  "tags": [
+   "keelrouter/awesome-image-prompts",
+   "midjourney",
+   "seedance"
+  ],
+  "likes": 236,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "Scarlet Studio：猩红色西装外套的奢华影棚时尚编辑肖像（Nano Banana vs GPT Image 2）",
+  "body": "\"Luxury studio editorial portrait of an elegant woman wearing a scarlet red tailored blazer, gold hoop earrings, soft glam makeup, hair in sleek straight style over one shoulder, confident seated pose with arms crossed, warm charcoal studio background, soft diffused key light, gentle shadows, high-end fashion magazine photography, ultra detailed skin texture, vertical 4:5 format.\"",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/Ozayrr_irl/status/2135080274899947878",
+  "author": "@Ozayrr_irl",
+  "model": "Nano Banana",
+  "img": "https://pbs.twimg.com/media/HaFUKxRaAAAy9j8.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HaFUKxRaAAAy9j8.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaFULuGboAAFLJN.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "keelrouter/awesome-image-prompts",
+   "nano-banana",
+   "gpt-image"
+  ],
+  "likes": 27,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "照片转绘 × 湿水彩「盐花」：把日常照片重绘为局部盐花纹理水彩的完整提示词（作者自回）",
+  "body": "把一张日常照片转绘。产出一张独立竖版3:4作品，不是拼贴合集。 【场景】按上传照识别；无图时写生活场景、机位和动作。 【配色】默认从照片取色；也可指定两至三色。  如果上传了照片，把照片当唯一构图参考，保留主体身份、机位、动作、视线、轮廓、空间关系和两三个一眼认得出的接触点，只重新画色块、边缘和介质。如果没有照片，只按场景先确定一幅不完美的手机随拍：自然曝光、轻微失焦或不完美裁切，不加胶片边框；构图要和主画完全对应。 绘画语言：冷压棉纸的透明湿水彩，一块占画面约四分之一到三分之一的中深色湿洗作为盐花区，随源图光线安排，通常落在背景、玻璃后或反光区域。把盐粒刷走之后留下的纹理画出来：大小不一的浅色细核、断而细的放射状毛边和靠近外缘稍深的颜料沉积，从一小簇向周围稀疏变淡。盐花只能在真实湿洗色面内部，由深色衬出来，不能越过清楚主体边缘；留较大一块连续的纯净湿洗，其他地方用疏松大笔触保气息。最要紧的主体和动作保持清晰但确实是水彩笔触，别涂写实油彩，也别给整图贴滤镜。色板优先从源图提取，一点暖色即可对比；棉纸颗粒和不均匀水痕能近看，不能盖过画面。 不要雪花贴纸、白色光点、飞散盐粒、真正的盐粒堆、镜面亮片、星空闪粉、满幅同密度斑点、均匀大理石纹、强水渍或照片合成感；画完的盐花是纸上失色，不是天上下雪。手机缩略图也应先认出主体，再看见一块明显但局部的盐花。",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/derek_wall90176/status/2134832979818299765",
+  "author": "@derek_wall90176",
+  "model": "",
+  "img": "https://pbs.twimg.com/media/HaBzDd-bYAEZxe4.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HaBzDd-bYAEZxe4.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaBzDePbgAAkXvA.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaBzDeSbgAEPGMP.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "keelrouter/awesome-image-prompts"
+  ],
+  "likes": 29,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "Midjourney V9 × 电影感太空歌剧风格模板（可替换主体）",
+  "body": "film still. Epic interstellar space opera adventure. \"your subject here\", magnificent believable extraterrestrial worldbuilding, original sophisticated futuristic design, biologically plausible organic anatomy, authentic material textures, exquisite practical production design, physically convincing proportions, natural imperfections, realistic environmental interaction, sophisticated cinematic composition, ultra realistic photographic detail. Color palette: #141820, #294C86, #75869B, #B69B68, #E2E6ED. Refined large-format cinematic contrast, deep carbon-black shadows, rich cobalt-blue midtones, desaturated titanium-gray transitions, restrained champagne-gold accents, luminous platinum-white highlights, motivated planetary daylight and sophisticated practical architectural illumination, delicate optical bloom, subtle highlight halation, fine organic film grain, authentic Sony VENICE 2 cinematography with Panavision Primo 70 spherical lens character, exceptional optical clarity, natural depth of field, physically accurate atmospheric scattering, smooth highlight roll-off, sophisticated interstellar space opera film grading, seamless practical creature effects and environmental integration, absolute live-action photographic realism --ar 16:9 --v 9",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/92digitalartArt/status/2134951831528706123",
+  "author": "@92digitalartArt",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/media/HaDfL_rWgAACJMc.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HaDfL_rWgAACJMc.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaDfG-gXQAA8PqC.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaDfHv5W8AAS_gF.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "keelrouter/awesome-image-prompts",
+   "midjourney"
+  ],
+  "likes": 21,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "Midjourney V9 × 90 年代日本动画电影：不存在的夏天回忆风格模板（可替换主体）",
+  "body": "Cinematic anime movie still. Nostalgic romantic coming-of-age drama. \"your subject here\". The palette is #293E59, #719DB5, #A8B77D, #E6A18B, #FFF0CF. Iconic 1990s Japanese theatrical anime aesthetic, authentic hand-drawn 2D animation, sophisticated mature character designs, delicate expressive facial features, refined organic line art, traditional cel shading with subtle tonal gradients, exceptionally detailed hand-painted watercolor and gouache backgrounds, deep ocean-blue shadows, soft coastal-blue midtones, muted botanical-green accents, delicate dusty-coral reflections, luminous vanilla-cream highlights, beautifully diffused natural sunlight, delicate analog optical bloom, subtle warm halation, organic 35mm film grain, sophisticated nostalgic color grading, immersive atmospheric perspective, emotionally resonant cinematic composition, timeless high-budget anime feature film quality --ar 16:9 --v 9",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/92digitalartArt/status/2134988920181911695",
+  "author": "@92digitalartArt",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/media/HaEA5DpWMAA1alu.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HaEA5DpWMAA1alu.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaEA4ORW4AAFHct.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaEA3ZDWwAAxg4u.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaEA-wXWUAA5y-r.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "keelrouter/awesome-image-prompts",
+   "midjourney"
+  ],
+  "likes": 14,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "Nano Banana 3：把一张自拍变成多视角角色设定表的 JSON 提示词（作者自回）",
+  "body": "{\n  \"prompt_type\": \"photorealistic_character_design_sheet\",\n  \"version\": \"2.0\",\n  \"task\": \"Transform a single uploaded selfie into a professional multi-view character reference sheet for consistent AI-generated UGC photography and video production.\",\n  \"CORE_RULE\": \"Use the uploaded photograph as the primary facial identity reference. Preserve every visible distinctive feature across all generated panels. The character must remain visually recognizable from every angle.\",\n  \"reference_control\": {\n    \"identity_priority\": \"maximum\",\n    \"facial_consistency\": \"strict\",\n    \"preserve_original_features\": true,\n    \"preserve_skin_tone\": true,\n    \"preserve_hair_color\": true,\n    \"preserve_accessories\": true,\n    \"unseen_features\": \"Infer realistic and anatomically consistent proportions for areas outside the original photograph.\",\n    \"beautification\": \"minimal\",\n    \"face_reinterpretation\": false\n  },\n  \"output\": {\n    \"aspect_ratio\": \"16:9\",\n    \"orientation\": \"landscape\",\n    \"target_resolution\": \"3840x2160\",\n    \"format\": \"single cohesive character sheet\",\n    \"rendering\": \"ultra-photorealistic photography\",\n    \"language\": \"English\",\n    \"watermark\": false\n  },\n  \"character\": {\n    \"subject\": \"Young adult woman\",\n    \"appearance\": {\n      \"face_shape\": \"Soft oval facial structure with a gently defined jawline\",\n      \"skin\": \"Warm olive complexion with subtle natural redness and visible pores\",\n      \"eyes\": \"Almond-shaped dark brown eyes\",\n      \"eyebrows\": \"Thick naturally shaped dark eyebrows\",\n      \"eyelashes\": \"Long separated natural eyelashes\",\n      \"nose\": \"Preserve the original nose geometry\",\n      \"lips\": \"Full lips with translucent rose-colored gloss\",\n      \"distinctive_features\": \"Small natural beauty mark on the cheek\",\n      \"makeup\": \"Soft peach blush, precise black winged eyeliner and subtle highlights\"\n    },\n    \"hair\": {\n      \"color\": \"Deep espresso brown\",\n      \"length\": \"Long, extending below the shoulder blades\",\n      \"texture\": \"Naturally voluminous loose waves\",\n      \"parting\": \"Asymmetrical side part\",\n      \"details\": \"Individual strands, subtle flyaways and realistic natural shine\"\n    },\n    \"expression\": {\n      \"portrait\": \"Relaxed confident expression with a subtle closed-mouth smile\",\n      \"full_body\": \"Calm neutral expression\",\n      \"gaze\": \"Natural direct eye contact\"\n    },\n    \"body\": {\n      \"build\": \"Natural balanced adult proportions\",\n      \"posture\": \"Relaxed upright standing posture\",\n      \"anatomy\": \"Photographically realistic human anatomy\",\n      \"consistency\": \"Identical height and proportions across all views\"\n    }\n  },\n  \"wardrobe\": {\n    \"top\": {\n      \"type\": \"Sleeveless high-neck fitted top\",\n      \"color\": \"Chocolate brown\",\n      \"material\": \"Soft matte textured cotton\",\n      \"details\": \"Visible contrast zigzag stitching along the edges\",\n      \"fit\": \"Natural fitted silhouette\"\n    },\n    \"bottom\": {\n      \"type\": \"Relaxed denim Bermuda shorts\",\n      \"color\": \"Light washed blue\",\n      \"length\": \"Just above the knee\",\n      \"material\": \"Authentic woven denim\",\n      \"details\": \"Functional pockets, visible seams, faded texture and metal button\"\n    },\n    \"footwear\": {\n      \"type\": \"Classic low-top canvas sneakers\",\n      \"color\": \"Ivory white\",\n      \"details\": \"White laces and subtle rubber sole texture\"\n    },\n    \"accessories\": [\n      {\n        \"item\": \"Silver hoop earrings\",\n        \"material\": \"Polished sterling silver\"\n      },\n      {\n        \"item\": \"Heart pendant necklace\",\n        \"material\": \"Reflective silver\",\n        \"chain\": \"Thin delicate silver chain\"\n      },\n      {\n        \"item\": \"Minimalist finger rings\",\n        \"material\": \"Silver\"\n      }\n    ]\n  },\n  \"layout\": {\n    \"design_style\": \"Luxury minimalist fashion editorial\",\n    \"background\": \"Seamless warm greige studio cyclorama\",\n    \"header\": {\n      \"main_title\": \"CHARACTER SETTING FILE\",\n      \"secondary_title\": \"VIEWS | COLOR PALETTE | DETAILS\",\n      \"typography\": \"Elegant uppercase serif typography\",\n      \"divider\": \"Thin horizontal gray line\"\n    },\n    \"left_panel\": {\n      \"width\": \"30%\",\n      \"label\": \"PORTRAIT CLOSE-UP\",\n      \"composition\": \"Large head and upper torso portrait\",\n      \"camera_angle\": \"Slightly below eye level\",\n      \"head_position\": \"Subtle natural head tilt\",\n      \"focus\": \"Facial identity, eyes, skin texture, hairstyle and jewelry\",\n      \"background_transition\": \"Soft seamless blend into the studio background\"\n    },\n    \"center_panel\": {\n      \"width\": \"42%\",\n      \"number_of_views\": 3,\n      \"views\": [\n        {\n          \"label\": \"FRONT\",\n          \"rotation\": \"0 degrees\",\n          \"pose\": \"Standing straight, arms relaxed naturally at sides\"\n        },\n        {\n          \"label\": \"LEFT PROFILE\",\n          \"rotation\": \"90 degrees\",\n          \"pose\": \"Strict anatomical side profile facing left\"\n        },\n        {\n          \"label\": \"BACK\",\n          \"rotation\": \"180 degrees\",\n          \"pose\": \"Standing straight with natural hair placement\"\n        }\n      ],\n      \"alignment\": {\n        \"same_character_scale\": true,\n        \"same_floor_position\": true,\n        \"same_head_height\": true,\n        \"full_body_visible\": true,\n        \"consistent_camera_distance\": true,\n        \"consistent_lighting\": true\n      }\n    },\n    \"right_panel\": {\n      \"width\": \"28%\",\n      \"color_palette\": {\n        \"title\": \"COLOR PALETTE\",\n        \"swatch_shape\": \"Circular\",\n        \"swatches\": [\n          {\n            \"name\": \"IVORY\",\n            \"hex\": \"#EDE5D9\"\n          },\n          {\n            \"name\": \"COCOA\",\n            \"hex\": \"#714738\"\n          },\n          {\n            \"name\": \"DENIM\",\n            \"hex\": \"#A1B3C7\"\n          },\n          {\n            \"name\": \"SILVER\",\n            \"hex\": \"#C7C5C3\"\n          },\n          {\n            \"name\": \"ESPRESSO\",\n            \"hex\": \"#34231D\"\n          }\n        ]\n      },\n      \"detail_analysis\": {\n        \"title\": \"DETAILS\",\n        \"grid\": \"2x2\",\n        \"corner_radius\": \"Subtle rounded corners\",\n        \"panels\": [\n          {\n            \"label\": \"SILVER HOOP EARRING\",\n            \"content\": \"Macro photograph of the silver hoop earring with realistic metallic reflections\"\n          },\n          {\n            \"label\": \"HEART PENDANT NECKLACE\",\n            \"content\": \"Detailed close-up of the silver heart pendant and delicate chain\"\n          },\n          {\n            \"label\": \"STITCHED EDGE\",\n            \"content\": \"Extreme macro photograph of chocolate-brown fabric and decorative zigzag stitching\"\n          },\n          {\n            \"label\": \"DENIM WEAVE\",\n            \"content\": \"Detailed light-blue denim fibers with realistic woven texture\"\n          }\n        ]\n      }\n    }\n  },\n  \"photography\": {\n    \"camera\": \"Sony A7R V\",\n    \"portrait_lens\": \"85mm f/2.8\",\n    \"full_body_lens\": \"70mm f/5.6\",\n    \"macro_lens\": \"100mm f/8\",\n    \"lighting\": {\n      \"key_light\": \"Large diffused frontal softbox\",\n      \"fill_light\": \"Soft natural ambient bounce\",\n      \"rim_light\": \"Subtle hair separation\",\n      \"shadows\": \"Soft physically accurate contact shadows\",\n      \"white_balance\": \"5200K\"\n    },\n    \"color_grading\": \"Warm neutral editorial photography\",\n    \"dynamic_range\": \"Natural balanced highlights and shadows\",\n    \"retouching\": \"Minimal professional retouching\"\n  },\n  \"realism_requirements\": [\n    \"Visible natural skin pores\",\n    \"Realistic facial asymmetry\",\n    \"Individual hair strands\",\n    \"Physically accurate fabric folds\",\n    \"Natural human proportions\",\n    \"Detailed realistic jewelry reflections\",\n    \"Consistent facial geometry\",\n    \"Accurate hands and fingers\",\n    \"Readable English typography\",\n    \"Professional editorial composition\"\n  ],\n  \"negative_prompt\": [\n    \"Different person across panels\",\n    \"Identity drift\",\n    \"Inconsistent hairstyle\",\n    \"Changing wardrobe\",\n    \"Artificial plastic skin\",\n    \"Excessive facial smoothing\",\n    \"Exaggerated body proportions\",\n    \"Deformed anatomy\",\n    \"Extra fingers\",\n    \"Duplicated limbs\",\n    \"Cropped feet\",\n    \"Incorrect side profile\",\n    \"Floating accessories\",\n    \"Unreadable typography\",\n    \"Misspelled labels\",\n    \"Random text\",\n    \"Chinese characters\",\n    \"Anime\",\n    \"Cartoon\",\n    \"CGI appearance\",\n    \"Watermark\",\n    \"Low resolution\",\n    \"AI artifacts\"\n  ]\n}",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/summertimeog/status/2135068274354524514",
+  "author": "@summertimeog",
+  "model": "Nano Banana",
+  "img": "https://pbs.twimg.com/media/HaFJNkMakAARMmU.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HaFJNkMakAARMmU.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "keelrouter/awesome-image-prompts",
+   "nano-banana"
+  ],
+  "likes": 8,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "金色圣诞天使高定礼服：日式手绘和纸风全身插画提示词（作者自回）",
+  "body": "# **『 THE EMPRESS OF THE GOLDEN CHRISTMAS HEAVENS 』**\n\n### **Cinematic Christmas Angel Haute Couture — The Divine Radiance of Noël**\n\n**Celestial Christmas Fantasy | Golden Angelic Haute Couture | Japanese 2D Hand-Painted Paper Art | Divine Elegance | Ethereal Christmas Wonderland | Full-Body Composition | UHD | Portrait 3:4**\n\nCreate **ONE extraordinarily beautiful and cinematic illustration featuring EXACTLY ONE clearly adult female model**, transformed into a magnificent Golden Christmas Angel, wearing a breathtaking haute couture gown inspired by heavenly radiance, golden Christmas ornaments, divine wings, and the sacred beauty of the holiday season.\n\n## **01 | Absolute Model Identity Preservation**\n\nPreserve the reference model's original:\n\n- Facial features, eye color, and skin tone.\n- Hairstyle and hair color.\n- Species and adult body proportions.\n- Horns, antlers, ears, tails, and distinctive markings.\n- Recognizable personality and overall character identity.\n\nPersonalize the gown's intricate details to complement the model's original aesthetic without compromising its golden angelic theme.\n\n## **02 | The Golden Christmas Angel Gown**\n\nDesign an extraordinarily luxurious, floor-length celestial ball gown featuring:\n\n- Flowing layers of champagne-gold and ivory-white silk.\n- Elegant, fully covered embroidered bodice.\n- Delicate golden feather patterns cascading throughout the skirt.\n- Intricate embroidery resembling celestial stars, snowflakes, and Christmas bells.\n- Shimmering golden pearls and luminous crystal ornaments.\n- Voluminous, layered angelic fabric resembling heavenly clouds.\n- Long, translucent golden sleeves with embroidered cuffs.\n- A magnificent flowing cathedral-length train illuminated by divine golden light.\n\nThe gown must completely cover the model's legs and embody **royalty, purity, warmth, and heavenly Christmas elegance.**\n\n## **03 | Divine Angel Wings & Halo**\n\n- One magnificent pair of enormous, symmetrical angel wings.\n- Luxurious ivory-white feathers with luminous metallic-gold edges.\n- Subtle golden particles drifting from the feathers.\n- An elaborate floating golden halo shaped like a celestial Christmas wreath.\n- Tiny radiant stars, delicate golden bells, and intricate angelic filigree decorating the halo.\n- A soft heavenly aura surrounding the model's entire silhouette.\n\n## **04 | Christmas Accessories**\n\n- Golden snowflake earrings.\n- A delicate celestial gemstone necklace.\n- Elegant ivory gloves with golden embroidery.\n- A miniature golden Christmas star resting within the model's gently cupped hands.\n- Delicate festive ribbons woven into the model's hairstyle.\n\n## **05 | Heavenly Christmas Environment**\n\nPlace the model inside an extraordinary celestial cathedral surrounded by:\n\n- Towering Christmas trees covered in golden ornaments.\n- Magnificent stained-glass windows illuminated by heavenly light.\n- Floating golden stars and delicate snowflakes.\n- Hundreds of softly glowing Christmas candles.\n- Snow-covered marble pillars and ornate golden arches.\n- A breathtaking winter night sky visible through enormous cathedral windows.\n\nThe environment should resemble **Christmas Eve inside the kingdom of heaven.**\n\n## **06 | Pose & Cinematic Composition**\n\n- Full-body, front-facing composition.\n- Graceful and regal standing posture.\n- Both hands gently holding the radiant Christmas star.\n- Angel wings majestically spread behind the model.\n- A peaceful, compassionate smile.\n- Entire gown, halo, and wings visible within the frame.\n- Subtle low-angle perspective emphasizing divine elegance.\n\n## **07 | Royal Christmas Color Palette**\n\nRoyal gold\n\nChampagne\n\nIvory white\n\nAntique gold\n\nDivine light\n\n## **08 | Artistic Style & Lighting**\n\n- Traditional Japanese hand-painted washi paper aesthetics.\n- Exceptionally detailed 2D anime illustration.\n- Delicate watercolor and golden ink techniques.\n- Authentic gold-leaf textures.\n- Cinematic volumetric lighting.\n- Soft heavenly bloom and luminous feather details.\n- Elegant brushwork and subtle paper grain.\n- Dreamlike Christmas atmosphere.\n- Museum-quality fantasy fashion illustration.\n- Ultra-high-definition rendering.\n\n## **09 | Strict Anatomical Requirements**\n\n- EXACTLY ONE clearly adult model.\n- One head, two arms, and two legs.\n- Exactly five anatomically correct fingers per hand.\n- One symmetrical pair of angel wings.\n- No duplicated limbs or accessories.\n- No distorted facial features.\n- No exposed cleavage or legs.\n- No cropped wings, halo, or gown.\n- No unnecessary text or watermarks.\n\n## **10 | Final Artistic Vision**\n\nThe finished illustration should portray the model as the **divine golden guardian of Christmas**, embodying everlasting hope, heavenly grace, unconditional kindness, and the sacred warmth of Noël.\n\n**A celestial empress descended from the heavens, carrying the golden light of Christmas into a sleeping winter world.**",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/SonicElkOG/status/2134911165759467542",
+  "author": "@SonicElkOG",
+  "model": "",
+  "img": "https://pbs.twimg.com/media/HaC53MxWYAAHjqx.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HaC53MxWYAAHjqx.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaC55vNWMAAHUh2.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaC57ruWcAAo3VO.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaC6BL6WgAAWL2O.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaC6E9OX0AAgkzC.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaC6G5JXgAAujWk.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "keelrouter/awesome-image-prompts"
+  ],
+  "likes": 19,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "Midjourney V9 × 哥特黑暗奇幻风格模板（可替换主体）",
+  "body": "film still. Epic gothic dark fantasy adventure. \"your subject here\", magnificent believable fantasy worldbuilding, original aristocratic gothic design, biologically plausible organic anatomy, authentic material textures, exquisite practical production design, physically convincing proportions, natural imperfections, realistic environmental interaction, sophisticated cinematic composition, ultra realistic photographic detail. Color palette: #19171E, #542B38, #963E42, #857D89, #D9C6AC. Dramatic photochemical cinematic contrast, deep obsidian-violet shadows, rich black-cherry midtones, restrained crimson-red accents, muted ash-lavender transitions, luminous antique-parchment highlights, soft overcast daylight and motivated warm candlelight, delicate optical bloom, subtle reddish photochemical halation, organic Kodak Vision3 500T 35mm film grain, authentic ARRICAM ST cinematography with vintage Hawk V-Series anamorphic lens character, refined optical softness, natural depth of field, realistic atmospheric scattering, smooth highlight roll-off, sophisticated gothic dark fantasy film grading, seamless practical creature effects and environmental integration, absolute live-action photographic realism --ar 16:9 --v 9",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/92digitalartArt/status/2135063522568536380",
+  "author": "@92digitalartArt",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/media/HaFE0ESX0AApY2M.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HaFE0ESX0AApY2M.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaFEzOeXcAAUYBf.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaFEyU1W0AAL3ON.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaFE6jeXwAAMUZg.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "keelrouter/awesome-image-prompts",
+   "midjourney"
+  ],
+  "likes": 14,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "AI 摄影大赛：以国际摄影大赛获奖作品为目标生成 4 张不同题材摄影作品",
+  "body": "以国际摄影大赛获奖作品为创作目标，生成 4 张不同题材的摄影作品，大师级光影，极简主义，克制用色，大胆留白，兼具人文气息、设计感与艺术张力。真实摄影质感，比例1:1",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/YxzRainy/status/2134998112473375187",
+  "author": "@YxzRainy",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/media/HaEJdb8asAAwGUm.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HaEJdb8asAAwGUm.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaEJdb7aMAEcZ-I.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaEJdb8bQAEVO4I.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaEJdb_asAA8erf.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "keelrouter/awesome-image-prompts",
+   "chatgpt",
+   "midjourney",
+   "nano-banana",
+   "seedream"
+  ],
+  "likes": 16,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "GPT Image 2.6 三联画：欧洲石板街奢华街头时尚编辑拼图",
+  "body": "Create an ultra-realistic, high-definition three-panel luxury street-fashion editorial collage featuring a stunning adult woman with expressive hazel-brown eyes, naturally defined eyebrows, subtle freckles, softly glossy lips, and long, voluminous dark chocolate-brown hair styled in effortless waves.\n\nLEFT PANEL — THE CONFIDENT STREET WALK\n\nA striking full-body fashion photograph of her walking confidently along an elegant European cobblestone street, both hands casually tucked into her trouser pockets. She looks slightly away from the camera with a composed, sophisticated expression. Her long hair moves naturally in the gentle breeze.\n\nShe wears an oversized charcoal-grey wool overcoat, a fitted black turtleneck, high-waisted wide-leg tailored trousers, a black leather belt, chunky black shoes, silver hoop earrings, and a minimalist black shoulder bag. Sunglasses rest stylishly on top of her head.\n\nTOP-RIGHT PANEL — THE CAPTIVATING CLOSE-UP\n\nAn intimate close-up portrait of her gently resting her cheek against one hand, looking directly into the camera with a confident yet relaxed expression. Loose strands of hair frame her face naturally. Her oversized coat and delicate silver accessories complement her effortlessly elegant appearance.\n\nBOTTOM-RIGHT PANEL — THE CAFÉ EDITORIAL\n\nA candid lifestyle photograph of her sitting outside a charming European café, holding a black ceramic coffee cup with both hands. Her head is slightly tilted as she looks toward the camera with a subtle, captivating smile. A freshly baked croissant rests on the marble table. Historic stone architecture and warm window reflections create a sophisticated background.\n\nPHOTOGRAPHY & AESTHETIC\n\nAuthentic early-2000s digital-camera photography combined with luxury European street-style editorial aesthetics. Soft golden daylight, subtle direct camera flash, realistic skin pores, natural freckles, detailed hair strands, vintage digital grain, muted charcoal and warm beige tones, cinematic contrast, spontaneous framing, photorealistic, ultra-detailed, 8K quality.\n\nCOLLAGE LAYOUT\n\nOne large vertical full-body photograph occupying the entire left half, with two equally sized photographs stacked vertically on the right half. Balanced editorial composition, vertical 3:4 aspect ratio.\n\nFINAL LOCK: Exactly the same woman, facial identity, hairstyle, skin tone, outfit, and natural body proportions across all three photographs. Distinctive, bold, attractive, and sophisticated poses without excessive skin exposure. Elegant, modest clothing, no cleavage, exposed midriff, sheer fabrics, or lingerie. No artificial beauty filters, plastic skin, facial distortions, logos, text, or watermarks.",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/j_smeaton99/status/2135028649967697966",
+  "author": "@j_smeaton99",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HaElPNga4AABALK.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HaElPNga4AABALK.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "keelrouter/awesome-image-prompts",
+   "gpt-image",
+   "chatgpt"
+  ],
+  "likes": 14,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "Midjourney V9 × 电影感生物朋克风格模板（可替换主体）",
+  "body": "film still. Epic biopunk science fiction adventure. \"your subject here\", magnificent believable extraterrestrial worldbuilding, original sophisticated bioengineered design, biologically plausible organic anatomy, authentic organic and mechanical material textures, exquisite practical production design, physically convincing proportions, natural imperfections, realistic environmental interaction, sophisticated cinematic composition, ultra realistic photographic detail. Color palette: #202B29, #526D65, #96758F, #C6A48A, #DCE5DD. Sophisticated cinematic contrast, deep forest-charcoal shadows, desaturated mineral-green midtones, elegant muted-orchid accents, warm champagne-clay transitions, luminous mist-silver highlights, soft rain-filtered daylight and motivated organic architectural illumination, delicate optical bloom, subtle highlight halation, fine organic 35mm film grain, authentic ARRI Alexa Mini LF cinematography with Cooke Anamorphic/i Full Frame lens character, refined optical softness, natural depth of field, realistic atmospheric scattering, smooth highlight roll-off, sophisticated biopunk science fiction film grading, seamless practical creature effects and environmental integration, absolute live-action photographic realism --ar 16:9 --v 9",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/92digitalartArt/status/2135133220303700429",
+  "author": "@92digitalartArt",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/media/HaFfczQXcAANpLS.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HaFfczQXcAANpLS.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaFfb_jXoAA980-.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaFfbR7XAAAZHyB.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaFfaXCWoAAMXGb.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "keelrouter/awesome-image-prompts",
+   "midjourney"
+  ],
+  "likes": 7,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "Midjourney 圣诞墨线插画 sref 4216930361 分享：四格圣诞场景提示词",
+  "body": "Prompt: 1/4\nSanta, a broad cheerful adult man in his sixties with a thick ivory beard, a short russet-red delivery coat, olive-green mittens, cream fur cuffs and heavy dark boots, caught halfway through untangling an enormous string of Christmas lights beside his loaded red sleigh. Low three-quarter full-body view, one boot planted on a parcel while he lifts both arms into a broad asymmetric loop of glowing amber bulbs, his face clearly readable in the middle of the tangle, one raised eyebrow and a stubborn amused grin. The sleigh and three boldly wrapped gifts form a low supporting shape behind him. Expressive festive cartoon illustration, confident black ink contours, tapered hatch marks, softly painted tactile volume, warm ochre and russet with olive and deep teal accents, broad ivory background and a compact soft ground shadow, a strong complete silhouette, no lettering --sref 4216930361 --v 9 --ar 4:5\n\n Prompt: 2/4\nAn adult Christmas baker aged 48 with deep brown skin, swept-back dark curls and an exuberant smile, wearing an opaque deep-teal dress, a cream apron and rolled russet sleeves, presenting a monumental glossy Christmas pudding on a broad brass platter. Medium three-quarter portrait from slightly below, her face and both hands visible behind the platter, the dark rounded pudding large in the foreground with thick ivory sauce spilling down one side, bright red cherries and two crisp holly leaves crowning the top. A few orange-peel curls and crumbs sit along the platter edge. Characterful illustrated Christmas food advertisement, clean expressive black ink, delicate short hatching, richly painted pastry texture and soft rounded facial shading, warm copper and ochre highlights, broad ivory-white background with a small festive star accent, no lettering --sref 4216930361 --v 9 --ar 4:5\n\n Prompt: 3/4\nA tall broad-shouldered snowman with a crooked carrot nose, two raised charcoal eyebrows and a long plum waistcoat over his rounded snow body, wearing a loosely knotted deep-teal scarf and holding an enormous steaming cup of hot chocolate at arm's length with a pair of long wooden serving tongs. Full-body side view with his head turned towards the viewer in a deeply suspicious comic expression, one branch hand bracing the tongs while the other carefully lifts a toasted marshmallow towards the cup. A few golden biscuit stars rest in an open red tin near his feet. Playful Christmas cartoon illustration with an expressive mature character design, clean tapered black contours, fine hatching and softly brushed dimensional shading, cool ivory snow against warm ochre cocoa light, russet and olive accents, spacious pale background and a crisp readable silhouette, no lettering --sref 4216930361 --v 9 --ar 4:5\n\n Prompt: 4/4\nAn enormous clear glass Christmas bauble suspended from a thick russet velvet ribbon, its lower half containing a tiny elaborate holiday bakery built from golden shortbread, dark gingerbread walls, ivory icing cornices and translucent candied-orange windows. Close three-quarter object view from just above the glass rim, the whole round bauble and its sculpted brass cap visible, an oversized copper baking tray emerging from the bakery doorway with a spiral cinnamon bun, small icing-sugar drifts settling inside the curved glass. Strong warm interior glow against crisp olive evergreen sprigs tied around the cap. Whimsical festive advertising illustration, precise black ink edges with tapered crosshatching, softly painted tactile volume and broad clean ivory-white surroundings, warm ochre and copper, deep teal shadows, bright curved glass reflections and carefully separated edible details, no lettering --sref 4216930361 --v 9 --ar 4:5",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/tisch_eins/status/2135027540045496801",
+  "author": "@tisch_eins",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/media/HaEkOSIW4AACFEP.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HaEkOSIW4AACFEP.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaEkOgBWwAEwsZg.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaEkOtoWMAE_dBp.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaEkO7XWIAApou7.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "keelrouter/awesome-image-prompts",
+   "midjourney"
+  ],
+  "likes": 8,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "GPT Image：樱花园中戴藏青棒球帽的韩系女孩肖像（保留参考人脸）",
+  "body": "Create a beautiful, realistic Korean-style girl portrait.She is standing gracefully in a pretty outdoor garden.\nShe has long, silky, open black hair.\nShe is wearing a stylish navy blue baseball cap.Her outfit is a trendy oversized blue hoodie with white trousers.Add cute silver earrings and a stylish white shoulder bag.\nOne hand gently touches the cap while posing naturally.Keep her face similar to the provided reference image.Add beautiful pink cherry blossoms in the background.Use soft lighting, realistic details and professional photography, vertical 9:16",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/Aiwithmaha/status/2134979735616946548",
+  "author": "@Aiwithmaha",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HaD4pPBbEAATiQl.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HaD4pPBbEAATiQl.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "keelrouter/awesome-image-prompts",
+   "gpt-image",
+   "chatgpt"
+  ],
+  "likes": 8,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "Midjourney V9 四格分镜：圣诞老人驾驶 1950 年代红色敞篷车穿行雪夜城市（1950 年代汽车广告插画风）",
+  "body": "Prompt: 1/4\nSanta, an adult man in his sixties with a broad white beard, a belted red winter coat, ivory gloves and round brass spectacles, driving a long unbranded cherry-red 1950s convertible with extravagant chrome tail fins and a cream interior through a snowy city of art deco department stores, low three-quarter exterior view, the red convertible stretches across the foreground beneath a tall illuminated department-store window, Santa stands beside the open driver's door loading one enormous cream gift box into the rear seat, chrome tail fins mirror the snow and street lamps, luxurious 1950s automotive advertising illustration, glossy lacquer and crisp chrome painted in gouache, elegant long curves, dark pine-green night and warm ivory snow with brilliant red accents, dramatic low winter lighting, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5\n\n Prompt: 2/4\nSanta, an adult man in his sixties with a broad white beard, a belted red winter coat, ivory gloves and round brass spectacles, driving a long unbranded cherry-red 1950s convertible with extravagant chrome tail fins and a cream interior through a snowy city of art deco department stores, close waist-up view from the passenger seat, Santa laughs behind the huge ivory steering wheel as cold wind lifts the end of his red hat, wrapped parcels fill the rear seat and snowflakes streak past glowing shop windows, his face and ivory gloves remain the strong center, luxurious 1950s automotive advertising illustration, glossy lacquer and crisp chrome painted in gouache, elegant long curves, dark pine-green night and warm ivory snow with brilliant red accents, dramatic low winter lighting, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5\n\n Prompt: 3/4\nSanta, an adult man in his sixties with a broad white beard, a belted red winter coat, ivory gloves and round brass spectacles, driving a long unbranded cherry-red 1950s convertible with extravagant chrome tail fins and a cream interior through a snowy city of art deco department stores, high oblique view above a snowy intersection, the long red car turns in a broad arc between two art deco buildings, its headlights describe warm cones and the chrome fins leave bright reflected curves in the wet road, Santa's red hat remains visible in the cream cabin, luxurious 1950s automotive advertising illustration, glossy lacquer and crisp chrome painted in gouache, elegant long curves, dark pine-green night and warm ivory snow with brilliant red accents, dramatic low winter lighting, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5\n\n Prompt: 4/4\nSanta, an adult man in his sixties with a broad white beard, a belted red winter coat, ivory gloves and round brass spectacles, driving a long unbranded cherry-red 1950s convertible with extravagant chrome tail fins and a cream interior through a snowy city of art deco department stores, low full-body view beside the stopped convertible, Santa carries the enormous cream parcel up three snow-covered steps towards a warmly lit doorway where two adults wait, the parked red car fills the lower edge with a shining tail fin and soft golden interior light, luxurious 1950s automotive advertising illustration, glossy lacquer and crisp chrome painted in gouache, elegant long curves, dark pine-green night and warm ivory snow with brilliant red accents, dramatic low winter lighting, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/tisch_eins/status/2135087929772978212",
+  "author": "@tisch_eins",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/media/HaFbJNGW0AA1Ohr.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HaFbJNGW0AA1Ohr.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaFbJh7XEAAe8tt.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaFbJx9W8AAebLB.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaFbKCQWUAEyGRw.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "keelrouter/awesome-image-prompts",
+   "midjourney"
+  ],
+  "likes": 6,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "GPT Image 2.6 用丝绸画中国山水：青绿山水 × 纤维艺术 × 有机超现实主义",
+  "body": "東方治癒夢境 × 青綠山水 × Textile Art 纖維藝術 × Organic Surrealism 有機超現實主義。\n\n每張獨立構思一處無人棲居的東方夢境，從山川、湖泊、竹林、溪谷、水鄉或雲海中自由選取景物。\n\n以柔軟絲綢自然垂落、堆疊與舒展的形態構成連綿山脈，布料的褶皺直接形成山勢與谷地，輕薄半透明的纖維構成山間流動的雲霧。\n\n利用中國青綠山水的散點透視、虛實相生與疏密節奏組織景物，少量古典建築依山水形勢自然點綴。\n\n根據夢境自由選擇清雅的東方色彩，以柔和漫射光呈現絲綢細膩的纖維、自然垂墜感與柔潤光澤。\n\n保留開闊的視覺休息區，讓整個世界彷彿由柔軟的夢編織而成，寧靜、空靈、舒展。\n\n9:16 直式，逐張獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/DeepBlueX0/status/2134821641230438624",
+  "author": "@DeepBlueX0",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HaBo9fDaUAAppYJ.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HaBo9fDaUAAppYJ.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaBo9fCaMAAH0W7.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaBo9fDbkAAjMkk.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "keelrouter/awesome-image-prompts",
+   "gpt-image"
+  ],
+  "likes": 4,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "Midjourney V9 四格分镜：圣诞老人在雪原路边餐厅喝咖啡（1950 年代圣诞咖啡广告插画风）",
+  "body": "Prompt: 1/4\nSanta, an unmistakably adult broad cheerful man in his sixties with a thick white beard, a cherry-red wool delivery coat, cream shearling cuffs, a green checked scarf and heavy black boots, at a red-and-cream roadside diner with chrome booths and immense frosted windows in the snowy far north, wide low exterior view, Santa pushes through the diner's illuminated door with one hand while a huge snow-covered sack tilts on his shoulder, his long red sleigh rests beside a turquoise snowdrift and warm window light cuts broad rectangles across the blue road, 1950s illustrated Christmas coffee advertisement, confident warm gouache brushwork, polished chrome highlights, cherry red and vanilla cream against turquoise winter shadows, generous expressive character design, tactile wool and steaming coffee, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5\n\n Prompt: 2/4\nSanta, an unmistakably adult broad cheerful man in his sixties with a thick white beard, a cherry-red wool delivery coat, cream shearling cuffs, a green checked scarf and heavy black boots, at a red-and-cream roadside diner with chrome booths and immense frosted windows in the snowy far north, medium view across the chrome counter, Santa leans both gloved hands on the edge and grins at a forty-year-old server in a teal uniform pouring black coffee into an oversized cream mug, curling steam rises between their clearly readable faces and the frosted window, 1950s illustrated Christmas coffee advertisement, confident warm gouache brushwork, polished chrome highlights, cherry red and vanilla cream against turquoise winter shadows, generous expressive character design, tactile wool and steaming coffee, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5\n\n Prompt: 3/4\nSanta, an unmistakably adult broad cheerful man in his sixties with a thick white beard, a cherry-red wool delivery coat, cream shearling cuffs, a green checked scarf and heavy black boots, at a red-and-cream roadside diner with chrome booths and immense frosted windows in the snowy far north, straight overhead view of Santa's red sleeves around a breakfast setting, one enormous cream mug of dark coffee, golden star-cut toast, a glossy poached egg and a folded green checked scarf, the diner's red tabletop curves into a bold graphic oval, scattered crumbs catch the hard warm light, 1950s illustrated Christmas coffee advertisement, confident warm gouache brushwork, polished chrome highlights, cherry red and vanilla cream against turquoise winter shadows, generous expressive character design, tactile wool and steaming coffee, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5\n\n Prompt: 4/4\nSanta, an unmistakably adult broad cheerful man in his sixties with a thick white beard, a cherry-red wool delivery coat, cream shearling cuffs, a green checked scarf and heavy black boots, at a red-and-cream roadside diner with chrome booths and immense frosted windows in the snowy far north, wide view from inside the diner through a clear patch in the frosted glass, Santa climbs into his red sleigh carrying the cream travel mug, the server waves from the doorway and the first peach sunrise spreads above the turquoise snow, warm foreground chrome frames the departure, 1950s illustrated Christmas coffee advertisement, confident warm gouache brushwork, polished chrome highlights, cherry red and vanilla cream against turquoise winter shadows, generous expressive character design, tactile wool and steaming coffee, single complete illustration, no lettering, no logos, no watermark --v 9 --ar 4:5",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/tisch_eins/status/2134906735420653700",
+  "author": "@tisch_eins",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/media/HaC2WW6WkAErcWe.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HaC2WW6WkAErcWe.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaC2WlHWMAAneSq.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaC2W3oWMAAk3Vk.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaC2XIFXAAA1Qy4.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "keelrouter/awesome-image-prompts",
+   "midjourney"
+  ],
+  "likes": 4,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "GPT Image 2.6 空房间布置：同一房间的 cozy / modern / budget 三种风格提示词（作者自回）",
+  "body": "Cozy: \"Furnish this exact empty living room in a cozy style: a soft beige sofa with chunky knit blankets and pillows, a round wool rug, a wooden coffee table with a mug and candles, warm floor lamp, a few plants, framed art on the wall, warm evening light. Keep the room itself exactly the same: same walls, same window, same radiator, same wood floor, same ceiling light, same camera angle. Realistic photo. No text, no watermark.\"\n\nModern: \"Furnish this exact empty living room in a clean modern style: a low grey sofa, a black-and-white abstract print, a white marble coffee table, a sleek black floor lamp, a tall plant, a minimal media console, bright and uncluttered. Keep the room itself exactly the same: same walls, same window, same radiator, same wood floor, same ceiling light, same camera angle. Realistic photo. No text, no watermark.\"\n\nBudget: \"Furnish this exact empty living room on a small budget: a simple flat-pack style futon sofa, a basic rug, a small folding side table, a plain floor lamp, a cheap bookshelf with a few books, and a potted plant. Simple, tidy and affordable looking. Keep the room itself exactly the same: same walls, same window, same radiator, same wood floor, same ceiling light, same camera angle. Realistic photo. No text, no watermark.\"",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/Grokerspaniel/status/2135103020547662089",
+  "author": "@Grokerspaniel",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2134219485079040001/img/YllYKfKfavm-SzYf.jpg",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2134219485079040001/vid/avc1/1080x1080/cCzAoq0Wc8kkj2sP.mp4?tag=29",
+  "tags": [
+   "keelrouter/awesome-image-prompts",
+   "gpt-image",
+   "chatgpt"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "你与你的图腾动物：根据照片气质匹配动物并生成时尚大片（GPT Image 2.5 / Adobe Firefly，作者自回）",
+  "body": "Analyze the face shape, facial structure, eyes, expression, and overall atmosphere of the attached photo of me and select an actual animal that I resemble the most. \n Create a high-end fashion pictorial where I sit alongside the selected animal, looking at the camera with the same expression, in the same direction, and with a similar posture. \n The animal should maintain its actual size and appearance, and I will wear luxurious clothing inspired by the fur color and texture of the animal.\nIt should be clear to anyone that we are strangely similar. \n Maintain my facial features and identity to the maximum extent and excessive beautification is prohibited. \n Professional studio shooting, natural skin texture, sophisticated lighting, hyperrealism, 4:5 aspect ratio - reveal the animal in image form without letting me know in advance.",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/icreatelife/status/2135183947038417347",
+  "author": "@icreatelife",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HaGye-fWUAAS4Gl.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HaGye-fWUAAS4Gl.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "keelrouter/awesome-image-prompts",
+   "gpt-image"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "12s Pure T2V Tokyo Christmas Night POV Walk with Intentional Camera Flaws (Full JP Prompt)",
+  "body": "クリスマスの東京。イルミネーションが輝く夜の街を、彼女と二人で歩いている。\n\n彼氏が自分のスマートフォンで、何気なく彼女を撮影している一人称視点の動画。\n\n彼女は少し前を歩きながら、ふと振り返り、自然な笑顔でカメラに話しかける。\n\nスマートフォン特有の夜間撮影のノイズ、暗部のざらつき、イルミネーションに反応する自動露出のわずかな揺れ、オートフォーカスの一瞬の迷いを再現する。\n\n歩くたびに生じる自然な手ブレ。彼女が突然動いたとき、カメラは半拍遅れて追いかける。\n\n肌の質感は自然に。過度な美肌補正、人工的な照明、完璧すぎる構図、映画のようなカメラワークは避ける。\n\n冬の街の環境音、足音、行き交う人々の声。\n\n恋人同士の何気ない思い出が、スマホのカメラロールに残っているような映像。\n\n縦型9:16、12秒、ノーカット、ワンテイク。",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/Preda2005/status/2135168943186690195",
+  "author": "@Preda2005",
+  "model": "Muse Video 2",
+  "img": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135168943186690195-preview.webp",
+  "imgs": [
+   "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135168943186690195-preview.webp"
+  ],
+  "video": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135168943186690195-video.mp4",
+  "tags": [
+   "mofa-si/awesome-muse-video-2-videos",
+   "Muse Video 2"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "video"
+ },
+ {
+  "title": "25s Unbroken Sci-Fi Feature-Film Acting Monologue: Rover Driver Saying Goodbye (MJ V9 + Prompt)",
+  "body": "[Image 1] is a frame from a science-fiction feature film. Make the 25-second scene it belongs to, beginning on the exact frame of Image 1 and keeping its people, faces, clothes, place, light and colour. One single continuous shot with no cuts: it holds the frontal close-up of Image 1, screen light on her wet skin, and barely moves. A rover driver on the last shift of a fifteen-year mission talks to her machine on another world as she parks it for good. Spoken lines: She: \"Okay, old girl. Last hill.\" She watches. \"Ninety days, they gave you. Fifteen years.\" A small proud laugh. \"Park facing east. No. East. There.\" She breathes out. \"You'll get the sunrise.\" Her finger hovers. \"I'm switching your heater off now.\" Her eyes shine. \"Good girl.\" Award-level screen acting, completely believable: small and unforced, the thought arriving in the eyes before each line, breath catching, voices low and natural with real pauses, nothing theatrical. Shot on RED V-RAPTOR with a Laowa Argus spherical lens, wide aperture, shallow depth of field: the eyes stay precisely focused, lights far behind become large soft round highlights, pores and wet skin texture stay visible, restrained handheld breathing with focus following small head movements. Each line is spoken once, clearly, in the order written, by the person named; the last word comes a few seconds before the end and the scene finishes in silence on a living face. Photoreal live action. Native production sound and the spoken voices only, no music. No captions, no subtitles, no titles, no added text; the camera and lens describe the image only. End on a lit frame that is still in motion.",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/maxescu/status/2135099680971514178",
+  "author": "@maxescu",
+  "model": "Muse Video 2",
+  "img": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135099680971514178-preview.webp",
+  "imgs": [
+   "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135099680971514178-preview.webp"
+  ],
+  "video": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135099680971514178-video.mp4",
+  "tags": [
+   "mofa-si/awesome-muse-video-2-videos",
+   "Muse Video 2"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "15s High-Fashion Menswear Lookbook with Kinetic Graphic Overlays (Full Prompt)",
+  "body": "15-second high-fashion lookbook video with animated graphic design overlays. Same man throughout: man in his mid-30s with dark hair, well groomed beard and mustache, black rectangular sunglasses, confident expression with occasional slight smile. Studio setting with continuous falling white particles. Bold black, white, and red graphic system: large sans-serif typography that animates in (slides, scales, and reveals), numbered looks, color blocks, abstract lines, grids, and barcodes that move and settle.\n\n0–1.5s: Full-body of the man standing in an oversized grey suit jacket and wide grey trousers over a black t-shirt, hands in pockets. Large white “01” animates in on the left. “FASHION LOOKBOOK” and “PARIS MILAN LONDON” appear above. Abstract white lines and a barcode slide into place on the dark grey background. Particles fall.\n\n1.5–3s: Medium shot, man in the grey suit turns his head. Massive white “HEIS” letters slam and scale into frame with red accent bars sliding across. Cut to close-up of his face as the text holds and subtle UI lines move.\n\n3–4.5s: Full-body of the man in a black leather bomber jacket and dark wide trousers, hands in pockets. Large white “02 LEATHER” text animates across the frame while geometric black and white panels and red blocks shift and lock into place.\n\n4.5–6s: Man walks forward in a cream ivory double-breasted suit. Large “03 IVORY” letters reveal and stretch across the background with marble and abstract shapes. Cut to side/back view in a burgundy leather jacket as “04 BURGUNDY” and red panels slide in and settle.\n\n6–7.5s: Close-up of the man smiling in the burgundy leather jacket as the text holds. Then close-up in a black/white/red sport racing jacket on a red background while “05 SPORT” and digital UI elements animate on screen.\n\n7.5–9s: Lower-body shot of black track pants with white side stripes and chunky sneakers on a red floor as graphic elements shift. Then the man crouches in a light-wash denim jacket and loose jeans while large white “06 DENIM” letters scale and lock behind him.\n\n9–11s: Side view of the man in a grey oversized coat with a long red scarf flowing. Full-body standing pose as large white “07 GRAPHITE” text and “FINAL LOOK” animate in with barcode and grid elements sliding into position.\n\n11–13s: Man walks then stands in a dark pinstripe double-breasted suit, white shirt, and black tie while large white “08 TAILORING” letters animate across the black background with a red bar sliding in from the top.\n\n13–15s: Final full-body of the man standing with arms crossed in a solid black suit. Big white “HEIS” text with a red vertical stripe animates and locks into place. Particles continue falling.\n\nThroughout: continuous white particles falling, clean studio lighting, sharp fashion editorial look, hard cuts between looks, all typography and graphic elements animate in with slide, scale, and reveal motion. No speech. Sound: driving electronic fashion track with deep bass, crisp percussion, and whooshes synced to the text and cut animations, playing the whole time. No dialogue.",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/rovvmut_/status/2135012923999506702",
+  "author": "@rovvmut_",
+  "model": "Muse Video 2",
+  "img": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135012923999506702-preview.webp",
+  "imgs": [
+   "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135012923999506702-preview.webp"
+  ],
+  "video": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2135012923999506702-video.mp4",
+  "tags": [
+   "mofa-si/awesome-muse-video-2-videos",
+   "Muse Video 2"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "25s Fast-Cut Sci-Fi Comedy Theatrical Trailer (~20 Shots from 1 MJ V9 Still + Prompt)",
+  "body": "[Image 1] is a frame from a feature film, a science-fiction comedy. Make its fast-cut 25-second theatrical trailer: about twenty shots, hard cuts, every shot in the world, design and palette of Image 1, building to a climax. Tone: funny from the first shot, quick comic timing, visual gags, dry spoken lines, real stakes played straight",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/maxescu/status/2134999097668968607",
+  "author": "@maxescu",
+  "model": "Muse Video 2",
+  "img": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134999097668968607-preview.webp",
+  "imgs": [
+   "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134999097668968607-preview.webp"
+  ],
+  "video": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134999097668968607-video.mp4",
+  "tags": [
+   "mofa-si/awesome-muse-video-2-videos",
+   "Muse Video 2"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "38s Eastern-Aesthetic Quanzhou Floral Headdress (Zanhua) Micro-Film (With Storyboard Prompt)",
+  "body": "第1段：大远景渔村全貌（蚵壳屋顶、渔船海面）→远景巷中他提花篮走来→中景推开老宅木门。清晨薄雾。\n第2段：全景小院奶奶晒渔网→中景奶奶抬头→祖孙相见，奶奶惊喜笑。\n第3段：中景他笨拙给奶奶簪花，手抖→手部特写一朵花掉地上→中景祖孙相视而笑。\n第4段：中景奶奶握住他的手手把手教簪花，簪花围渐成形→近景祖孙相视而笑。\n第5段（待补）：中景奶奶坐镜前、他身后扶肩→缓推奶奶近景，触花、眼眶泛红却笑着。\n第6段（待补）：大远景夕阳海边祖孙坐海堤，他靠奶奶肩望海，镜头缓拉远渐暗。",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/123dghas/status/2134960570487001598",
+  "author": "@123dghas",
+  "model": "Muse Video 2",
+  "img": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134960570487001598-preview.webp",
+  "imgs": [
+   "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134960570487001598-preview.webp"
+  ],
+  "video": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134960570487001598-video.mp4",
+  "tags": [
+   "mofa-si/awesome-muse-video-2-videos",
+   "Muse Video 2"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "video"
+ },
+ {
+  "title": "30s Golden-Hour IMAX Single-Take Documentary Gliding Through the Forbidden City (Full Prompt)",
+  "body": "【MUSE 单镜 30 秒主提示词：故宫黄金时刻纪录片】\n超写实 8K IMAX 纪录片影像，拍摄北京明清故宫（Gugong），为单次连续 30 秒不间断长镜头设计，要求画面在时间上极度稳定：零闪烁、零掉帧、零 AI 变形，物理规律严格一致。使用 ARRI Alexa 65 大画幅电影摄影机拍摄，35mm–50mm 平滑球面镜头质感，真 24fps，180 度快门角，ACEScct 自然电影级反差，细腻有机的银盐颗粒，暗部层次丰富，高光过渡干净。\n【锁定的物理常量】\n黄金时刻傍晚，低角度夕阳固定于西南偏西方向，仰角 14 度，投下细长清晰的斜影。持续微风严格锁定为从左至右 2.2 米 / 秒，以完全一致的方式吹动每一面旗帜、柳枝、袍角与香烟。建筑几何严格锁定：红色立柱笔直，墙体绝对垂直，黄琉璃屋顶左右对称，带窑烧陶瓷的光泽、发丝般的开片纹与真实的风化痕迹。没有现代游客，没有现代物件，没有突然的曝光跳变。\n【连续 30 秒单镜调度】\n00–03 秒：摄影机稳稳滑行在南北中轴线上方 90 米，笔直向北推向午门。下方是广阔对称、闪着光的黄琉璃屋顶海洋，在暖金阳光下铺开；屋脊小兽的剪影在清透的琥珀蓝天空中轮廓锐利，远处有北京特有的柔和薄霾。\n03–06 秒：阻尼平顺下降至 50 米；掠射阳光显出风化的红砖墙层、内凹的格子窗，以及高大城台两翼上手绘的青绿金彩画檐口。\n06–09 秒：低空流畅贴掠过双阙楼与墨玉色的金水河；白色石桥干净地拱在水面之上，水面泛着真实的多尺度风纹反光，严格从左向右移动，不出现频闪。\n09–12 秒：精确稳定的滑行，直接穿过午门中央石券门洞；厚重砖石拱壁以真实的视差从画面两侧快速掠过，投影深重，几何零变形。\n12–15 秒：不间断驶出，进入阳光充沛的巨大外朝广场；风化的灰色花岗岩地砖板缝清晰，拖着长长的斜影。远处汉白玉栏杆旁的仪仗丝绸旗幡，以同步的从左至右波浪状飘动。\n15–18 秒：匀速贴地滑轨，沿中央御道推进至太和门；两侧身着暗绛红与靛蓝丝袍的明清侍卫静立不动，手握仪仗戟，袍角被风轻轻掀起，同一方向向右。\n18–21 秒：平顺穿行于太和门廊下；两侧巨大的朱红木柱与铜箍柱础干净掠过，头顶雕金藻井与彩绘斗拱在暖色反弹光中清晰锐利。\n21–24 秒：广场展开，正对太和殿三层汉白玉台基；摄影机在推进中做 12 度的缓幅上摇，捕捉水晶般的石材纹理、雕龙螭首与泛光的铜香炉上的金光。\n24–27 秒：近距离滑过雕花汉白玉栏杆与一只冒烟的铜香炉；浅色檀香烟雾的细薄丝缕轻轻卷起，顺风平稳向右飘移，边缘柔和半透明，无块状噪点。\n27–30 秒：一个庄严的上升弧线揭示镜头，优雅升到太和殿重檐金顶上方，略微后拉，框入整条对称的金色宫殿轴线，尽头融进温暖的琥珀紫色暮霭，地平线稳定至最后一帧。\n二、Muse 单次直出 30 秒音频提示词（中文版）\n【MUSE 单镜 30 秒音频：杜比全景声纪录片声景】\n真实电影纪录片现场录音，96kHz/24bit 自然保真，-24 LUFS，无现代交通声，无合成嗡鸣，无突发音频断点。声学过渡与摄影机位置严格同步、物理准确，风向从左至右 2.2 米 / 秒：\n00–06 秒：开阔通透的高空风声掠过广袤瓦顶，下降过程中音高轻微降低，伴以燕翅拍击声微弱地在左右声场间移动。\n06–09 秒：静水轻拍雕花石岸，涟漪质感清晰，左声场有柔和的柳叶窸窣。\n09–12 秒：进入午门石券门洞时的自然声遮挡：高频平滑衰减约 6dB，温暖空旷的低中频拱顶共鸣（120–250Hz）包裹听者，夹杂极轻的远处脚步声残响。\n12–15 秒：骤然展开进入阳光外朝广场：红墙之间宽阔干燥的拍击回声（RT60 约 3.2 秒），伴有稀疏、有节奏的软底布靴踏在花岗岩上的脚步声。\n15–18 秒：贴地层次中，静止侍卫丝绸袍角的细微立体声摩擦、戟杆轻微的木质吱呀，以及同步轻响的旗幡拍动。\n18–21 秒：太和门斗拱下方短暂而亲密的木质顶棚共鸣，院中风声转柔。\n21–24 秒：开阔阳光下的汉白玉台基环境声，一声深沉庄严的古代铜磬从宫殿深处响起，泛音丰富、有机地绽放。\n24–27 秒：檀香阴燃的极轻嘶嘶声随微风自左向右掠过，与铜磬悠长的暖色余韵交织。\n27–30 秒：高空中暮色风势平顺回升，铜磬最后的庄严泛音自然消散，归于静谧。\n三、统一反向词（分别填入视频 / 音频负面框）\n视频反向词：闪烁、频闪、掉帧、卡顿、抖动、晃动、变形、建筑扭曲、立柱歪斜、屋顶融化、贴图滑动、烟雾沸腾、模糊、虚焦、低分辨率、CG 塑料感、虚幻引擎质感、过饱和、高光死白、暗部死黑、现代游客、现代汽车、电线、突然切镜、快速变焦、水印、文字。\n音频反向词：现代交通声、汽车喇叭、飞机嗡鸣、游客喧哗、快门声、电子合成器、激昂史诗鼓、预告片低音冲击、假风声、失真低频、削波、数码刺耳感、突然静音、爆音、嘶声。",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/Juntaohello/status/2134926417406415231",
+  "author": "@Juntaohello",
+  "model": "Muse Video 2",
+  "img": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134926417406415231-preview.webp",
+  "imgs": [
+   "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134926417406415231-preview.webp"
+  ],
+  "video": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134926417406415231-video.mp4",
+  "tags": [
+   "mofa-si/awesome-muse-video-2-videos",
+   "Muse Video 2"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "video"
+ },
+ {
+  "title": "12s Three-Angle Leather Jacket Luxury Fashion Triptych Loop (2 Ref Images + Prompt)",
+  "body": "Create a 12-second, 16:9 luxury outerwear film with synchronized sound. Use @Image1 for the same adult model, blunt black bob, freckles, black leather jacket, single silver snap and straight zipper throughout. Use @Image2 for the three-panel layout and lighting. Each panel is a separate moving camera angle on the same woman. Only the center shows her face.\n\n0-2s. Open full-screen on the black leather shoulder in motion. A streak of silver light races along the curved seam. On the first bass hit, two vertical cuts snap open to reveal the triptych from @Image2.\n\n2-6s. Left, track the leather grain. Center, she turns sharply over her shoulder and locks eyes with the lens. Her bob swings, then settles. Right, she takes one step away, seen from behind. Keep the panel edges crisp and still.\n\n6-9s. The center panel pushes the others off screen. Match cut from the glint in her eye to the silver collar snap. Pull back to the waist-up pose in @Image1 as she squares her shoulders.\n\n9-12s. Hold her gaze for one beat. She pivots past the lens. Her shoulder fills the frame, matching the opening seam, light and direction of movement for a seamless loop.\n\nCool ivory studio, deep blacks, tactile leather, natural skin, fine film grain. Original minimal 120 BPM runway beat, dry metallic clicks on cuts, soft leather creak on the turn. No speech, vocals, text, logos or face morphing.",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/nuruk_log/status/2134531472627474690",
+  "author": "@nuruk_log",
+  "model": "Muse Video 2",
+  "img": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134531472627474690-preview.webp",
+  "imgs": [
+   "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134531472627474690-preview.webp"
+  ],
+  "video": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134531472627474690-video.mp4",
+  "tags": [
+   "mofa-si/awesome-muse-video-2-videos",
+   "Muse Video 2"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Jolly Motion Guide: Six Looping Character Animations from One Reference Image",
+  "body": "IDENTITY BLOCK\nJolly, a small living creature about the size of a 3 year old child, not a toy or a doll. Keep him exactly as in the first frame: one rounded bean shaped body with no neck, light cream fur, smooth face plate, glossy black bead eyes, soft pink blush, tiny closed smile, mitten paws, stubby legs, no ears, no nose, no tail. The camera is locked and does not move or zoom. Plain clean studio background, nothing else in frame. Movements are small, soft and eased, scaled to his short limbs, never stretched to human proportions. His face stays smooth and never wrinkles, his eyes stay the same size, his mouth stays a tiny closed smile. He does not sway side to side. He ends in exactly the same pose and position as the first frame.\n\nWAVE\n0 to 1 second: he looks right at the viewer, happy to see them. 1 to 3.5 seconds: he raises one paw up beside his head, palm facing out, and waves twice, small and slow and friendly. 3.5 to 5 seconds: he lowers the paw back down to his side and stands still.\n\nWALK (6s)\n0 to 0.5 seconds: he turns to his left. 0.5 to 2.5 seconds: he takes three short steps to the side with a gentle weight shift from foot to foot, his body tipping very slightly with each step. 2.5 to 3.5 seconds: he turns around in a small curve. 3.5 to 5.5 seconds: he walks three short steps back to exactly where he started. 5.5 to 6 seconds: he turns to face the viewer again and stands still.\n\nCURIOUS\n0 to 1 second: he stands still facing the viewer. 1 to 1.5 seconds: his eyes catch something interesting just off frame to the left. 1.5 to 3 seconds: he tilts his whole body to one side like a puppy tilting its head, takes one small step toward it, and gives one slow blink. 3 to 3.8 seconds: he holds the tilt for a moment, wondering. 3.8 to 5 seconds: he straightens up, steps back to where he started and faces the viewer again.\n\nEXCITED\n0 to 1 second: he stands still facing the viewer. 1 to 1.5 seconds: he sees something wonderful right in front of him and his eyes close into happy upturned arcs, like ^^. 1.5 to 3.5 seconds: he claps his mitten paws together quickly three times in front of his chest and does a happy little stomp in place, left foot then right foot, his feet staying on the ground. 3.5 to 4.2 seconds: his eyes open again, still delighted. 4.2 to 5 seconds: his paws go back to his sides and he stands still, facing the viewer.\n\nSHY\n0 to 1 second: he stands still facing the viewer. 1 to 2 seconds: he gets bashful and brings both paws up to his cheeks. 2 to 3.5 seconds: he tucks himself in a little and turns his body slightly away, his eyes glancing back at the viewer. 3.5 to 5 seconds: he slowly turns back to face the viewer and lowers his paws to his sides.\n\nTURNAROUND\n0 to 5 seconds: he turns slowly in place a full 360 degrees with small shuffling steps, arms relaxed at his sides: first his side, then his smooth rounded back with no tail, then his other side, and he ends facing the viewer, standing still.",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/MeatMETAc/status/2134472889332089044",
+  "author": "@MeatMETAc",
+  "model": "Muse Video 2",
+  "img": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134472889332089044-preview.webp",
+  "imgs": [
+   "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134472889332089044-preview.webp"
+  ],
+  "video": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134472889332089044-video.mp4",
+  "tags": [
+   "mofa-si/awesome-muse-video-2-videos",
+   "Muse Video 2"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "30s Continuous FPV Cliff Plunge Over Red Sandstone Canyon & Desert",
+  "body": "A single physically continuous 30-second forward FPV flight\nOVER THE EDGE of a colossal red sandstone plateau, plunging\ninto a deep desert canyon and flying out over an immense\ngolden desert in northwestern China.\n\nOne uninterrupted real-time shot from beginning to end.\n\n0–2 seconds: From the first frame the camera is racing forward\njust 20 cm above a fractured crimson sandstone plateau.\nRust-red gravel, jagged stones and golden sand streak past\nboth edges. Directly ahead the entire plateau abruptly\nENDS in empty air.\n\n2–4 seconds: Shoot straight off the precipice without slowing\ndown. The ground vanishes beneath the viewer. In one smooth,\nstomach-dropping forward pitching move, look STRAIGHT DOWN\nthe face of a tremendous vertical cliff toward a tiny winding\ngolden dry riverbed hundreds of meters below.\n\n4–13 seconds: PLUNGE downward like a stone, accelerating\nbeside the towering sandstone cliff at arm's length.\nThe immense layered red rock wall always on the LEFT,\nthe enormous open chasm on the RIGHT.\n\nStay beside the cliff, never touching the rock.\nAncient sandstone layers and jagged ledges rush UP past\nthe lens with tremendous parallax. Streaks of sunlit dust\npeel away. The golden sandy canyon floor rushes closer\nat terrifying speed.\n\n13–15 seconds: Just before reaching the ground smoothly\npull out of the dive in a fast powerful swooping arc\nthrough a thin wisp of desert dust and skim barely 30 cm\nabove the same golden dry riverbed.\n\n15–18 seconds: Race straight ahead following the winding\nsandy riverbed. Bank right around a massive red sandstone\nbuttress and rocket through a narrow twisting canyon.\nTowering sculpted walls fly backward past both sides\nof the lens. Alternating sunlight and shadow flash across\nthe sand.\n\n18–20 seconds: A gigantic natural sandstone arch appears\ndirectly ahead. Fly straight THROUGH its enormous opening\nat full speed, passing beneath the massive stone ceiling.\n\nThe confined canyon suddenly opens wide into a breathtaking\npanorama of endless golden sand dunes, isolated crimson\nsandstone towers and distant layers of immense red mountains\nbeneath a pale blue desert sky.\n\n20–30 seconds: Keep travelling FORWARD and UP in the very\nsame shot, smoothly climbing above this exact desert basin.\n\nKeep a monumental flat-topped sandstone mesa centered and\nvisible continuously ahead. The same winding dry riverbed\nand nearest golden dunes recede down the lower edge of\nthe frame as we climb, revealing wider and wider views\nof the immense desert stretching across the horizon.\n\nLong afternoon shadows fall across thousands of sculpted\nsand dunes. Fine wisps of sand drift over their golden\ncrests. Distant mountains fade into soft amber haze.\n\nKeep climbing forward through the final frame.\n\n14mm ultra-wide action camera, natural late afternoon\nsunlight from the front-left, crimson sandstone, burnt\norange rock, golden sand, cool natural shadows,\nphotorealistic expedition cinematography, realistic gravity,\nnatural inertia and authentic motion blur.\n\nOne physically continuous flight through the same landscape.\nAll new scenery is revealed through actual camera movement.\nThe terrain remains completely stable.\n\nNo cuts, no time jumps, no teleportation, no artificial zoom,\nno fade or freeze, no landscape transformation, no people,\nno animals, no vehicles, no drone parts, no buildings,\nno roads, no lettering, no music, no speech.\n\nSound is dry desert wind building into a tremendous wind\nroar during the plunge, giving way to deep canyon echoes\nand finally soft expansive wind above the open desert.",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/okz_mo/status/2134364477521121485",
+  "author": "@okz_mo",
+  "model": "Muse Video 2",
+  "img": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134364477521121485-preview.webp",
+  "imgs": [
+   "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134364477521121485-preview.webp"
+  ],
+  "video": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134364477521121485-video.mp4",
+  "tags": [
+   "mofa-si/awesome-muse-video-2-videos",
+   "Muse Video 2"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Before & After MMA Training Single Hard-Cut R2V Continuity Test",
+  "body": "=== VIDEO & REFERENCE CONSISTENCY ===\n\nVertical 9:16 ultra-realistic iPhone video, 11.9 seconds, 30 FPS. Authentic TikTok-style before-and-after MMA training video, consisting of two consecutive shots separated by a single hard cut.\n\nUse the attached image as the exact visual reference and starting frame. Preserve the woman's facial identity, facial proportions, skin tone, athletic body shape, hairstyle, clothing and physical characteristics throughout both sequences.\n\nMaintain the same oversized charcoal-black cropped sweatshirt, fitted black athletic shorts, white crew socks and white sneakers. Do not redesign, beautify or modify her appearance.\n\n=== ACTION & NATURAL MOVEMENT ===\n\nBEFORE MMA TRAINING (0–6s):\n\n0–1s: She starts close to the camera, leaning forward with one arm extended toward the phone as if she has just started recording. She looks directly into the lens with a relaxed, neutral expression.\n\n1–2.5s: She straightens her posture and takes several small steps backward, revealing her full athletic outfit. Her arms hang naturally beside her body as she briefly looks downward before returning her gaze toward the camera.\n\n2.5–4s: She slowly rotates her body into a side and three-quarter rear pose, casually looking back toward the camera over her shoulder. Her arms remain relaxed, and her weight shifts naturally between her legs.\n\n4–6s: She continues rotating until she faces the camera again. Her hair swings naturally with the momentum of the turn. She finishes with a small, genuine smile and relaxed posture.\n\nHARD CUT — AFTER MMA TRAINING (approximately 6s):\n\n6–8s: The same woman stands facing the stationary camera immediately after an intense MMA training session. Her hair is noticeably messy, partially tied into a loose, disheveled bun, with damp strands falling across her forehead and cheeks. She wears black MMA training gloves and a black mouthguard. Her arms hang heavily beside her body, and she looks visibly exhausted.\n\n8–10s: She slowly rotates into a three-quarter side and rear pose, looking back toward the camera with a tired expression. Her movements are slightly slower and heavier than in the first sequence. Her shoulders remain relaxed, and her chest moves subtly with post-workout breathing.\n\n10–11s: She turns back toward the camera and raises both gloved hands into a casual, playful shrug, as if acknowledging how exhausted and messy she looks. She tilts her head slightly and begins smiling.\n\n11–11.9s: She walks toward the camera, leans forward and smiles widely, revealing her black mouthguard. Her sweaty face and messy hair become clearly visible in close-up. She extends one arm toward the phone to stop recording. The video ends abruptly.\n\n=== POST-WORKOUT SWEAT & FATIGUE REALISM ===\n\nThe difference between the before and after sequences must be immediately noticeable but completely natural.\n\nAfter training, her forehead, temples, nose, cheeks, upper lip, neck and exposed abdomen have a realistic, uneven layer of perspiration. Include tiny individual sweat droplets, irregular moist highlights, slightly flushed cheeks and damp hair strands sticking naturally to her skin.\n\nSweat must interact physically with the overhead lighting, producing small specular reflections rather than an artificial glossy skin effect.\n\nHer hair appears genuinely disheveled from intense physical activity, with loose strands, uneven volume and damp sections. Her facial expression conveys believable physical exhaustion combined with playful satisfaction.\n\nInclude subtle heavy breathing through natural chest and shoulder movements, slightly lowered eyelids and relaxed facial muscles.\n\nNo exaggerated sweat, artificial water spray, oily plastic-looking skin or theatrical exhaustion.\n\n=== CAMERA REALISM ===\n\nAuthentic stationary iPhone camera positioned on a stable surface at approximately waist height, with a slightly upward-facing angle and imperfect framing.\n\nBoth sequences use a fixed, ordinary smartphone perspective. The subject changes size within the frame only by physically moving toward or away from the camera.\n\nAllow a slight difference in camera angle and positioning between the two sequences, consistent with separately recorded before-and-after clips.\n\nInclude subtle natural motion blur during body rotations, realistic smartphone lens distortion and minor camera movement when she reaches toward the phone at the beginning and end.\n\nNo cinematic camera movements, artificial zoom, tracking shots or professional stabilization.\n\n=== HUMAN REALISM & PHYSICS ===\n\nNatural irregular blinking, subtle eye movements, realistic facial muscle transitions and slightly asymmetrical expressions.\n\nEvery step, body rotation and gesture must include believable weight transfer, natural joint movement, realistic balance and physical inertia.\n\nHer hair reacts naturally to gravity and body rotations, with individual strands moving independently. Her sweatshirt folds and shifts naturally around her torso and arms.\n\nThe MMA gloves maintain consistent shape, material and positioning throughout the second sequence. The black mouthguard remains anatomically positioned inside her mouth and becomes clearly visible during her final smile.\n\nPreserve realistic athletic muscle definition and consistent body proportions throughout both sequences.\n\n=== ENVIRONMENT, LIGHTING & IMAGE QUALITY ===\n\nOrdinary indoor changing-room atmosphere with cream-colored walls, a brown wooden door, simple ceiling panels and warm overhead artificial lighting.\n\nThe first sequence features a light-colored tiled floor and wooden furniture partially visible on the right. The second sequence takes place in a similar room with a brown patterned floor and a slightly different camera angle.\n\nPreserve the mundane, imperfect appearance of a real indoor training facility. No cinematic environment or staged background.\n\nAuthentic iPhone image quality with mild digital compression, realistic smartphone sharpening, subtle noise, natural skin texture and occasional motion softness.\n\nNo beauty filters, skin smoothing, artificial background blur, cinematic color grading or professional studio lighting.\n\n=== AUDIO LAYER (COMPLETELY SILENT) ===\n\nGenerate the entire video with no audio. No dialogue, singing, lip-syncing, footsteps, heavy breathing sounds, clothing rustle, glove friction, phone handling sounds, environmental sounds or background music.\n\nAll breathing and physical movements remain visually realistic but completely silent. Music will be added separately in post-production.\n\n=== STRICT CONSISTENCY & NEGATIVE CONSTRAINTS ===\n\nNo facial identity drift, face morphing, body deformation, changing body proportions, unnatural fingers, distorted gloves, disappearing mouthguard, robotic movements, exaggerated expressions, artificial sweat, floating hair or flickering textures.\n\nOnly one abrupt hard cut between the before-training and after-training sequences. No transition effects, slow motion, speed ramps, captions, text, watermarks or overlays.\n\nThe final result must look indistinguishable from an authentic TikTok before-and-after MMA training video recorded by the exact woman in the attached reference image, showing her transformation from fresh and composed to sweaty, exhausted, messy-haired and genuinely happy after training.",
+  "cat_hint": "",
+  "source": "daily-github",
+  "source_url": "https://x.com/chrisonss/status/2134352487024849005",
+  "author": "@chrisonss",
+  "model": "Muse Video 2",
+  "img": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134352487024849005-preview.webp",
+  "imgs": [
+   "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134352487024849005-preview.webp"
+  ],
+  "video": "https://bibigpt-apps.chatvid.ai/awesome/muse-video-2/2134352487024849005-video.mp4",
+  "tags": [
+   "mofa-si/awesome-muse-video-2-videos",
+   "Muse Video 2"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ }
+]
