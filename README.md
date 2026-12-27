@@ -73,6 +73,7 @@ ai-boost 英文镜像（与中文版同文，避免跨语言重复）。
 | CHENJIAMIAN/awesome-chatgpt-prompts-zh-CN（中文译本） | CC0 1.0 | 668 | 文字 668（去重后） |
 | ai-boost/awesome-prompts（文字类·中文） | GPL-3.0 | 2,358 | 文字 2,358 |
 | Popost 复刻模板目录 | Popost License（Apache-2.0+附加条款） | 204 | 复刻模板 204（目录索引） |
+| museaigen/awesome-muse-prompts（Muse AI Generator gallery，2026-12-27 Songyu 点名抓取） | MIT（提示词与媒体版权归原作者，逐条回链） | 130 | 做图 12 / 做视频 118（gallery 共 132，2 条与站内重复未收） |
 
 Popost 条目（2026-12-17 Songyu 定：自己团队用、不卖钱）：顶部切换新增「🧩 复刻模板」，
 数据 `data-src/popost.json`（社区模板 199 + 通用模板 5，中文名/简介/适用场景/平台分类）。
