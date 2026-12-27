@@ -139,6 +139,32 @@ footer a.xlink,footer a.ghlink{background:none;color:var(--ink);font-weight:800;
  .quick button{flex:none}
  .headline{padding-top:22px}
 }
+
+/* skill polish 2026-12-27: baseline-ui秩序 + Emil动效 */
+:root{--ease-out:cubic-bezier(0.23,1,0.32,1);--ease-drawer:cubic-bezier(0.32,0.72,0,1)}
+aside.side{height:100dvh}
+#kindSeg button span,.cat span,.toolbar .hint,#stats,footer{font-variant-numeric:tabular-nums}
+.headline h1,.toolbar h2,.dlg h3{text-wrap:balance}
+.headline p,.card p{text-wrap:pretty}
+.card h3{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+button,a.op,select.src{transition:transform .16s var(--ease-out),background-color .16s ease,border-color .16s ease,color .16s ease,opacity .16s ease}
+button:active,a.op:active{transform:scale(.97)}
+.card{transition:border-color .16s ease,transform .18s var(--ease-out)}
+.card:active{transform:scale(.99)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.searchbox{transition:border-color .16s ease,box-shadow .16s ease}
+dialog{transition:opacity .24s var(--ease-out),transform .24s var(--ease-out)}
+dialog::backdrop{transition:opacity .24s ease}
+@starting-style{dialog[open]{opacity:0;transform:scale(.97) translateY(8px)}dialog[open]::backdrop{opacity:0}}
+.toast{opacity:0;bottom:calc(28px + env(safe-area-inset-bottom));transition:transform .2s var(--ease-out),opacity .2s ease;pointer-events:none}
+.toast.show{opacity:1}
+@media(hover:none){.card:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .card,button,a.op,.toast,dialog{transition-duration:.01ms}
+ .card:hover,.card:active,button:active,a.op:active{transform:none}
+ @starting-style{dialog[open]{transform:none}}
+}
 </style>
 </head>
 <body>
@@ -238,8 +264,8 @@ function cardHTML(e){
   const img=e.kind==="text"?"":e.img?`<div class="ph"><img loading="lazy" referrerpolicy="no-referrer" src="${esc(e.img)}" alt="${esc(e.title)}" onerror="this.parentNode.innerHTML='<div class=noimg>效果图加载中</div>'">${badge}</div>`
     :(e.video?`<div class="ph"><video muted preload="metadata" playsinline src="${esc(e.video)}#t=0.1"></video>${badge}</div>`:`<div class="noimg">${e.kind==="template"?"复刻模板":"待配图"}</div>`);
   const ops=e.kind==="template"
-    ?`<div class="ops"><a class="op copy" style="text-align:center;text-decoration:none" href="${esc(e.source_url)}" target="_blank" rel="noopener">去 Popost 用这个模板</a><button class="op fav ${f[e.id]?"on":""}" data-act="fav" title="收藏">★</button></div>`
-    :`<div class="ops"><button class="op copy" data-act="copy">复制提示词</button><button class="op fav ${f[e.id]?"on":""}" data-act="fav" title="收藏">★</button></div>`;
+    ?`<div class="ops"><a class="op copy" style="text-align:center;text-decoration:none" href="${esc(e.source_url)}" target="_blank" rel="noopener">去 Popost 用这个模板</a><button class="op fav ${f[e.id]?"on":""}" data-act="fav" title="收藏" aria-label="收藏">★</button></div>`
+    :`<div class="ops"><button class="op copy" data-act="copy">复制提示词</button><button class="op fav ${f[e.id]?"on":""}" data-act="fav" title="收藏" aria-label="收藏">★</button></div>`;
   return `<article class="card${e.kind==="text"?" text":""}" data-id="${e.id}">${img}<div class="bd"><h3>${esc(e.title)}</h3><p>${esc(e.body.slice(0,e.kind==="text"?420:220))}</p>
   <div class="chips"><span class="chip c">${esc(catName(e.cat))}</span>${e.model?`<span class="chip m">${esc(e.model)}</span>`:""}<span class="chip s">${esc(srcName(e.source).split("（")[0].split("/")[0])}</span>${(e.tags||[]).slice(0,2).map(t=>`<span class="chip">${esc(t)}</span>`).join("")}${e.likes?`<span class="chip">♥ ${e.likes}</span>`:""}</div>
   ${ops}</div></article>`;
@@ -248,7 +274,7 @@ function render(){
   const list=current.slice(0,state.shown);
   $("#grid").innerHTML=list.map(cardHTML).join("");
   $("#empty").hidden=current.length>0;
-  if(!current.length)$("#empty").textContent="没找到，换个关键词或分类试试。";
+  if(!current.length)$("#empty").innerHTML='没找到，换个关键词或分类试试。<br><button class="more" style="margin-top:18px" onclick="document.querySelector(\'#q\').value=\'\';state.q=\'\';state.cat=\'all\';refresh()">清除搜索看全部</button>';
   $("#moreBtn").hidden=current.length<=state.shown;
   $("#resHint").textContent=`共 ${current.length.toLocaleString()} 条`+(current.length>state.shown?`，先看 ${state.shown} 条`:"");
 }
@@ -281,7 +307,7 @@ function openDlg(e){
   const vars=varsOf(e.body);
   const imgs=(e.imgs&&e.imgs.length?e.imgs:(e.img?[e.img]:[]));
   $("#dlgBody").innerHTML=`
-    <button class="x" onclick="document.querySelector('#dlg').close()">✕</button>
+    <button class="x" aria-label="关闭" onclick="document.querySelector('#dlg').close()">✕</button>
     <h3>${esc(e.title)}</h3>
     <div class="chips"><span class="chip c">${esc(catName(e.cat))}</span>${e.model?`<span class="chip m">${esc(e.model)}</span>`:""}<span class="chip s">${esc(srcName(e.source))}</span>${e.author?`<span class="chip">${esc(e.author)}</span>`:""}</div>
     ${e.video?`<video controls playsinline preload="metadata" ${e.img?`poster="${esc(e.img)}"`:""} src="${esc(e.video)}"></video>`:""}
@@ -289,7 +315,7 @@ function openDlg(e){
     ${vars.length?`<p style="color:var(--muted);margin:10px 0 0">这条带填空，填完再复制：</p><div class="vars">${vars.map(([token,v],i)=>`<label>${esc(v.label)}<input data-var="${i}" value="${esc(v.def)}" placeholder="${esc(v.label)}"></label>`).join("")}</div>`:""}
     <pre>${esc(e.body)}</pre>
     <div class="ops">${e.kind==="template"?"":`<button class="op copy" id="dlgCopy">复制提示词</button>`}
-    <button class="op fav ${favs()[e.id]?"on":""}" id="dlgFav" style="flex:0 0 64px">★</button>
+    <button class="op fav ${favs()[e.id]?"on":""}" id="dlgFav" style="flex:0 0 64px" aria-label="收藏">★</button>
     ${e.source_url?`<a class="op" style="flex:1 1 160px;text-align:center;text-decoration:none;${e.kind==="template"?"background:var(--ink);color:#f7f1e2":"background:var(--panel2);color:var(--ink);border:1px solid var(--line)"}" href="${esc(e.source_url)}" target="_blank" rel="noopener">${e.kind==="template"?"去 Popost 用这个模板":"看原文来源"}</a>`:""}</div>`;
   $("#dlg").showModal();
   const dlgCopy=$("#dlgCopy");if(dlgCopy)dlgCopy.onclick=()=>{
