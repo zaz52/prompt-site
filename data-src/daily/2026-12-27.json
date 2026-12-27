@@ -640,5 +640,28 @@
   "likes": 0,
   "lang": "zh",
   "kind": "video"
+ },
+ {
+  "title": "红色圣诞毛边裙跪姿写实（站长投稿）",
+  "body": "写实照片，低角度的后方视角。一位长着长直黑发的女性跪在地毯上，身体前倾，臀部显得格外突出。她穿着贴身的红色罗纹针织露肩迷你裙，领口和裙摆处的厚实白色人造毛边十分醒目。裙摆极短，隐约露出肌肤，搭配透明超薄内裤。她穿着黑色连裤袜和黑色高筒靴，两腿之间的地毯上立着一瓶透明的矿泉水。右侧的全身镜映出她的侧影，以及从正面看同样跪着、身体前倾的姿势。场景是一间卧室，铺着灰色地毯，背景中可见床和散落各处的衣物。室内光线昏暗，真实的皮肤和布料质感尽显，细节极为出色，构图富有电影感。",
+  "cat_hint": "人像写真",
+  "source": "daily-user",
+  "source_url": "https://x.com/ailyy888",
+  "author": "@ailyy888",
+  "model": "GPT Image",
+  "img": "https://prompt.lyyhome.cv/img/user-santa-red-dress.webp",
+  "imgs": [
+   "https://prompt.lyyhome.cv/img/user-santa-red-dress.webp"
+  ],
+  "video": "",
+  "tags": [
+   "圣诞",
+   "写实",
+   "人像",
+   "站长投稿"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
  }
 ]

@@ -578,6 +578,7 @@ SOURCES = [
      "https://github.com/CHENJIAMIAN/awesome-chatgpt-prompts-zh-CN"),
     ("ai-boost-text", "ai-boost/awesome-prompts（文字类·中文）", "GPL-3.0",
      "https://github.com/ai-boost/awesome-prompts"),
+    ("daily-user", "站长投稿", "站长本人投稿", "https://x.com/ailyy888"),
     ("daily-x", "每日搜集 · X 公开帖", "版权归原作者，逐条回链原帖", "https://x.com/ailyy888"),
     ("daily-linuxdo", "每日搜集 · L站 LINUX DO 公开帖", "版权归原作者，逐条回链原帖", "https://linux.do"),
     ("daily-github", "每日搜集 · GitHub 提示词合集", "合集仓库 MIT/CC 等许可照办；提示词与媒体版权归原作者，逐条回链原帖",
