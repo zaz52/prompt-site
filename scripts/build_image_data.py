@@ -516,6 +516,7 @@ for e in kept:
     by_cat_lang[(e["cat"], e["lang"])].append(e)
 
 meta_cats = []
+chunk_of = {}  # entry id -> shard filename (for search index detail-on-demand)
 for slug, name, kind in CATEGORIES:
     chunks, counts = {}, {}
     for lang in ("zh", "en"):
@@ -527,6 +528,8 @@ for slug, name, kind in CATEGORIES:
             with open(os.path.join(OUT, fname), "w", encoding="utf-8") as f:
                 json.dump(items[i:i + 200], f, ensure_ascii=False, separators=(",", ":"))
             chunks[lang].append(fname)
+            for e in items[i:i + 200]:
+                chunk_of[e["id"]] = fname
     if counts["zh"] + counts["en"]:
         meta_cats.append({"slug": slug, "name": name, "kind": kind, "counts": counts, "chunks": chunks})
 
@@ -663,6 +666,30 @@ meta = {
 }
 with open(os.path.join(OUT, "meta.json"), "w", encoding="utf-8") as f:
     json.dump(meta, f, ensure_ascii=False, separators=(",", ":"))
+
+# 轻量搜索索引（2026-12-29 速度优化）：搜索/筛选先拉这一份（zh 约 1/4 体积、
+# 1 个请求，旧路径要拉 79 个分片约 32MB），卡片直接渲染；详情/复制时按
+# chunk 下标只拉所在分片拿全文。全文匹配由前端后台补全，不丢召回。
+# row: [id,title,cat,kind,source,model,img,video,likes,tags,preview,chunkIdx,author,source_url]
+for lang in ("zh", "en"):
+    rows, chunk_list, chunk_idx = [], [], {}
+    for e in kept:
+        if e["lang"] != lang:
+            continue
+        fname = chunk_of[e["id"]]
+        if fname not in chunk_idx:
+            chunk_idx[fname] = len(chunk_list)
+            chunk_list.append(fname)
+        rows.append([e["id"], e["title"], e["cat"], e["kind"], e["source"],
+                     e["model"], e["img"], e["video"] if not e["img"] else "",
+                     e["likes"], e["tags"],
+                     e["body"][:300 if e["kind"] == "text" else 140],
+                     chunk_idx[fname], e["author"],
+                     e["source_url"] if e["kind"] == "template" else ""])
+    with open(os.path.join(OUT, f"search-{lang}.json"), "w", encoding="utf-8") as f:
+        json.dump({"chunks": chunk_list, "rows": rows}, f,
+                  ensure_ascii=False, separators=(",", ":"))
+    print(f"search index {lang}: {len(rows)} rows")
 
 titles = {c["slug"]: [e["title"] for e in kept if e["cat"] == c["slug"]][:120]
           for c in meta_cats}

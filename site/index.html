@@ -353,7 +353,9 @@ function ensureVerified(){
               dlg.close();tsPromise=null;resolve();
             }catch(e){fail("验证没通过，再勾一次试试。");try{turnstile.reset(tsWidget)}catch(_){}}
           },
-          "error-callback":()=>fail("验证出错，刷新页面再试。")});
+          "error-callback":code=>{note.textContent="验证出错（"+(code||"未知")+"），自动重试中…";setTimeout(()=>{try{turnstile.reset(tsWidget)}catch(e){fail("验证出错，刷新页面再试。")}},1500);return true;},
+          "expired-callback":()=>{try{turnstile.reset(tsWidget)}catch(e){}},
+          retry:"auto","refresh-expired":"auto"});
       }else{try{turnstile.reset(tsWidget)}catch(e){}}
     };
     if(window.turnstile)go();
@@ -378,6 +380,23 @@ async function loadFiles(files){
   const parts=await Promise.all(files.map(f=>{if(!cache.has(f))cache.set(f,fetchJSON(f));return cache.get(f);}));
   const out=parts.flat();out.forEach(e=>byId.set(e.id,e));return out;
 }
+// 轻量搜索索引：搜索/筛选先拉这一份渲染卡片，详情/复制再按需拉所在分片全文
+let liteCache={};
+function loadLite(lang){
+  if(!liteCache[lang])liteCache[lang]=fetchJSON("data/search-"+lang+".json").then(d=>{
+    const rows=d.rows.map(r=>({id:r[0],title:r[1],cat:r[2],kind:r[3],source:r[4],model:r[5],
+      img:r[6],video:r[7],likes:r[8],tags:r[9],body:r[10],_chunk:d.chunks[r[11]],
+      author:r[12],source_url:r[13],lang,_lite:1}));
+    rows.forEach(e=>{if(!byId.has(e.id)||byId.get(e.id)._lite)byId.set(e.id,e)});
+    return rows;
+  });
+  return liteCache[lang];
+}
+async function ensureFull(e){
+  if(!e||!e._lite||!e._chunk)return e;
+  const items=await loadFiles(["data/"+e._chunk]);
+  return items.find(x=>x.id===e.id)||e;
+}
 function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),1600)}
 async function rawCopy(text){
   try{await navigator.clipboard.writeText(text);toast("已复制 ✓")}
@@ -396,8 +415,8 @@ function varsOf(body){
   for(const m of body.matchAll(/\[([^\[\]\n]{1,24})\]/g))if(!vars.has(m[0])&&!/^\d+$/.test(m[1]))vars.set(m[0],{label:m[1],def:""});
   return [...vars.entries()].slice(0,12);
 }
-function cardHTML(e){
-  const f=favs();
+function cardHTML(e,f){
+  f=f||favs();
   const badge=(e.kind==="video"?`<span class="vbadge">▶ 视频</span>`:"")+`<span class="kindtag">${e.kind==="video"?"做视频":e.kind==="template"?"复刻模板":"做图"}</span>`;
   const img=e.kind==="text"?"":e.img?`<div class="ph"><img loading="lazy" referrerpolicy="no-referrer" src="${esc(e.img)}" alt="${esc(e.title)}" onerror="this.parentNode.innerHTML='<div class=noimg>效果图加载中</div>'">${badge}</div>`
     :(e.video?`<div class="ph"><video muted preload="metadata" playsinline src="${esc(e.video)}#t=0.1"></video>${badge}</div>`:`<div class="noimg">${e.kind==="template"?"复刻模板":"待配图"}</div>`);
@@ -409,12 +428,12 @@ function cardHTML(e){
   ${ops}</div></article>`;
 }
 function render(){
-  const list=current.slice(0,state.shown);
-  $("#grid").innerHTML=list.map(cardHTML).join("");
+  const list=current.slice(0,state.shown),f=favs();
+  $("#grid").innerHTML=list.map(e=>cardHTML(e,f)).join("");
   $("#empty").hidden=current.length>0;
   if(!current.length)$("#empty").innerHTML='没找到，换个关键词或分类试试。<br><button class="more" style="margin-top:18px" onclick="document.querySelector(\'#q\').value=\'\';state.q=\'\';state.cat=\'all\';refresh()">清除搜索看全部</button>';
   $("#moreBtn").hidden=current.length<=state.shown;
-  $("#resHint").textContent=`共 ${current.length.toLocaleString()} 条`+(current.length>state.shown?`，先看 ${state.shown} 条`:"");
+  $("#resHint").textContent=`共 ${current.length.toLocaleString()} 条`+(current.length>state.shown?`，先看 ${state.shown} 条`:"")+(state._fullScan?" · 全文匹配补全中…":"");
 }
 async function refresh(){
   state.shown=60;
@@ -429,17 +448,35 @@ async function refresh(){
     current.forEach(e=>byId.set(e.id,e));render();return;
   }
   $("#resHint").textContent="加载中…";
-  let items=await loadFiles(chunkFiles(state.q?"all":state.cat,state.lang));
-  if(state.kind!=="all")items=items.filter(e=>e.kind===state.kind);
-  if(state.cat!=="all")items=items.filter(e=>e.cat===state.cat);
-  if(state.src)items=items.filter(e=>e.source===state.src);
-  if(state.model)items=items.filter(e=>e.model===state.model);
-  if(state.q){
-    const terms=state.q.toLowerCase().split(/\s+/).filter(Boolean);
-    items=items.filter(e=>{const hay=(e.title+" "+e.body+" "+(e.tags||[]).join(" ")).toLowerCase();return terms.every(t=>hay.includes(t));});
-  }
-  items.sort((a,b)=>((b.img||b.kind==="text")?1:0)-((a.img||a.kind==="text")?1:0)||(b.likes||0)-(a.likes||0));
-  current=items;render();
+  const gen=state._gen=(state._gen||0)+1;
+  const snap={q:state.q,cat:state.cat,kind:state.kind,src:state.src,model:state.model,lang:state.lang};
+  const terms=snap.q.toLowerCase().split(/\s+/).filter(Boolean);
+  const pass=e=>(snap.kind==="all"||e.kind===snap.kind)&&(snap.cat==="all"||e.cat===snap.cat)
+    &&(!snap.src||e.source===snap.src)&&(!snap.model||e.model===snap.model);
+  const sortItems=a=>a.sort((x,y)=>((y.img||y.kind==="text")?1:0)-((x.img||x.kind==="text")?1:0)||(y.likes||0)-(x.likes||0));
+  // 先用轻量索引出结果（标题/标签/预览/模型/作者），不再等全部数据分片
+  const langs=snap.lang==="all"?["zh","en"]:[snap.lang];
+  let items=(await Promise.all(langs.map(loadLite))).flat().filter(pass);
+  if(terms.length)items=items.filter(e=>{
+    const hay=(e.title+" "+e.body+" "+(e.tags||[]).join(" ")+" "+(e.model||"")+" "+(e.author||"")).toLowerCase();
+    return terms.every(t=>hay.includes(t));});
+  if(gen!==state._gen)return;
+  sortItems(items);current=items;
+  if(terms.length){
+    // 后台拉全文分片补齐正文深处才命中的条目，召回与旧版一致
+    state._fullScan=true;render();
+    setTimeout(async()=>{
+      try{
+        const full=await loadFiles(chunkFiles("all",snap.lang));
+        if(gen!==state._gen)return;
+        const seen=new Set(current.map(e=>e.id));
+        const extra=full.filter(e=>pass(e)&&!seen.has(e.id)&&terms.every(t=>
+          (e.title+" "+e.body+" "+(e.tags||[]).join(" ")).toLowerCase().includes(t)));
+        if(extra.length){current=sortItems([...current,...extra]);}
+      }catch(e){}
+      if(gen===state._gen){state._fullScan=false;render();}
+    },400);
+  }else render();
 }
 function openDlg(e){
   const vars=varsOf(e.body);
@@ -540,7 +577,7 @@ async function init(){
     renderCats();
   }
   let timer;
-  $("#q").addEventListener("input",ev=>{clearTimeout(timer);timer=setTimeout(()=>{state.q=ev.target.value.trim();refresh()},350)});
+  $("#q").addEventListener("input",ev=>{clearTimeout(timer);timer=setTimeout(()=>{state.q=ev.target.value.trim();refresh()},200)});
   $("#langSeg").addEventListener("click",ev=>{
     const b=ev.target.closest("button");if(!b)return;
     $("#langSeg").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));
@@ -550,18 +587,23 @@ async function init(){
   srcSel.addEventListener("change",()=>{state.src=srcSel.value;refresh()});
   $("#favBtn").addEventListener("click",()=>{state.favOnly=!state.favOnly;$("#favBtn").classList.toggle("on",state.favOnly);refresh()});
   $("#moreBtn").addEventListener("click",()=>{state.shown+=60;render()});
-  $("#grid").addEventListener("click",ev=>{
+  $("#grid").addEventListener("click",async ev=>{
     if(ev.target.closest("a"))return;
     const card=ev.target.closest(".card");if(!card)return;
     const e=byId.get(card.dataset.id);if(!e)return;
     const act=ev.target.closest("[data-act]")?.dataset.act;
-    if(act==="copy"){copyText(e.body);return}
     if(act==="fav"){toggleFav(e);ev.target.classList.toggle("on",!!favs()[e.id]);return}
-    openDlg(e);
+    const full=await ensureFull(e);
+    if(act==="copy"){copyText(full.body);return}
+    openDlg(full);
   });
   document.addEventListener("keydown",ev=>{if((ev.metaKey||ev.ctrlKey)&&ev.key.toLowerCase()==="k"){ev.preventDefault();$("#q").focus()}});
   $("#dlg").addEventListener("click",ev=>{if(ev.target.id==="dlg")ev.target.close()});
   refresh();
+  // 空闲时预取当前语言轻量索引，第一次搜索不用等下载
+  const prefetch=()=>{loadLite(state.lang==="all"?"zh":state.lang).catch(()=>{})};
+  if(window.requestIdleCallback)requestIdleCallback(prefetch,{timeout:3000});
+  else setTimeout(prefetch,1500);
 }
 init().catch(err=>{$("#resHint").textContent="加载失败："+err.message});
 </script>

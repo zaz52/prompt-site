@@ -104,7 +104,7 @@ export default {
         const ext = key.split(".").pop().toLowerCase();
         return new Response(body, {headers: {
           "content-type": TYPES[ext] || "application/octet-stream",
-          "cache-control": ext === "json" ? "private, max-age=300"
+          "cache-control": ext === "json" ? "private, max-age=3600, stale-while-revalidate=86400"
             : ext === "html" ? "public, max-age=300" : "public, max-age=3600",
           "x-content-type-options": "nosniff",
         }});
