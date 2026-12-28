@@ -166,8 +166,9 @@ dialog::backdrop{transition:opacity .24s ease}
 }
 /* soft gate 2026-12-28: 关注/点赞/转发后解锁（不真验证） */
 body.gate-lock{overflow:hidden}
-.gate{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(43,33,24,.45);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);opacity:1;transition:opacity .24s var(--ease-out)}
-.gate[hidden]{display:none}
+.gate{position:fixed;inset:0;z-index:100;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(43,33,24,.45);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);opacity:1;transition:opacity .24s var(--ease-out)}
+.gate[open]{display:flex}
+.gate::backdrop{background:transparent}
 .gate-card{width:min(460px,100%);background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:34px 32px 28px;box-shadow:0 24px 60px rgba(43,33,24,.35);text-align:center;transition:transform .28s var(--ease-out),opacity .28s var(--ease-out)}
 @starting-style{.gate{opacity:0}.gate-card{opacity:0;transform:scale(.96) translateY(10px)}}
 .gate-card .gate-kicker{font-size:13px;letter-spacing:.22em;color:var(--accent);font-weight:800;margin:0 0 10px}
@@ -257,20 +258,20 @@ body.gate-lock{overflow:hidden}
 </div>
 <dialog id="dlg"><div class="dlg" id="dlgBody"></div></dialog>
 <div class="toast" id="toast">已复制 ✓</div>
-<div class="gate" id="gate" hidden>
-  <div class="gate-card" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+<dialog class="gate" id="gate" aria-labelledby="gateTitle">
+  <div class="gate-card">
     <p class="gate-kicker">提示词聚合站</p>
-    <h2 id="gateTitle">免费使用，先支持一下站长</h2>
-    <p><b id="gateCount">31,963</b> 条做图、做视频、文字提示词，全部免费、不用注册。关注、点赞、转发一下，就能开始用了。</p>
+    <h2 id="gateTitle">复制前先支持一下站长</h2>
+    <p><b id="gateCount">31,963</b> 条提示词随便看、免费不用注册。关注、点赞、转发一下，复制就解锁了。</p>
     <div class="gate-steps">
       <a class="gate-step" data-gate-step href="https://x.com/intent/follow?screen_name=ailyy888" target="_blank" rel="noopener"><span class="n">1</span>关注站长 @ailyy888<span class="go">去关注 →</span></a>
       <a class="gate-step" data-gate-step id="gateLike" href="https://x.com/ailyy888" target="_blank" rel="noopener"><span class="n">2</span>点赞这条帖子<span class="go">去点赞 →</span></a>
       <a class="gate-step" data-gate-step id="gateRepost" href="https://x.com/ailyy888" target="_blank" rel="noopener"><span class="n">3</span>转发这条帖子<span class="go">去转发 →</span></a>
     </div>
-    <button class="gate-unlock" id="gateUnlock" disabled>我已完成，开始使用</button>
-    <p class="gate-note">三步都点完，按钮就能按了。解锁一次，以后不再弹。</p>
+    <button class="gate-unlock" id="gateUnlock" disabled>我已完成，复制提示词</button>
+    <p class="gate-note">三步都点完，按钮就能按了。解锁一次，以后复制不再弹。</p>
   </div>
-</div>
+</dialog>
 <script>
 /* 软门槛配置：宣传帖发出去后，把 POST_URL 换成帖子链接即可（点赞/转发按钮自动指向它） */
 const POST_URL="https://x.com/ailyy888";
@@ -284,15 +285,10 @@ const POST_URL="https://x.com/ailyy888";
   // 条数跟站内统计同步（footTotal 由主脚本填）
   const foot=document.getElementById("footTotal"),gc=document.getElementById("gateCount");
   if(foot&&gc){const sync=()=>{if(foot.textContent.trim())gc.textContent=foot.textContent.trim()};sync();new MutationObserver(sync).observe(foot,{childList:true,characterData:true,subtree:true});}
-  function unlock(save){
-    if(save){try{localStorage.setItem(KEY,"1")}catch(e){}}
-    gate.hidden=true;document.body.classList.remove("gate-lock");
-  }
+  let unlocked=false;try{unlocked=localStorage.getItem(KEY)==="1"}catch(e){}
   // 站长后门：?unlock=1 直接解锁
-  if(new URLSearchParams(location.search).get("unlock")==="1"){unlock(true);return;}
-  let done=false;try{done=localStorage.getItem(KEY)==="1"}catch(e){}
-  if(done)return;
-  gate.hidden=false;document.body.classList.add("gate-lock");
+  if(new URLSearchParams(location.search).get("unlock")==="1"){unlocked=true;try{localStorage.setItem(KEY,"1")}catch(e){}}
+  let pending=null;
   const clicked=new Set();
   steps.forEach((a,i)=>a.addEventListener("click",()=>{
     clicked.add(i);a.classList.add("done");
@@ -300,7 +296,19 @@ const POST_URL="https://x.com/ailyy888";
     a.querySelector(".go").textContent="已点开";
     if(clicked.size===steps.length)unlockBtn.disabled=false;
   }));
-  unlockBtn.addEventListener("click",()=>unlock(true));
+  unlockBtn.addEventListener("click",()=>{
+    unlocked=true;try{localStorage.setItem(KEY,"1")}catch(e){}
+    gate.close();
+    if(pending){const cb=pending;pending=null;cb();}
+  });
+  // 浏览免费，复制时才弹：主脚本 copyText 调这里，已解锁直通
+  window.__promptGate={
+    request(cb){
+      if(unlocked){cb();return;}
+      pending=cb;
+      if(!gate.open)gate.showModal();
+    }
+  };
 })();
 </script>
 <script>
@@ -326,9 +334,14 @@ async function loadFiles(files){
   const out=parts.flat();out.forEach(e=>byId.set(e.id,e));return out;
 }
 function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),1600)}
-async function copyText(text){
+async function rawCopy(text){
   try{await navigator.clipboard.writeText(text);toast("已复制 ✓")}
   catch(e){const ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove();toast("已复制 ✓");}
+}
+function copyText(text){
+  // 浏览免费，复制过软门槛；解锁后自动继续这次复制
+  if(window.__promptGate)window.__promptGate.request(()=>rawCopy(text));
+  else rawCopy(text);
 }
 function varsOf(body){
   const vars=new Map();
