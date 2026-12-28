@@ -23631,3 +23631,6 @@ https://commons.wikimedia.org/wiki/File:UaAnlf2cxsK1OMGafJUu--0--vhh3q_bg-rmvd.p
 https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_qwen_Image_2512_controlnet.json
 https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_qwen_image_layered.json
 https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_flux2.json
+https://x.com/Alexvhyn/status/2137477908583379377
+https://x.com/Alexvhyn/status/2136051439692857563
+https://x.com/Alexvhyn/status/2137538358465446203
