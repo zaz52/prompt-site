@@ -265,23 +265,26 @@ body.gate-lock{overflow:hidden}
     <p><b id="gateCount">31,963</b> 条提示词随便看、免费不用注册。关注、点赞、转发一下，复制就解锁了。</p>
     <div class="gate-steps">
       <a class="gate-step" data-gate-step href="https://x.com/intent/follow?screen_name=ailyy888" target="_blank" rel="noopener"><span class="n">1</span>关注站长 @ailyy888<span class="go">去关注 →</span></a>
-      <a class="gate-step" data-gate-step id="gateLike" href="https://x.com/ailyy888" target="_blank" rel="noopener"><span class="n">2</span>点赞这条帖子<span class="go">去点赞 →</span></a>
-      <a class="gate-step" data-gate-step id="gateRepost" href="https://x.com/ailyy888" target="_blank" rel="noopener"><span class="n">3</span>转发这条帖子<span class="go">去转发 →</span></a>
+      <a class="gate-step" data-gate-step id="gateLike" href="https://x.com/intent/like?tweet_id=2137406591347675425" target="_blank" rel="noopener"><span class="n">2</span>点赞这条帖子<span class="go">去点赞 →</span></a>
+      <a class="gate-step" data-gate-step id="gateRepost" href="https://x.com/intent/retweet?tweet_id=2137406591347675425" target="_blank" rel="noopener"><span class="n">3</span>转发这条帖子<span class="go">去转发 →</span></a>
     </div>
     <button class="gate-unlock" id="gateUnlock" disabled>我已完成，复制提示词</button>
     <p class="gate-note">三步都点完，按钮就能按了。解锁一次，以后复制不再弹。</p>
   </div>
 </dialog>
 <script>
-/* 软门槛配置：宣传帖发出去后，把 POST_URL 换成帖子链接即可（点赞/转发按钮自动指向它） */
-const POST_URL="https://x.com/ailyy888";
+/* 软门槛配置：宣传帖 https://x.com/ailyy888/status/2137406591347675425
+   点赞/转发走 intent 直达确认页，换帖子时改 tweet_id 即可 */
+const POST_URL="https://x.com/ailyy888/status/2137406591347675425";
+const LIKE_URL="https://x.com/intent/like?tweet_id=2137406591347675425";
+const REPOST_URL="https://x.com/intent/retweet?tweet_id=2137406591347675425";
 (function(){
   const KEY="prompt-site-unlocked-v1";
   const gate=document.getElementById("gate");
   const unlockBtn=document.getElementById("gateUnlock");
   const steps=[...document.querySelectorAll("[data-gate-step]")];
-  document.getElementById("gateLike").href=POST_URL;
-  document.getElementById("gateRepost").href=POST_URL;
+  document.getElementById("gateLike").href=LIKE_URL;
+  document.getElementById("gateRepost").href=REPOST_URL;
   // 条数跟站内统计同步（footTotal 由主脚本填）
   const foot=document.getElementById("footTotal"),gc=document.getElementById("gateCount");
   if(foot&&gc){const sync=()=>{if(foot.textContent.trim())gc.textContent=foot.textContent.trim()};sync();new MutationObserver(sync).observe(foot,{childList:true,characterData:true,subtree:true});}
