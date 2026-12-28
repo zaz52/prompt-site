@@ -78,6 +78,10 @@ ai-boost 英文镜像（与中文版同文，避免跨语言重复）。
 | SurgePix/awesome-gpt-image-2-free-prompts（surgepix.ai，2026-12-28 新增并全入） | MIT（社区提示词与图片版权归原作者，逐条回链原帖） | 8,101 | 做图 8,101（全量 9,329，成人向过滤 377、与站内/台账去重后合格 8,110，管线再去重 9；2026-12-28 Songyu 确认剩余 6,610 一次全入，含 274 条同帖变体按 body 去重保留；数据拆 surgepix.json + surgepix-2..6.json 六份；图床防盗链，前端 referrerpolicy=no-referrer 可加载） |
 | apimodels/gpt-image-2-5-prompts（apimodels.app gallery，2026-12-28 新增） | MIT（仅策展/元数据；提示词与图片归原作者，逐条回链） | 189 | 做图 189（全库 238，去重后 189） |
 | Scofieldfree/awesome-nano-banana-3-prompts（Infera Lab，2026-12-28 新增） | MIT（工具与编辑贡献；第三方提示词与媒体归原作者，逐条回链） | 49 | 做图 49（全库 49 全收） |
+| Li-Evan/awesome-ai-video-prompts（2026-12-28 新增第一批） | CC BY 4.0（须署名，逐条回链原帖） | 492 | 做视频 492（全库 5,509，合格池 4,530 含仓方复写 remix 档；扣站内已有可扩约 3,226 条待续入） |
+| ofoxai/awesome-ai-video-prompts（2026-12-28 新增） | CC0 1.0 | 184 | 做视频 183 / 做图 1（全库 478，成人向过滤 4，与站内去重后净入 184） |
+| nicklaunches/awesome-ai-image-video-prompts（2026-12-28 新增第一批） | 多来源分层（CC BY 4.0/MIT/Apache-2.0/CC0/CDLA-Permissive-2.0 逐条见 tags；缩略图仅热链） | 500 | 做视频 166 / 做图 334（全库 571，剩余 71 条做图待续入） |
+| manallen/awesome-ai-video-prompts（2026-12-28 新增） | MIT（上游逐条标 MIT 并保留出处） | 7 | 做视频 7（全库 2,509，合格 878 但绝大多数与站内 LearnPrompt 等重复，净入 7；MiniMax H3 海报相对路径 684 条暂滤） |
 
 Popost 条目（2026-12-17 Songyu 定：自己团队用、不卖钱）：顶部切换新增「🧩 复刻模板」，
 数据 `data-src/popost.json`（社区模板 199 + 通用模板 5，中文名/简介/适用场景/平台分类）。
@@ -97,7 +101,10 @@ https://popost.ai/?ref=vpgoItxx ，模板在 Popost 使用。页脚与 /about/ �
 - 跳过：coldxiangyu163/prompt-vault（无 LICENSE、NSFW 混杂且文本过滤兜不住图像层、
   10% 死链、作者占位过半，整源放弃）；cclank/lanshu 视频库与 jnMetaCode 短片库
   （无预览图/视频，不符合带图规则）；astorie-ai/songguoxs/huntingrin 视频库
-  （无许可或明示不授予许可）；gaoren7716 是生图非视频。
+  （无许可或明示不授予许可）；gaoren7716 是生图非视频。2026-12-28 十仓复核另跳过：
+  Semonxue/awesome-video-prompts（4,479 条带封面视频但全仓无 LICENSE，整源不用，作者补许可后重评）、
+  songguoxs（仍无 LICENSE 且 50 案无预览）、jnMetaCode（完整提示词 Mx-Shell All Rights Reserved，
+  MIT 模板无预览）、uniqaiapp（CC BY 4.0 但 52 条全无预览）、smartebookshelf（CC BY 4.0 但 30 条全纯文本无预览）。
 - fujc-qwen-image 提示词偏模板化（中位约 139 字），已收录，质量弱于其他源。
 - molyin 生图部分 1,633 条本轮未产出（只取了视频部分），后续可再扩。
 - 做图分类：人像写真 1,989 / 海报封面 1,964 / 动漫二次元 1,307 / 插画艺术 974 / 产品电商 674 / UI与信息图 678 / 角色设定 869 / 随手拍生活 556 / 风景建筑 655 / 风格模板 445 / 游戏 131 / 其他生图 384。
