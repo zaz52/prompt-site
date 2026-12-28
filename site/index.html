@@ -272,6 +272,16 @@ body.gate-lock{overflow:hidden}
     <p class="gate-note">三步都点完，按钮就能按了。解锁一次，以后复制不再弹。</p>
   </div>
 </dialog>
+<dialog class="gate" id="tsGate" aria-labelledby="tsTitle">
+  <div class="gate-card">
+    <p class="gate-kicker">提示词聚合站</p>
+    <h2 id="tsTitle">勾一下，证明是真人</h2>
+    <p>防脚本批量扒数据。勾一次管 30 分钟，之后随便看、随便搜。</p>
+    <style>#tsGate .gate-card{width:min(460px,calc(100vw - 32px))}#tsBox iframe{max-width:100%}</style><div id="tsBox" style="display:flex;justify-content:center;min-height:65px"></div>
+    <p class="gate-note" id="tsNote">验证框加载中…</p>
+  </div>
+</dialog>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <script>
 /* 软门槛配置：宣传帖 https://x.com/ailyy888/status/2137406591347675425
    点赞/转发走 intent 直达确认页，换帖子时改 tweet_id 即可 */
@@ -324,7 +334,39 @@ const favs=()=>{try{return JSON.parse(localStorage.getItem("prompt-favs")||"{}")
 const saveFavs=f=>localStorage.setItem("prompt-favs",JSON.stringify(f));
 const catName=slug=>(meta.categories.find(c=>c.slug===slug)||{}).name||slug;
 const srcName=id=>(meta.sources.find(s=>s.id===id)||{}).name||id;
-async function fetchJSON(url){const r=await fetch(url);if(!r.ok)throw new Error(url+" "+r.status);return r.json()}
+let tsPromise=null,tsWidget=null;
+function ensureVerified(){
+  if(tsPromise)return tsPromise;
+  tsPromise=new Promise((resolve,reject)=>{
+    const dlg=document.getElementById("tsGate"),note=document.getElementById("tsNote");
+    if(!dlg.open)dlg.showModal();
+    const fail=m=>{note.textContent=m;tsPromise=null;};
+    const go=()=>{
+      if(!window.turnstile){fail("验证组件没加载出来，刷新页面再试。");return;}
+      note.textContent="勾一下就行。";
+      if(tsWidget===null){
+        tsWidget=turnstile.render("#tsBox",{sitekey:"0x4AAAAAAHCEP5oZxshUYY7m",theme:"light",
+          callback:async t=>{
+            try{
+              const r=await fetch("/api/verify",{method:"POST",credentials:"include",headers:{"x-turnstile-token":t}});
+              if(!r.ok)throw 0;
+              dlg.close();tsPromise=null;resolve();
+            }catch(e){fail("验证没通过，再勾一次试试。");try{turnstile.reset(tsWidget)}catch(_){}}
+          },
+          "error-callback":()=>fail("验证出错，刷新页面再试。")});
+      }else{try{turnstile.reset(tsWidget)}catch(e){}}
+    };
+    if(window.turnstile)go();
+    else{let n=0;const iv=setInterval(()=>{if(window.turnstile||++n>100){clearInterval(iv);go()}},100)}
+  });
+  return tsPromise;
+}
+async function fetchJSON(url,retry){
+  const r=await fetch(url,{credentials:"include"});
+  if(r.status===403&&!retry){await ensureVerified();return fetchJSON(url,true);}
+  if(!r.ok)throw new Error(url+" "+r.status);
+  return r.json();
+}
 function chunkFiles(cat,lang){
   let cats=cat==="all"?meta.categories:meta.categories.filter(c=>c.slug===cat);
   if(state.kind!=="all")cats=cats.filter(c=>c.kind===state.kind);
