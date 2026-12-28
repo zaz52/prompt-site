@@ -74,7 +74,8 @@ ai-boost 英文镜像（与中文版同文，避免跨语言重复）。
 | ai-boost/awesome-prompts（文字类·中文） | GPL-3.0 | 2,358 | 文字 2,358 |
 | Popost 复刻模板目录 | Popost License（Apache-2.0+附加条款） | 204 | 复刻模板 204（目录索引） |
 | museaigen/awesome-muse-prompts（Muse AI Generator gallery，2026-12-27 Songyu 点名抓取） | MIT（提示词与媒体版权归原作者，逐条回链） | 130 | 做图 12 / 做视频 118（gallery 共 132，2 条与站内重复未收） |
-| stretchcloud/awesome-gpt-image-prompt-2.5（Devault，2026-12-28 新增） | MIT | 430 | 做图 430（全库 2,383 条 UI 设计规格提示词，第一批按 9 类各取 50 条入库、去重后 430，剩余待 Songyu 确认再扩） |
+| stretchcloud/awesome-gpt-image-prompt-2.5（Devault，2026-12-28 新增并补完） | MIT（提示词）；图片 Devault 原创预览图，复用回链 figma.com/@devault | 2,363 | 做图 2,363（全库 2,383 条 UI 设计规格提示词；20 条与 apimodels 已收条目同文去重，剩余 1,933 条 2026-12-28 全入；数据拆 stretchcloud-devault.json + -2/-3.json 三份） |
+| SurgePix/awesome-gpt-image-2-free-prompts（surgepix.ai，2026-12-28 新增） | MIT（社区提示词与图片版权归原作者，逐条回链原帖） | 1,500 | 做图 1,500（全量 9,329，合格去重后 8,110，第一批分类均衡入 1,500，剩余合格 6,610 待 Songyu 确认再扩；图床防盗链，前端 referrerpolicy=no-referrer 可加载。注意剩余中有 274 条与第一批同 originalUrl 的同帖变体，下一批按 body 去重、不要按台账 URL 误杀） |
 | apimodels/gpt-image-2-5-prompts（apimodels.app gallery，2026-12-28 新增） | MIT（仅策展/元数据；提示词与图片归原作者，逐条回链） | 189 | 做图 189（全库 238，去重后 189） |
 | Scofieldfree/awesome-nano-banana-3-prompts（Infera Lab，2026-12-28 新增） | MIT（工具与编辑贡献；第三方提示词与媒体归原作者，逐条回链） | 49 | 做图 49（全库 49 全收） |
 
