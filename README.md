@@ -202,7 +202,8 @@ https://popost.ai/?ref=vpgoItxx ，模板在 Popost 使用。页脚与 /about/ �
 2. `python3 scripts/build_image_data.py`（自动合并 daily、跨源去重、GEO/成人向/纯文本过滤）
 3. `python3 scripts/build_pages.py`
 4. `python3 scripts/deploy.py`（Worker + KV，根域名不动）
-5. 外部验证：抓 `https://prompt.lyyhome.cv/` 与 workers.dev 的 `data/meta.json`，确认新总数。
+5. 验证总数：读本地 `site/data/meta.json`（2026-12-29 起 /data/*.json 有 Turnstile 防护，
+   外部直抓 meta.json 会 403，不要用外部 meta 验证）；首页可外部抓取确认新版在。
 6. 同步 GitHub 仓库 zaz52/prompt-site（仓库就绪时）：推送变更文件
    （README、scripts、site/index.html、data-src/daily/ 当日增量与台账、data-src/expansion/*.json 规范化数据）。
    绝不推送 token/密码/凭据；原始抓取与生成产物按 .gitignore 排除。
@@ -225,3 +226,14 @@ molyin 原单文件 6.45 MB 超连接器上限，已拆为 molyin-1.json + molyi
 
 除每日搜集外，可不定期拉各开源源数据文件更新（见「重跑更新」），
 注意 shuixian 等源的非商业/原作者权利限制，变现需逐源确认授权。
+
+## 反爬防护（2026-12-29 上线）
+- `/data/*.json`（含 meta.json）须过 Turnstile：前端勾一次换 30 分钟通行 cookie（ts_pass_prompt，HMAC 签名），无 cookie 直抓返回 403 need_verify；`/api/verify` 校验 token 签发 cookie。
+- 限速内存计数：数据接口每 IP 600 次/10 分钟、verify 30 次/10 分钟（单 isolate 近似，不烧 KV）。
+- 页面/预渲染分类页/robots/llms 不拦，SEO 面保持开放；数据响应 cache-control 改 private 防共享缓存绕过。
+- Turnstile widget lyyhome-sites 已加 prompt.lyyhome.cv 与 workers.dev 域名；secret 只存 Worker secret TURNSTILE_SECRET，deploy.py 已加 keep_bindings secret_text 防部署冲掉。
+- 注意：外部脚本直读 meta.json 验证总数会 403，改读本地 site/data/meta.json。
+- 空间版内部同步通道（2026-12-29）：空间后端 syncFromSite 动作带 x-space-sync-key 请求头，
+  Worker 与 secret SPACE_SYNC_KEY 比对一致才放行 /data/*.json（仍受限速）；无密钥/错密钥照常 403。
+  密钥只存 Worker secret、空间后端配置与本机 ~/.secrets/prompt-space-sync-key（600），
+  不进前端/GitHub/聊天；轮换时三处同步改（本机文件、Worker secret、空间后端重新编辑）。

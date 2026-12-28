@@ -39,6 +39,20 @@ async function passCookieValid(req, env) {
   if (!exp || exp < Math.floor(Date.now() / 1000)) return false;
   return m[2] === await passSig(env, exp);
 }
+async function spaceSyncOk(req, env) {
+  // 空间版内部同步通道：后端动作带 x-space-sync-key 头，与 Worker secret 比对。
+  // 密钥只存 Worker secret 与空间后端配置，不进前端/GitHub；无密钥照常 403。
+  const given = req.headers.get('x-space-sync-key') || '';
+  if (!given || !(env && env.SPACE_SYNC_KEY)) return false;
+  const enc = new TextEncoder();
+  const [a, b] = await Promise.all([
+    crypto.subtle.digest('SHA-256', enc.encode(given)),
+    crypto.subtle.digest('SHA-256', enc.encode(env.SPACE_SYNC_KEY))]);
+  const x = new Uint8Array(a), y = new Uint8Array(b);
+  let diff = 0;
+  for (let i = 0; i < x.length; i++) diff |= x[i] ^ y[i];
+  return diff === 0;
+}
 async function siteverify(req, env) {
   const token = req.headers.get('x-turnstile-token') || '';
   if (!token || !(env && env.TURNSTILE_SECRET)) return false;
@@ -78,7 +92,7 @@ export default {
     }
     if (path.startsWith('/data/') && path.endsWith('.json')) {
       if (!rateOk(req, 'data', 600, 600000)) return jresp({ error: '请求太频繁，歇一会再试' }, 429);
-      if (!(await passCookieValid(req, env)))
+      if (!(await spaceSyncOk(req, env)) && !(await passCookieValid(req, env)))
         return jresp({ error: 'need_verify', need_verify: true }, 403);
     }
     const candidates = path === "/" ? ["/index.html"]
