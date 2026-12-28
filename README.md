@@ -140,6 +140,18 @@ https://popost.ai/?ref=vpgoItxx ，模板在 Popost 使用。页脚与 /about/ �
    `GPT Image prompt`、`Nano Banana prompt`、`Seedance prompt`、`Veo prompt`、`Kling prompt`、
    `AI video prompt`、`image prompt`、`即梦提示词`、`可灵提示词`、`生图提示词`、`视频提示词`、
    `AI绘画提示词`。优先带图/带视频、提示词写在正文或跟帖里的帖子；只有图没提示词的不要。
+   - **盯号名单（2026-12-28 首抓入库 15 条，每日顺带扫这 6 个号的新帖）**：
+     @VoxcatAI（中文插画风格+格斗视频）、@ZunairaSaeedAi（Seedance 奇幻短片，
+     提示词在她自己回复里）、@Sairah_0（GPT Image 照片转艺术）、
+     @Alina_with_Ai（Seedance 短片）、@Xaroon_x（Seedance 动作片，多数帖是平台推广，
+     只收带完整 Prompt 的）、@Alexvhyn（「20000组提示词分享计划」长文连载，
+     每期十几二十组成套人像提示词+样图，提示词在 X 长文里、图词顺序可能不一致要逐张对位；
+     2026-12-28 Songyu 确认加盯并补抓前 12 期）。
+   - **待重试（2026-12-28 时间线通道报错未评估，通道恢复后评估再决定盯不盯）**：
+     @AyeshaEvie、@umesh_ai、@LudovicCreator、@yyyole、@laviniavelle。
+   - **跳过名单**：@airekeblz（2026-12-19 Songyu 明确整体跳过）、
+     @hnrr163487（不发提示词+擦边内衣题材）、@liyue_ai（擦边写真）、
+     @azed_ai（只有 Midjourney 风格码、无完整提示词正文）。
 2. **L 站（linux.do）**：只读公开帖、不登录。搜「提示词」「生图」「即梦」「可灵」「Seedance」
    「Nano Banana」相关新帖，同样要求带效果图/视频预览 + 完整提示词 + 作者与原帖链接。
    （2026-12-19 实测：search.json 公开接口 403，靠网页搜索找帖；聚合站转述的原帖链接必须
