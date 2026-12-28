@@ -74,6 +74,9 @@ ai-boost 英文镜像（与中文版同文，避免跨语言重复）。
 | ai-boost/awesome-prompts（文字类·中文） | GPL-3.0 | 2,358 | 文字 2,358 |
 | Popost 复刻模板目录 | Popost License（Apache-2.0+附加条款） | 204 | 复刻模板 204（目录索引） |
 | museaigen/awesome-muse-prompts（Muse AI Generator gallery，2026-12-27 Songyu 点名抓取） | MIT（提示词与媒体版权归原作者，逐条回链） | 130 | 做图 12 / 做视频 118（gallery 共 132，2 条与站内重复未收） |
+| stretchcloud/awesome-gpt-image-prompt-2.5（Devault，2026-12-28 新增） | MIT | 430 | 做图 430（全库 2,383 条 UI 设计规格提示词，第一批按 9 类各取 50 条入库、去重后 430，剩余待 Songyu 确认再扩） |
+| apimodels/gpt-image-2-5-prompts（apimodels.app gallery，2026-12-28 新增） | MIT（仅策展/元数据；提示词与图片归原作者，逐条回链） | 189 | 做图 189（全库 238，去重后 189） |
+| Scofieldfree/awesome-nano-banana-3-prompts（Infera Lab，2026-12-28 新增） | MIT（工具与编辑贡献；第三方提示词与媒体归原作者，逐条回链） | 49 | 做图 49（全库 49 全收） |
 
 Popost 条目（2026-12-17 Songyu 定：自己团队用、不卖钱）：顶部切换新增「🧩 复刻模板」，
 数据 `data-src/popost.json`（社区模板 199 + 通用模板 5，中文名/简介/适用场景/平台分类）。
