@@ -164,6 +164,41 @@ dialog::backdrop{transition:opacity .24s ease}
  .card:hover,.card:active,button:active,a.op:active{transform:none}
  @starting-style{dialog[open]{transform:none}}
 }
+/* soft gate 2026-12-28: 关注/点赞/转发后解锁（不真验证） */
+body.gate-lock{overflow:hidden}
+.gate{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(43,33,24,.45);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);opacity:1;transition:opacity .24s var(--ease-out)}
+.gate[hidden]{display:none}
+.gate-card{width:min(460px,100%);background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:34px 32px 28px;box-shadow:0 24px 60px rgba(43,33,24,.35);text-align:center;transition:transform .28s var(--ease-out),opacity .28s var(--ease-out)}
+@starting-style{.gate{opacity:0}.gate-card{opacity:0;transform:scale(.96) translateY(10px)}}
+.gate-card .gate-kicker{font-size:13px;letter-spacing:.22em;color:var(--accent);font-weight:800;margin:0 0 10px}
+.gate-card h2{font-family:"Noto Serif SC","Songti SC",Georgia,serif;font-size:30px;line-height:1.3;margin:0 0 12px;text-wrap:balance}
+.gate-card p{color:var(--muted);font-size:16px;margin:0 0 22px;text-wrap:pretty}
+.gate-card p b{color:var(--ink);font-variant-numeric:tabular-nums}
+.gate-steps{display:flex;flex-direction:column;gap:10px;margin:0 0 18px}
+.gate-step{display:flex;align-items:center;gap:12px;text-decoration:none;text-align:left;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:15px 18px;color:var(--ink);font-size:17px;font-weight:700;transition:transform .16s var(--ease-out),border-color .16s ease,background-color .16s ease}
+.gate-step:hover{border-color:var(--ink)}
+.gate-step:active{transform:scale(.97)}
+.gate-step .n{flex:none;width:28px;height:28px;border-radius:50%;background:var(--ink);color:#f7f1e2;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800}
+.gate-step .go{margin-left:auto;color:var(--muted);font-size:15px;font-weight:400}
+.gate-step.done{background:#e6ecdd;border-color:#9db98a;color:var(--accent2)}
+.gate-step.done .n{background:var(--accent2);color:#fff}
+.gate-step.done .go{color:var(--accent2);font-weight:700}
+.gate-unlock{width:100%;border:0;border-radius:12px;padding:16px;font-size:18px;font-weight:800;background:var(--ink);color:#f7f1e2;cursor:pointer;transition:transform .16s var(--ease-out),opacity .16s ease,background-color .16s ease}
+.gate-unlock:active{transform:scale(.97)}
+.gate-unlock:disabled{opacity:.35;cursor:not-allowed;transform:none}
+.gate-unlock:not(:disabled):hover{background:var(--accent)}
+.gate-note{font-size:14px;color:var(--muted);margin:14px 0 0}
+@media(max-width:900px){
+ .gate{padding:16px;align-items:flex-end}
+ .gate-card{padding:28px 22px calc(24px + env(safe-area-inset-bottom));border-radius:18px}
+ .gate-card h2{font-size:26px}
+ .gate-step{padding:16px;font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){
+ .gate,.gate-card,.gate-step,.gate-unlock{transition-duration:.01ms}
+ .gate-step:active,.gate-unlock:active{transform:none}
+ @starting-style{.gate-card{transform:none}}
+}
 </style>
 </head>
 <body>
@@ -222,6 +257,52 @@ dialog::backdrop{transition:opacity .24s ease}
 </div>
 <dialog id="dlg"><div class="dlg" id="dlgBody"></div></dialog>
 <div class="toast" id="toast">已复制 ✓</div>
+<div class="gate" id="gate" hidden>
+  <div class="gate-card" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+    <p class="gate-kicker">提示词聚合站</p>
+    <h2 id="gateTitle">免费使用，先支持一下站长</h2>
+    <p><b id="gateCount">31,963</b> 条做图、做视频、文字提示词，全部免费、不用注册。关注、点赞、转发一下，就能开始用了。</p>
+    <div class="gate-steps">
+      <a class="gate-step" data-gate-step href="https://x.com/intent/follow?screen_name=ailyy888" target="_blank" rel="noopener"><span class="n">1</span>关注站长 @ailyy888<span class="go">去关注 →</span></a>
+      <a class="gate-step" data-gate-step id="gateLike" href="https://x.com/ailyy888" target="_blank" rel="noopener"><span class="n">2</span>点赞这条帖子<span class="go">去点赞 →</span></a>
+      <a class="gate-step" data-gate-step id="gateRepost" href="https://x.com/ailyy888" target="_blank" rel="noopener"><span class="n">3</span>转发这条帖子<span class="go">去转发 →</span></a>
+    </div>
+    <button class="gate-unlock" id="gateUnlock" disabled>我已完成，开始使用</button>
+    <p class="gate-note">三步都点完，按钮就能按了。解锁一次，以后不再弹。</p>
+  </div>
+</div>
+<script>
+/* 软门槛配置：宣传帖发出去后，把 POST_URL 换成帖子链接即可（点赞/转发按钮自动指向它） */
+const POST_URL="https://x.com/ailyy888";
+(function(){
+  const KEY="prompt-site-unlocked-v1";
+  const gate=document.getElementById("gate");
+  const unlockBtn=document.getElementById("gateUnlock");
+  const steps=[...document.querySelectorAll("[data-gate-step]")];
+  document.getElementById("gateLike").href=POST_URL;
+  document.getElementById("gateRepost").href=POST_URL;
+  // 条数跟站内统计同步（footTotal 由主脚本填）
+  const foot=document.getElementById("footTotal"),gc=document.getElementById("gateCount");
+  if(foot&&gc){const sync=()=>{if(foot.textContent.trim())gc.textContent=foot.textContent.trim()};sync();new MutationObserver(sync).observe(foot,{childList:true,characterData:true,subtree:true});}
+  function unlock(save){
+    if(save){try{localStorage.setItem(KEY,"1")}catch(e){}}
+    gate.hidden=true;document.body.classList.remove("gate-lock");
+  }
+  // 站长后门：?unlock=1 直接解锁
+  if(new URLSearchParams(location.search).get("unlock")==="1"){unlock(true);return;}
+  let done=false;try{done=localStorage.getItem(KEY)==="1"}catch(e){}
+  if(done)return;
+  gate.hidden=false;document.body.classList.add("gate-lock");
+  const clicked=new Set();
+  steps.forEach((a,i)=>a.addEventListener("click",()=>{
+    clicked.add(i);a.classList.add("done");
+    a.querySelector(".n").textContent="✓";
+    a.querySelector(".go").textContent="已点开";
+    if(clicked.size===steps.length)unlockBtn.disabled=false;
+  }));
+  unlockBtn.addEventListener("click",()=>unlock(true));
+})();
+</script>
 <script>
 const ICONS={portrait:"📸",poster:"🖼️",anime:"🌸",illustration:"🎨",product:"🛍️",ui:"📱",character:"🧑‍🎨",snapshot:"🤳",landscape:"🏙️",style:"🪄",game:"🎮",other:"📦","v-film":"🎥","v-anime":"🌸","v-ads":"📣","v-talk":"🎙️","v-scene":"🏞️","v-fx":"✨","v-character":"🎭","v-other":"🎬",remake:"🧩","t-writing":"✍️","t-coding":"💻","t-office":"🗂️","t-marketing":"📣","t-education":"🎓","t-roleplay":"🎭","t-life":"🌿","t-data":"📊","t-language":"🌐","t-creative":"💡","t-prompting":"🧠","t-other":"📝"};
 let meta=null,state={kind:"all",lang:"zh",cat:"all",q:"",src:"",model:"",favOnly:false,shown:60};
