@@ -698,5 +698,28 @@
   "likes": 78,
   "lang": "en",
   "kind": "image"
+ },
+ {
+  "title": "Gemini 免费 API 自动化 AI 情报系统搭建提示词",
+  "body": "帮我搭建一个基于 Google Gemini 免费 API 的自动化 AI 情报系统。\n\n每天定时收集各大 AI 厂商官网、GitHub、Linux.do、NodeSeek 等公开渠道的 AI 新闻、开源项目、免费会员、API 赠金、GPU 算力和学生福利。\n\n① Gemma 4 负责批量处理原始信息\n② Decision 2 负责内容分类、价值评分和垃圾信息过滤\n③ Flash-Lite 负责翻译、摘要、提取关键数据和原始链接\n④ Gemini Helium 负责筛选最有价值的选题，核对官方来源并生成中文帖子初稿\n⑤ Transcribe 负责将有权使用的海外 AI 发布会和视频转成文字\n\n建立本地数据库，自动去重、记录历史内容、检查活动有效期。\n\n搭建一个中文可视化管理面板，展示每日资讯、模型调用次数、额度消耗和任务运行状态。\n\n严格遵守各模型实际免费额度和速率限制，额度耗尽自动暂停，禁止切换到付费模型，API Key 使用环境变量保存。\n\n每天生成一份精选日报，所有稿件等待我审核，不自动发布。",
+  "cat": "t-coding",
+  "cat_hint": "编程开发",
+  "source": "daily-x",
+  "source_url": "https://x.com/hodu382759/status/2137822919321596165",
+  "author": "@hodu382759",
+  "model": "通用对话",
+  "img": "",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "Gemini",
+   "自动化",
+   "AI情报",
+   "Codex",
+   "Muse"
+  ],
+  "likes": 372,
+  "lang": "zh",
+  "kind": "text"
  }
 ]
