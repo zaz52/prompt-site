@@ -27,6 +27,13 @@ aside.side{background:var(--side);border-right:1px solid var(--line);padding:28p
 #kindSeg button:hover{background:rgba(43,33,24,.06)}
 #kindSeg button.on{background:var(--ink);color:#f7f1e2;font-weight:700}
 #kindSeg button.on span{color:#cbbfa5}
+#selinBtn{display:flex;justify-content:space-between;align-items:center;width:100%;border:1px solid var(--accent);background:linear-gradient(135deg,#fff3df,#f3dfc2);color:var(--ink);font-size:16px;font-weight:800;padding:11px 12px;border-radius:10px;cursor:pointer;text-align:left;margin-top:10px}
+#selinBtn>span:first-child{flex:1;min-width:0}
+#selinBtn span{color:var(--accent);font-size:14px;font-variant-numeric:tabular-nums}
+#selinCount{flex:none;margin-left:10px}
+#selinBtn small{display:block;font-weight:400;font-size:13px;color:var(--muted);margin-top:2px}
+#selinBtn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+#selinBtn.on span,#selinBtn.on small{color:#ffe9d6}
 #catGrid{display:flex;flex-direction:column;gap:1px;max-height:38vh;overflow-y:auto;padding-right:2px;scrollbar-width:none}#catGrid::-webkit-scrollbar,#kindSeg::-webkit-scrollbar,.quick::-webkit-scrollbar{display:none}#kindSeg,.quick{scrollbar-width:none}
 .cat{display:flex;justify-content:space-between;align-items:center;border:0;background:transparent;color:var(--ink);font-size:15px;padding:7px 12px;border-radius:8px;cursor:pointer;text-align:left}
 .cat span{color:var(--muted);font-size:13px}
@@ -116,6 +123,7 @@ footer a.xlink,footer a.ghlink{background:none;color:var(--ink);font-weight:800;
  #kindSeg{flex-direction:row;overflow-x:auto;margin-top:14px;padding-bottom:4px}
  #kindSeg button{flex:none;gap:8px;border:1px solid var(--line);background:var(--panel)}
  #kindSeg button.on{background:var(--ink)}
+ #selinBtn{margin-top:8px}
  #catGrid{flex-direction:row;overflow-x:auto;max-height:none;margin-top:8px;padding-bottom:4px}
  .cat{flex:none;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:7px 15px}
  .cat span{display:none}
@@ -214,6 +222,7 @@ body.gate-lock{overflow:hidden}
     <button data-kind="text">文字<span data-kc="text_total"></span></button>
     <button data-kind="template">复刻模板<span data-kc="template_total"></span></button>
   </div>
+  <button id="selinBtn" aria-pressed="false"><span style="color:inherit;font-size:16px">✦ Selin 专区<small>@Alexvhyn · 关注她和站长可用</small></span><span id="selinCount"></span></button>
   <h4>分类</h4>
   <section id="cats"><div id="catGrid"></div></section>
   <h4>筛选</h4>
@@ -272,6 +281,19 @@ body.gate-lock{overflow:hidden}
     <p class="gate-note">三步都点完，按钮就能按了。解锁一次，以后复制不再弹。</p>
   </div>
 </dialog>
+<dialog class="gate" id="selinGate" aria-labelledby="selinTitle">
+  <div class="gate-card">
+    <p class="gate-kicker">Selin 专区 · @Alexvhyn</p>
+    <h2 id="selinTitle">关注她和站长，就能复制</h2>
+    <p>Selin 的提示词随便看。关注作者 <b>@Alexvhyn</b> 和站长 <b>@ailyy888</b>，复制就解锁了。</p>
+    <div class="gate-steps">
+      <a class="gate-step" data-selin-step href="https://x.com/intent/follow?screen_name=Alexvhyn" target="_blank" rel="noopener"><span class="n">1</span>关注 Selin @Alexvhyn<span class="go">去关注 →</span></a>
+      <a class="gate-step" data-selin-step href="https://x.com/intent/follow?screen_name=ailyy888" target="_blank" rel="noopener"><span class="n">2</span>关注站长 @ailyy888<span class="go">去关注 →</span></a>
+    </div>
+    <button class="gate-unlock" id="selinUnlock" disabled>我已关注，复制提示词</button>
+    <p class="gate-note">两步都点完，按钮就能按了。解锁一次，Selin 专区以后复制不再弹。</p>
+  </div>
+</dialog>
 <dialog class="gate" id="tsGate" aria-labelledby="tsTitle">
   <div class="gate-card">
     <p class="gate-kicker">提示词聚合站</p>
@@ -299,8 +321,10 @@ const REPOST_URL="https://x.com/intent/retweet?tweet_id=2137406591347675425";
   const foot=document.getElementById("footTotal"),gc=document.getElementById("gateCount");
   if(foot&&gc){const sync=()=>{if(foot.textContent.trim())gc.textContent=foot.textContent.trim()};sync();new MutationObserver(sync).observe(foot,{childList:true,characterData:true,subtree:true});}
   let unlocked=false;try{unlocked=localStorage.getItem(KEY)==="1"}catch(e){}
-  // 站长后门：?unlock=1 直接解锁
-  if(new URLSearchParams(location.search).get("unlock")==="1"){unlocked=true;try{localStorage.setItem(KEY,"1")}catch(e){}}
+  const SELIN_KEY="prompt-site-selin-unlocked-v1";
+  let selinUnlocked=false;try{selinUnlocked=localStorage.getItem(SELIN_KEY)==="1"}catch(e){}
+  // 站长后门：?unlock=1 直接解锁（全站+Selin专区）
+  if(new URLSearchParams(location.search).get("unlock")==="1"){unlocked=true;selinUnlocked=true;try{localStorage.setItem(KEY,"1");localStorage.setItem(SELIN_KEY,"1")}catch(e){}}
   let pending=null;
   const clicked=new Set();
   steps.forEach((a,i)=>a.addEventListener("click",()=>{
@@ -314,9 +338,31 @@ const REPOST_URL="https://x.com/intent/retweet?tweet_id=2137406591347675425";
     gate.close();
     if(pending){const cb=pending;pending=null;cb();}
   });
+  // Selin 专区门槛：关注 @Alexvhyn + @ailyy888，解锁状态与全站分开存
+  const selinGate=document.getElementById("selinGate");
+  const selinBtn=document.getElementById("selinUnlock");
+  const selinSteps=[...document.querySelectorAll("[data-selin-step]")];
+  let selinPending=null;const selinClicked=new Set();
+  selinSteps.forEach((a,i)=>a.addEventListener("click",()=>{
+    selinClicked.add(i);a.classList.add("done");
+    a.querySelector(".n").textContent="✓";
+    a.querySelector(".go").textContent="已点开";
+    if(selinClicked.size===selinSteps.length)selinBtn.disabled=false;
+  }));
+  selinBtn.addEventListener("click",()=>{
+    selinUnlocked=true;try{localStorage.setItem(SELIN_KEY,"1")}catch(e){}
+    selinGate.close();
+    if(selinPending){const cb=selinPending;selinPending=null;cb();}
+  });
   // 浏览免费，复制时才弹：主脚本 copyText 调这里，已解锁直通
   window.__promptGate={
-    request(cb){
+    request(cb,entry){
+      if(entry&&entry.author==="@Alexvhyn"){
+        if(selinUnlocked){cb();return;}
+        selinPending=cb;
+        if(!selinGate.open)selinGate.showModal();
+        return;
+      }
       if(unlocked){cb();return;}
       pending=cb;
       if(!gate.open)gate.showModal();
@@ -326,7 +372,7 @@ const REPOST_URL="https://x.com/intent/retweet?tweet_id=2137406591347675425";
 </script>
 <script>
 const ICONS={portrait:"📸",poster:"🖼️",anime:"🌸",illustration:"🎨",product:"🛍️",ui:"📱",character:"🧑‍🎨",snapshot:"🤳",landscape:"🏙️",style:"🪄",game:"🎮",other:"📦","v-film":"🎥","v-anime":"🌸","v-ads":"📣","v-talk":"🎙️","v-scene":"🏞️","v-fx":"✨","v-character":"🎭","v-other":"🎬",remake:"🧩","t-writing":"✍️","t-coding":"💻","t-office":"🗂️","t-marketing":"📣","t-education":"🎓","t-roleplay":"🎭","t-life":"🌿","t-data":"📊","t-language":"🌐","t-creative":"💡","t-prompting":"🧠","t-other":"📝"};
-let meta=null,state={kind:"all",lang:"zh",cat:"all",q:"",src:"",model:"",favOnly:false,shown:60};
+let meta=null,state={kind:"all",lang:"zh",cat:"all",q:"",src:"",model:"",favOnly:false,zone:false,shown:60};
 let cache=new Map(),current=[],byId=new Map();
 const $=s=>document.querySelector(s);
 const esc=s=>(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -402,9 +448,9 @@ async function rawCopy(text){
   try{await navigator.clipboard.writeText(text);toast("已复制 ✓")}
   catch(e){const ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove();toast("已复制 ✓");}
 }
-function copyText(text){
-  // 浏览免费，复制过软门槛；解锁后自动继续这次复制
-  if(window.__promptGate)window.__promptGate.request(()=>rawCopy(text));
+function copyText(text,entry){
+  // 浏览免费，复制过软门槛；Selin 条目走专区双关注门槛，解锁后自动继续这次复制
+  if(window.__promptGate)window.__promptGate.request(()=>rawCopy(text),entry);
   else rawCopy(text);
 }
 function varsOf(body){
@@ -442,20 +488,21 @@ async function refresh(){
     $("#resTitle").textContent="我的收藏";render();return;
   }
   const kindLabel=state.kind==="video"?"做视频":state.kind==="image"?"做图":state.kind==="text"?"文字":state.kind==="template"?"复刻模板":"";
-  $("#resTitle").textContent=state.q?`搜索「${state.q}」`:(state.cat==="all"?(state.kind==="template"?"复刻模板目录（来源 Popost）":`精选${kindLabel}提示词`):catName(state.cat));
-  if(!state.q&&state.cat==="all"&&!state.src&&!state.model&&state.lang==="zh"&&state.kind!=="template"){
+  $("#resTitle").textContent=state.q?`搜索「${state.q}」`:(state.zone?"Selin 专区 · @Alexvhyn":(state.cat==="all"?(state.kind==="template"?"复刻模板目录（来源 Popost）":`精选${kindLabel}提示词`):catName(state.cat)));
+  if(!state.zone&&!state.q&&state.cat==="all"&&!state.src&&!state.model&&state.lang==="zh"&&state.kind!=="template"){
     current=state.kind==="video"?(meta.featured_video||[]):state.kind==="image"?meta.featured:state.kind==="text"?(meta.featured_text||[]):[...(meta.featured||[]).slice(0,24),...(meta.featured_video||[]).slice(0,24),...(meta.featured_text||[]).slice(0,24)];
     current.forEach(e=>byId.set(e.id,e));render();return;
   }
   $("#resHint").textContent="加载中…";
   const gen=state._gen=(state._gen||0)+1;
-  const snap={q:state.q,cat:state.cat,kind:state.kind,src:state.src,model:state.model,lang:state.lang};
+  const snap={q:state.q,cat:state.cat,kind:state.kind,src:state.src,model:state.model,lang:state.lang,zone:state.zone};
   const terms=snap.q.toLowerCase().split(/\s+/).filter(Boolean);
   const pass=e=>(snap.kind==="all"||e.kind===snap.kind)&&(snap.cat==="all"||e.cat===snap.cat)
-    &&(!snap.src||e.source===snap.src)&&(!snap.model||e.model===snap.model);
+    &&(!snap.src||e.source===snap.src)&&(!snap.model||e.model===snap.model)
+    &&(!snap.zone||e.author==="@Alexvhyn");
   const sortItems=a=>a.sort((x,y)=>((y.img||y.kind==="text")?1:0)-((x.img||x.kind==="text")?1:0)||(y.likes||0)-(x.likes||0));
   // 先用轻量索引出结果（标题/标签/预览/模型/作者），不再等全部数据分片
-  const langs=snap.lang==="all"?["zh","en"]:[snap.lang];
+  const langs=(snap.zone||snap.lang==="all")?["zh","en"]:[snap.lang];
   let items=(await Promise.all(langs.map(loadLite))).flat().filter(pass);
   if(terms.length)items=items.filter(e=>{
     const hay=(e.title+" "+e.body+" "+(e.tags||[]).join(" ")+" "+(e.model||"")+" "+(e.author||"")).toLowerCase();
@@ -467,7 +514,7 @@ async function refresh(){
     state._fullScan=true;render();
     setTimeout(async()=>{
       try{
-        const full=await loadFiles(chunkFiles("all",snap.lang));
+        const full=await loadFiles(chunkFiles("all",snap.zone?"all":snap.lang));
         if(gen!==state._gen)return;
         const seen=new Set(current.map(e=>e.id));
         const extra=full.filter(e=>pass(e)&&!seen.has(e.id)&&terms.every(t=>
@@ -499,7 +546,7 @@ function openDlg(e){
       const [token,v]=vars[+inp.dataset.var];
       out=out.split(token).join(inp.value.trim()||v.def||token);
     });
-    copyText(out);
+    copyText(out,e);
   };
   $("#dlgFav").onclick=ev=>{toggleFav(e);ev.target.classList.toggle("on",!!favs()[e.id])};
 }
@@ -512,6 +559,7 @@ async function init(){
   meta=await fetchJSON("data/meta.json");
   $("#stats").textContent=`共 ${meta.total.toLocaleString()} 条 · 做图带效果图 · 做视频带预览 · 文字点开复制`;
   document.querySelectorAll("[data-kc]").forEach(el=>el.textContent=(meta[el.dataset.kc]||0).toLocaleString());
+  $("#selinCount").textContent=(meta.selin_total||0).toLocaleString();
   $("#footTotal").textContent=meta.total.toLocaleString();
   $("#footImage").textContent=(meta.image_total||0).toLocaleString();
   $("#footVideo").textContent=(meta.video_total||0).toLocaleString();
@@ -561,7 +609,7 @@ async function init(){
   $("#kindSeg").addEventListener("click",ev=>{
     const b=ev.target.closest("button");if(!b)return;
     $("#kindSeg").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));
-    state.kind=b.dataset.kind;state.cat="all";state.favOnly=false;$("#favBtn").classList.remove("on");
+    state.kind=b.dataset.kind;state.cat="all";state.favOnly=false;state.zone=false;$("#selinBtn").classList.remove("on");$("#selinBtn").setAttribute("aria-pressed","false");$("#favBtn").classList.remove("on");
     renderCats();renderFilters();if(window.__rq)window.__rq();refresh();
   });
   const params=new URLSearchParams(location.search);
@@ -576,6 +624,7 @@ async function init(){
     if(cc&&state.kind==="all"){state.kind=cc.kind;$("#kindSeg").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x.dataset.kind===state.kind));renderFilters();}
     renderCats();
   }
+  if(params.get("zone")==="selin"){state.zone=true;$("#selinBtn").classList.add("on");$("#selinBtn").setAttribute("aria-pressed","true");}
   let timer;
   $("#q").addEventListener("input",ev=>{clearTimeout(timer);timer=setTimeout(()=>{state.q=ev.target.value.trim();refresh()},200)});
   $("#langSeg").addEventListener("click",ev=>{
@@ -585,7 +634,13 @@ async function init(){
   });
   modelSel.addEventListener("change",()=>{state.model=modelSel.value;refresh()});
   srcSel.addEventListener("change",()=>{state.src=srcSel.value;refresh()});
-  $("#favBtn").addEventListener("click",()=>{state.favOnly=!state.favOnly;$("#favBtn").classList.toggle("on",state.favOnly);refresh()});
+  $("#favBtn").addEventListener("click",()=>{state.favOnly=!state.favOnly;if(state.favOnly){state.zone=false;$("#selinBtn").classList.remove("on");$("#selinBtn").setAttribute("aria-pressed","false")}$("#favBtn").classList.toggle("on",state.favOnly);refresh()});
+  $("#selinBtn").addEventListener("click",()=>{
+    state.zone=!state.zone;state.favOnly=false;$("#favBtn").classList.remove("on");
+    $("#selinBtn").classList.toggle("on",state.zone);
+    $("#selinBtn").setAttribute("aria-pressed",state.zone?"true":"false");
+    refresh();document.querySelector("#results").scrollIntoView({behavior:"smooth"});
+  });
   $("#moreBtn").addEventListener("click",()=>{state.shown+=60;render()});
   $("#grid").addEventListener("click",async ev=>{
     if(ev.target.closest("a"))return;
@@ -594,7 +649,7 @@ async function init(){
     const act=ev.target.closest("[data-act]")?.dataset.act;
     if(act==="fav"){toggleFav(e);ev.target.classList.toggle("on",!!favs()[e.id]);return}
     const full=await ensureFull(e);
-    if(act==="copy"){copyText(full.body);return}
+    if(act==="copy"){copyText(full.body,full);return}
     openDlg(full);
   });
   document.addEventListener("keydown",ev=>{if((ev.metaKey||ev.ctrlKey)&&ev.key.toLowerCase()==="k"){ev.preventDefault();$("#q").focus()}});

@@ -644,6 +644,7 @@ meta = {
     "text_total": sum(1 for e in kept if e["kind"] == "text"),
     "with_image": sum(1 for e in kept if e["img"]),
     "with_video": sum(1 for e in kept if e["video"]),
+    "selin_total": sum(1 for e in kept if e["author"] == "@Alexvhyn"),
     "zh": sum(1 for e in kept if e["lang"] == "zh"),
     "en": sum(1 for e in kept if e["lang"] == "en"),
     "categories": meta_cats,
