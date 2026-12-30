@@ -1,0 +1,277 @@
+[
+ {
+  "title": "前卫黄色编辑人像海报",
+  "body": "Created with GPT image 2.6   Prompt:  {   \"title\": \"Avant-Garde Yellow Editorial Portrait\",   \"subject\": {     \"description\": \"A young man with curly dark hair, a neatly trimmed beard, oversized thick black geometric eyeglasses, and a warm smile.\",     \"reference_image\": \"Use the uploaded reference image to maintain the exact facial identity, facial proportions, hairstyle, beard, eyeglasses, and overall appearance.\",     \"expression\": \"Poised, confident, slightly smiling, and contemplative.\",     \"pose\": \"Dramatic three-quarter portrait with the face angled slightly upward toward the right.\"   },   \"concept\": {     \"style\": \"Avant-garde editorial fashion photography\",     \"aesthetic\": \"Sophisticated experimental magazine cover with mixed-media collage and contemporary graphic design.\",     \"color_treatment\": \"High-contrast black-and-white portrait with bold saturated yellow accents.\"   },   \"composition\": {     \"format\": \"Vertical 9:16 poster\",     \"framing\": \"Dramatic close-up portrait, emphasizing the face, glasses, hair, and neck.\",     \"background\": \"Off-white background with generous negative space.\",     \"layout\": \"Strong asymmetrical composition with artistic visual balance.\"   },   \"facial_details\": {     \"skin\": \"Smooth, finely detailed natural skin texture.\",     \"eyes\": \"Intense expressive eyes framed by oversized black geometric glasses with sharp reflections.\",     \"hair\": \"Tousled, naturally curly dark hair.\",     \"beard\": \"Neatly trimmed natural beard and mustache.\",     \"expression\": \"Confident, relaxed, and contemplative.\"   },   \"artistic_effects\": {     \"collage\": \"Blend the left side of the head and neck into an energetic mixed-media collage.\",     \"textures\": [       \"Charcoal textures\",       \"Torn paper\",       \"Smoky ink\",       \"Scratched marks\",       \"Rough brushstrokes\",       \"Distressed print textures\"     ],     \"yellow_paint\": \"Overlay bold, saturated yellow paint splashes across the forehead, hair, cheek, neck, and lower edge. Allow the yellow pigment to cut dramatically through the monochrome portrait.\",     \"visual_effect\": \"Create a dynamic contrast between photographic realism and expressive abstract artwork.\"   },   \"typography\": {     \"style\": \"Modern editorial typography with widely spaced characters.\",     \"placement\": \"Scattered vertical columns along the left side of the face.\",     \"colors\": [       \"White\",       \"Bright yellow\"     ],     \"additional_caption\": \"A tiny black editorial caption near the lower right corner.\",     \"design\": \"Small, minimal, artistic typographic fragments integrated into the collage.\"   },   \"lighting\": {     \"style\": \"Dramatic soft directional lighting.\",     \"contrast\": \"High-contrast monochrome shadows and highlights.\",     \"details\": \"Preserve natural facial texture and sharp reflections on the eyeglasses.\"   },   \"color_palette\": {     \"primary\": \"Black and white\",     \"accent\": \"Vibrant saturated yellow\",     \"background\": \"Warm off-white\"   },   \"quality\": {     \"resolution\": \"Ultra-high resolution\",     \"texture\": \"Fine-grain photographic and distressed print textures\",     \"finish\": \"Professional avant-garde fashion magazine aesthetic\"   },   \"negative_prompt\": [     \"Altered facial identity\",     \"Different hairstyle\",     \"Missing beard\",     \"Different eyeglasses\",     \"Distorted facial proportions\",     \"Extra facial features\",     \"Excessive yellow saturation on skin\",     \"Unwanted colors\",     \"Blurry face\",     \"Low resolution\",     \"Unnatural skin texture\",     \"Poor typography\",     \"Watermarks\",     \"Unwanted logos\",     \"Messy composition\"   ] }",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/Fujimoto_hina/status/2134233708949614755",
+  "author": "@Fujimoto_hina",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HZ5SPX9boAAXAje.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "GPT Image",
+   "editorial"
+  ],
+  "likes": 78,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "东方古风清雅肖像·疏离感骨相",
+  "body": "昨晚为了调出一张有“疏离感”的东方古风肖像，在 Nanobanana 2 面前死磕了两个小时。  大多数模型出古风很容易变“影楼感”或“网红感”，我测了几十组参数后发现，核心不在于衣服多华丽，而在于“骨相”的留白和中轴线的比例：  脸型：别只写鹅蛋脸，用“窄长鹅蛋脸（narrow and elongated oval face）”，能压住那种廉价的圆润感。 皮肤：关键词加“冷白瓷感（porcelain skin texture）”，Nanobanana 2 会出一层类似上釉的细腻质感，比水光肌高级太多。 构图：extreme close-up 配合 straight gaze，这种对视的冷淡感最能体现高门贵女的气质。  说实话，在处理这种内敛、端庄的东方审美时，这个模型对“收敛”的理解甚至超过了 Midjourney。  完整中文 Prompt 和参数我整理好了，大家可以拿去喂模型。  你们觉得生东方人像时，最难调的是五官比例还是这种玄学的气质感？  【Prompt 分享】   9:16竖幅，东方古风清雅女性正面肖像，超近景贴脸特写，人物正面面对镜头，头部端正，视线直视镜头，脸部几乎充满画面，构图集中，双眼位于视觉中心，整体呈现强烈的人脸主导感。 人物气质清雅、端庄、疏离、含蓄，像高门贵女、仙门弟子、带距离感的古典仕女，安静中带一种不容轻犯的从容。整体观感干净、精致、高级，不做甜美活泼感，不做冷艳危险感，不做现代时尚感。 脸型为窄长鹅蛋脸，脸宽较窄，纵向比例偏长，面中舒展，整体轮廓收紧修长，面部留白适中。额头中等偏高，发际线整齐、轮廓饱满流畅。太阳穴平顺微内收但不凹陷，颧弓不外扩，苹果肌轻微平整，不做甜感饱满苹果肌，面中过渡平整流畅，鼻基底适中，法令区干净。下颌线柔和但走向清晰，下颌角弱化，下巴中等长度偏尖，收口利落精致，骨相轻薄修长，上镜感强。 五官精致古典。眉毛为深棕色自然弯眉，眉形柔弧流畅，眉峰轻微自然，眉尾细而下收，眉眼距离适中偏宽，整体呈现古典温柔感。眼睛为细长杏眼偏凤眼感，双眼对称，眼裂偏长，纵向开合中等偏窄，内眼角略尖清晰，外眼角向外轻微上挑，上眼皮薄而干净，双眼皮窄自然，下眼睑存在感清晰，卧蚕轻微精致不膨胀。眼神直视镜头，目光安静、清澈、疏离、端庄，带轻微不可接近感，不做甜妹无辜感，不做冷艳攻击感。睫毛纤长自然，上睫毛柔和拉长，下睫毛纤细分明，不做夸张浓密效果。鼻子为高挺秀气鼻，山根中等偏高自然顺接额头，鼻梁细直干净，鼻背平整挺拔，鼻头小巧精致微圆，鼻尖轻收，鼻翼窄，鼻孔不外露，中轴稳定，东方精致感，不做夸张欧美高挺鼻。嘴唇为中等厚度唇，唇峰清晰柔和，上唇中等，下唇微饱满，唇形端庄古典，嘴角自然平直，不做甜美嘟唇，不做大笑表情。 皮肤为冷白瓷感肤色，白皙通透匀净，底妆为高完成度瓷感底妆，肤质统一干净，细腻柔滑如上釉瓷器，带高级精修感。面中、鼻梁、鼻尖、眼下有轻微提亮，高光克制细腻，不做韩系油亮水光肌。面部轮廓修容精细但克制，鼻侧影自然，颧侧轻微收紧，下颌修容干净，立体度来自柔和明暗关系而不是夸张硬阴影。 妆容为古风仕女感精致妆容，明确带妆，妆感温暖古典。眼妆以暖橘棕、柔和赤茶、浅珊瑚为主色调，上眼影从睫毛根部向上柔和晕染，色彩干净通透，内眼线轻微填满，外眼线纤细柔和向外轻微拉长，眼尾上扬幅度极克制，下眼睑后半段极轻微暖橘晕染，下睫毛纤细分明，卧蚕以窄面积柔和提亮呈现，不做甜妹膨胀卧蚕。眉妆自然克制，色调与发色协调。腮红为柔和暖杏橘色，位置偏面中偏高，存在感低，自然融入肤色。唇妆为中饱和暖红棕、柔和赤茶调，中心略深边缘柔化，唇面保留轻微质感，整体妆容温暖古典、清雅内敛。 发型为黑色盘发古风发髻，发缝自然偏分，发质顺滑，发量适中偏多，头顶盘成精致高髻，两侧有少量碎发自然垂落修饰脸型，额前轻微碎发但不遮挡眉眼主体。发顶轮廓干净圆润。可搭配低调古风发饰，如蓝宝石花簪、金丝蝶饰、小型珠坠流苏，风格雅致精致，不夸张不繁重，与衣饰色调统一。 服饰为浅蓝色至雾蓝色古风广袖衣裳，面料轻透柔软，带轻纱层叠感，肩颈区域布料自然垂落，领口结构精致干净。面料上可见精致金色凤鸟纹刺绣，纹饰繁复但不凌乱，金线细腻闪烁，局部点缀蓝宝石色小型珠饰。整体造型统一于仙门贵女、古典仕女方向。 光线为柔和均匀正面布光，主光正面略偏上打在额头、眼周、鼻梁、唇部，让脸部中央清晰，五官干净立体。光线均匀柔和，不做强烈明暗对比。整体色调偏冷中性偏蓝灰，背景为柔和雾蓝灰色虚化，与服饰色调形成统一色境。人物肤色保持自然冷白，唇部保留暖红棕形成轻微冷暖对比。画面具有影视级真实摄影质感，细节干净，高级精修，非卡通，非插画，非二次元，偏真实摄影与古风写真效果。 画面仅聚焦于面部、五官、皮肤、妆容、发型与服饰本身，不加入场景信息，不加入动作叙事，不加入手部，不加入背景道具，不加入文字信息。极近景贴脸特写，面部填满画面，正面直视。不做侧脸，不做低头俯视，不做仰拍。非卡通，非插画，非二次元，非3D渲染。 在画面右下角加入专属签名\"voxcat\"，签名形式为小型自然手写英文签名，笔触干净利落，尺寸较小，不抢主体，不破坏整体构图，与画面古风清雅气质统一；签名颜色可为低饱和白色、灰白色或淡金色，具有高级感与作品标识感。",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/VoxcatAI/status/2037809608794759408",
+  "author": "@VoxcatAI",
+  "model": "Nano Banana",
+  "img": "https://pbs.twimg.com/media/HEfA8OKbwAAsOmQ.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "VoxcatAI",
+   "古风",
+   "盯号"
+  ],
+  "likes": 222,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "照片与厚涂油画对比海报",
+  "body": "GPT Image 2 On ChatGPT   Prompt: Create a premium 3:4 vertical photography and impasto oil painting comparison poster using the uploaded photograph.  ### LAYOUT Divide the canvas into two perfectly equal horizontal sections (50/50): - Top: Original photograph. - Bottom: Artistic impasto oil painting interpretation.  Both sections must connect directly with a clean horizontal boundary, without gaps, gradients, or overlapping.  ### TOP SECTION — PHOTOGRAPHY Preserve the original subject's identity, quantity, pose, proportions, silhouette, details, composition, perspective, lighting, and natural colors. Apply only subtle premium color grading. Do not redraw, distort, duplicate, reposition, or alter the subject. No text or decorations.  ### BOTTOM SECTION — ARTISTIC INTERPRETATION Reimagine the same subject as a sculptural impasto oil painting micro-landscape. Use thick layered paint, palette-knife textures, handcrafted forms, raised edges, and expressive brushstrokes.  Keep the subject recognizable, centrally or slightly off-center, surrounded by generous warm-white negative space. Introduce a single color band inspired by the original photograph, transformed into a ground, water, pathway, or abstract landscape element.  ### COLORS & TEXTURES Extract a harmonious, limited color palette from the original photograph. Preserve the subject's natural color character while adding subtle brightness and luminosity. Use rich paint textures selectively, with refined subject details and delicate matte paper texture.  ### TYPOGRAPHY Add a short, elegant English title and one small supporting line within the lower section's negative space. Use thin, minimal typography. Generate text based on the actual subject or mood. Avoid invented dates, locations, logos, signatures, and unnecessary annotations.  ### AESTHETIC Quiet, minimal, sophisticated, and editorial. Create a collectible fine-art publication aesthetic through negative space, sculptural depth, material textures, and balanced composition.  ### AVOID Photo collages, altered subjects, unrelated scenes, illustrated photography, extra title bars, clutter, excessive decorations, incorrect text, watermarks, cartoon styles, neon colors, oversaturation, muddy tones, plastic-looking 3D, and cheap CGI.",
+  "cat_hint": "插画艺术",
+  "source": "daily-x",
+  "source_url": "https://x.com/Sairah_0/status/2117485755153179000",
+  "author": "@Sairah_0",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HWLSDntbgAA_Gik.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/media/HWLSDnwaEAA9XHI.jpg",
+   "https://pbs.twimg.com/media/HWLSDnuaIAAsMpE.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "Sairah_0",
+   "盯号",
+   "impasto"
+  ],
+  "likes": 70,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "健身房自拍写实人像 JSON",
+  "body": "nano banana prompt:  {   \"subject\": {     \"description\": \"A young woman sitting on yoga mat, wiping sweat with towel, holding water bottle\",     \"mirror_rules\": \"N/A - direct gym photo\",     \"age\": \"late 20s\",     \"expression\": \"accomplished, slight breathlessness, confident smile\",     \"hair\": {       \"color\": \"blonde with highlights\",       \"style\": \"high ponytail, slightly messy with flyaways from workout\"     },     \"clothing\": {       \"top\": {         \"type\": \"sports bra\",         \"color\": \"dusty rose pink\",         \"details\": \"medium support, strappy back detail, moisture visible from sweat\"       },       \"bottom\": {         \"type\": \"high-waisted leggings\",         \"color\": \"black with mesh panels\",         \"details\": \"ankle length, mesh cutouts on calves, compression fit\"       }     },     \"face\": {       \"preserve_original\": true,       \"makeup\": \"minimal, dewy from workout, natural flushed cheeks, no eye makeup\"     }   },   \"accessories\": {     \"headwear\": {       \"type\": \"none\",       \"details\": \"hair pulled back in scrunchie\"     },     \"jewelry\": {       \"earrings\": \"small diamond studs\",       \"necklace\": \"none\",       \"wrist\": \"rose gold fitness tracker, black hair ties on wrist\",       \"rings\": \"none\"     },     \"device\": {       \"type\": \"smartphone\",       \"details\": \"propped against dumbbell, recording workout selfie\"     },     \"prop\": {       \"type\": \"insulated water bottle\",       \"details\": \"matte black 32oz bottle with motivational quote sticker, condensation visible\"     }   },   \"photography\": {     \"camera_style\": \"gym selfie aesthetic, smartphone front camera\",     \"angle\": \"slightly above eye level, sitting position\",     \"shot_type\": \"full upper body and crossed legs, centered composition\",     \"aspect_ratio\": \"9:16 vertical\",     \"texture\": \"crisp detail, bright gym lighting, energetic feel\"   },   \"background\": {     \"setting\": \"modern gym studio\",     \"wall_color\": \"light gray with motivational mural\",     \"elements\": [       \"purple yoga mat laid out\",       \"set of dumbbells scattered nearby\",       \"white towel draped over shoulder\",       \"blurred gym equipment in background\",       \"large mirror reflecting back wall\",       \"resistance bands coiled on floor\"     ],     \"atmosphere\": \"energetic, accomplished, health-focused\",     \"lighting\": \"bright overhead LED gym lighting, even coverage\"   } }",
+  "cat_hint": "随手拍生活",
+  "source": "daily-x",
+  "source_url": "https://x.com/alex_prompter/status/1994226363692171267",
+  "author": "@alex_prompter",
+  "model": "Nano Banana",
+  "img": "https://pbs.twimg.com/media/G6zqTvMXAAAsqd7.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "Nano Banana",
+   "JSON"
+  ],
+  "likes": 1450,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "韩系小狗眼美女肖像",
+  "body": "🐶 Puppy-Eyed Beauty | AI Portrait Prompt  Soft eyes, a sweet smile, and a naturally approachable charm. Sometimes, the simplest portraits are the most captivating. ✨  Here's the full prompt I used to create this realistic Korean-inspired portrait. Feel free to try it and share your results!  🎨 AI Image Prompt:  A beautiful young adult East Asian woman with a delicate oval face, soft facial contours, naturally full cheeks, and a charming puppy-eyed appearance.  Large, rounded almond-shaped eyes with slightly downturned outer corners, delicate double eyelids, deep brown irises, and clear, expressive eyes conveying warmth, innocence, and kindness.  Long curled eyelashes, soft muted peach-pink eyeshadow, natural under-eye fullness, and delicate light brown eyebrows. A slender nose bridge, a small rounded nose tip, glossy peach-rose lips, and a naturally sweet smile revealing neat white teeth.  Fair, translucent porcelain-like skin with a subtle pink blush and realistic skin texture. Chestnut-brown hair styled in a loosely tied, center-parted low ponytail, with soft, wispy strands framing her face.  Wearing a simple fitted white crew-neck T-shirt, looking directly into the camera while gently waving one hand. A cheerful, relaxed, sweet, and approachable personality.  Minimalist gray studio background, soft natural rim lighting, delicate facial shadows, shallow depth of field, Korean beauty photography, premium commercial portrait photography, 85mm portrait lens, photorealistic details, ultra-detailed hair, 8K quality, 3:4 vertical composition, no text, no watermark.  🤝 Let's connect, create, and grow together!  #AIArt #AIPhotography #AIPortrait #ChatGPT #ImageGen #PromptShare #GenerativeAI #PuppyEyes #FollowBack #F4F",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/waterflowtrace/status/2135015325775339719",
+  "author": "@waterflowtrace",
+  "model": "",
+  "img": "https://pbs.twimg.com/media/HaEZHTxagAAgMnc.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "portrait"
+  ],
+  "likes": 4,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "三联编辑拼贴人像",
+  "body": "GPT Image 2.6 on ChatGPT  Prompt: Create an ultra-realistic, high-definition vertical 9:16 three-panel editorial photo collage featuring the same beautiful adult woman across all three photographs. She has naturally attractive facial features, expressive almond-shaped eyes, softly defined glossy lips, warm natural skin, and long, voluminous, silky dark brown hair with a natural side part.  TOP PANEL — THE SOFT PORTRAIT  A beautiful close-up portrait. She gently rests her cheek against one hand, with her fingers naturally touching her face. Her head is slightly tilted, and she looks directly into the camera with a soft, relaxed smile. Her long hair falls naturally over her shoulders. She wears a simple fitted black full-sleeve top and small elegant gold earrings. The composition feels intimate, effortless, and naturally beautiful.  MIDDLE PANEL — THE ELEGANT STANDING POSE  A full-length fashion photograph. She stands comfortably near a doorway with one hand casually placed inside her jeans pocket and the other resting naturally by her side. Her shoulders are relaxed, her posture is straight, and she looks into the camera with a gentle, confident expression. She wears a modest black fitted full-sleeve top, high-waisted straight-leg blue jeans, a slim black belt, a small black shoulder bag, and delicate gold jewelry.  BOTTOM PANEL — THE COZY EDITORIAL  A relaxed seated photograph. She sits sideways on a soft cream-colored chair near a bed, one knee comfortably bent, with one hand gently resting against her hair. She looks toward the camera with a warm, subtle smile. She wears an elegant oversized cream knitted sweater with full sleeves and classic blue denim jeans. A small vase of white roses sits nearby, creating a peaceful, romantic atmosphere.  PHOTOGRAPHY & AESTHETIC  Authentic early-2000s digital-camera photography, warm direct flash, realistic skin texture and pores, natural facial details, detailed individual hair strands, soft golden indoor lighting, subtle vintage digital grain, natural shadows, slightly imperfect candid framing, and nostalgic Y2K celebrity photo-dump aesthetics.  IMPORTANT CONSISTENCY  - Exactly the same woman in all three panels. - Identical facial structure, eyes, nose, lips, skin tone, and hairstyle. - Three distinctly different poses and camera angles. - Attractive, elegant, feminine, and naturally confident expressions. - Fully covered, tasteful clothing in every photograph. - No revealing outfits, cleavage, exposed midriff, lingerie, or sheer fabrics. - No exaggerated poses or artificial beauty filters. - No text, watermarks, borders, facial distortions, or excessive blur.  The final result should look like three authentic photographs from one beautiful, relaxed Y2K-inspired lifestyle photoshoot.",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/john_my07/status/2132129148294619498",
+  "author": "@john_my07",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HZbYJu7aoAAh5vP.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "GPT Image",
+   "collage"
+  ],
+  "likes": 56,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Midjourney三视图角色资产+Seedance分镜",
+  "body": "用 Midjourney 跑出标准三视图角色资产，再喂给即梦 Seedance 2.5 控出电影级多角色打斗分镜。  流程核心在于先控死一致性资产：三视图出图后把全身正面的人脸抠除或置换，搭配指定 profile 参数即可稳定锁定人设。视频阶段按图位精准锚定武器与怪兽唯一性，靠强负向提示词压住机动动作与固定机位。  Midjourney 资产三视图提示词：  Character turnaround reference sheet: three studio photographs side by side against a seamless neutral grey backdrop, even soft lighting, minimal shadows. Left: full body front view. Middle: full body back view. Right: large head and shoulders close up. Same person, face, and outfit across all three panels. --profile gq831zn rltlvol  即梦 Seedance 2.5 分镜第一段控制提示词：  图1为图1的角色参考和武器 图2为图2的角色参考和武器 图3为图3的角色参考和武器 图4为图4的角色参考和武器 图5为图5的角色参考和武器 图6为图6的角色参考和武器 图7为图7的角色参考和武器 图8为他们打的怪兽形象参考 整体画面质感参考人物形象，不参考武器风格质感 全片只有图8一只怪兽，不得出现两只同样的怪兽 禁止人物手持两把武器，禁止7个人物拿错武器，严格参考图中的她们的武器 视频禁止出现背景音乐、字幕。 视频中的打斗过程禁止出现机械化人物动作。 禁止出现平视固定镜头！  风格以及拍摄器材： ARRI Alexa 85mm T1.2 变形宽银幕镜头，240fps 超高速升格慢动作，半写实3D日漫CG（UE5渲染）。【极致流体飘动】：反重力强湍流风洞效应，万根发丝呈扇形向空中大幅度失重狂舞，宽松衣服与裙摆受强气浪冲击产生剧烈流体波浪翻滚。【高密特效】：32-bit HDR过曝自发光核心，UE5 Niagara多层流体光带与贴镜头大散景粒子，强烈逆光丁达尔效应。 前7镜头高权重复刻版（无杂音纯享版） 1. 镜头 1（00:00 - 00:04）｜图1角色  45°高俯拍顺时针旋转下摇推至平视大特写；新月冰晶护手太刀沿水平中轴线横切画面遮挡下半脸，前景极浅景深。图1角色 双手紧握白丝柄卷挥刀定格；镜面刀刃爆发HDR蓝白过曝核心，高压螺旋水流与寒冰雾气自左向右横向贯穿全屏喷涌，贴镜头漂浮焦外大水珠；右侧反重力狂风将整头长发向右上角天空呈90度大幅度吹飞狂舞，宽松衣袖剧烈鼓起翻滚，抬眼双瞳亮起冰蓝强光。 2. 镜头 2（00:05 - 00:09）｜图2角色  60°高俯拍配25°左高右低荷兰角倾斜构图，人物居左，右侧前景由青雷巨剑纵向占据三分之一画幅，手持呼吸晃动。百叶窗条纹强光下，图2角色 左手反手向后握持斜背于左肩的青雷裂变重剑；剑体爆发过曝青白等离子电弧与飞溅电火花，第2秒一道粗大闪电贴镜头前景横向抽过引发瞬时拉焦；强上升狂风将两侧长发与宽大外套下摆向空中大幅度掀起狂舞，从低头缓缓抬头冷视镜头。 3. 镜头 3（00:10 - 00:13）｜图3角色  85mm T1.2 极限浅景深平视特写，人物居左三分线，前景长剑呈左下至右上45°对角线斜切画面，镜头向右上缓推。左后方夕阳强逆光打出浓重金色发丝轮廓光晕；图3角色 右手持银翼镂空护手长剑斜架胸前，左手五指张开向上轻抚黑皮剑柄；暗钢剑刃表面剧烈游走高对比紫白高频电弧与雷光粒子；侧面强横风将整片长发向左侧水平大幅度吹散翻飞，紫瞳发光直视镜头。 4. 镜头 4（00:14 - 00:18）｜图4角色  50mm转85mm平视快速推镜，宽厚黑铁重剑于画面最右侧垂直杵地形成右前景框景，左后方窗户强逆光过曝。图4角色 蹲坐居左，伸左手握紧贴于膝前的黑铁十字护手剑柄；金属剑脊中央自下而上轰然爆燃HDR橙红熔岩烈火与流体火舌，密集燃烧灰烬与大颗焦外火星向全屏猛烈喷射；爆燃冲击波将宽松白衬衫领口与凌乱短发向外大幅度掀起翻飞，火光频闪映亮侧脸，抬头盯向镜头。 5. 镜头 5（00:19 - 00:23）｜图5角色  55°高俯拍配荷兰角倾斜构图，圣剑呈右上至左下对角线斜穿全屏，镜头沿剑身轨迹向右上高速推镜并微幅逆时针旋转。顶逆光下，图5角色 居右上角，左手高举黄金太阳浮雕护手圣剑，右手双指沿金质剑脊向左下滑动；指尖划过处爆发过曝液态黄金流体光带与瀑布般倾泻的金色星火；高空强湍流狂风将长发与百褶裙摆向画面左上角剧烈掀起狂舞，抬头凌厉直视镜头。 6. 镜头 6（00:24 - 00:28）｜图6角色  85mm T1.4 平视近景慢推，左侧发光自动售货机形成左框景，右下角细剑向左上斜伸，右侧强暖逆光形成冷暖对比。图6角色 倚靠售货机横抱镀铬镜面银翼细剑；镜面钢刃外层被高折射半透明樱粉螺旋水流流体与慢速飞散的晶莹水珠呈环形包围旋转；强逆光气浪将脑后长发与耳边碎发向空中大幅度吹散飘起，视线由右下缓慢转头看向正前镜头。 7. 镜头 7（00:29 - 00:33）｜图7角色  45°高俯拍配35°大幅荷兰角倾斜构图，宽刃巨剑由右下向左上横跨前景对角线，沿倾斜轴线慢推。走廊百叶窗光影中，图7角色 斜靠右墙坐地，左手握持黄铜护手拉丝黑钢巨剑横架膝上，右手轻触宽刃剑面；第2秒触发核爆般蓝紫雷电全屏过曝闪白与镜头剧烈震动，随后刺眼紫白等离子光柱与粗大电弧包裹重剑刃口；电磁气浪将长发与衣角猛烈向后掀起翻飞，抬头紫瞳发光锁定镜头。21:9，1080p  实操注意多图参考权重的冲突，前置做好反向动作约束能大幅降低抽卡废品率。  #AIGC #AI视频",
+  "cat_hint": "角色设定",
+  "source": "daily-x",
+  "source_url": "https://x.com/KOF97AI/status/2121426403501674798",
+  "author": "@KOF97AI",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/media/HXDSD2wagAAt8Jm.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/media/HXDSD2obwAADE6z.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "三视图",
+   "Seedance"
+  ],
+  "likes": 21,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "高端住宅建筑CGI剖面视频",
+  "body": "Made this video with GPT IMAGE 2 + seedance 2.5    Prompt ⤵️  DURATION: 20 seconds ASPECT RATIO: 16:9 ... ... Premium Residential Complex — CGI Video Prompt  Create a dynamic 10-second ultra-premium photorealistic architectural CGI video on a pure infinite black background. No people.  Start with a luxurious modern residential tower that looks expensive and premium. Move toward one floor and open the facade as a realistic architectural cutaway. Reveal a corridor with 6–8 apartment doors. The first five remain neutral; the sixth and additional doors receive a subtle red highlight to emphasize more than five apartments on the floor.  Move inside one premium apartment. A physical measuring rod extends from floor to ceiling and shows that the ceiling is below the physical 3 m mark. Highlight only the missing height with subtle red light.  Pull back to show both issues together: many apartments on the floor and the ceiling below 3 m.  Close the cutaway and return to the luxurious exterior and premium entrance materials, emphasizing the expensive presentation. Transition to a stack of money and an apartment key.  Finish with one clean architectural composition: the premium building, the cutaway floor with extra doors highlighted red, the apartment with the ceiling measurement, and money with the key in the foreground.  Use high-end photorealistic CGI, realistic glass, stone, wood, metal, reflections, premium studio lighting, smooth architectural camera movement, and clean transitions. Red is used only for the two highlighted issues.  No text, subtitles, logos, UI, diagrams, people, city, streets, scenery, music, or voice-over. Only “5” and “3 m” may appear as physical measurement markings. Use subtle realistic object sounds only.",
+  "cat_hint": "产品广告",
+  "source": "daily-x",
+  "source_url": "https://x.com/Alina_with_Ai/status/2091469283901784073",
+  "author": "@Alina_with_Ai",
+  "model": "Seedance",
+  "img": "https://pbs.twimg.com/media/HQZjTv1a4AAKSzq.jpg",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2091468226593189888/vid/avc1/1816x1080/XSH4DdlnkSj_9d8Q.mp4?tag=29",
+  "tags": [
+   "Alina_with_Ai",
+   "盯号",
+   "Seedance"
+  ],
+  "likes": 90,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "冰龙之怒·战士屠龙史诗",
+  "body": "A warrior. An ancient ice dragon. One epic battle ❄️  Bringing this frozen fantasy to life with Seedance 2.5 on @frameo_ai Experience cinematic AI storytelling in every frame.  #MadeWithFrameo  Prompt:  THE ICE DRAGON — WRATH OF THE FROST  SEEDANCE 2.5 | 60 SECONDS | 16:9 | HYPER-REALISTIC LIVE ACTION  ENGINE DIRECTIVE: Create one continuous 60-second Hollywood-style cinematic sequence, 16:9 widescreen, 60fps where supported. Preserve the exact male protagonist identity from @image1, the ice dragon design from @image2, and the frozen mountain environment from @image3. No identity changes, random characters, or unrelated events.  VISUAL ASSETS: PROTAGONIST: @image1 determines the exact face, hairstyle, beard, skin tone, and body proportions. He wears black fur-trimmed ice-warrior armor, layered leather chest protection, a long black fur cloak, dark trousers, reinforced boots, and black metal bracers. A curved steel sword hangs at his waist. Preserve his identity throughout.  ANTAGONIST: @image2 is a colossal white-and-blue ice dragon with glowing blue eyes, translucent dorsal spikes, massive claws, enormous wings, armored scales, and a powerful spiked tail. Its appearance remains consistent.  ENVIRONMENT: @image3 establishes a snow-covered mountain battlefield with jagged peaks, glowing blue ice formations, towering icicles, a frozen lake, and a deep icy chasm. Cold blue moonlight, blowing snow, and reflective ice remain consistent.  TIMELINE:  00:00–00:06: Wide aerial reveal of the frozen mountains. The warrior sits on an icy ridge, calmly sipping from a metal mug. He whispers, “Now, you're mine.” A gigantic blue eye opens beneath him.  00:06–00:12: The dragon erupts from the snow. The warrior leaps clear, draws his curved sword, and skids across the ice. The dragon roars and sweeps its spiked tail. He ducks beneath it.  00:12–00:18: The warrior springs from sharp ice crystals as the dragon lunges. He lands hard in the snow. He sprints toward a towering icicle wall as the dragon smashes through it.  00:18–00:24: He races onto a frozen lake. Cracks spread beneath his boots. The ice explodes upward as the dragon emerges, carrying him on its head.  00:24–00:30: The warrior slides down the dragon's jagged spine, catches its blue dorsal ridges, and climbs onto its neck. He grips a massive horn as the beast thrashes.  00:30–00:36: He drives his sword into the dragon's armored scales. The wounded dragon lands near an icy chasm. The warrior jumps onto the snow and slides into a guarded stance.  00:36–00:42: He vaults over an ice block and slashes the dragon's front claw. Sparks fly. The dragon unleashes freezing blue breath. The warrior pushes forward and shouts, “Come on!”  00:42–00:48: The warrior charges, leaps onto the dragon's shoulder, and scrambles up its icy spikes. The dragon struggles to shake him off.  00:48–00:54: He launches above the dragon's head, grips his sword with both hands, and delivers a devastating strike across its face. Sparks erupt. The dragon roars and collapses onto the cracked ice.  00:54–01:00: The warrior lands in a low crouch. The defeated dragon lies motionless behind him. He rises, catches his breath, and calmly says, “It's over.” End on a dramatic wide shot.  AUDIO: Original epic orchestral music, synchronized footsteps, sword impacts, dragon roars, ice cracking, wind, and final silence.  FINAL CONTROL: Follow the exact chronological order. Maintain identity, wardrobe, weapon ownership, geography, and physical continuity. Show every action clearly. No skipped beats, premature ending, or alternative outcome.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-x",
+  "source_url": "https://x.com/Xaroon_x/status/2124080342294282645",
+  "author": "@Xaroon_x",
+  "model": "Seedance",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2124080050748198912/vid/avc1/1280x720/w4HgcBgyDWaAiXZp.mp4?tag=29",
+  "tags": [
+   "Xaroon_x",
+   "盯号",
+   "Seedance"
+  ],
+  "likes": 209,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "中世纪森林武打喜剧",
+  "body": "When Medieval Chaos Meets Unexpected Martial Arts.  Made with seedance 2.5.   Prompt:  Create a cinematic medieval fantasy action-comedy scene in an enchanted autumn forest. A beautiful red-haired woman wearing an elegant dark green medieval dress confronts two rugged men in brown medieval clothing. She performs incredible martial arts moves, dodging attacks and sending the men tumbling across the forest floor. Add dramatic slow-motion movements, funny reactions, flying autumn leaves, and a surprising moment where one man appears holding an accordion. Ultra-realistic characters, natural facial expressions, dynamic camera movements, cinematic lighting, detailed costumes, Hollywood-quality VFX, seamless action choreography, 4K film quality.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-x",
+  "source_url": "https://x.com/AiWithZayan/status/2121102567682048462",
+  "author": "@AiWithZayan",
+  "model": "Seedance",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2121102470202200065/vid/avc1/992x432/v18AQ_u4oOkOhcpN.mp4?tag=29",
+  "tags": [
+   "Seedance"
+  ],
+  "likes": 117,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "AI UGC产品测评15秒竖屏",
+  "body": "f*ck it, i'm dropping the exact workflow behind this ai ugc ad for FREE  made with kling 4.5 preview. without any paid influencer.  save this workflow:  1. Grab a viral ugc ad that's already converting 2. Create a character sheet for your own ai influencer (prompt in the first reply👇) 3. Run this prompt with kling 4.5 preview / happywan / seedance 2.5:   Video prompt:  Create a 15-second photorealistic UGC product review video, filmed vertically on an iPhone in a single continuous shot.  REFERENCES: Use Image 1 as the exact character reference. Preserve the person's facial identity, hairstyle, body proportions, clothing and accessories.  Use Image 2 as the exact product reference. Preserve its shape, color, material, proportions, packaging, branding and every visible design detail.  SCENE: A naturally lit, cozy walk-in closet with wooden shelves, hanging clothes and everyday personal belongings. Authentic lifestyle influencer aesthetic, soft daylight, realistic smartphone camera quality.  CAMERA: Fixed front-facing smartphone camera at eye level, medium waist-up framing. The creator faces the camera directly, holding the product prominently in one hand. Natural perspective, realistic autofocus and subtle exposure changes.  PERFORMANCE & TIMELINE:  0–3s — Hook The creator immediately starts speaking to the camera with an engaging, pleasantly surprised expression. Hold the product close to the camera while naturally gesturing with the free hand.  3–7s — Personal Experience Pull the product slightly back toward the body. Maintain direct eye contact, expressive eyebrows, subtle head movements and natural conversational hand gestures. Communicate genuine enthusiasm, as if recommending something to a close friend.  7–11s — Product Demonstration Bring the product closer to the camera for a detailed view. Slowly rotate it, point to its distinctive features and demonstrate how it works. Synchronize each gesture naturally with the spoken dialogue.  11–13s — Recommendation Bring the product back to chest level. Finish the recommendation with a confident, friendly expression and a subtle smile.  13–15s — Natural Ending Naturally interact with or use the product according to its intended purpose. React with a satisfied expression, briefly glance away and finish with a genuine smile.  DIALOGUE: \"[INSERT YOUR SPOKEN SCRIPT HERE]\"  AUDIO: Natural conversational speech with an engaging, authentic influencer voice. Match the language of the provided script. Deliver the dialogue with realistic pacing, emotional variation, subtle pauses and accurate lip synchronization.  Finish speaking before the final product interaction. Include subtle environmental ambience and realistic product interaction sounds.  STYLE: Authentic TikTok-style UGC content. Spontaneous, relatable and casually filmed. Natural skin texture, realistic hair movement, believable facial expressions and physically accurate hand-to-product interactions.  CONSISTENCY: Keep the character and product identical to their reference images throughout the entire video, including close-ups. Adapt all product interactions to the actual product shown in Image 2.  No cuts, camera transitions, background music, subtitles, overlays, watermarks, beauty filters, exaggerated acting, identity drift or product deformation.  OUTPUT: 15 seconds, 3:4 aspect ratio, 720p.",
+  "cat_hint": "人物口播",
+  "source": "daily-x",
+  "source_url": "https://x.com/heyitskevinai/status/2132504916359102539",
+  "author": "@heyitskevinai",
+  "model": "可灵",
+  "img": "https://pbs.twimg.com/media/HZgtZtFaQAACCeJ.jpg",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2132503422750564352/vid/avc1/1668x1112/P7qGeElswVBjEgKO.mp4?tag=29",
+  "tags": [
+   "Kling",
+   "UGC"
+  ],
+  "likes": 26,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "暗黑奇幻角斗场双女战士对决",
+  "body": "=== GLOBAL STYLE ===  Epic cinematic dark-fantasy film, 16:9, 24fps with 120fps slow-motion on marked shots. Anamorphic lens look, shallow depth of field, subtle film grain, teal-and-amber color grade with deep shadows and glowing embers. Golden-hour backlight cutting through dust. Aggressive, heavy, high-impact camera energy like a big-budget fantasy battle sequence. Heavy sound design: metal clangs, sand impacts, crowd roar, war drums. No text, no subtitles, no watermarks.  === CHARACTER LOCKS (use exactly, never change) ===  KAELITH ASHVANE: Tall, muscular female warrior in her early 30s, dark brown skin, sharp cheekbones, glowing amber eyes, a scar through her left eyebrow, ember-orange war paint streaked under both eyes, shaved sides with a long black braid down her back. Blackened plate armor with crimson trim, a spiked pauldron on the right shoulder, and a torn crimson cape. Weapon: a huge two-handed black-steel greatsword with a flamberge (wavy) blade and glowing ember veins.  SERAVYN FROSTMERE: Lean, agile female warrior in her late 20s, pale freckled skin, piercing ice-blue eyes, a small scar on her lower lip, silver-white hair in a high ponytail. Fluted silver plate armor with ice-blue enamel, a white fur mantle, and a dark navy tabard. Weapons: two heavy curved falchion swords with frost-etched blades that emit cold mist.  === LOCATION LOCK ===  A colossal ancient stone colosseum carved into a canyon wall. A sand floor with old cracks and bloodstains. Tiered stands packed with thousands of roaring spectators. A giant dragon skull mounted above the north gate. Torn banners, burning braziers, broken statues. Late golden-hour sun breaking through storm clouds, thick drifting dust and floating embers.  === SHOT LIST ===  [00:00.0–00:01.5] EXTREME WIDE, low angle, crane up. The colosseum gates grind open, dust pours out, the dragon skull looms above, thousands of spectators roar, banners snap in the wind.  [00:01.5–00:02.5] INSERT, ground level. Kaelith's armored boot hits the sand with a dust puff, her greatsword tip dragging a groove.  [00:02.5–00:03.5] MEDIUM, low angle, dolly back. Kaelith strides out with the greatsword on her shoulder, cape whipping, embers drifting past. Calm, predatory smile.  [00:03.5–00:04.5] INSERT CLOSE. Seravyn's gloved hand draws a falchion from her hip with a sharp metallic shing, frost mist curling off the steel.  [00:04.5–00:05.5] MEDIUM, low angle, dolly back. Seravyn walks out of the opposite gate, twin swords low, fur mantle ruffling, cold breath visible. Icy, focused stare.  [00:05.5–00:06.5] CLOSE UP. Kaelith's face. Her amber eyes narrow, a smirk forms, sweat runs through the war paint.  [00:06.5–00:08.0] WIDE, symmetrical, low angle, slow push-in. The two warriors face each other across the arena, dust and embers blowing between them, crowd silhouettes behind.  [00:08.0–00:08.5] EXTREME CLOSE UP. Seravyn's ice-blue eyes, unblinking, cold fury.  [00:08.5–00:09.0] EXTREME CLOSE UP. Kaelith's amber eyes flash, a single slow blink.  [00:09.0–00:10.0] INSERT. Gauntleted knuckles tighten on the hilts, leather creaking, a sweat drop falls onto the sand.  [00:10.0–00:11.0] WIDE TRACKING, low, speed ramp. Both women explode into a sprint toward each other, sand blasting up, the speed ramps up as they close.  [00:11.0–00:12.0] MEDIUM, whip pan. Kaelith leaps and brings the greatsword down in a huge overhead arc.  [00:12.0–00:13.0] MEDIUM CLOSE, low angle. Seravyn crosses her falchions and blocks. A shockwave ring of sand and sparks bursts outward.  [00:13.0–00:14.0] CLOSE UP. Seravyn's face, teeth gritted, veins in her neck, her knees starting to buckle.  [00:14.0–00:15.0] CLOSE UP. Kaelith pressing down with a savage snarl, ember veins on her blade flaring bright.  [00:15.0–00:16.0] MEDIUM, fast orbit. Seravyn twists free and spins into a double slash while Kaelith ducks, her braid whipping through the air.  [00:16.0–00:17.0] INSERT, slow motion. A falchion passes an inch from Kaelith's cheek and cuts a single strand of hair that floats in the air.  [00:17.0–00:18.0] LOW ANGLE MEDIUM, handheld. Kaelith swings the greatsword in a wide horizontal sweep and Seravyn back-flips over the blade.  [00:18.0–00:19.0] WIDE. Seravyn lands skidding in a dust cloud and rises into her fighting stance.  [00:19.0–00:21.0] SLOW MOTION 120fps, CLOSE orbit. Both blades collide mid-air in a bloom of sparks. Sweat droplets and hair float, both women screaming with raw fury. Speed ramps back to normal at the end.  [00:21.0–00:22.0] MEDIUM CLOSE, whip. Seravyn drives her sword pommel into Kaelith's jaw.  [00:22.0–00:23.0] CLOSE UP. Kaelith's head snaps sideways. She turns back, spits blood, and grins with a thin red line on her lip.  [00:23.0–00:24.0] MEDIUM, low angle. Kaelith plants a heavy kick into Seravyn's chest and sends her flying backward.  [00:24.0–00:25.0] WIDE, high crane. Seravyn crashes into the arena wall, the stone cracking, dust exploding, the crowd erupting.  [00:25.0–00:26.0] CLOSE UP. Seravyn coughs, ice mist leaving her lips. Her eyes lift, full of fury.  [00:26.0–00:27.0] LOW ANGLE MEDIUM. Kaelith charges, the greatsword dragging sparks along the ground and rising into a swing.  [00:27.0–00:28.0] INSERT, speed ramp. Seravyn rolls aside, and the greatsword buries itself in the stone wall, shattering rock.  [00:28.0–00:29.0] MEDIUM. Seravyn sprints up the stuck blade like a step and launches off it.  [00:29.0–00:30.0] LOW ANGLE, slow motion. Seravyn hangs in the air, twin swords raised, the sun behind her like a halo, fur mantle flying.  [00:30.0–00:31.0] CLOSE UP. Kaelith looks up, eyes wide, mouth open. Shock turns to a fierce grin.  [00:31.0–00:32.0] MEDIUM. Kaelith rips her sword free and catches both falchions on the flat of the blade. The impact shakes the frame.  [00:32.0–00:33.0] EXTREME CLOSE INSERT. A hairline crack splits across Seravyn's ice-blue blade, frost flakes falling away.  [00:33.0–00:34.0] CLOSE UP. Seravyn sees the crack. Shock, then a furious grin.  [00:34.0–00:35.0] MEDIUM TRACKING, handheld. A rapid exchange of strikes with four hits in one second, sparks everywhere.  [00:35.0–00:36.0] INSERT, low. Two pairs of boots skid in a circle, kicking sand into the light.  [00:36.0–00:37.0] CLOSE UP, slight dutch angle. Kaelith, blood in her teeth, exhausted, laughs and roars.  [00:37.0–00:38.0] CLOSE UP. Seravyn, chest heaving, hair stuck to her face, steam from her breath, eyes locked on her opponent.  [00:38.0–00:39.0] WIDE crowd shot. Thousands rise to their feet, fists raised, banners whipping. Everything goes silent for a heartbeat.  [00:39.0–00:41.5] SLOW MOTION, low angle orbit. Both leap. Kaelith swings the final overhead strike, Seravyn meets it with her swords crossed. The cracked blade shatters into glittering shards and sparks.  [00:41.5–00:45.0] HERO TWO-SHOT, low angle, slow push-in. Faces inches apart, both screaming, a dust shockwave rolling out. Ember sparks hang in the air. Freeze frame for the final second, crowd roar cuts to silence, fade to black.  === AUDIO ===  Ambience: massive crowd roar, wind, distant thunder. SFX: heavy steel clangs, sand impacts, grunts, armor rattle, bass-heavy hits. Music: epic orchestral with war drums and choir, building to a huge crescendo at 39s then silence on the freeze frame.  === AVOID ===  Face morphing, changing armor colors, weapons changing shape or count, extra limbs, deformed hands, modern objects, text on screen, excessive gore, blurry or low-quality frames.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/GumVue/status/2133728306898116808",
+  "author": "@GumVue",
+  "model": "Seedance",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2133728250455113728/vid/avc1/1280x720/xNukRAKJlJXYJbRm.mp4?tag=29",
+  "tags": [
+   "Seedance",
+   "xianyu110/awesome-seedance-2.6-prompts"
+  ],
+  "likes": 11,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "黑金旗袍冬日刺客（待配图）",
+  "body": "黑金旗袍🥵🥵🥵   请用GPT生成  Create an authentic, ultra-photorealistic 8K professional Chinese fantasy cosplay photograph featuring a real 28-year-old East Asian woman portraying a glamorous winter assassin.  Character appearance:  Short two-tone silver-white and charcoal-black hair, voluminous layered wolf-cut styling, asymmetrical bangs and outward-curving strands.  Crimson-red eyes, refined mature East Asian facial features, sophisticated reddish smoky eyeliner, softly flushed cheeks and glossy rose-pink lips.  Round ruby-red sunglasses resting on top of her head, antique-gold hairpins decorated with emerald jade gemstones and delicate crimson tassels.  A confident, slightly aloof expression, gently raised chin and direct downward eye contact.  Naturally voluptuous hourglass silhouette, generous bust, defined waist and realistic adult anatomical proportions.  Costume:  A luxurious form-fitting midnight-black satin qipao featuring intricate ivory-and-gold peony embroidery, delicate golden piping and subtle metallic teal reflections.  An elegant Mandarin collar with traditional antique-gold frog closures and miniature crimson tassels.  A sculpted sweetheart bodice with a smoky-black illusion-mesh neckline and secure opaque lining.  A dramatic asymmetrical high-slit skirt with traditional Chinese floral embroidery and discreet opaque inner shorts.  An oversized glossy black leather jacket loosely draped over her shoulders, featuring luxurious crimson-red satin lining, jade gemstone ornaments and long red tassels.  Ultra-sheer smoky-black thigh-high stockings with elaborate floral lace borders, slender garter straps and delicate silky reflections.  A decorative thigh-mounted black holster containing a miniature fantasy pistol prop.  Emerald jade bracelets, elegant black ornamental forearm tattoos and a luxurious crimson-red embroidered handbag with golden hardware.  Pose and composition:  Standing gracefully with her torso slightly tilted backward, one hip shifted sideways and one hand raised elegantly near her shoulder.  Relaxed shoulders, gently tilted head, naturally positioned legs and captivating downward gaze.  Low-angle three-quarter photography, subtle Dutch angle, vertical 9:16 composition, head-to-knee framing.  Environment and lighting:  An ancient Chinese mountain village during heavy snowfall, weathered wooden architecture, snow-covered rooftops, hanging icicles and atmospheric winter mist.  Soft diffused winter daylight contrasting with cinematic turquoise rim lighting and warm crimson reflections from the jacket lining.  Authentic human skin texture, visible fine pores, individual hair strands, realistic satin tension, intricate embroidery, physically accurate leather reflections, delicate nylon texture, professional RAW photography, 50mm lens, lifelike three-dimensional depth.  Negative Prompt:  anime, manga, 2D illustration, CGI, 3D render, doll face, plastic skin, exaggerated anatomy, transparent intimate clothing, distorted facial features, malformed hands, extra fingers, twisted legs, duplicated limbs, thick opaque stockings, cheap costume, artificial embroidery, excessive retouching, flat lighting, blurry details, watermark, text.",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/rexxarbpk/status/2131232709037211813",
+  "author": "@rexxarbpk",
+  "model": "GPT Image",
+  "img": "",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "rexxarbpk",
+   "站长破例",
+   "待配图"
+  ],
+  "likes": 69,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "都市怪谈·蛇妖古董店双人（待配图）",
+  "body": "都市怪谈 ~ 蛇妖古董店  怎么这两位美人有点像蛇妖啊？会不会被榨干啊🥵🥵🥵  请用GPT生成  PROMPT:  Create an ultra-photorealistic cinematic fashion photograph titled “The Immortal Proprietress — Two Faces of Immortality.”  Two exceptionally beautiful adult East Asian women portraying the legendary White Serpent and Green Serpent inside a mysterious antique shop on a rainy midnight. Contemporary haute couture meets Chinese supernatural mythology and 1990s Hong Kong cinema.  COMPOSITION:  Vertical 9:16, slightly low-angle full-body portrait, both women completely visible from hair to stiletto heels, occupying 85% of the frame. Both looking directly at the viewer.  Both possess naturally voluptuous hourglass figures, moderately narrow shoulders, very full natural busts, slim defined waists, rounded hips, shapely thick thighs, slender ankles and long legs. Realistic gravity, anatomy and fabric tension.  WHITE SERPENT — 32:  Mature Korean femme fatale beauty, half-lidded golden amber vertical pupils, glossy dark rose lips, tiny beauty mark beneath her left eye, cool fair skin and subtle pearlescent scales. Closed lips, knowing smile, no visible tongue.  Extremely long tousled black hair, antique jade hairpins, emerald earrings, jade bracelet and golden serpent armlet.  Liquid pearl-white silk evening gown with a low draped cowl halter neckline, champagne-gold piping, sculpted waist, lateral cutouts, dramatic upper-thigh slit, opaque lining and cascading snakescale jacquard skirt. Golden serpent hip clasp with pearl chains and emerald droplets.  Ultra-sheer pearl-white snakescale pantyhose and white pointed-toe stilettos.  Reclining diagonally on a crimson brocade rosewood chaise, supporting her temple with one hand, holding a smartphone with the other. One leg extended, the other naturally bent.  GREEN SERPENT — 26:  Sharper angular beauty, emerald vertical pupils, green smoky eyeliner, cherry lips, mischievous expression. Tousled emerald-black high ponytail, silver serpent jewelry and subtle emerald scales.  ESSENTIAL: A single slender pink serpent tongue extending four centimeters beyond slightly parted lips, splitting along its final third into two clearly separated tapered tips forming an unmistakable Y-shaped fork.  Metallic peacock-green crossover halter crop top with opaque sculpted panels, silver serpent clasps and black embroidery. Exposed midriff. Separate asymmetric emerald-black satin mini wrap skirt with high side slit, opaque lining and silver hip chains.  Smoky-black snakescale pantyhose and glossy black stilettos.  Standing beside the chaise, leaning forward over its carved backrest, legs naturally separated.  ENVIRONMENT:  CRT surveillance monitor displaying exactly two enormous serpents, white and green, resting together on the same chaise. Timestamp 23:48:21 CAM 01. Smartphone displaying an abandoned pink umbrella. Five historical portraits of the ageless White Serpent.  Crowded antique shelves, ancient bronzes, porcelain, armor, gramophones, modern electronics, crimson lanterns, rain-streaked windows and incense smoke.  Direct flash, warm tungsten lighting, cool midnight reflections, realistic pores, authentic silk textures, subtle 35mm film grain.  NEGATIVE PROMPT:  Cropped feet, matching outfits, identical faces, cheongsam, connected green garments, missing midriff, White Serpent tongue, missing forked tongue, double tongues, monstrous features, physical snakes outside monitor, exaggerated anatomy, exposed intimate areas, malformed hands, twisted ankles, plastic skin, CGI, anime, watermark.",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/rexxarbpk/status/2136097054300455010",
+  "author": "@rexxarbpk",
+  "model": "GPT Image",
+  "img": "",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "rexxarbpk",
+   "站长破例",
+   "待配图"
+  ],
+  "likes": 28,
+  "lang": "zh",
+  "kind": "image"
+ }
+]
