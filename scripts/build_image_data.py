@@ -604,6 +604,8 @@ SOURCES = [
     ("daily-linuxdo", "每日搜集 · L站 LINUX DO 公开帖", "版权归原作者，逐条回链原帖", "https://linux.do"),
     ("daily-github", "每日搜集 · GitHub 提示词合集", "合集仓库 MIT/CC 等许可照办；提示词与媒体版权归原作者，逐条回链原帖",
      "https://github.com/ZeroLu/awesome-seedance-2.5"),
+    ("daily-prompthero", "每日搜集 · PromptHero 公开页", "版权归原作者，逐条回链原页",
+     "https://prompthero.com"),
     ("popost", "Popost 复刻模板目录", "Popost License（Apache-2.0+附加条款）；本站只做目录索引，模板在 Popost 使用",
      "https://popost.ai/?ref=vpgoItxx"),
 ]
