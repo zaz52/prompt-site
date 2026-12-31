@@ -394,5 +394,30 @@
   "likes": 17,
   "lang": "en",
   "kind": "image"
+ },
+ {
+  "title": "照片转编辑海报·上原图下涂鸦插画",
+  "body": "GPT Image 2 On ChatGPT \n\nPROMPT:\nTransform each uploaded photo into a separate, high-end artistic editorial poster. Never combine multiple photos into a collage.\n\n### Composition\n- Vertical 3:4 aspect ratio.\n- Divide the poster into two equal horizontal sections (50/50).\n\n### TOP — Original Photography\nPreserve the original subject, composition, textures, lighting, shadows, and natural colors. Apply subtle premium editorial color grading. Extend the background naturally if needed without distorting the subject.\n\n### BOTTOM — Creative Illustration\nInterpret the original photo's story, emotion, and visual essence rather than simply copying its objects.\n\nRecreate the most recognizable real subject in a clean, playful editorial illustration, surrounded by a few tiny, minimalist black-line doodle characters.\n\nMake the doodles interact creatively with the subject, telling a humorous or imaginative mini-story inspired by the original photograph.\n\n### Visual Style\n- Warm off-white, cream, or soft background.\n- Preserve the subject's original colors and identity.\n- Thin black doodle lines.\n- Minimalist composition with generous negative space.\n- Bright, sophisticated, playful, fine-art magazine aesthetic.\n\n### Typography\nAdd an extremely short, witty phrase or playful remark inspired by the photo's meaning or emotion. Integrate it naturally into the illustration, making the text, doodles, and real subject feel like one connected visual story.\n\nImportant: Keep the top photograph realistic and unchanged in essence. Make the bottom section imaginative, distinctive, and artistically connected to the original. Each uploaded photo must produce its own independent 3:4 poster.",
+  "cat_hint": "海报封面",
+  "source": "daily-x",
+  "source_url": "https://x.com/Sairah_0/status/2138150940041781695",
+  "author": "@Sairah_0",
+  "model": "GPT Image 2",
+  "img": "https://pbs.twimg.com/media/Haw88BvbsAA2sTs.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/Haw88BvbsAA2sTs.jpg?name=orig",
+   "https://pbs.twimg.com/media/Haw88B-a8AAL-Nw.jpg?name=orig",
+   "https://pbs.twimg.com/media/Haw88B2bAAAFcOY.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "GPT Image",
+   "编辑海报",
+   "涂鸦插画",
+   "盯号补扫"
+  ],
+  "likes": 44,
+  "lang": "en",
+  "kind": "image"
  }
 ]
