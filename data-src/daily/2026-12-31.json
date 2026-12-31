@@ -16795,5 +16795,1515 @@
   "likes": 17,
   "lang": "en",
   "kind": "image"
+ },
+ {
+  "title": "中文创意公司完整长页视觉",
+  "body": "请使用网页版当前最新的 GPT Image 2.5 生图能力直接生成图片，不要仅返回提示词。\n\n生成一张完整的创意设计公司中文官网视觉设计图，正面平视、无透视的桌面网页长截图，9:16 竖幅，尽可能高分辨率，完整显示从导航到页脚。白底，钴蓝、明黄、珊瑚红和浅天蓝配色，细窄留白、整齐网格、直角卡片、大胆斜切几何拼贴。整体年轻、明快、有设计实验感。\n\n顶部为纤细白色导航栏，左侧原创中文粗体字标“见造”，小标语“以创意，让世界更有趣”。右侧导航依次为“关于我们、创意服务、精选作品、加入我们、最新动态”，最右是蓝色“联系我们 →”按钮。\n\n首屏占全图约 27%，左侧以非常醒目的钴蓝粗黑体排两行“让有趣，”“改变世界。”，左下小字“以自由的想象，连接人与品牌，让每一个好点子，成为真实的改变。”右侧是一名明确成年的 20 岁中国女性，黑色齐肩发被微风吹动，自然淡妆，真实皮肤，微仰头望向右上方。穿钴蓝棉麻立领短袖上衣，简洁斜襟与少量同色盘扣，合身但不紧绷。人物与蓝色立方体、黄色球体、珊瑚红圆环、白色几何台座组合，背景浅蓝天空，明亮自然日光，材质和投影可信。\n\n首屏下方白色理念横栏占约 8%，左侧小字“我们的理念”，中间黑色粗标题“用创意，为社会留出想象。”，右侧正文“我们相信，好的设计不止解决问题，也让人与世界产生新的连接。”及“了解见造 →”。\n\n服务区占约 16%，左侧窄栏标题“创意服务”、简短介绍和“查看全部服务 →”；右侧三张等宽卡片：蓝底卡片以手持灯泡摄影配“品牌创意”，黄底卡片以彩色几何积木配“传播设计”，珊瑚红底卡片以打开的笔记本电脑配“数字体验”。每张卡片下方有两行简短中文介绍和右箭头。\n\n作品区占约 17%，左侧标题“精选作品”和“查看全部作品 →”，右侧四列平面作品缩略图，分别为有彩色颜料点缀的 20 岁中国女性肖像海报、城市几何装置海报、蓝白红编辑设计、山野艺术装置海报。四个项目名称依次为“自在生长”“城市游乐场”“灵感发生地”“山野之间”，缩略图中的可见文字也全部使用中文。\n\n招聘区占约 18%，整幅钴蓝横栏，左侧白色大标题“和有趣的人，一起创造新风景。”，正文“让热爱成为日常，让灵感自由生长。”及白底按钮“查看开放职位 →”。右侧三名明确成年的 20 岁中国女性坐在黄色与珊瑚红几何台阶上自然交流，分别穿蓝色立领上衣、米白棉麻衬衫、浅黄色简约针织上衣，搭配宽松长裤与干净平底鞋，黑色长发或齐肩短发，自然淡妆，青春、自信、亲切，非古装、非职业套装、无夸张饰品。\n\n下方约 6% 为白底“最新动态”栏，三行消息为“2026.09.09 见造全新品牌网站正式上线”“2026.09.08 城市游乐场创意计划发布”“2026.09.01 秋季创意伙伴招募开启”。最后约 8% 为简洁页脚，中文“见造”、导航和“© 2026 见造创意。保留所有权利。”，留出舒适下边距。所有界面文案为可读、准确的简体中文，标题与正文层级鲜明。无日文、无乱码、无第三方标志、无水印、无浏览器边框、无设备外壳。输出一张完整网页设计图。",
+  "cat_hint": "UI与信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/listudio/status/2097652659788619894",
+  "author": "@listudio",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HRxb7cJboAAiH2G.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/media/HRxb7cJboAAiH2G.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "design",
+   "layout",
+   "typography"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "固定海报模板替换商品",
+  "body": "请编辑图1，将其中的主商品替换为图2中的商品。\n\n两张参考图的用途必须严格分开：\n图1只负责广告构图、背景、灯光方向、装饰元素和商品之外的文字排版。\n图2只负责新商品的真实外形、结构、材质、颜色、Logo和包装信息。\n\n移除图1中的旧商品，将图2中的商品自然放入原商品所在区域。\n\n保留图2商品的真实长宽比例，不要为了塞进原来的轮廓而压扁、拉长或修改结构。可以整体等比例调整大小，让新商品适合原版式。\n\n只修改新商品占据的区域，以及由替换产生的必要接触阴影、遮挡和局部反射。不要重做整张海报。\n\n商品之外的标题、文字内容、字体、字号、位置、背景纹理、装饰元素和画布尺寸保持不变。\n\n禁止将两件商品混合设计。不要保留旧商品的瓶盖、把手、标签或其他零件。\n\n不添加图2中没有的配件，不猜测看不清的包装文字，不改变商品颜色来迎合背景。\n\n只输出一张替换后的完整海报。",
+  "cat_hint": "其他生图",
+  "source": "daily-github",
+  "source_url": "https://x.com/AdrianPunk115/status/2098055380857143807",
+  "author": "@AdrianPunk115",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HR2hSJmbAAAE0l0?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HR2hSJmbAAAE0l0?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "products",
+   "edit"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "三张参考图分工的商品广告",
+  "body": "图1是最高优先级的产品原图；图2只提供颜色、光线、明暗关系和整体氛围；图3只提供构图、产品位置、视觉比例和留白结构。冲突优先级：图1产品真实性与标签准确性 > 图3版式结构 > 图2色彩与光线。创建一张1024×1536竖版商业产品广告。使用图1中的同一支洗发露，将其完整放在画面左侧，并按照图3在右侧保留大面积干净、均匀的文案留白区域。应用图2从左上方照入的柔和暖光、低饱和奶油色、淡杏色和灰绿色氛围，但不要复制图2中的物体。完整保留图1产品的形状、比例、琥珀色玻璃、象牙白泵头结构、标签尺寸和位置、叶片图形，以及两行准确文字“山野洗发露”和“净含量 300毫升”。文字必须清晰、顺序正确，并且只出现在产品标签上。不得重新设计、变色、变形、裁切、复制或改写产品。只允许为融入环境添加符合物理规律的反射和自然接触阴影。产品完整可见，四周留有安全边距，右侧不得生成任何文字。不要复制图2或图3中的球体、玻璃方块、布料、圆柱、产品、文字、Logo或品牌元素。\n不要添加文案、占位字、英文、乱码、二维码、水印、额外包装、道具、人物或第二个产品。",
+  "cat_hint": "UI与信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/jackzhang123vip/status/2098414576031481953",
+  "author": "@jackzhang123vip",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HR8McVcasAAxJwu?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HR8McVcasAAxJwu?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "design",
+   "edit"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "透明商品换景与重新布光",
+  "body": "请将我上传的透明或半透明商品，放入一个新的商业摄影场景。\n\n保留原商品的轮廓、比例、厚度特征、瓶口或开口结构、标签位置和可辨认的包装文字。如果内部有液体，保留液体的颜色与液面高度。\n\n新场景采用深灰色摄影棚背景，商品放在低反光的深色台面上。一侧有柔和的大面积光源，后侧有一道克制的暖色轮廓光。\n\n重点处理商品与新环境的光学关系：\n透明区域应看到新的背景，而不能残留原照片的背景颜色或物体；\n根据商品形状呈现视觉上合理的透光和折射变化；\n表面反射应与新光源相符；\n底部保留自然的接触阴影。\n\n允许反射、受光和透过商品看到的背景发生变化，但不要改变商品本身的结构、颜色、标签与内容物。\n\n不要把透明玻璃变成不透明塑料，不要把磨砂材质变成完全透明，也不要给原本没有的区域增加镀铬效果。\n\n保留原商品的拍摄角度，不展示没有参考的背面。只生成一张3:4竖版商品摄影图，不增加道具或文案。",
+  "cat_hint": "其他生图",
+  "source": "daily-github",
+  "source_url": "https://x.com/AdrianPunk115/status/2098055380857143807",
+  "author": "@AdrianPunk115",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HR3Ai-DbwAAWrPT?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HR3Ai-DbwAAWrPT?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "products",
+   "edit"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "弹跳贴纸 GIF",
+  "body": "请将我上传的图片转化为一枚适合制作动态表情的独立贴纸。\n\n自动识别图片中最主要的主体：\n人物保留可辨认的五官、发型、服装和神态；\n动物保留品种外形、毛色、花纹和表情；\n物品保留独特轮廓、结构和主要配色；\n如果图片主要是一处场景，则将整个场景设计成一枚轮廓简洁的场景贴纸。\n\n采用轻微立体的卡通贴纸风格，轮廓清晰，造型饱满，有一点幽默感。不要把不同主体统一改成同一张脸，不要给原本没有四肢的物品强行添加四肢。\n\n贴纸外围有一圈干净的白色模切边。主体居中，四周保留足够空间，不裁切主体。\n\n只生成一枚贴纸，不要九宫格，不要附加文字，不要展示贴纸贴在其他物品上的效果。\n\n1:1 方形画布，输出带真实 Alpha 透明背景的 PNG，不能将透明棋盘格画进图片。\n\n请读取上一张贴纸图片，用 Python 将它制作成一个真正可以播放的循环 GIF。\n\n先检查图片是否具有真实透明背景；如有不透明背景，先将主体与背景分离，不要让背景跟着主体一起移动。\n\n在固定的纯白画布上，让主体完成一段轻快的弹跳：\n静止片刻，向下轻轻蓄力，向上弹起，落下时轻微压扁，再恢复原样。\n\n只使用同一张贴纸素材，通过位置、轻微旋转和小幅缩放制作动画。不要逐帧重画角色，不要改变五官、花纹、配色和服装。\n\n动作幅度适中，过渡顺滑，主体始终完整地留在画布内，循环衔接自然。背景保持静止，不闪烁、不留残影。\n\n输出 512×512 像素、约 2 秒、无限循环的 GIF 文件。实际检查文件包含多帧，再提供成品，不要只返回代码或静态预览。\n\n如果当前环境无法运行代码或导出文件，请明确说明。",
+  "cat_hint": "其他生图",
+  "source": "daily-github",
+  "source_url": "https://x.com/AdrianPunk115/status/2098055380857143807",
+  "author": "@AdrianPunk115",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/tweet_video_thumb/HR2diHLbUAAtO5A.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/tweet_video_thumb/HR2diHLbUAAtO5A.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "characters",
+   "workflow"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "露营草图的三步迭代",
+  "body": "根据这张手绘草图，生成一张有氛围感的夜间露营地图片。\n\n改为白天，不要改变构图。\n\n把人物的服装改成背带工装裤。",
+  "cat_hint": "其他生图",
+  "source": "daily-github",
+  "source_url": "https://x.com/ezolog2026/status/2097698951696908595",
+  "author": "@ezolog2026",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HRyEoy-awAARHe5.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/media/HRyEoy-awAARHe5.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "sketch",
+   "workflow",
+   "multi-turn",
+   "composition"
+  ],
+  "likes": 13,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "家庭咖啡冲煮中文信息图",
+  "body": "制作一张竖版中文信息图，标题必须准确显示为：\n“家庭咖啡冲煮指南”\n内容只有以下四个步骤：\n“1. 称取咖啡豆”\n“2. 均匀研磨”\n“3. 分段注水”\n“4. 等待萃取完成”\n用四个编号模块自上而下排列，每个模块包含一个简洁图标。\n奶油白背景，深咖啡色文字，少量橙色强调。\n所有文字必须清晰可读，不得添加其他文字、品牌、Logo或水印。",
+  "cat_hint": "UI与信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/jackzhang123vip/status/2098414576031481953",
+  "author": "@jackzhang123vip",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HR8LuWBbYAAp_3N?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HR8LuWBbYAAp_3N?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "design",
+   "generate"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "生鲜电商手机界面",
+  "body": "移动端UI设计，生鲜电商App首页界面，清新简洁风格，以白色为主色调，搭配绿色健康主题色。顶部包含状态栏、欢迎语“早上好，林小姐”及搜索框。页面中部设有横幅广告区，展示新鲜蔬果图片，并配有宣传文字。下方为“今日特惠”板块，横向排列番茄、上海青、香蕉等新鲜农产品，展示商品图片、名称及价格。底部为“附近商户”列表，包含店铺名称、距离和评分。界面最底部为标准导航栏，包含首页、分类、购物车、我的四个图标，UI布局规整，高保真设计，扁平化设计语言，专业界面交互设计，极简主义，清晰的排版，高分辨率，矢量图形风格。",
+  "cat_hint": "UI与信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/jackzhang123vip/status/2098414576031481953",
+  "author": "@jackzhang123vip",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HR8KyZta8AAqI3b?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HR8KyZta8AAqI3b?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "design",
+   "generate"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "保持构图的庭园照片调色",
+  "body": "请仅对原照片进行专业调色和光影优化，严格保留原始构图、景物位置、樱花、树木、水面倒影及画面比例，不添加、删除或改变任何物体。整体调成高级、克制、安静的日系电影胶片风格，呈现早春日本庭园的清寂氛围。适度提亮树林、水岸和池塘中的暗部细节，恢复树干、灌木与水面层次，但保留幽深阴影，不要把黑色区域提成灰色。压低天空高光和蓝色饱和度，将天空调整为通透、沉静的灰蓝色，避免过度艳丽和HDR效果。突出画面中央樱花，使花朵呈自然的淡粉白色，增加柔和的阳光通透感和细腻层次，不要变成纯白或荧光粉。绿色植物调整为低饱和的苔藓绿、森林绿和轻微橄榄绿，减少黄绿色和数码感。水面维持深青黑色，增强细微反光和落樱的层次，让倒影清晰但不锐利。整体采用柔和高光、深邃阴影、中等偏强对比，略微增加暖色阳光与冷色阴影的冷暖对比。加入轻微胶片灰雾、自然光晕、细腻35mm胶片颗粒和柔和锐化，色彩参考 Kodak Portra 400 与日系电影摄影，真实、自然、含蓄、有空气感和高级感。禁止改变构图，禁止增加樱花、云朵、建筑、人物或灯光，禁止生成新的树枝，禁止改变季节，禁止过曝、死黑、HDR、过度锐化、荧光绿、艳蓝天空、浓重滤镜、油画感、插画感和AI重绘感。最终效果必须像对原始RAW照片进行专业调色，而不是重新生成一张图片。",
+  "cat_hint": "其他生图",
+  "source": "daily-github",
+  "source_url": "https://x.com/HoodyLiu/status/2099115784417251690",
+  "author": "@HoodyLiu",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HSGOUDQbYAAFxpB.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/media/HSGOUDQbYAAFxpB.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "edit",
+   "photography",
+   "reference-image",
+   "color-palette"
+  ],
+  "likes": 7,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "海报模板替换长文案",
+  "body": "未来设计大会\n让创意成为下一种生产力\n2026.11.06\n深圳·海上世界文化艺术中心",
+  "cat_hint": "UI与信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/jackzhang123vip/status/2098414576031481953",
+  "author": "@jackzhang123vip",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HR8OdvgbgAEo2CA?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HR8OdvgbgAEo2CA?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "design",
+   "edit"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "多商品统一棚拍组合图",
+  "body": "请将我上传的多张商品照片，合成为一张统一拍摄风格的组合主图。\n\n每张参考图中的主要商品，都作为一个独立且不可混淆的对象。每件商品在最终画面中只出现一次，不遗漏、不重复、不合并。\n\n准确保留各商品自己的外形、结构、颜色、材质、Logo、标签和可辨认文字。不能把不同商品的瓶盖、配色、包装图案或标签混用。\n\n让全部商品放在同一摄影棚台面上，形成简洁、有层次的组合陈列。商品之间可以有轻微前后关系，但主要展示面与品牌信息应清晰可见。\n\n尽量沿用各商品参考图中已经展示的角度，不主动展示缺乏参考的背面。\n\n统一光源方向、色温、清晰度和接触阴影，让它们像在同一次拍摄中完成，避免各自带着不同背景和不同光线的拼贴感。\n\n背景采用与整组商品配色协调的简洁中性色，不抢主体。不要改变商品颜色来配合背景。\n\n不添加未提供的商品、赠品、礼盒、包装袋、价格或宣传文字。\n\n生成一张1:1方形组合主图，所有商品完整留在画面内。",
+  "cat_hint": "其他生图",
+  "source": "daily-github",
+  "source_url": "https://x.com/AdrianPunk115/status/2098055380857143807",
+  "author": "@AdrianPunk115",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HR3Bg2JbsAAXdH6?format=jpg&name=medium",
+  "imgs": [
+   "https://pbs.twimg.com/media/HR3Bg2JbsAAXdH6?format=jpg&name=medium"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "products",
+   "edit"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "九种情绪聊天表情包",
+  "body": "请将我上传图片中的主要人物、动物或卡通角色，转化成一套专属聊天表情包。\n\n先提取这个主体最有辨识度的特征，再统一转化为简洁、生动、略带夸张的手绘贴纸风格。保留五官关系、发型或毛发、标志性花纹、服装和主要配色，不要变成普通的通用角色。\n\n生成一张排列整齐的 3×3 九宫格图片。九个格子里的角色必须是同一个，外形和画风保持一致。\n\n从左到右、从上到下，依次表现：\n开心大笑、满脸疑惑、彻底无语；\n突然震惊、委屈想哭、偷偷得意；\n困得不行、气鼓鼓、表达喜欢。\n\n每格都要有明显不同的表情和姿态，缩小后也能看懂。动作应适合主体自身的身体结构，不要给动物强行接上写实的人类身体。\n\n每枚贴纸周围留白，彼此不要接触，不画分隔线，不添加文字。纯白背景，1:1 方形。",
+  "cat_hint": "其他生图",
+  "source": "daily-github",
+  "source_url": "https://x.com/AdrianPunk115/status/2098055380857143807",
+  "author": "@AdrianPunk115",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HR25mF4a0AA43OY?format=jpg&name=medium",
+  "imgs": [
+   "https://pbs.twimg.com/media/HR25mF4a0AA43OY?format=jpg&name=medium"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "characters",
+   "edit"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "人物手持参考商品",
+  "body": "请根据我上传的两张图片，生成一张自然、可信的真人商品展示照片。\n\n图1是人物参考，决定人物身份、五官、发型、肤色和服装。\n图2是商品参考，决定商品的外形、结构、颜色、材质、Logo和包装信息。\n\n让图1中的人物自然地拿着图2中的商品，像是在镜头前展示它。商品位于胸前或身体侧前方，主要展示面朝向镜头，不遮挡人物脸部。\n\n根据商品形状选择合理的握持方式。手指应自然包握、托住或捏住商品，有正确的前后遮挡、接触阴影和受力关系。手不能穿进商品，商品也不能悬浮在掌心上方。\n\n保留人物可辨认的五官关系、年龄感、发型和皮肤细节，不换脸，不改变体型。允许手臂与手部为了拿起商品而调整姿势。\n\n商品不能被重新设计。保留原来的轮廓、瓶盖或其他结构、标签位置、主要配色和可辨认文字。不要镜像Logo，不增加配件。\n\n让人物和商品处于同一套光照中，避免生硬拼贴感。背景沿用人物照片，适当简化干扰元素。\n\n3:4竖版，人物与商品都清晰可见，不增加标题、宣传语或购买评价。",
+  "cat_hint": "其他生图",
+  "source": "daily-github",
+  "source_url": "https://x.com/AdrianPunk115/status/2098055380857143807",
+  "author": "@AdrianPunk115",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HR24sTybEAE94tW?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HR24sTybEAE94tW?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "products",
+   "edit"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "参考上衣虚拟试穿",
+  "body": "请将图2中的上衣，穿到图1的人物身上，生成一张真实的试穿效果图。\n\n图1只负责人物身份、身体比例、姿势、镜头角度和背景。\n图2只负责上衣的款式、颜色、面料、剪裁、图案和细节。\n\n保留人物的脸、发型、肤色、体型与原有姿势，只替换上衣。不要为了让衣服更好看而改变肩宽、腰围或身体比例。\n\n准确保留上衣的领口、袖型、门襟、口袋、纽扣以及其他可见结构。\n\n原有的印花、刺绣、Logo和文字应位于衣服对应的位置。它们可以随布料产生自然弯曲和褶皱，但不能被改写、镜像、增加、删减或移动到其他位置。\n\n面料应根据肩部、手臂和躯干形成合理垂坠。保留原面料的厚薄感与表面质感，不要把针织变成光滑塑料，也不要把挺括面料变成贴身薄布。\n\n采用正面展示，不主动展示参考图没有提供的背面设计。\n\n保留原图的光线与环境，让替换后的衣服自然融入。只输出一张试穿图，不添加文字或前后对照。**请将图2中的上衣，穿到图1的人物身上，生成一张真实的试穿效果图。**\n\n图1只负责人物身份、身体比例、姿势、镜头角度和背景。\n图2只负责上衣的款式、颜色、面料、剪裁、图案和细节。\n\n保留人物的脸、发型、肤色、体型与原有姿势，只替换上衣。不要为了让衣服更好看而改变肩宽、腰围或身体比例。\n\n准确保留上衣的领口、袖型、门襟、口袋、纽扣以及其他可见结构。\n\n原有的印花、刺绣、Logo和文字应位于衣服对应的位置。它们可以随布料产生自然弯曲和褶皱，但不能被改写、镜像、增加、删减或移动到其他位置。\n\n面料应根据肩部、手臂和躯干形成合理垂坠。保留原面料的厚薄感与表面质感，不要把针织变成光滑塑料，也不要把挺括面料变成贴身薄布。\n\n采用正面展示，不主动展示参考图没有提供的背面设计。\n\n保留原图的光线与环境，让替换后的衣服自然融入。只输出一张试穿图，不添加文字或前后对照。",
+  "cat_hint": "其他生图",
+  "source": "daily-github",
+  "source_url": "https://x.com/AdrianPunk115/status/2098055380857143807",
+  "author": "@AdrianPunk115",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HR22qgZbIAAF73P?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HR22qgZbIAAF73P?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "products",
+   "edit"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "杯子颜色与表面材质局部编辑",
+  "body": "只把桌面最右侧的亮面红色陶瓷杯改成哑光白色陶瓷杯。\n保持杯子的尺寸、形状、杯柄方向、位置、透视和接触阴影不变。\n保持人物身份、面部、表情、头发、身体、毛衣、双手与手指、笔记本、\n灰色电脑、植物、桌面纹理、窗户、墙面装饰、书架、光线、非杯子区域\n的阴影、镜头角度、裁切和景深不变。不要改动杯子以外的任何内容。",
+  "cat_hint": "UI与信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/jackzhang123vip/status/2098414576031481953",
+  "author": "@jackzhang123vip",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HR8OAYLbcAAIKTN?format=jpg&name=medium",
+  "imgs": [
+   "https://pbs.twimg.com/media/HR8OAYLbcAAIKTN?format=jpg&name=medium"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "design",
+   "edit"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "六色时装广告",
+  "body": "为一个虚构品牌拍摄时装广告，摄影机置于地面，使用倾斜十五度的 24mm 镜头。六个人分别穿电光蓝、番茄红、青柠绿、亮粉色、奶油黄和淡紫色服装，姿势各不相同，背景是纯净的钴蓝色天空。",
+  "cat_hint": "其他生图",
+  "source": "daily-github",
+  "source_url": "https://x.com/ImagineArt_X/status/2097520463811608862",
+  "author": "@ImagineArt_X",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HRvg8ccbkAAZ3NQ?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HRvg8ccbkAAZ3NQ?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "fashion",
+   "advertising",
+   "wide-angle",
+   "color-palette"
+  ],
+  "likes": 97,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "建筑门洞框景旅行海报",
+  "body": "为 [CITY, COUNTRY] 制作优质现代旅行海报，其灵感来自大胆的复古丝网印刷和20世纪中期平面设计，但具有原创的建筑门户构图。\n\n在前景放置一个巨大的独特的 [LOCAL ARCHITECTURAL ELEMENT / GATE / ARCH]，作为目的地的窗口。通过开口，展现出一个风格化的分层场景，包括 [ICONIC LANDMARK]、[FAMOUS NATURAL FEATURE]、简化的屋顶、当地街道、树木、交通和一些微妙的文化细节。\n\n在主要地标后面添加一个大的大胆的几何太阳/月亮/圆圈，使用一种视觉上引人注目的形状和位置，而不是传统的。在场景中自然地包含 2–3 个可辨识的当地文化符号，而不是将它们呈现为单独的对象。\n\n使用受目的地启发而设计的有限精致调色板：[2–5 COLORS]。平坦的几何形状、强烈的轮廓、干净的边缘、微妙的重叠层、轻微的丝网印刷纹理和优雅的负空间。\n\n添加一个高大的集成标志或建筑面板，具有以下特点：\n\n[CITY]\n[LOCAL SCRIPT]\n\n在底部添加小型精致的编辑排版：\n\n[COUNTRY]\n[CITY] • [COORDINATES]\n[SHORT DESTINATION PHRASE]\n\n简约、艺术、有凝聚力、具有收藏价值的旅行海报美学，不写实，不是拼贴，没有过多的细节，精心设计的构图，强烈的视觉层次，平衡的不对称，温暖的纸张背景，微妙的印刷缺陷，4:5 垂直格式。",
+  "cat_hint": "UI与信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/Naiknelofar788/status/2097920025617399875",
+  "author": "@Naiknelofar788",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HR1PFgUasAAJbTM.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/media/HR1PFgUasAAJbTM.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "architecture",
+   "travel",
+   "poster",
+   "color-palette"
+  ],
+  "likes": 47,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "咖啡节海报五轮连续编辑",
+  "body": "创建一张1024×1536竖版“城市咖啡节”海报。\n只能出现：“城市咖啡节”“一杯咖啡，遇见一座城”\n“2026.10.18”“滨江创意中心”。\n采用现代瑞士设计、象牙白、咖啡棕和少量钴蓝，严格网格和充足留白。\n中央为一组手冲咖啡视觉。不要Logo、二维码、水印或额外文字。\n\n只把配色改成黑色、银灰色和荧光橙。\n保持原文案、拼写、字体层级、元素位置、尺寸、咖啡主体和构图不变。\n\n只将“城市咖啡节”放大约20%，略微增加字间距。\n保持其他文字、颜色、位置、咖啡主体、背景和构图不变。\n\n只把“2026.10.18”替换为“2026.10.25”。\n新日期必须准确且只出现一次，不得改变任何其他内容。\n\n只删除滤杯上方的蒸汽，自然修复原区域。\n保留全部文字、咖啡器具、背景、阴影、网格、颜色和构图。",
+  "cat_hint": "UI与信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/jackzhang123vip/status/2098414576031481953",
+  "author": "@jackzhang123vip",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HR8M6yHaMAAcFxE?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HR8M6yHaMAAcFxE?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "design",
+   "workflow"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "锁定几何结构的产品渲染",
+  "body": "以提供的粗糙几何图为严格参考，生成橙色螺旋雕塑的一张方形棚拍图。保持轮廓、圈数、旋向、螺距、管径、姿态、机位、比例及画面位置不变。只优化表面和照明：接近 #F28A2E 的不透明缎面橙色、平滑管体、细微高光、中性灰白无缝背景，以及来自相机左上方大型柔光源的短柔接触阴影。去掉视口阴影与网格棱面，但不改变边缘。不要添加底座、文字、边框或其他物体。参考图已包含正确姿态，不要旋转或镜像。",
+  "cat_hint": "其他生图",
+  "source": "daily-github",
+  "source_url": "https://x.com/higgsfield/status/2097514650518831462",
+  "author": "@higgsfield",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2097513089268842496/img/gIhm45SziKF5_TBr.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/amplify_video_thumb/2097513089268842496/img/gIhm45SziKF5_TBr.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "product-render",
+   "geometry",
+   "reference-image",
+   "studio-lighting"
+  ],
+  "likes": 70,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "服装单品箭头标注画册",
+  "body": "创建一个干净的时尚电子商务画册海报，其中有一位穿着可爱、简单的秋季服装的年轻女模特。\n使用柔和的粉色、蓝色和淡紫色渐变背景。保持整体设计简约、干净且略带俏皮，就像现代韩国/日本时装目录一样。\n\n以全身模特为主，皮肤逼真，比例自然，服装细节清晰。服装应简单且适合日常穿着：开衫或连帽衫、合身上衣、短裤或百褶裙、袜子和运动鞋/玛丽珍鞋。\n\n添加手写英文注释，细箭头指向单件衣服，例如“Cardigan”、“Polo Shirt”、“Shorts”、“Sneakers”和“Bag”。\n\n在顶部添加一个大胆的英文时尚标题：“AUTUMN DAILY OUTFIT”，再加上一些小的装饰性英文短语，例如“NEW SEASON 2026”、“SIMPLE · COMFY · BETTER ME”和“OUTFIT IDEAS FOR A BRIGHTER YOU”。\n\n在主要内容周围使用结构化的矩形框架、微妙的圆角、大量的负空间以及一些最小的心形/星形涂鸦。\n\n最终的图像应该感觉像一张精美的时尚电子商务活动海报——简约、年轻、真实、高度可读的排版、干净的产品展示、不凌乱、以服装为视觉焦点。\n\n3:4垂直构图，高分辨率商业时尚摄影。",
+  "cat_hint": "其他生图",
+  "source": "daily-github",
+  "source_url": "https://x.com/LiEvanna85716/status/2097663816339427547",
+  "author": "@LiEvanna85716",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HRxjvncaQAAIuVQ.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/media/HRxjvncaQAAIuVQ.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "design",
+   "fashion",
+   "layout",
+   "typography"
+  ],
+  "likes": 4,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "仅替换笔记本屏幕内容",
+  "body": "把电子表格替换为自动化工作流程图。不要改变桌子、便签、照明和窗外夜景。",
+  "cat_hint": "其他生图",
+  "source": "daily-github",
+  "source_url": "https://x.com/ai_kairos_jp/status/2097679848475099159",
+  "author": "@ai_kairos_jp",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HRx0ef9aAAAW7Tv.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/media/HRx0ef9aAAAW7Tv.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "edit",
+   "reference-image",
+   "consistency"
+  ],
+  "likes": 1,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "六帧表情动作 GIF",
+  "body": "请使用图像生成工具，以我上传的单张图片为角色参考，生成一张用于制作循环 GIF 的六帧连续动作序列图。\n\n这一步需要实际生成新的动作画面。不要使用 Python 对原图进行平移、旋转、缩放或局部拉伸来代替绘制。\n\n【角色与动作】\n\n识别图片中的主要人物、动物或卡通角色，保留其有辨识度的五官关系、发型或毛发、花纹、服装、配件和主要配色。\n\n如果原图已经是贴纸或插画，沿用原有画风。\n如果原图是照片，统一转化为简洁、生动的手绘贴纸风格。\n\n本次只制作一个表情动作：\n【在这里填写，例如：开心大笑；留空则根据上传图片自动选择一个适合的动作】\n\n只围绕这一个动作展开，不要画成六种互不相关的表情。\n\n【六帧连续表演】\n\n从左到右、从上到下，呈现同一个动作的六个连续阶段：\n\n第1帧：起始姿态，动作尚未充分展开。\n第2帧：开始起势，面部和相关肢体开始变化。\n第3帧：动作展开，表情明显加强。\n第4帧：动作峰值，情绪最清晰。\n第5帧：动作回落，逐渐恢复。\n第6帧：接近起始姿态，为接回第1帧做好衔接。\n\n请根据选定动作具体设计每帧的嘴形、脸颊、眉眼和肢体姿态。\n\n至少一处面部特征必须出现清晰、连续的变化，身体动作作为配合。例如大笑时嘴巴逐渐张开、脸颊抬起；惊讶时嘴巴张大、下巴落下。\n\n允许重新绘制同一角色在不同时间点的五官和肢体姿态。保持角色身份与造型一致，不要把眼睛、嘴巴和姿势全部锁死。\n\n角色戴墨镜时保留墨镜，通过嘴形、脸颊、下巴与肢体表现情绪，不要凭空透视出眼睛。\n\n动物的动作必须符合自身身体结构。\n\n【帧间一致性】\n\n固定镜头、视角、光线、绘画风格和角色的基础尺寸。\n\n在每个格子中使用相同的构图坐标和身体基准位置。动作可以改变局部轮廓，但不要为了填满格子而逐帧放大或缩小角色。\n\n服装、配件、四肢数量、毛发花纹不能无故改变。\n已有道具和装饰可以随动作发生合理变化，不要随机新增或消失。\n\n【序列图排版】\n\n整张图为3列×2行，总画幅比例3:2，每个格子都是等大的正方形。\n\n使用规则的隐形网格，不画分隔线、外框、文字或帧号。\n\n每格只放一个完整角色，包含属于它的道具和装饰。四周保留约15%的安全留白，任何部分都不能跨入相邻格子。\n\n背景使用真实 Alpha 透明，不要画白色底板或透明棋盘格。保留贴纸白边及主体内部的白色细节。\n\n【交付】\n\n直接生成这张六帧动作序列图，暂时不要制作 GIF。\n\n请使用 Python，读取上一张实际生成的六帧动作序列图原始文件，将它拆分并合成为一个真正可以播放的循环 GIF。\n\n本轮只处理已经生成的六个动作画面，不重新绘制角色，不用原始静态贴纸替代这些画面。\n\n【读取与拆分】\n\n确认当前存在可读取的六帧原图，然后按3列×2行、从左到右、从上到下的顺序拆出六帧。\n\n检查每帧是否完整，是否带入相邻格子的内容。\n\n保留角色、四肢、尾巴、配件、道具、贴纸白边和所有属于该帧的装饰。\n\n检查是否具有真实 Alpha 透明背景。\n\n如果原图是纯色不透明背景，只分离外围背景，保留眼白、牙齿、高光、白色衣服和贴纸白边。不要直接删除所有白色像素，也不要将棋盘格当作透明背景。\n\n【统一画布与对齐】\n\n六帧输出画布均为512×512。\n\n优先保留原序列图每格的统一坐标关系。\n\n需要裁切或调整尺寸时，使用六帧完整内容的联合边界确定共同裁切范围，并对六帧使用相同的缩放比例和位置偏移。\n\n禁止逐帧紧贴轮廓裁切，再分别缩放到最大尺寸。\n禁止逐帧重新居中，破坏原本的动作位移。\n\n只修正明显的排版偏差，保留有意设计的头部和肢体运动。确保所有帧都有足够安全边距。\n\n【GIF 合成】\n\n直接按照1→2→3→4→5→6→1循环播放。\n\n保留六个实际生成的内容帧，不要添加整张贴纸漂移、旋转或缩放效果。\n\n默认各帧时长为：\n350、200、250、450、400、350毫秒。\n总时长2秒。\n\n可以根据实际动作微调停顿，但必须报告最终实际时长。\n\n不要为了凑20帧/秒重复复制大量静态帧。\n不要使用叠化、透明度交叉淡入淡出或模糊混帧来伪装动作。\n\n使用基于全部六帧建立的统一调色板，预留专用透明色索引，正确设置透明色、背景索引和帧清除方式。使用无限循环，避免拖影、残影和背景闪烁。\n\n【实际检查】\n\n导出后重新打开 GIF，检查：\n实际帧数、各帧时长、总时长、尺寸、无限循环设置、透明区域和文件大小。\n\n逐帧检查角色是否出框、是否丢失装饰，以及最后一帧接回第一帧是否存在明显跳变。\n\n同时观察面部和肢体，确认播放内容来自六个不同动作状态。不能仅凭像素变化率就声称表情变化合格。\n\n如果六帧本身缺少动作变化，或角色一致性明显出错，请具体指出问题，不要用整体移动掩盖。\n\n【交付】\n\n提供一个独立的 GIF 文件链接。\n\n另提供一个 ZIP，包含六张拆分后的 PNG 和该 GIF。\n\n简要报告重新打开文件后实际读取到的帧数、尺寸、总时长和文件大小。\n\n直接运行并导出成品，不要只返回代码、命令或静态预览。遇到无法读取素材或无法导出的情况，请如实说明，不要提供虚构链接。",
+  "cat_hint": "其他生图",
+  "source": "daily-github",
+  "source_url": "https://x.com/AdrianPunk115/status/2098055380857143807",
+  "author": "@AdrianPunk115",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/tweet_video_thumb/HR26LYObMAAH2TT.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/tweet_video_thumb/HR26LYObMAAH2TT.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "characters",
+   "workflow"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "咖啡机维修手册剖面图",
+  "body": "绘制一台家用意式咖啡机的剖面图，采用 1960 年代维修手册风格：奶油色纸张、精细黑色线条和平涂专色。包含十四条编号引线，右侧图例列出全部十四个部件，使用厘米比例尺，标题栏写上 FIG. 3 SECTIONAL VIEW MODEL C2。",
+  "cat_hint": "UI与信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/ImagineArt_X/status/2097520469150986457",
+  "author": "@ImagineArt_X",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HRvhFOtb0AAGMeg?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HRvhFOtb0AAGMeg?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "diagram",
+   "typography",
+   "technical-illustration",
+   "print-design"
+  ],
+  "likes": 86,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "个性化旅行杂志页",
+  "body": "制作一张介绍 [目的地] 的 9:16 竖版旅行杂志页。把附件人物自然融入目的地照片，加入清晰标题、简短旅行提示、推荐和图片说明。充分利用版面，保证编辑层级清晰，并检查所有可见文字。",
+  "cat_hint": "UI与信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/minchoi/status/2097525572591136869",
+  "author": "@minchoi",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HRvnVMIbMAE5-nd?format=jpg&name=medium",
+  "imgs": [
+   "https://pbs.twimg.com/media/HRvnVMIbMAE5-nd?format=jpg&name=medium"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "magazine",
+   "typography",
+   "travel",
+   "reference-image"
+  ],
+  "likes": 125,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "等距透视空间关系测试",
+  "body": "透明玻璃立方体：红球内部左后上，蓝球内部右前下，绿球外部正上方，黄柱从左下穿到右上。还要求等距透视。",
+  "cat_hint": "UI与信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/Hyperouters/status/2097654503692443744",
+  "author": "@Hyperouters",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HRxdlK0WAAAs0PG.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/media/HRxdlK0WAAAs0PG.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "generate",
+   "composition"
+  ],
+  "likes": 2,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "手工微缩旅行地标",
+  "body": "打造一个迷人的手工微缩旅行场景，以 [ICONIC STRUCTURE] 为视觉焦点。\n将地标呈现为精美雕刻的微型 3D 模型，具有柔和圆润的细节、手工质感、细腻的微瑕美感以及充满童趣的故事书风格。周围点缀少量代表其地理位置的微妙元素——如微型树木、花卉、街道、船只、山脉、云朵或当地特色物品——保持场景简洁，避免拥挤。\n\n将所有元素置于干净、暖白色且有质感的纸张背景上，留出优雅的留白空间。添加一块精致的木质或纸质旅行铭牌，内容包括：\n\n[STRUCTURE NAME]\n[CITY, COUNTRY]\nFamous for: [SHORT UNIQUE FACT]\n\n运用柔和的自然光、轻柔的阴影、柔和而逼真的色彩、微缩模型的景深效果、手工粘土/纸张质感，营造出高级可爱且充满旅行手账风格的视觉美感。采用居中构图，地标细节丰富，既可爱又精致，设计风格简洁且适合收藏，画面中不包含写实人物，无杂乱元素。",
+  "cat_hint": "UI与信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/Naiknelofar788/status/2097646788258021837",
+  "author": "@Naiknelofar788",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HRxWoHva0AADhqK?format=jpg&name=medium",
+  "imgs": [
+   "https://pbs.twimg.com/media/HRxWoHva0AADhqK?format=jpg&name=medium"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "design",
+   "generate"
+  ],
+  "likes": 239,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "摄影与版画融合旅行手账",
+  "body": "设计 4:5 竖版圣托里尼旅行手账。上方是一对虚构夫妻在日落时亲吻微笑女儿的双颊，周围有白色房屋、蓝顶及大海。肤质与手部呈自然摄影效果。通过撕纸过渡，下方用海军蓝、赤陶色与象牙白的丝网版画重新演绎同一家人，带粗糙油墨和孔版印刷质感。保持人物一致。只添加“TRAVEL DIARY”、“Sept 11, 2026”、“SANTORINI — GREECE”、“MORE GOOD DAYS”和“A SMALL DIARY — #001.”。邮票和贴纸照片保持稀疏。不要中文、机械对半分割、过多贴纸或畸形人体。",
+  "cat_hint": "UI与信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/frametheory058/status/2098253373237875074",
+  "author": "@frametheory058",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HR5-RxebIAA_H35?format=jpg&name=900x900",
+  "imgs": [
+   "https://pbs.twimg.com/media/HR5-RxebIAA_H35?format=jpg&name=900x900"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "travel",
+   "poster",
+   "typography",
+   "mixed-media"
+  ],
+  "likes": 24,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "火山沙滩上的赛璐璐动画对决",
+  "body": "一帧手绘日本动画电影画面，采用 1990 年代末的赛璐璐风格与水彩背景。黎明时分，两人在黑色火山沙地上对决：一名拔出武士刀的女子面对一名刀仍在鞘中的年长男子，樱花从右向左吹过。",
+  "cat_hint": "其他生图",
+  "source": "daily-github",
+  "source_url": "https://x.com/ImagineArt_X/status/2097520490013433944",
+  "author": "@ImagineArt_X",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HRvht74akAA4dMU?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HRvht74akAA4dMU?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "illustration",
+   "cel-animation",
+   "cinematic",
+   "composition"
+  ],
+  "likes": 75,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "完整角色设计参考板",
+  "body": "严格按照提供的参考图片，创建一份高级专业角色设计参考图/制作模型图。\n\n参考及身份锁定：\n\n请使用上传的参考图片作为角色身份的唯一依据。务必保留角色面部特征、脸型、发型、发际线、眼形及颜色、眉毛、鼻子、嘴唇、肤色、身材比例、体态、年龄、显著特征、服装设计、配饰、鞋履、颜色、图案以及所有可识别的视觉细节。请勿对角色进行任何重新设计、美化、简化、年龄调整、年轻化或重新诠释。\n\n角色设计分析：\n\n在绘制角色设定图之前，请先对角色进行内部分析并确定以下要素：\n\n面部结构\n\n头身比例\n\n身体比例\n\n肩宽和躯干结构\n\n四肢长度和关节位置\n\n轮廓\n\n发型和发量\n\n服装结构\n\n配饰位置\n\n色彩搭配\n\n材质特性\n\n鲜明的角色识别特征\n\n所有后续视图必须与角色设计完全一致。\n\n页面格式：\n\n制作一张专业级的角色设定图，横向 16:9 比例，干净的中性/米白色背景，精致的编辑制作图风格，层级清晰，间距适中，包含简洁的技术指导线，在适当的位置使用专业排版风格的标签，避免任何装饰性元素。\n\n01 — 主角肖像\n\n放置一张尺寸较大的、经过精心修饰的头像或四分之三侧面像作为视觉识别特征。\n\n清晰展现角色的典型面部特征，表情自然专业，发型、肤色、服装和配饰均准确无误。\n\n02 — 全身旋转图\n\n绘制一张清晰的全身旋转图，展现同一角色在相同比例和尺寸下的形象：\n\n正面图\n\n四分之三正面图\n\n侧面图\n\n四分之三背面图\n\n背面图\n\n采用自然站姿，保持姿势和解剖结构的一致性。\n\n确保头部高度、视线、肩线、腰部、臀部、膝盖和脚部在所有角度下保持一致。\n\n服装、发型、配饰、缝线、图案、鞋履和轮廓在所有角度下都必须保持一致。\n\n03 — 表情研究\n\n绘制一张包含约 6 种表情的清晰表情网格：\n\n中性\n\n微笑/淡淡的微笑\n\n严肃\n\n愤怒/坚定\n\n惊讶\n\n悲伤/情绪激动\n\n每种表情都应保持面部特征、头部比例、发型和面部结构完全一致。\n\n表情应展现自然逼真的面部表情，而非夸张变形。\n\n04 — 标志性姿势研究\n\n绘制 4-6 张全身姿势图，展现角色的个性和肢体语言。\n\n使用多样但自然逼真的姿势，例如：\n\n放松的站姿\n\n自信的站姿\n\n行走\n\n坐姿\n\n与物体互动\n\n动态的标志性姿势\n\n每种姿势都应保持角色比例、服装结构和可辨识的轮廓。\n\n05 — 服装及细节标注\n\n添加几张清晰的特写细节图，展示最重要的设计元素：\n\n发型/头发细节\n\n面部细节\n\n领口/领口线\n\n袖子/服装结构\n\n鞋履\n\n珠宝或配饰\n\n独特的标志/图案/纹理\n\n重要道具（如有）\n\n清晰地展示结构和材质，避免将图纸变成装饰性的时尚拼贴画。\n\n06 — 材质研究\n\n以视觉方式呈现设计中的主要材质：\n\n织物、皮革、金属、牛仔布、丝绸、针织物、塑料、玻璃、珠宝、头发、皮肤或其他相关材质。\n\n展示每种材质应有的真实表面特性、纹理、反射率和结构。\n\n07 — 调色板\n\n包含一个简洁专业的调色板，其中包含主要角色颜色。\n\n根据视觉作用组织颜色：\n\n肤色\n\n头发\n\n主要服装\n\n次要服装\n\n点缀色\n\n配饰/材质\n\n保持调色板与参考图一致。\n\n08 — 比例与轮廓指南\n\n在旋转图旁边添加简洁的技术比例指南。\n\n展示：\n\n整体高度\n\n头身比例\n\n主要水平对齐参考线\n\n关键身体比例\n\n清晰的轮廓缩略图\n\n保持此部分简洁明了，注重实际制作。\n\n09 — 设计一致性\n\n将整个页面视为单一的、权威的角色设计来源。\n\n每个分镜必须描绘同一个人物/角色，且：\n\n面部特征完全相同\n\n身材比例完全相同\n\n发型完全相同\n\n服装完全相同\n\n配饰位置完全相同\n\n配色方案完全相同\n\n设计语言完全相同\n\n左右细节一致\n\n不得出现服装意外变更、配饰缺失、配饰重复、面部特征改变、身材比例变化、发型不一致或设计上无故的差异。\n\n视觉指导：\n\n高端专业角色设计展示，工作室制作参考品质，严谨的概念艺术规范，清晰流畅的渲染，精准的结构，可控的自然光照，逼真的材质刻画，出色的解剖结构一致性，清晰易读的细节，精致的排版布局，以及卓越的艺术指导品质。\n\n作品应呈现专业动画/游戏/视觉开发制作文档的风格，而非随机生成的AI图像集合。\n\n构图：\n\n清晰的信息层级、均衡的留白、对齐的面板、一致的人物比例、简洁的网格系统、逻辑清晰的视觉流程、无重叠的人物、无裁剪的人体、无混乱的透视、无不必要的场景。\n\n镜头/视角控制：\n\n旋转视图应使用一致的正交投影式构图和中性透视。表情练习应使用一致的头部构图。姿势练习可以使用自然透视，但需保持人物比例。\n\n灯光：\n\n中性摄影棚照明，专为设计检查而设计，而非电影戏剧效果。柔和、均匀、符合物理规律的光线，阴影控制得当，材质清晰可辨。\n\n摄影/渲染效果：\n\n超清晰的高端视觉开发展示，逼真的表面细节，自然的皮肤和头发渲染，符合物理规律的材质，锐利而精致的细节，专业的制作板效果。\n\n输出质量：\n\n16K：15360 × 8640 ≈ 1.327 亿像素，高分辨率专业品质。\n\n限制条件：\n\n禁止角色重新设计、角色身份偏移、比例不一致、面部变化、发型变化、服装变化、配饰缺失、配饰重复、额外肢体、畸形手部、人体结构扭曲、随机道具、戏剧性场景、电影背景、过度特效、杂乱元素、水印、Logo、裁剪视图。",
+  "cat_hint": "其他生图",
+  "source": "daily-github",
+  "source_url": "https://x.com/meAsifAi/status/2097949170594193427",
+  "author": "@meAsifAi",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HR1pU0jbsAAu_UR?format=jpg&name=medium",
+  "imgs": [
+   "https://pbs.twimg.com/media/HR1pU0jbsAAu_UR?format=jpg&name=medium"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "characters",
+   "edit"
+  ],
+  "likes": 1377,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "复古电视购物广告画面",
+  "body": "一帧取自 1994 年电视购物广告的画面，采用带扫描线的标清视频质感。主持人穿蓝绿色西装外套；旋转展台上放着一个破旧飞碟，其中一条支腿结着南极冰。画面还包含爆炸形价格标签、电话号码和三行法律小字。",
+  "cat_hint": "其他生图",
+  "source": "daily-github",
+  "source_url": "https://x.com/ImagineArt_X/status/2097520474226147462",
+  "author": "@ImagineArt_X",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HRvhPCSaIAA9WfW?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HRvhPCSaIAA9WfW?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "advertising",
+   "retro",
+   "typography",
+   "product-display"
+  ],
+  "likes": 58,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "混合排版的乡村公告板",
+  "body": "威尔士乡村邮局外的一块软木公告板，阴天光线，上面钉着七项内容：合唱团传单、黄色纸张的寻猫启事、手写钢琴课程卡、列出四个时间的公交时刻表、牧羊犬照片、可撕下的小条，以及一张空白白色卡片。",
+  "cat_hint": "UI与信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/ImagineArt_X/status/2097520484569276860",
+  "author": "@ImagineArt_X",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HRvhj4Oa8AAjwoe?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HRvhj4Oa8AAjwoe?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "typography",
+   "layout",
+   "notice-board",
+   "mixed-media"
+  ],
+  "likes": 54,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "模块机械塔",
+  "body": "制作 2:3 写实工业机械塔，从低处仰视，塔顶超出画面。将钴蓝、橙红、黄、绿及银色金属舱错位堆叠。区分亮面烤漆面板与镀铬框架。展示接缝、铰链、维护楼梯及位于不同高度的两条有支撑滚筒输送带。添加少量竖向管线。右侧留出纯净蓝天。采用强烈日光与清晰阴影。不要文字、标志、水印、做旧、雾气或悬浮零件。",
+  "cat_hint": "UI与信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/listudio/status/2098316254679625917",
+  "author": "@listudio",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HR63c2BaYAAPqW3?format=jpg&name=medium",
+  "imgs": [
+   "https://pbs.twimg.com/media/HR63c2BaYAAPqW3?format=jpg&name=medium"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "industrial-design",
+   "architecture",
+   "color-blocking",
+   "material-study"
+  ],
+  "likes": 1,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "严格限定主体数量的秋日市集海报",
+  "body": "创建一张竖版“秋日社区市集”海报，只能出现：\n“秋日社区市集”“新鲜抵达，邻里相见”\n“2026.10.12”“上午10点—下午5点”。\n中央严格只有三个主体：一个南瓜、一个帆布购物袋和一棵叶菜。\n奶油色背景，铁锈橙、森林绿和深棕配色。\n不要添加其他文字、人物、Logo、水印、农产品或装饰对象。\n四张结果，用四个编号模块自上而下排列，每个模块包含一个简洁图标。\n奶油白背景，深咖啡色文字，少量橙色强调。\n所有文字必须清晰可读，不得添加其他文字、品牌、Logo或水印。",
+  "cat_hint": "UI与信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/jackzhang123vip/status/2098414576031481953",
+  "author": "@jackzhang123vip",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HR8PSRZaQAAU4WO?format=jpg&name=medium",
+  "imgs": [
+   "https://pbs.twimg.com/media/HR8PSRZaQAAU4WO?format=jpg&name=medium"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "design",
+   "generate"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "黏土滑板猫循环动画",
+  "body": "制作一个 24 帧的粘土定格动画循环，内容是一只橙白相间的猫在滑板上滑行。具有手工橡皮泥质感，猫戴着黑色像素风墨镜和带铆钉的项圈，嘴里叼着烟。动作包括滑行、蹲伏、起跳（pop）、腾空、翻板、接板、落地并循环。画面为 1:1 正方形，纯米白色背景；角色全身始终可见，耳朵、尾巴或滑板未被切断，无画面溢出，仅有淡淡的水平地面阴影。动作呈现手工制作特有的轻微顿挫感，而非流畅的 CGI 效果。",
+  "cat_hint": "其他生图",
+  "source": "daily-github",
+  "source_url": "https://x.com/nett0eth/status/2097683441298944340",
+  "author": "@nett0eth",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/tweet_video_thumb/HRx38yRXYAA8ZKx.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/tweet_video_thumb/HRx38yRXYAA8ZKx.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "characters",
+   "workflow"
+  ],
+  "likes": 660,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "像素宠物循环动画",
+  "body": "请将我上传的参考图片中的宠物转换成可爱的像素艺术精灵，并添加流畅自然的循环动画。\n\n宠物参考\n\n请使用上传的图片作为视觉参考。保留宠物的物种、可辨识的颜色、斑纹、体型、眼睛颜色和独特特征，包括任何可见的配饰。\n\n将宠物调整为可爱的Q版比例，同时保持其自然解剖结构的可辨识性。保留符合该物种特征的腿、爪子、翅膀、鳍、尾巴、耳朵、壳或其他特征。请勿添加动物本身没有的肢体或特征。请勿将宠物变成人形角色或默认设计成猫科动物。\n\n如果参考图片被裁剪，请根据可见的动物特征自然推断缺失的身体细节。如果出现多只宠物，请使用最显眼的那只，除非我另有说明。\n\n风格\n\n创作清晰、迷人的像素艺术，使用轮廓分明的方形像素、干净利落的线条、柔和的阴影和统一的有限色调。\n\n运用符合动物特征的表情。\n\n避免使用模糊边缘、平滑的矢量风格、照片级渲染或抗锯齿线条。\n\n姿势和动画\n\n创作16帧连续的、符合该物种特征的轻柔待机动画。\n\n选择适合该宠物身体结构的舒适休息、站立、栖息或悬停姿势。优先选择正面或略微侧身的视角，以展现其可识别的特征。\n\n包含：\n\n- 符合该物种特征的轻微呼吸或休息动作。\n\n- 一个较小的辅助动作，例如耳朵抽动、尾巴摆动、羽毛落下、触角移动或鳍的轻微摆动。\n\n- 仅当该物种的眼睑可活动时，才添加一次短暂的自然眨眼。\n\n仅选择符合该动物特征的动作。没有可活动眼睑的动物不能眨眼。不要强行将爪子的动作、坐姿或类似哺乳动物的表情强加给其他物种。\n\n保持动画简洁清晰：\n\n- 保持宠物姿势不变。\n\n- 固定地面动物的爪子或其他接触点。\n\n- 对于游泳或悬停的动物，保持身体居中，尽量减少偏移。\n\n- 保持解剖结构、标记、配饰、比例、镜头角度和大小一致。\n\n- 不要进行行走、转身、大幅度动作、镜头移动或场景切换。\n\n- 使最后一帧平滑过渡到第一帧。\n\n精灵图\n\n将 16 帧排列成 4 列 × 4 行，从左到右，从上到下。\n\n画布：1024 × 1024 像素。\n\n每个单元格：256 × 256 像素。\n\n所有单元格使用相同的对齐方式、固定的身体锚点和一致的基线。\n\n选择合适的比例，使其能够容纳宠物最宽的动画姿势。\n\n确保宠物完整地位于每个单元格内，四周至少留出 16 像素的透明边，包括活动尾巴、翅膀、鳍、耳朵和饰品周围。\n\n这些是同一只宠物的连续帧，而非不同的角色变体。\n\n单元格、网格线、标签、文本和水印不得重叠。\n\n透明度\n使用真正的透明 RGBA 背景，宠物外部的透明度设置为零。\n\n不要绘制棋盘格图案，也不要添加纯色背景、风景、地板、水面或阴影。\n\n保留宠物内部的白色和浅色细节。\n\n如果需要移除背景，请使用精细的前景蒙版。不要全局擦除宠物身体、斑纹或配饰中也存在的颜色。\n\n交付内容\n\n请提供完整的文件，而不仅仅是说明：\n\n1. 一张 1024 × 1024 像素的透明 4 × 4 PNG 精灵图。\n\n2. 一个透明的单只宠物动画 GIF，使用全部 16 帧，每帧 256 × 256 像素，以 2.4 秒的周期无限循环播放（每帧 150 毫秒）。\n\n3. 一个包含全部 16 个独立透明 PNG 帧的 ZIP 文件，按播放顺序命名为 frame_01.png 至 frame_16.png。\n\n使用现有的图像生成和文件处理工具生成图像，分割图层，并组装 GIF 动画。\n\n将图层分割成大小相等的单元格。确保每个导出的帧都位于同一 256 × 256 的画布上。不要单独裁剪或缩放帧，因为这可能会导致抖动。\n\n如果需要调整大小以保持像素清晰，请使用最近邻采样。\n\n配置 GIF 透明度和帧处理，确保之前的帧不会留下痕迹。\n\n质量检查\n\n导出前，请检查所有 16 个帧并预览组装后的动画。\n\n检查内容：\n\n- 物种、解剖结构、标记和肢体数量的一致性。\n\n- 稳定的身体姿势、比例和接触点。\n\n- 耳朵、尾巴、翅膀、鳍或其他附属物是否被裁剪。\n\n- 是否存在来自相邻单元格的像素碎片或杂乱像素。\n\n- 意外移除了浅色或白色的身体细节。\n\n- 背景瑕疵、不必要的位置跳动或 GIF 拖影。\n\n- 从最后一帧到第一帧的过渡不够平滑。\n\n交付前请修复所有问题。确保 PNG 文件和 GIF 文件具有真正的透明背景。\n\n提供最终文件，包括 GIF 预览和下载链接。\n\n如果您的环境无法创建或附加动画 GIF 或 ZIP 文件，请明确说明哪些交付物无法完成。请勿将静态图像作为已完成的动画提交。",
+  "cat_hint": "其他生图",
+  "source": "daily-github",
+  "source_url": "https://x.com/Mayz1169/status/2097575677130379754",
+  "author": "@Mayz1169",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/tweet_video_thumb/HRwUqb0aEAA_VkS.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/tweet_video_thumb/HRwUqb0aEAA_VkS.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "characters",
+   "workflow"
+  ],
+  "likes": 147,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "地中海风格未来聚落",
+  "body": "一个世纪后，一个遥远的外星世界，人类在那里定居并建立了一种新的文明，将地中海风格的建筑与微妙的复古未来主义美学融为一体。",
+  "cat_hint": "其他生图",
+  "source": "daily-github",
+  "source_url": "https://x.com/wonder_villas/status/2097869977890017784",
+  "author": "@wonder_villas",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HR0hm_uWsAAbl8I.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/media/HR0hm_uWsAAbl8I.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "architecture",
+   "generate",
+   "minimal-prompt"
+  ],
+  "likes": 1,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "九十年代日杂 CCD 柔光人像",
+  "body": "9:16 竖屏，超写实人像摄影，90 年代日本杂志试衣间拍摄风格，柔光 CCD 质感，明显的高光晕和轻微的雾霾效果。\n\n一位明显已成年的韩国女偶像，年龄在23至27岁之间，拥有白皙自然的肌肤，身材纤细匀称，一头及肩的黑色直发略显凌乱蓬松，长长的刘海自然垂落，半遮住一只眼睛。五官精致，神态高傲慵懒，微微低头看向镜头。妆容清新淡雅，唇色柔和粉嫩。保留了真实的肌肤纹理，毛孔细小，面部略微不对称。\n\n她身穿一件黑色修身棉质短袖T恤，下摆刚好到腹部上方，露出腰部、腹部和自然的肚脐。下身穿着黑色极简低腰比基尼泳裤，腰线自然贴合髋骨，设计简洁。\n\n她站在一间90年代日式杂志风格的小型试衣间里，墙壁是浅米灰色，配有一面窄窄的全身镜、简单的挂钩和柔和的顶灯。自然站姿：一条腿支撑身体，另一条腿微微前倾，臀部自然地偏向一侧。思考姿势🤔：一只手抬起，食指轻轻托下巴，拇指靠近下颌线，姿态自然而克制；另一只手自然垂于身侧。头部微微倾斜，目光看向镜头，带着漫不经心的沉思。\n\n低角度仰拍，相机靠近拍摄对象，略微广角但无过度畸变，强调腿部的垂直伸展和纤细的身材比例。构图包括头部、上半身、腰部和腹部、臀部以及大部分腿部。拍摄对象占据画面的主要部分。\n\n柔和朦胧的光线。柔和的散射光来自前方和上方。脸颊、鼻梁、锁骨、肩膀、腰部、腹部和腿部略微过曝，光线柔和地向外扩散，形成清晰的高光溢出、光晕、光晕和柔和的雾气。高光部分呈现乳白色光泽；阴影柔和而浅淡，没有明显的边缘。\n\n整体对比度低，饱和度低，奶油灰和苍白暖色调的肤色，略微提亮的黑色，细腻的CCD噪点和胶片颗粒，边缘略微柔化，柔焦滤镜，以及朦胧的氛围感。就像随意翻阅的90年代亚洲摄影杂志。\n\n照片级写实，真实相机拍摄，真实的皮肤、发丝和织物纹理。柔和的CCD感光，高光晕染，朦胧梦幻，但未过度修图。\n\n避免：塑料感十足的皮肤、过度美颜、过度锐化、HDR、硬光、强烈的阴影、动漫风格、CGI、鱼眼、夸张的广角、肢体畸形、多余的或错误的指头、杂乱的背景、廉价的网红滤镜。",
+  "cat_hint": "人像写真",
+  "source": "daily-github",
+  "source_url": "https://x.com/BubbleBrain/status/2098315158997307550",
+  "author": "@BubbleBrain",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HR62IojbwAAfQ9w?format=jpg&name=medium",
+  "imgs": [
+   "https://pbs.twimg.com/media/HR62IojbwAAfQ9w?format=jpg&name=medium"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "photography",
+   "generate"
+  ],
+  "likes": 218,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "机器人九轮连续编辑",
+  "body": "让机器人捡起星星。\n\n让机器人举起星星。\n\n让机器人把星星放回原位。",
+  "cat_hint": "其他生图",
+  "source": "daily-github",
+  "source_url": "https://x.com/ctgptlb/status/2097479691368337900",
+  "author": "@ctgptlb",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2097478204055556096/img/k3LUsecrIzgwwSFG.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/amplify_video_thumb/2097478204055556096/img/k3LUsecrIzgwwSFG.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "consistency",
+   "sequential-edit",
+   "character"
+  ],
+  "likes": 181,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "六格报纸漫画",
+  "body": "在泛黄新闻纸上绘制一幅 1960 年代周日报纸连环漫画，六格分成两行，每行三格。主角是公园管理员和一只耳朵有缺口的熊，每格都是同一个露营地；对白逐字指定，包含一个音效，并有一格完全没有对白。",
+  "cat_hint": "UI与信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/ImagineArt_X/status/2097520479246704871",
+  "author": "@ImagineArt_X",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HRvhZGHaQAAlzoS?format=jpg&name=large",
+  "imgs": [
+   "https://pbs.twimg.com/media/HRvhZGHaQAAlzoS?format=jpg&name=large"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "comic",
+   "layout",
+   "character-consistency",
+   "print-design"
+  ],
+  "likes": 113,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "要求八枚徽章，结果生成十枚",
+  "body": "在深色纹理背景上以垂直 4:5 构图创建超逼真的珐琅徽章系列。严格设计 8 枚独立的高品质珐琅徽章，具有抛光的金色金属轮廓、光滑的硬珐琅表面、微妙的凸起边缘、逼真的反射和柔和的阴影。主要的中型中心徽章是 [CHARACTER] 的肖像，保留了参考图像可识别的脸部、发型、肤色、表情、服装和主要特征，同时将它们转化为详细的高级珐琅插图。添加 1 枚小型姓名徽章“[NAME]”和 1 枚小型个性词徽章“[WORD]”。其余的 5 枚徽章应代表 [CHARACTER] 的兴趣和生活方式，例如创意工作、人工智能/技术、视觉创作、摄影、旅行、友谊、爱好或日常用品，使用巧妙的象征性插图而不是过多的文字。使用不同的徽章形状和大小、宽敞的间距和没有严格的网格，将所有内容有机地排列在肖像周围。使用大胆、平坦、明亮的颜色，具有复杂的对比度、清晰的细节、逼真的金属深度和高端商业产品照明。让它感觉就像在工作室拍摄的限量版设计师徽章套装——现代、充满活力、个性化、具有收藏价值，并且立即引人注目。没有城市名称或特定地标，没有重复的徽章，没有混乱，没有随机文本，没有拼写错误，没有廉价的卡通或塑料外观。",
+  "cat_hint": "其他生图",
+  "source": "daily-github",
+  "source_url": "https://x.com/miratechtool/status/2097710852413497646",
+  "author": "@miratechtool",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HRyQ5SpXgAA9LW9.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/media/HRyQ5SpXgAA9LW9.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "wangrunlin/awesome-gpt-image-2-5-prompts",
+   "MIT",
+   "GPT Image 2.5",
+   "products",
+   "portrait",
+   "reference-image"
+  ],
+  "likes": 28,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "Studio Dance MV With 30 Backup Dancers（MiniMax H3）",
+  "body": "Shared reference and character lock\nUse this with all six segments. Attach the canonical character sheet, the relevant scene/handoff image, and a matching audio excerpt where applicable.\n\nsubject_definitions:@Image1 supplies the appearance of ONE adult female lead. Its multiple views depict the same woman, not additional performers.\nPreserve her recognizable face: dense fine freckles across the nose, cheeks and forehead; high cheekbones; narrow nasal bridge; almond-shaped eyes; full red lips; sharply defined winged eyeliner.\nHair: long blonde, center-parted loose waves extending to mid-back, flowing outside the visor and over both shoulders. Maintain the same length and texture through every camera angle.\nCostume: translucent lime sports visor with visible eye direction; fitted black short-sleeved technical jersey with lime contoured piping; separate lime wrap athletic skirt with a black numeral “8” on the wearer’s right front panel; opaque black mid-thigh cycling shorts underneath; lime wristbands; flexible black high-top dance footwear with lime accents.\n@Image2 supplies the scene composition, supporting dancers, starting pose and studio continuity. It does not override the canonical lead identity.\nEnsemble: approximately thirty distinct adult dancers wearing black sleeveless athletic tops, black wide-leg trousers and dance footwear. Only the lead wears lime.\nStudio: white cyclorama, black-and-white radial ceiling panels, glossy black floor with physically plausible reflections and clearly separated bodies. Hard high-key lighting, crisp shadows, commercial fashion-film contrast, restrained fine grain.\nMovement: explosive, grounded, professional athletic choreography. Visible weight transfers, planted feet, controlled joints and safe spacing.\nNo singing or lip-sync. No face replacement, shortened hair, costume changes, duplicated lead, merged limbs or random text.\n\nClip A — Face hook and formation · 0–6s\nReferences: opening portrait, costume sheet, ensemble-stage image.\nsummary:Six-second opening: a motionless face hook explodes into a synchronized ensemble reveal and advancing arm strikes.\nretention_analysis:Preserve the lead’s original freckled face, long blonde waves, lime visor and technical dance costume. Retain the radial studio and mirrored floor.\ndetailed_description:[Shot 1 — 0–1.5s]Static extreme close-up. The lead stares directly into the lens, chin slightly lowered. Two male dancers lean close on either side without touching or concealing her face. Hold stillness while a ceiling stripe glints across the visor.\n[Shot 2 — 1.5–2s]Her head snaps right. Blonde hair sweeps across the frame. Follow with one short whip pan, resolving quickly into sharp studio geometry.\n[Shot 3 — 2–4s]Hard cut to a wide, slightly low frontal shot. The ensemble forms a symmetrical block behind her. Everyone lowers into a grounded squat, crosses fists at chest height, then snaps arms outward in clean synchronized hits.Large condensed uppercase “HIT” appears behind the formation, briefly readable before a lime registration edge snaps into alignment.\n[Shot 4 — 4–6s]Low frontal tracking retreats as the lead advances two heavy steps, plants a stable wide stance and drives alternating diagonal arm strikes. Supporting dancers answer in a staggered front-to-back wave.End with the lead standing front-center and the ensemble upright behind her.\noverall_soundscape:Dry stomps, clipped exhales, fabric snaps and short studio reverb.\nnon_diegetic_music:Add the opening section of the existing dance track in the final edit.\n\nClip B — Kneeling wave and isolation · 6–11s\nReferences: canonical sheet and Clip A’s handoff.\nsummary:Five-second continuation: a kneeling ensemble wave, a precise solo isolation and a controlled transition into floor choreography.\nretention_analysis:Begin from the preceding stance. Preserve the lead’s exact face, long hair, separate jersey and skirt, supporting identities and studio lighting.\ndetailed_description:[Shot 1 — 0–2s]Low frontal medium-wide shot with a controlled upward tilt. The lead remains standing while the ensemble lowers onto one knee in staggered rows. Arms thrust diagonally toward the radial ceiling in a traveling wave, then sweep down.\n[Shot 2 — 2–4s]Hard cut to a tilted medium shot with a slow push-in. The lead performs one ribcage isolation, transfers weight laterally and makes a controlled upper-back extension with knees flexed. Her arm traces downward; long hair follows the torso’s inertia. Return to a stable axis.Condensed uppercase “BREAK” appears behind her shoulder, briefly separating into aligned registration plates before rejoining.\n[Shot 3 — 4–5s]Hard cut to an overhead view. The lead lowers through a bent knee, plants one palm and slides into a grounded floor pose. The ensemble folds down in an outward ripple, leaving visible gaps.End on a stable floor formation.\noverall_soundscape:Staggered knee and boot contacts, controlled breaths, palm contacts and fabric slides.\nnon_diegetic_music:Continue the same master dance track in the final edit.\n\nClip C — Repaired floor finale · 11–16s\nReferences: canonical sheet, corrected floor handoff, original face close-up.\nsummary:Five-second floor finale with restored facial identity and long blonde hair, ending in a floor-level hero close-up.\nretention_analysis:The canonical sheet and original portrait control the lead’s identity. The corrected floor frame supplies pose, ensemble layout and camera geography. Keep the jersey and skirt separate.\ndetailed_description:[Shot 1 — 0–2s]High overhead view matching the corrected floor formation. Rotate slowly clockwise as the dancers execute one grounded contraction-and-extension ripple: knees fold, arms extend, torsos turn and settle. Maintain visible gaps. The lead remains central; her long hair follows the movement naturally.\n[Shot 2 — 2–3.5s]Outer dancers push through hands and feet to stand, forming two banks around a clear central lane. The lead stays low and prepares a grounded athletic bear crawl.A brief camera roll ends in a hard cut to floor level—not a descent through bodies.\n[Shot 3 — 3.5–5s]Floor-level medium close-up. The lead advances one deliberate grounded movement toward the lens, stops and lifts her chin into direct eye contact.Reproduce her original freckles, cheekbones, lips and eyeliner. Long blonde waves remain visible over both shoulders.“OWN IT” appears behind her, with a lime registration edge aligning on the final impact. Brief final hold.\noverall_soundscape:Palm slaps, boot impacts, fabric movement and a collective exhale.\nnon_diegetic_music:Retain the existing master track.\n\nClip D — Rise and attack · 16–22s\nReferences: canonical sheet, repaired hero frame, corresponding six-second music excerpt.\nsummary:Six-second continuation from the floor pose: an explosive rise, advancing stomps and sharp elbow accents.\nretention_analysis:Preserve the canonical face, mid-back blonde waves, current costume and studio. @Audio1 supplies this segment’s musical rhythm; it does not require the lead to sing.\ndetailed_description:[Shot 1 — 0–2s]Low medium tracking begins from the crouched hero pose. The lead presses through grounded palms, draws one boot beneath her hip, pushes into a strong lunge and rises with visible weight transfer. The ensemble splits outward on kick accents.\n[Shot 2 — 2–4.5s]Low frontal full-body tracking retreats as she advances two heavy stomps to the kick pulse. She drives right and left elbow strikes away from her torso, followed by precise shoulder hits on the backbeat. No contact with other dancers.The ensemble answers in a back-to-front wave.\n[Shot 3 — 4.5–6s]Medium frontal shot eases closer. She resets into an upright wide stance, fists at chest height, lifts her chin and fixes the lens with a fierce gaze.Hold a clear facial identity checkpoint while her long hair settles.End in a stable stance.\noverall_soundscape:Boot impacts, clothing snaps and controlled breath.\nnon_diegetic_music:Use @Audio1 as the rhythmic guide. Final assembly uses the corresponding original master-track section.\n\nClip E — Formation battle · 22–28s\nReferences: canonical sheet, Clip D handoff, corresponding music excerpt.\nsummary:Six-second formation battle: diagonal strikes, opposing ensemble waves and a decisive synchronized freeze.\nretention_analysis:Preserve the preceding stance, exact lead identity and long hair. Supporting dancers remain distinct, with clear travel lanes.\ndetailed_description:[Shot 1 — 0–2.5s]Lateral full-body tracking. The lead drives alternating diagonal arm strikes with grounded step-cross-step footwork. Each boot plants before the next directional change.The left ensemble bank answers first; the right bank follows on the next accent.\n[Shot 2 — 2.5–4.5s]Hard cut to overhead. Two diagonal banks travel into a staggered symmetrical wedge. Each dancer takes two short marked steps, then plants safely.Arms sweep upward into a sharp chest-height stop. The entire formation freezes on a strong musical accent.\n[Shot 3 — 4.5–6s]Cut to a frontal medium close-up. The lead gives one final shoulder accent, then holds still. Her eyes remain focused through the visor; long hair continues moving briefly after her body stops.End front-center, ready for the next phrase.\noverall_soundscape:Alternating boot impacts, clipped breaths and fabric snaps.\nnon_diegetic_music:Use @Audio1 for movement timing; preserve the original master track in the edit. No lip-sync.\n\nClip F — Final takeover · 28–34s\nReferences: canonical sheet, Clip E handoff, final music excerpt.\nsummary:Six-second final takeover: powerful lateral lunges, a grounded half-turn, a formation split and a planted hero finish.\nretention_analysis:Maintain the lead’s original face, freckles, long center-parted waves, visor and costume throughout the turn and final close-up.\ndetailed_description:[Shot 1 — 0–2.5s]Medium-full frontal view from the preceding stance. During the musical swell, the lead sinks into a strong left lateral lunge, transfers right and delivers two sharp torso-and-shoulder hits.The ensemble contracts diagonally toward center while preserving clear gaps.\n[Shot 2 — 2.5–4s]Hard cut overhead. On the track’s drop, the lead plants and executes a powerful grounded half-turn. Her long hair follows late.The ensemble opens into two banks, forming a clear central lane. Arms snap outward on kick accents, then stop.\n[Shot 3 — 4–6s]Low frontal tracking retreats as the lead advances two heavy steps through the lane. She plants into a wide hero stance, finishes with a sharp elbow stop and lifts her chin toward the lens.End on a medium close-up of her canonical freckled face and long blonde waves.Large condensed “OWN IT” appears behind her; the lime registration edge aligns on the final impact. Hold the pose, then hard cut to black.\noverall_soundscape:Stomps, clipped exhales, fabric snaps and a short room-reverb tail.\nnon_diegetic_music:Use the supplied music phrase for movement timing. Final assembly retains the continuous original song.",
+  "cat_hint": "角色表演",
+  "source": "daily-github",
+  "source_url": "https://x.com/Israa_Ali2077/status/2118387872302825914",
+  "author": "@Israa_Ali2077",
+  "model": "MiniMax H3",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2118226587246120960/img/tIEZ3pxdY6msjEWd.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/amplify_video_thumb/2118226587246120960/img/tIEZ3pxdY6msjEWd.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "makernice/awesome-minimax-h3-prompts",
+   "MIT",
+   "CC BY 4.0",
+   "fashion-dance"
+  ],
+  "likes": 45,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Elven Warrior Infiltration in a Dark-Fantasy Hunt（MiniMax H3）",
+  "body": "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] A 15-second, 16:9, cinematic photoreal dark-fantasy image-to-video sequence based on <Picture 1>. Preserve the exact same female elf warrior throughout: same face, elf ears, facial structure, hairstyle, gray-purple cloak, silver-steel armor, fitted leather battlewear, sword, body proportions, and realistic texture. The entire sequence stays inside one continuous abandoned temple interior with damp stone steps, broken archway, rough pillars, dying candles, moss, scattered leaves, wet walls, faint dust, and cold moist air. No exterior cut, no extra characters, no flashy fantasy VFX, no face drift, no identity drift. The main elf warrior advances from the lower steps toward the deeper archway. The dark counterpart always remains hidden behind a rear-side pillar and emerges physically from that same shadow, never teleporting. The tone is cold, restrained, dangerous, mysterious, and subtly sensual through presence, gaze, and motion, not posing. The main warrior’s magic exists only inside the eye: her violet eye subtly focuses inward, never emitting outward effects. The dark counterpart has the same face and species but wears a black cloak, matte dark armor, sharper shoulders, and carries cold green eyes that stay deep, stable, and clearly distinct from the warrior’s violet gaze. [Shot 2] At 00:02.200, the camera makes a low smooth push over wet steps, leaves, candle stubs, and cracked stone, then settles below and in front of the main warrior in a crouched position. One knee presses to the step, left hand braces on stone, right hand holds the sword, and the cloak falls with real weight. She is almost motionless, like a predator storing force. Her head is slightly lowered, gaze first resting on the step near her hand, lips closed, mouth corners flat, chin tucked, brow faintly gathered, and breathing nearly invisible. Only the environment moves: candle tremor, damp reflections, drifting dust. [Shot 3] At 00:04.100, cut to an intimate eye close-up. She catches that something is wrong. After half a beat of stillness, her eyes lift slowly. The violet eye does not flare; it only gathers inward with a subtle tightening deep inside the pupil. The emotional path is stillness to detection to lock. The lower eyelid tightens, breath shortens by one measure, and the lip line firms. Stay close on one eye, nose bridge, lips, and jawline as candlelight brushes her side contour. One side of her mouth lifts by the smallest amount, as if confirming a target. [Shot 4] At 00:05.400, she rises from the crouch in one swift efficient motion. The cloak swings backward with believable inertia, and the sword comes from low position into a forward guard line. She locks upright like a hunter ending concealment. Her jaw tightens, lips part only slightly to change breathing, brow compresses, and gaze hardens. Only physical feedback appears: cloak weight, slight dust disturbance, candle response. [Shot 5] At 00:06.900, she pushes quickly along the stone steps toward the deeper archway. Passing a pillar, her body skims close to the wall, the cloak brushes stone, candlelight skims her side face, and the sword stays in a ready attack-defense line. This is controlled advance, not panic. Steps stay tight, shoulders stable, head motion minimal, gaze fixed on one search line. Her eyelids narrow, breath shortens, and mouth corners flatten. At 00:08.500, she suddenly stops by half a step as if the sensed target in front has vanished. She instantly uses the pillar to half-turn, bringing the sword back toward her chest in defense. The shift is active advance to professional alert. Her eyes contract first, then broaden their search, lower lids tighten, nostrils draw slightly inward, and the lip line presses thinner. The environment feels wrong through unnatural stillness: candle motion reduces, dust slows, and the space becomes too quiet. [Shot 6] At 00:10.000, place the camera over her shoulder with part of her hood and sword edge in foreground and empty space ahead. The threat does not appear in front. Then, behind the rear pillar, the edge of a black cloak slowly slips into candlelight, followed by one black boot stepping out. The main warrior has not fully turned yet, but her back, neck, and shoulders are already tight. The dark counterpart emerges slowly on purpose, simply entering light from real shadow. The camera glides sideways and brings her fully into view: same face and species, but in black battlewear, matte black armor, sharp shoulder plates, and a long black cloak. She is darker, heavier, more severe. Her cold green eyes are deep and controlled, never neon, and one side of her mouth carries a faint wicked smile. She is not furious; she is already in control. [Shot 7] At 00:12.900, the main warrior whips around and slashes back in one immediate, accurate defensive strike. The blade cuts close past the camera line. The dark counterpart does not hurry to block. She simply steps half a step forward into the attack line and tilts her head enough for the blade to skim past. The main warrior’s intensity spikes without becoming theatrical: brow tight, nostrils slightly open, lips parted only a little from exertion, jaw rigid. The dark counterpart’s smile stays and grows colder during the head tilt, as if enjoying the failed strike. Keep the sword realistic with only restrained metallic reflection and real cloak inertia. [Shot 8] At 00:14.000, hold them in a near-distance pressure standoff. The main warrior stays lower and tighter, violet eyes sharp and loaded with both defense and attack. The dark counterpart stands more upright in black, cold green eyes fixed on her, mouth carrying a slight smile. She says in a soft, low, controlled voice: <d>[English] Now it’s my turn.</d> Do not cut to black. Instead, give a very slight forward push and stop on the two nearly identical faces with two clearly different eye colors. On “Now” the smile tightens smaller; on “my turn” the voice drops lower. After speaking, she keeps looking only at the main warrior. The main warrior does not recoil or shout; she only hardens the eyes, thins the lip line, and shows one brief throat-tightening swallow. Candle edges tremble faintly, dust remains minimal, and both violet and green eyes stay readable in the final frame.\n\noverall_soundscape: Keep the sound field sparse, intimate, and low-frequency throughout: damp stone ambience, faint air movement, tiny candle crackle, soft cloth friction, boot contact on stone, light sword metal, and distant hollow temple resonance. Emphasize shallow breath, cloth tension, and hand-and-knee contact with wet stone in the opening; grounded cloak movement, boots, armor friction, and controlled sword handling during the rise and advance; unnatural stillness as the anomaly beat; then real physical cues for the dark counterpart’s arrival, including cloak edge, boot step, and subtle fabric drag. The slash should be sharp, restrained, and metallic, and the final line should land close, low, calm, and cold inside the attack line.\n\nnon_diegetic_music: Use minimal score or an extremely restrained dark ambient bed. Keep the first half as low suspended pressure under stillness, tighten it slightly as the main warrior rises and advances, thin it almost to nothing when the sensed target vanishes, then introduce a colder deeper tone as the dark counterpart emerges. Under the final line, let one faint low note deepen and hold without release.",
+  "cat_hint": "特效转场",
+  "source": "daily-github",
+  "source_url": "https://x.com/ou_zhen599/status/2098767994750955881",
+  "author": "@ou_zhen599",
+  "model": "MiniMax H3",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2098767803600023552/img/Fm2mugZzTFhTMH_f.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/amplify_video_thumb/2098767803600023552/img/Fm2mugZzTFhTMH_f.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "makernice/awesome-minimax-h3-prompts",
+   "MIT",
+   "CC BY 4.0",
+   "fantasy-surreal"
+  ],
+  "likes": 2,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Mango Mochi Commercial Storyboard in 8 Scenes（MiniMax H3）",
+  "body": "Soft outside. Sweet surprise inside. 🥭✨ A little bite of tropical obsession.\n\nPrompt - TITLE:\nPREMIUM MANGO MOCHI PRODUCT COMMERCIAL STORYBOARD\n\nFORMAT\n* Single-page premium storyboard\n* 3:4 Portrait ratio\n* 15 seconds\n* Premium gourmet dessert commercial\n* 8 cinematic product-focused scenes\n* Product remains the hero\n* High-end advertising agency presentation\n\nHEADER\n* Bold modern editorial typography\n* Information cards:\n  * Duration: 15 Seconds\n  * Style: Premium Dessert Commercial\n  * Product: Mango Mochi\n  * Audio: Soft ASMR + Playful Beat\n* “Why This Style Works” section\n* Warm mango yellow, ivory, coral, and cream palette\n* Minimal mango and tropical leaf accents\n\nSTORYBOARD\n\n01 — THE GOLDEN DROP\n\nTime: 0–1.8s\nCamera: Slow macro push-in\nVisual: Golden mango droplet falls onto an ivory surface, creating a perfect ripple.\nFocus: Rich mango flavor.\n\n02 — MOCHI REVEAL\n\nTime: 1.8–3.5s\nCamera: Smooth lateral reveal\nVisual: Mango mochi rolls into frame beside a fresh mango slice. Soft powder floats around it.\nFocus: Delicate, soft exterior.\n\n03 — SOFTNESS MACRO\n\nTime: 3.5–5.2s\nCamera: Extreme macro\nVisual: Close-up of the pillowy mochi texture as it gently compresses and springs back.\nFocus: Softness and premium texture.\n\n04 — THE INSIDE\n\nTime: 5.2–7.0s\nCamera: Dramatic macro rotation\nVisual: Mochi splits open, revealing vibrant golden mango cream stretching between the halves.\nFocus: Creamy mango filling.\n\n05 — TROPICAL BURST\n\nTime: 7.0–8.8s\nCamera: Fast circular move\nVisual: Mango cubes, cream ribbons, coconut flakes, and tiny petals orbit around the mochi.\nFocus: Fresh tropical flavor.\n\n06 — THE BITE MOMENT\n\nTime: 8.8–10.5s\nCamera: Tight slow-motion macro\nVisual: Mochi is sliced in half; mango cream gently pushes outward with delicate powder.\nFocus: Soft shell + creamy center.\n\n07 — HERO ARRANGEMENT\n\nTime: 10.5–12.5s\nCamera: Overhead-to-front transition\nVisual: Mochi pieces arrange around the hero package, framed by fresh mango slices.\nFocus: Sharp, centered, recognizable packaging.\n\n08 — FINAL PACKSHOT\n\nTime: 12.5–15.0s\nCamera: Cinematic push-in\nVisual: Hero package stands beside two cut mochi pieces with golden filling visible. A glossy mango ribbon sweeps behind.\nOn-Screen Text:\nSOFT. SWEET. TROPICAL.\nA little taste of sunshine.\nClean brand/logo placement.\n\nCAMERA LANGUAGE\n\n* Extreme macro food photography\n* Smooth push-ins and rotations\n* Controlled overhead movement\n* Slow-motion filling reveals\n* Shallow depth of field\n* Premium hero framing\n\nLIGHTING\n\nWarm studio lighting, soft highlights, subtle rim light, gentle shadows, glossy mango reflections, and controlled packaging highlights.\n\nSTYLE\n\nUltra-realistic premium dessert advertising, realistic mochi texture, soft powdered surface, creamy mango filling, detailed fruit fibers, natural food physics, elegant ingredient motion, sharp packaging, cinematic depth of field, 8K-quality detail.\n\nIMPORTANT: Keep the mango mochi and packaging consistent and recognizable across all scenes. Product is always the hero. Avoid clutter, excessive ingredients, unrealistic deformation, distorted packaging, unreadable branding, or cartoon styling.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/itxabdullaa/status/2097307424638333063",
+  "author": "@itxabdullaa",
+  "model": "MiniMax H3",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2097305284498862080/img/_belkFW1OgDKn3gD.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/amplify_video_thumb/2097305284498862080/img/_belkFW1OgDKn3gD.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "makernice/awesome-minimax-h3-prompts",
+   "MIT",
+   "CC BY 4.0",
+   "product-ads"
+  ],
+  "likes": 111,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Woman Beside a Space Capsule Window Above a Night City（MiniMax H3）",
+  "body": "integrated_multimodal_description: [Shot 1] A 15-second photorealistic cinematic sci-fi scene. One young adult woman sits slightly reclined beside a circular cabin window above a luminous future city at night. The window stays screen-left, the woman center-right, and a small tray sits within reach on her right. Her knees extend beyond the seat edge and her booted feet rest lightly on the floor. Preserve her identity, hairstyle, clothing, boots, anatomy, and visible metallic prosthetic placement throughout. Her left hand holds one orange with its top already opened and most of its flesh eaten away, leaving an irregular cavity with torn membranes, collapsed pulp, scrape marks, wet juice highlights, and small remnants clinging to the rind. Her right hand holds a small spoon. One pair of wireless over-ear headphones rests on the tray. Begin outside the circular window, seeing distant city lights and the seated woman through the glass, and approach slowly. She studies the hollowed orange and begins one careful scrape along the inner rind while her left fingers stabilize the peel. [Shot 2] At 00:00.900, the camera cuts at the window frame to a matching interior angle on the same side of the woman, never moving through the glass. Preserve composition, screen direction, and the same uninterrupted wrist motion as the scrape continues. [Shot 3] At 00:01.800, the camera cuts to a close detail of both hands and the orange interior. The same scrape completes, gathering one small spoonful of remaining flesh with visible juice and pulp. Follow the spoon to her mouth. She parts her lips slightly, accepts it, withdraws the spoon, closes her mouth, makes a small chew, swallows quietly, and relaxes. No second scoop, broad smile, or exaggerated tasting reaction. [Shot 4] At 00:04.700, the camera cuts to a three-quarter view showing her face, hands, and tray. Looking down, she places the orange cavity-up on the tray, then lays the spoon beside it, preserving the exact post-scoop interior. Both objects remain there for the rest of the film. She exhales softly, notices the headphones, and with both hands grasps one earcup each. At 00:06.200, the camera tilts up slightly as she lifts them, opens the cups gently, lowers the headband onto her crown, seats both cushions over her ears, makes one small fingertip adjustment, and lets her hands descend toward her lap. Exterior ambience becomes muffled while city and cabin lighting remain unchanged. [Shot 5] At 00:07.800, the camera cuts to a close three-quarter composition of her face and one hand resting on her thigh. A mellow instrumental groove begins through the headphones from her listening perspective, about 90 BPM, with rounded bass, light percussion, and spacious synth texture. Her gaze rests softly downward. The camera tilts gently toward her resting hand as her index finger finds the beat with two small, tentative taps. [Shot 6] At 00:09.600, the camera cuts to her lap, lower legs, and boots, with part of her torso at the top of frame. One heel stays lightly planted while the forefoot lifts and settles in a tiny ankle motion; a slight lower-leg sway follows. The other foot joins a moment later with smaller motion. Her finger taps continue in rhythm. She does not look down. Keep believable heel and sole contact with normal gravity. Music continues seamlessly. [Shot 7] At 00:11.800, the camera cuts to a three-quarter seated medium-wide showing her face, hands, knees, and boots together, then pushes in very slightly. Finger taps and ankle motions continue without resetting. Her shoulders settle, chin dips gently with the beat, and she releases an easy breath. She closes her eyes briefly, then opens them slowly. A small closed-mouth smile begins to stay. Her head inclines slightly with delayed natural hair movement. The rhythm spreads subtly through her posture without becoming a dance routine. At 00:13.600, remain in the same shot, tilt up slightly, and ease back gently to include both the woman and the full circular window while keeping her hands and lower legs near the bottom of frame. Her eyes lift toward the distant city. Her closed-mouth smile becomes slightly clearer. Fingers and feet keep their small, uneven pulse. Hold this living image through 00:15.000 as distant air traffic glides outside. No fade or freeze-frame. Maintain one woman, one orange, one spoon, and one pair of headphones only. Remove only the single shown spoonful; never restore the orange to a pristine half. Preserve hand assignments during eating, visible release contact when placing props down, and both hands' involvement in putting on the headphones. Headphones remain worn afterward; orange and spoon stay separate on the tray. Use natural perspective, stable facial proportions, soft background separation, and gentle camera movement. Keep all interior shots on the same side of the woman. Cuts must preserve gesture phase, posture, object state, and spatial orientation. Use soft cool window light on her window-facing cheek and hands, with dim warm cabin fill. Preserve natural skin texture, moist fruit, fine spoon reflections, and restrained prosthetic highlights. Lock exposure and lighting direction. Distant building lights shift subtly; cabin indicators pulse very slowly without changing room illumination. Neither city nor cabin lighting syncs to the music. Exclude dialogue, lyrics, narration, subtitles, watermarks, extra characters, extra props, repeated scooping, restored orange flesh, identity drift, altered prosthetic placement, malformed anatomy, wrong hand contact, intersecting objects, floating feet, exaggerated chewing, wide grins, repeated blinking, mechanical full-body synchronization, unmotivated cuts, abrupt zooms, or camera passage through glass.\n\noverall_soundscape: Quiet ventilation, distant traffic, delicate spoon scraping, soft tray contact, headphone handling, and natural breathing establish the cabin. As the ear cushions seal, exterior ambience becomes muffled. At 00:07.800, the headphone-sourced instrumental groove enters and continues to the end, with no speech or lyrics.\n\nnon_diegetic_music: N/A. The music is diegetic, originating from her headphones and heard from her listening perspective.",
+  "cat_hint": "特效转场",
+  "source": "daily-github",
+  "source_url": "https://x.com/ou_zhen599/status/2097274253179806124",
+  "author": "@ou_zhen599",
+  "model": "MiniMax H3",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2097273980524892160/img/qoyozvbjhDrkIwQe.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/amplify_video_thumb/2097273980524892160/img/qoyozvbjhDrkIwQe.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "makernice/awesome-minimax-h3-prompts",
+   "MIT",
+   "CC BY 4.0",
+   "fantasy-surreal"
+  ],
+  "likes": 22,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Kinetic Typography Detective Poster in Paper Collage（MiniMax H3）",
+  "body": "Create a 15-second animated art piece centred on Feluda. This is not a movie scene, narrative, trailer or credit sequence; it is a rapid music-driven moving poster combining elegant 2D illustration, subtle 2.5D depth, limited animation, kinetic typography, clean paper collage and hard editorial geometry. No live action, photorealism, childish cartooning, dirty grunge, excessive neon or cyberpunk. Palette: ink black, warm ivory, vermilion, charcoal, brass gold, taxi yellow and minimal dark emerald. Use curated fragments of a clean heritage study, frosted-glass corridor, abstract space, archival-paper world and cropped taxi interior. Never show wide Kolkata streets, crowds, buildings, markets or messy signage. Feluda is an original illustrated interpretation, not resembling any actor: tall, lean, athletic Bengali detective in his early thirties, sharp jaw, intelligent dark eyes, swept-back black hair, tailored cream kurta, charcoal Nehru waistcoat, narrow black trousers and brown shoes. Keep him identical throughout. His movements are restrained and confident. Typography is the main expressive element, never a subtitle, credit or description of the visible action. It represents Feluda’s identity, intellect, origin and journeys. Text exists as independent spatial motion-design layers, never printed or projected on props, walls, cars, paper or characters. Place letters behind, beside and occasionally before Feluda using clean occlusion. Every typography moment needs a different type style, scale and reveal effect within one premium system. [Shot 1] Feluda emerges in a controlled medium portrait from black; only teak, ivory geometry, frosted glass and a brass lamp appear. Giant ultra-condensed typography \"PRADOSH C. MITTER\" enters left-to-right. Thin letters expand on kick beats and lock behind him. Vermilion outlines trace selected edges. Hold one beat, then compress into a horizontal line exiting right. [Shot 2] At 00:01.800, the line becomes a modular grid. Feluda walks through a minimal corridor as an umbrella silhouette passes behind frosted glass. Monospaced typography \"21 RAJANI SEN ROAD\" types in at different heights, then snaps into one address block. Red measurement marks and non-readable layout lines move around it. Panels flip forward on the snare. [Shot 3] At 00:03.600, panels reveal a graphic close portrait surrounded by abstract magnifying circles, watch rings and an eye diagram. Feluda raises one finger near his temple. Heavy optical typography \"MAGAJASTRA\" explodes from a central point, rotates around a circular mask, refracts and snaps into a straight line behind him. A red line slices through the letters; their halves slide apart. [Shot 4] At 00:05.400, transform into premium paper collage: crisp ivory paper, black ink, vermilion strips, clean halftones, route contours, compass arcs, umbrella silhouettes and watch circles. No dirty newspaper or brown distressed texture. Feluda becomes an articulated paper-cut figure. Letterpress typography \"SANDESH / 1965\" assembles from separate paper letters and stamped numbers. For a subtle Satyajit Ray tribute, a fountain-pen stroke draws a black circle that becomes a minimal six-blade camera aperture and releases one warm ray of light. Do not copy a portrait, signature, poster or logo. The aperture closes into a circular wipe. [Shot 5] At 00:07.500, reveal an abstract journey montage, not literal locations: cropped yellow Ambassador door, rotating umbrella, train-window rectangle, desert-gold geometry, ivory ghat steps and dark-emerald mountain contours. Travel typography \"CALCUTTA / JAISALMER / BENARAS / GANGTOK\" uses elegant passport-stamp and fashion-editorial lettering. Each place enters on a percussion hit, overlaps briefly, then aligns into one route. A red line moves left-to-right through the words as Feluda crosses between text layers, then pulls everything right. [Shot 6] At 00:09.800, enter a deep-black abstract space. Feluda stands calmly while optical circles, paper and brass geometry move behind him. Narrow vermilion serif typography \"THE MIND\" slides from the left. On the bass hit, enormous modular ivory typography \"IS THE WEAPON\" assembles behind and around him as one phrase. Alternate condensed and extended letterforms; pass parts behind his head and before one shoulder. Black masks reveal sections, red bars cut across, and tracking pulses with hi-hats. Feluda makes a subtle temple gesture and half-smiles without speaking. Hold one beat, then fragment the phrase. [Shot 7] At 00:12.300, fragments form a gallery-poster composition. Feluda stands off-centre against ivory, surrounded by abstract umbrella, taxi fragment, magnifying circle, watch ring, pen line, train window and journey contours. Final typography \"FELUDA\" begins as a black ink stroke moving left-to-right, straightens into construction lines, then is revealed letter-by-letter by vermilion blocks. Create an original custom wordmark with optical cuts, paper edges, extended bars and controlled halftone details while keeping it perfectly legible. Place it monumentally behind Feluda. A magnifying circle crosses the foreground once. Lock everything on the final beat, hold 0.8 seconds, then hard cut to black. Use exactly the seven quoted typography compositions above. Preserve all spelling, capitalization, punctuation and numbers. Each appears once. Never repeat, mirror or scatter complete words. Generate no other readable text, credits, subtitles, book or newspaper writing, signs, labels, logos, Bengali, Japanese or Chinese text, or random characters. Use only hard beat-synced transitions: slit reveals, line compression, grid breaks, panel flips, optical refraction, split letters, paper assembly, aperture wipes, route-line pulls, object masks, geometric fragmentation and ink-to-vector transformation. No dissolves, liquid morphs, dreamy glow, glitch spam, random zooms or shake. Sound effects act as percussion: lamp click, grid snaps, umbrella mechanism, watch ticks, paper cuts, letterpress impacts, taxi-door compression, short train-wheel rhythm, fountain-pen movement and one restrained tram bell. Sync each sound to a visual change. Create an original 150 BPM Bengali detective jazz-trap instrumental for an animated art piece: upright-bass riff, dry kick, crisp snare, controlled trap hi-hats, muted trumpet, vibraphone, restrained tabla ghost hits, pizzicato strings and a minimal plucked motif. Intelligent, agile, urban and stylish; never frightening, cheerful, heroic or aggressive. Do not imitate any existing Feluda or Satyajit Ray melody. Bass drives large type, snares trigger masks and hi-hats assemble letters. Briefly drop the kick during paper collage, restore full bass for the journey, reduce to watch ticks and bass at \"THE MIND\", then hit strongly for \"IS THE WEAPON\". End with one unified bass, snare and vibraphone hit followed by the final hold.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/pewdenai/status/2096894572588614134",
+  "author": "@pewdenai",
+  "model": "MiniMax H3",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2096894269277757440/img/JiWIfUSiGJkaJdMz.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/amplify_video_thumb/2096894269277757440/img/JiWIfUSiGJkaJdMz.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "makernice/awesome-minimax-h3-prompts",
+   "MIT",
+   "CC BY 4.0",
+   "anime"
+  ],
+  "likes": 12,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Ten-Pose High-Fashion Studio Editorial Film（MiniMax H3）",
+  "body": "Create a 15-second high-fashion editorial film starring the adult character in @[char ref]. Preserve their exact appearance, outfit, accessories and visual style. Render the entire film in the reference’s aesthetic.\n\nUse a minimal studio with a reflective floor, bold directional lighting and rhythmic photographic flashes.\n\nShow exactly 10 distinct fashion poses, each with a different silhouette and camera angle:\n\n1. A confident standing pose, filmed from floor level with dramatic wide-angle perspective.\n2. One hand beside the face, captured in an extreme side-profile close-up.\n3. An asymmetric seated pose, seen directly overhead as the camera rotates.\n4. One leg extended toward the lens, the foot or reference footwear dominating the foreground through foreshortening.\n5. A quick, fluid leg cross, captured from a low diagonal angle.\n6. Fingertips catching the edge of an existing sleeve or collar, framed in a tight detail shot.\n7. A rear three-quarter turn with a deliberate glance back into the camera.\n8. A forward lean toward the lens, ending with the palm briefly covering it.\n9. An elongated upward stretch, revealed in a sharply tilted wide shot with strong side lighting.\n10. A commanding full-body hero pose, looking down into the lens as the camera rapidly pulls back.\n\nKeep the performance fast and rhythmically tight. Flow naturally between poses, holding each for only a fraction of a second while keeping its silhouette clearly readable. No repeated poses or additional pose changes.\n\nConnect angles through whip pans, movement-matched cuts, snap zooms, flashes and lens occlusions. Orbit against the character’s turn, sweep from their floor reflection toward their face and plunge from overhead to floor level. Alternate intimate details with dramatic wide compositions. Accelerate between poses and brake sharply on each hold.\n\nKeep the sensual gestures quick, confident and fully clothed. Hair and fabric react naturally. No slow motion, lingering shots or gradual camera drift. Build momentum toward the tenth pose, then stop sharply for a crisp final hold.\n\nStable identity and anatomy throughout. No outfit changes, added accessories or text. Sound: a driving 140 BPM fashion beat, rhythmic shutter clicks and subtle fabric movement.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/aimikoda/status/2096295356526956809",
+  "author": "@aimikoda",
+  "model": "MiniMax H3",
+  "img": "https://pbs.twimg.com/media/HReJ4-dWMAIZz0q.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/media/HReJ4-dWMAIZz0q.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "makernice/awesome-minimax-h3-prompts",
+   "MIT",
+   "CC BY 4.0",
+   "anime"
+  ],
+  "likes": 1338,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Anime Girl Sweeps Away an X Profile Page（MiniMax H3）",
+  "body": "prompt\n\nA 15-second vertical 9:16 anime short. Soft clean 2D anime illustration style, kawaii character design, smooth motion, white background with a real X/Twitter profile UI as the stage.\n\nCharacter\n\ngirl @Image  based on the profile photo: long wavy blonde hair, light makeup, gold necklace, pretty face, large eyes, small smile. She starts as a small circular live-action-style avatar, then becomes a full-body anime character standing on the phone screen. Outfit after she pops out: white baseball cap slightly tilted, oversized light-grey hoodie, black shorts, white crew socks, white sneakers. Slightly petite proportions.\n\nSetting / UI layer\n\nSharon Riley’s X profile stays visible at first:\n\nShot-by-shot action\n\n0–2s: Tiny avatar girl sits inside the circular profile picture, then curls up hugging her knees. She pops out of the circle and grows to full body, stretching one arm out in a cheerful pose over the profile text.\n\n2–6s: She stands on the profile, cycling through cute idle poses — casual stance, hands clasped at her chest, lifting a small object, glancing aside. Name, bio, follower counts, and pinned post remain behind her.\n\n6–9s: A long wooden broom appears in her hands. She sweeps left to right. White dust/particles fly. As she sweeps, the display name, bio, buttons, stats, and pinned post wipe away, leaving mostly blank white space. Banner, empty orange/avatar circle, and bottom nav remain.\n\n9–11s: She plants the broom beside her, puts both hands in the hoodie pocket, looks down shyly. Then she turns her back to camera, pulls out a thick black marker, and raises it.\n\n11–14s: Handwritten black text appears as she writes across the empty white screen: “The prank was a success!” She turns back toward camera, marker in one hand, standing on the broom, smiling at the viewer.\n\nLook & motion\n\nSoft studio lighting, no harsh shadows. Clean line art, muted pastel colors, slight paper texture. Smooth frame-by-frame animation, playful timing, no camera shake. Keep the X UI sharp and readable until it is swept away. End on a still of the girl, the handwritten punchline, the leftover Collaborations banner, and the yellow + button.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/Just_sharon7/status/2095915218652049468",
+  "author": "@Just_sharon7",
+  "model": "MiniMax H3",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2095911140245291008/img/E_i6_Vkis802QnpH.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/amplify_video_thumb/2095911140245291008/img/E_i6_Vkis802QnpH.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "makernice/awesome-minimax-h3-prompts",
+   "MIT",
+   "CC BY 4.0",
+   "anime"
+  ],
+  "likes": 147,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Antelope Princess Meets a Giant Python（MiniMax H3）",
+  "body": "Create a 15-second, 16:9, 24fps premium hand-drawn 2D fantasy tribal comedy.\nSTORY:\nA beautiful young Antelope High Priestess Princess calmly patrols a bright tropical tribal village. She hears rustling behind her, turns, and discovers ONE enormous colorful python. She tries to stay dignified, makes eye contact with it, instantly panics, and runs away. While escaping, she brushes hanging vines and accidentally startles a small flock of tropical birds, turning the elegant scene into colorful chaos.\nEMOTION:\nREGAL → SUSPICIOUS → SHOCK → PANIC → RUN → CHAOS.\nSTYLE:\nPremium animated feature-film quality, clean hand-drawn outlines, soft cel shading, vivid high-saturation colors.\nPalette: deep peacock blue + cyan + sky blue environment, golden tribal architecture, small pink accents, white + turquoise + gold princess.\nNo photorealism, no 3D CGI, no dark or muddy grading.\nCHARACTER:\nExactly ONE princess throughout.\nDeep brown skin, long thin black braids, gold antelope headdress with EXACTLY TWO curved horns, turquoise forehead gem, white one-shoulder dress, peacock-blue belt, gold/turquoise jewelry.\nShe always carries the SAME ceremonial staff with circular top, turquoise crystal and white feather.\nNo face, costume, hairstyle, horn or staff changes.\nENVIRONMENT:\nSimple tropical tribal village:\nwhite waterfall in background,\ngolden thatched hut and cyan/gold totem on left,\ncyan/gold temple with animal skull on right,\nlarge blue tropical leaves in foreground.\nTIMELINE:\n0–3s: Princess stands calm and majestic. Slow push-in. She hears rustling behind her.\n3–5s: She slowly turns, confused and alert.\n5–7s: ONE turquoise-green/yellow python rises from vegetation BEHIND her.\n7–8.5s: Princess foreground, python background. Eye contact. Brief comedy freeze.\n8.5–10s: Reaction close-up. Her regal expression collapses into adorable panic. She spins and runs.\n10–12s: Continuous LEFT → RIGHT side-tracking chase. Princess always ahead; python remains 2–4 meters behind.\n12–13s: She brushes hanging vines. 6–10 colorful birds burst upward.\n13–15s: Princess keeps running right, python behind, birds scattering upward. She ducks, nearly trips, recovers, looks at snake then birds in total disbelief. Princess exits right first, python shortly after.\nSTRICT:\nPrincess always in front, python always behind.\nNo overtaking, no side-by-side snake, no direction reversal, no teleportation, no extra humans, no duplicate princess, no second snake, no attack, bite, blood or horror.\nBirds are startled only; they do not attack or chase.\nABSOLUTELY NO text, subtitles, logos, labels, numbers, UI, watermarks or readable writing.\nFinal look: beautiful mysterious first half → fast colorful comedic second half.",
+  "cat_hint": "动漫短剧",
+  "source": "daily-github",
+  "source_url": "https://x.com/ImaStudio_ai/status/2095459819184693578",
+  "author": "@ImaStudio_ai",
+  "model": "MiniMax H3",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2095458749872009216/img/SHzyTQn-aiEq-jdq.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/amplify_video_thumb/2095458749872009216/img/SHzyTQn-aiEq-jdq.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "makernice/awesome-minimax-h3-prompts",
+   "MIT",
+   "CC BY 4.0",
+   "3d-cartoon"
+  ],
+  "likes": 48,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Live-Action Idol With a Tiny 2D Manga Fairy（MiniMax H3）",
+  "body": "Create a 15-second, 16:9, 24fps ultra-photorealistic live-action Y2K fashion film blended with one pure 2D manga fairy.\nHIGHEST-PRIORITY RULES\nExactly TWO characters: ONE fictional 22-year-old Korean female idol + ONE tiny 2D manga fairy. No extras, duplicates, clones, motion-trail copies, or identifiable reflections.\nZERO readable text or numbers anywhere: no captions, logos, labels, signs, UI, watermarks, license plates, posters, or environmental writing.\nCHARACTER LOCK\nWoman: elegant oval face, cool fair skin with realistic texture, almond eyes, glossy pink lips, extremely long silky straight black hair to the waist with thin bangs. Face, hair, proportions, makeup and wardrobe remain identical.\nWardrobe: black satin cropped camisole with lace detail, cropped glossy motorcycle jacket loosely around her arms, black low-rise pleated micro skirt, silver waist chain/jewelry, black over-the-knee boots. Premium, sensual, sophisticated K-pop editorial.\nFairy: tiny PURE 2D cel-shaded manga character with clean outlines, short black hair, elf ears, large pink eyes, pink-and-white cropped top, silver pleated skirt, translucent pink wings. Always flat 2D—never 3D, photorealistic, or humanized.\nENVIRONMENT\nOne continuous bright pink-and-ice-blue neon fashion studio. Black vintage convertible in the center, silver vanity mirror, transparent acrylic chair, chrome spheres, silver props, glossy floor. Style: K-pop comeback film × glossy Y2K campaign × cute high-energy MV.\nPHYSICAL CONTINUITY\nNo teleportation, clipping, spawning, or passing through objects. Fairy must physically fly above, below, around, or beside the windshield, car, mirror, chair, props, and woman. Glossy surfaces show only abstract light, never recognizable reflections.\n\nSHOT FLOW\n0:00–0:01.5 — Low-angle wide shot. Only fairy is visible behind the wheel. She waves, opens wings on beat, flies vertically until fully above the windshield, exits through the open roof, half-spins, then flies toward the woman. Driver seat becomes empty.\n0:01.5–0:03.5 — Reveal woman leaning outside the car door, looking down while adjusting a ring. Fairy curves toward her shoulder and gives a TA-DA pose. The same woman raises her head, looks at fairy, then camera. Diagonal push-in from headlight.\n0:03.5–0:05.5 — Woman flicks one finger toward fairy on a sharp beat. Fairy reacts with one continuous half-spin to camera-right. Woman shifts into a mischievous smile. Fast side arc; car door briefly wipes foreground.\n0:05.5–0:07.5 — Fairy flies around the OUTER edge of the vanity mirror, never through it. Camera follows and finds the same woman seated on the acrylic chair. She crosses her legs and makes a tiny finger heart. Fairy hovers beside her face and imitates it. Woman smiles.\n0:07.5–0:09.5 — Woman opens her palm. Fairy descends continuously and visibly lands, feet making contact. Fairy poses proudly and copies woman’s head tilt. Woman pauses, then smiles warmly. Add a cute electronic bling; push from hand toward faces.\n0:09.5–0:11.5 — Fairy physically takes off from palm first. Woman stands and walks 2–3 confident steps toward center studio. Camera tracks backward with a lateral arc while fairy flies backward in front of her.\n0:11.5–0:13.0 — Woman strikes a sophisticated K-pop pose with convertible diagonally behind. She touches her long hair; fairy imitates fixing her own short hair. Woman notices and breaks into a smile. Slight low-angle push-in.\n0:13.0–0:14.5 — Medium close-up. Woman makes a finger heart near her face while holding her hair. Fairy hovers beside her, wings open, cheerful double-V pose. Both look into camera. Final beat triggers ONE camera flash without washing out the studio.\n0:14.5–0:15.0 — Freeze the ACTUAL previous frame. No new photo, card, border, or white background. Keep neon studio, car, silver props and depth visible. Add only 4–6 small clean pink hearts/stars/sparkles near the corners, inside frame, never covering either character.\nCAMERA & PERFORMANCE\nUse low angles, diagonal views, subtle ultra-wide shots, foreground occlusion, mirror framing, curved push-ins, short tracking, gentle rises/drops. Avoid repetitive static frontal framing.\nEmotion: cool fashion pose → curiosity → playful interaction → amused smile → joyful final pose. Natural, confident, star-like, never childish.\nMUSIC\nBubblegum Pop × Kawaii Pop × Y2K Dance Pop, 125–135 BPM, punchy drums, bouncing bass, crisp claps, sparkling synths. Sync wing opening, finger flick, fairy spin, finger-heart, palm landing, takeoff, hair imitation, final pose and camera flash to major beats.\nNEGATIVE\nNo second human/fairy, duplicates, face drift, hairstyle/color/costume changes, malformed hands, clipping, teleportation, 3D or photorealistic fairy, white ending, Polaroid/frame/PIP, chaotic doodles, readable text, letters, numbers, logos, subtitles, labels, UI or watermarks.",
+  "cat_hint": "特效转场",
+  "source": "daily-github",
+  "source_url": "https://x.com/ImaStudio_ai/status/2095357375549182080",
+  "author": "@ImaStudio_ai",
+  "model": "MiniMax H3",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2095356981376905216/img/oHEPOk7Wd_WkxP3t.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/amplify_video_thumb/2095356981376905216/img/oHEPOk7Wd_WkxP3t.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "makernice/awesome-minimax-h3-prompts",
+   "MIT",
+   "CC BY 4.0",
+   "fantasy-surreal"
+  ],
+  "likes": 33,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Maker Rebuilds a Pictured Subject From Scratch（MiniMax H3）",
+  "body": "A cinematic creation film follows one maker reconstructing the main subject shown in the referenced image completely from scratch. The referenced image defines the finished subject’s complete visible appearance, proportions, structure, materials, colors, clothing or surface details, and distinctive features; ignore its background, framing, lighting, and unrelated elements.  Begin directly on an empty, clean virtual workbench. Use a stable front three-quarter overhead view that keeps the developing subject readable. There is one maker throughout, represented by the same consistent left and right hands and forearms. Show no more than two hands at once.  From 0 to 14 seconds, the entire creation unfolds as a clearly accelerated timelapse with rapid, purposeful hand movement and restrained motion blur. Short jump cuts compress repetitive manual work only after each action has visibly completed. Every cut inherits the exact form and progress left by the previous action.  0-2 seconds: One hand enters already holding the first foundation material, armature, or base element appropriate to the referenced subject and places it at the center. The second hand steadies it as the maker establishes the initial supporting form.  2-8 seconds: The maker rapidly develops the subject’s major structure and volumes using one coherent creation method appropriate to what the referenced image depicts. A living subject is sculpted as one continuous, non-gory digital form from armature to anatomy; a vehicle or machine is built from chassis to functional structure; an object is formed or assembled from its supporting body outward. Each additional material or component enters from outside the frame while firmly held by one of the maker’s hands, is carried to its destination, and remains under hand control until attached or shaped.  8-12 seconds: The same hands develop the recognizable outer form and reference-specific features. The maker sculpts, fits, wraps, stitches, fastens, carves, or polishes only where appropriate to the subject. Facial features, hair, clothing, body panels, wheels, glass, surfaces, accessories, or equivalent defining elements emerge through visible hand and tool contact, never through spontaneous transformation.  12-14 seconds: The maker refines proportions, edges, joints, surface transitions, textures, colors, and distinctive details until the developing subject closely matches the referenced image. One hand stabilizes the form while the other performs each final adjustment with a hand-held tool.  14-15 seconds: The maker removes the last tool by hand and withdraws both hands. The timelapse returns to normal speed as the camera makes a restrained push toward the completed subject and holds on a clean final view.  Materials and components do not need to be visible before use, but anything newly introduced must enter the frame already held by one of the maker’s hands. Nothing moves, assembles, appears, disappears, or changes material independently. Maintain one maker, one continuous subject, one creation position, and one category-appropriate construction method. No assistants, extra hands, detached anatomy, duplicated elements, magical morphing, drawing phase, software interface, cursor, menus, annotations, or text overlays.",
+  "cat_hint": "特效转场",
+  "source": "daily-github",
+  "source_url": "https://x.com/aimikoda/status/2095141166962311555",
+  "author": "@aimikoda",
+  "model": "MiniMax H3",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2095140278659141634/img/A-v4vcg-NrgxuDFf.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/amplify_video_thumb/2095140278659141634/img/A-v4vcg-NrgxuDFf.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "makernice/awesome-minimax-h3-prompts",
+   "MIT",
+   "CC BY 4.0",
+   "fantasy-surreal"
+  ],
+  "likes": 880,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Edinburgh Painted Into Existence in Oil Paint（MiniMax H3）",
+  "body": "[CITY_NAME] = EDINBURGH\n[QUOTE] = A city carved from stone and story.\n\nCreate a fast, dense, cinematic 16:9 macro travel film where the entire identity of [CITY_NAME] is continuously painted into existence by living oil paint.\n\nUse a low grazing macro camera with extremely shallow depth of field. The world is a vast canvas covered in thick wet impasto paint, sculpted brushstroke ridges, carved grooves, glossy reflections and dense gold glitter. The paint must behave like an active force at all times. It flows like rivers, sweeps like brushwork, gathers like tides, curls at the edges, spills into new paths and physically constructs the city in real time.\n\nThe film must feel fast, rich and uninterrupted. Use one continuous flowing camera move with no cuts. The camera races across the canvas, skimming over wet paint valleys, weaving between rising structures, accelerating through the city as new landmarks constantly appear ahead. Avoid slow drifting. Keep the visual progression energetic and tightly packed.\n\nStart with abstract moving pigment and rapidly transition into recognizable city formation. Show thick paint strokes being laid down, dragged, folded and pulled into shape by an invisible artistic force. Let streams of pigment split and merge like waterways, while dimensional brushstroke masses rise into streets, bridges, domes, towers, rooftops, plazas, canals and layered miniature architecture. Make the city feel as if it is being painted and built at the same time.\n\nReveal many landmarks across the journey, not just one. Let the camera travel seamlessly through the whole city, with one landmark flowing directly into the next. As the camera advances, fresh paint forms arches, facades, bell towers, canal edges, stairways, statues, porticoes and skyline silhouettes associated with [CITY_NAME]. The transitions between landmarks should feel fluid and continuous, with brushstrokes extending forward to pull the viewer deeper into the city.\n\nMake the paint motion highly visible and expressive. Show pigment actively spreading across canvas, pouring into channels, stacking into forms, curving into structures and leaving wet textured trails behind. Gold glitter should move with the paint and collect along ridges and valleys, creating sparkling highlights that emphasize speed, direction and shape.\n\nUse warm golden key light from the lower left to ignite glossy paint and glitter. Add cool purple-blue ambient fill from the upper right to maintain a dreamy dusk atmosphere. Keep the distant background soft with haze and circular bokeh, but preserve strong clarity on the active foreground paint and newly formed landmarks.\n\nToward the end, the camera rises and pulls back just enough to reveal a broader final view of the fully formed painted city, making it clear that the viewer has traveled through an entire living city built from moving paint.\n\nEnd on a striking travel-poster composition. Place elegant typography in the top left with generous breathing room. Show [CITY_NAME] in refined serif uppercase, with [QUOTE] beneath it in smaller delicate type.\n\nThe overall feeling should be luxurious, poetic and visually intense, with continuous motion, dense landmark reveals and the clear impression that the whole city is being painted alive in real time.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/aimikoda/status/2094490203335352524",
+  "author": "@aimikoda",
+  "model": "MiniMax H3",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2094490069516038145/img/e25xzHvfg5nb-rye.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/amplify_video_thumb/2094490069516038145/img/e25xzHvfg5nb-rye.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "makernice/awesome-minimax-h3-prompts",
+   "MIT",
+   "CC BY 4.0",
+   "travel-nature"
+  ],
+  "likes": 398,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Mountain Collapses and Rebuilds Into a Stone Title Word（MiniMax H3）",
+  "body": "Ultra cinematic title sequence: A gigantic mountain cliff begins collapsing into a deep canyon. Entire rock faces fracture while dust clouds rise thousands of feet into the atmosphere. Giant stone monoliths rotate in slow motion through the air, colliding with breathtaking force. Rock fragments, dust, and debris gradually assemble the monumental word \"DOMINION\", carved from ancient stone scarred by centuries of erosion. The canyon echoes with a deafening rumble before the title crumbles into dust that is carried away by the wind. Monumental scale, ancient power, Hollywood epic title design.",
+  "cat_hint": "特效转场",
+  "source": "daily-github",
+  "source_url": "https://x.com/CharaspowerAI/status/2088928805561708915",
+  "author": "@CharaspowerAI",
+  "model": "MiniMax H3",
+  "img": "https://pbs.twimg.com/ext_tw_video_thumb/2088928781385752576/pu/img/Wi60N31thK5R5Yue.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/ext_tw_video_thumb/2088928781385752576/pu/img/Wi60N31thK5R5Yue.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "makernice/awesome-minimax-h3-prompts",
+   "MIT",
+   "CC BY 4.0",
+   "fantasy-surreal"
+  ],
+  "likes": 293,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Beat-Synced Character Showcase Across Five Environments（MiniMax H3）",
+  "body": "Use @[char ref] as the strict character reference and @[audio ref] as the timing, rhythm and editing reference.\n\nKeep the character’s exact identity, proportions, hairstyle, outfit, colors and overall style consistent throughout.\n\nCreate a 15-second cinematic burst-cut video showcasing the character across 5 different environments that naturally fit their design, vibe and world.\n\nAUDIO SYNC\nSynchronize the entire edit to @[audio ref]. Cuts, camera accents, transitions and environment changes should land precisely on strong beats, half-beats and musical accents. Let audio1 control the pacing and intensity of the montage.\n\nSTRUCTURE\n- 5 environments total\n- 3 seconds per environment\n- 6 burst-cut shots per environment\n- 30 shots total\n\nEach environment must be clearly different in atmosphere, lighting, scale and visual language.\n\nShow each environment through rapid cinematic angles: wide establishing shots, aerials, low angles, side views, tracking shots, close environmental details, medium shots and hero frames.\n\nEvery cut must reveal a new angle, distance, composition or spatial relationship. Avoid repeated framing. Mix static shots, push-ins, pull-backs, tracking, orbit and crane-like movement.\n\nKeep character movement subtle and natural. The focus is environmental variety, cinematic framing and tight synchronization with audio1.\n\nHard constraints:\n- exactly 5 environments\n- exactly 6 shots per environment\n- exactly 30 shots total\n- environment changes must follow audio1’s musical phrasing\n- cuts and motion accents synchronized to audio1\n- no outfit changes\n- no character duplication\n- no morphing\n- no text or UI\n- no blurry unreadable frames\n- maintain strict character consistency",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/aimikoda/status/2086553240448241802",
+  "author": "@aimikoda",
+  "model": "MiniMax H3",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2086552917922734080/img/bMaf5KQ1YEPvAP3z.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/amplify_video_thumb/2086552917922734080/img/bMaf5KQ1YEPvAP3z.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "makernice/awesome-minimax-h3-prompts",
+   "MIT",
+   "CC BY 4.0",
+   "anime"
+  ],
+  "likes": 336,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Classic Cartoon Rabbit and Duck Help Real Detectives at a Crime Scene（MiniMax H3）",
+  "body": "\"A gritty, photorealistic nighttime crime scene outside a convenience store, shot like a serious detective TV drama. Yellow police tape, flashing patrol lights, forensic markers, and two stern live-action detectives carefully examining evidence. Assisting them are Bugs Bunny and Daffy Duck, fully recognizable in classic Looney Tunes style - bright, clean 2D cartoon characters composited into the real world. Bugs is unusually calm and professional, kneeling beside a clue with a cartoon magnifying glass, while Daffy nervously points at random evidence and overreacts. The detectives remain completely serious and treat them like normal forensic partners. At the climax, Bugs holds the magnifying glass over a surface and it reveals a photorealistic fingerprint, while Daffy dramatically gasps and points. Strong contrast between cartoon and live-action, believable shadows and interaction, cinematic camera movement, tense crime-drama atmosphere played completely straight.\"",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/cocktailpeanut/status/2085198361989460476",
+  "author": "@cocktailpeanut",
+  "model": "MiniMax H3",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2085196908558258176/img/oP_Pu4XBvoGI2-hk.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/amplify_video_thumb/2085196908558258176/img/oP_Pu4XBvoGI2-hk.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "makernice/awesome-minimax-h3-prompts",
+   "MIT",
+   "CC BY 4.0",
+   "cinematic-drama"
+  ],
+  "likes": 165,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Luxury E-Commerce Fashion Video With Timed Turns（MiniMax H3）",
+  "body": "Use @Image1 as the strict first frame and primary visual reference. Preserve the model’s face, messy updo with soft bangs, gold hoop earrings, pendant necklace, chocolate-brown draped strapless top with center knot and hanging front panel, ivory wide-leg drawstring pants, flat sandals, body proportions, and the warm minimalist interior with arched niche, cream walls, stone floor, and soft sunlight.\n\nCreate a polished 15-second luxury e-commerce fashion video.\n\n0–4s: Begin with the exact full-body front-facing pose from @Image1. The model stands relaxed with both hands in her pockets in a warm sunlit interior. Slow dolly-in from full body to medium full shot. Maintain accurate garment colors, clean shape, and crisp visibility of the top drape and wide-leg pants.\n\n4–7s: Smooth cut to a three-quarter angle, then a natural side profile turn. The model shifts her weight subtly, showing the fit of the bandeau top, the hanging center panel, waistband detail, and the relaxed flow of the pants. Soft natural light creates gentle highlights and shadow definition.\n\n7–10s: Medium full-body tracking shot as the model takes three slow elegant steps forward. The pants move fluidly and independently with realistic fabric physics. She removes one hand from a pocket and lightly adjusts the draped front panel of the top once, then relaxes naturally.\n\n10–13s: Refined close-up sequence of the gathered center knot, soft fabric texture of the top, drawstring waistband, trouser drape, gold jewelry, and sandal detail. Shallow depth of field, soft sunlight, clean texture rendering, stable garment geometry.\n\n13–15s: Return to a full-body hero composition. The model settles into a relaxed fashion pose, looking toward camera with subtle confidence. Premium boutique-commercial finish, elegant motion, stable anatomy, accurate ivory and brown tones, clean lifestyle background, clear apparel visibility, no onscreen text.\n2/3",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/LudovicCreator/status/2082745557085241351",
+  "author": "@LudovicCreator",
+  "model": "MiniMax H3",
+  "img": "https://pbs.twimg.com/ext_tw_video_thumb/2082745515326738432/pu/img/uz7nIzKtvxckfWIt.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/ext_tw_video_thumb/2082745515326738432/pu/img/uz7nIzKtvxckfWIt.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "makernice/awesome-minimax-h3-prompts",
+   "MIT",
+   "CC BY 4.0",
+   "product-ads"
+  ],
+  "likes": 57,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Handheld Concert Documentary of a Young Singer（MiniMax H3）",
+  "body": "WAIT...is this MINIMAX H3?\n\n🔥\n\nStyle: Real Concert Documentary Film, handheld camera energy, practical stage lighting, gritty realism, shot on Sony A7S3, 35mm lens, high energy modern live concert performance. Duration: 15s.\n\n[Global Subject & References]: Subject is a naturally confident, charismatic 25-year-old woman based on  as character and lighting reference. Her face, expression, and wavy dark brown hair are matched to image1 but her costume is updated to a black satin lace slip dress and a delicate gold necklace. She is performing a sold-out arena concert.\n\n [00-01s] Shot 1: Tight close-up on her face mid-performance. Action: Eyes bright, a genuine laugh breaks through her lyric, dark hair catching the stage light. Camera: Handheld documentary camera, tight frame with natural focus and slight organic movement. Lighting: Saturated practical stage lighting from creating hair highlights.\n\n[01-06s] Shot 2: Medium shot of her stepping forward. Action: She steps forward to the edge of the stage, singing into her microphone with playful, high-energy vibes. Her expression shifts as she frowns in playful, mock-sadness. Dialogue Cue: \"Wait! Is this Minimax H3?\" Action continued: She then smiles, laughs, and reaches her free hand toward the crowd, her fingers brushing toward raised hands and phones. The crowd sings \"Minimax H3\" back to her. Camera: Gentle handheld camera sway following her forward motion, natural focus pull. Lighting: Warm stage spotlights and natural lens flares in the background haze.\n\n[06-09s] Shot 3: Wide shot from a low angle near the crowd barrier. Action: She is framed against stage haze and colorful spotlights, throwing her free arm out wide and laughing between lines. Her hair whips slightly as she turns. A keyboard player is visible in soft focus stage right (matching the placement in @ Image1), and a guitarist is visible stage left. Camera: Low-angle wide shot, realistic handheld camera shake from the pit, no gimbal smoothing. Lighting: Saturated purple and blue stage lights cutting through the atmosphere.\n\n[10-15s] Shot 4 & Outro: Closer three-quarter shot. Action: She playfully points her microphone toward the crowd for a sing-along, grinning and scanning the audience with genuine warmth and connection. She has a visible sweat sheen and natural skin texture. For the final beat, she looks directly into the lens with a bright, genuine smile. Camera: Handheld camera with organic focus pulling and slight shake. Lighting: Practical stage lights highlighting her face and shoulders.\n\n[Global Audio]: Live arena ambience, crowd roar, cheering, phone-camera flash pops, her voice carrying clearly over a live band mix of electric guitar, keys, drums, and bass, with natural live-mix dynamics and room reverb.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/BrentLynch/status/2082561712914567207",
+  "author": "@BrentLynch",
+  "model": "MiniMax H3",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2082561639182921728/img/4NWux38pSVfMz_F9.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/amplify_video_thumb/2082561639182921728/img/4NWux38pSVfMz_F9.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "makernice/awesome-minimax-h3-prompts",
+   "MIT",
+   "CC BY 4.0",
+   "cinematic-drama"
+  ],
+  "likes": 169,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "柔韧舞者·全身绘画（Bluesky ALT）",
+  "body": "Vertical composition, full-body painting: A slender adult dancer with tight muscle definition and [ YOUR OC HAIR ] practices a ballet high leg stretch between a door frame. She is in profile facing to the right. One leg is straight in support, with her pointe standing on the smooth floor, while the other leg is raised high to the upper right, with her toe pressing against the door frame, forming an elegant and extremely flexible diagonal line. One hand reaches upward to grip the left door frame, while the other hand hangs naturally at her side, and her waist leans slightly backward. She has long, [ AGAIN HAIR ] reaching her waist and messy, light bangs. Her expression is focused and calm, her gaze directed toward the raised leg. She is wearing a black short sports vest with white trim and a black short sports pants with a drawstring, a black neck ring, light gray folded leg warmers with dark horizontal stripes on both legs, and light pink satin ribbon ballet pointe shoes. The scene is a quiet and simple indoor dance space. Dark door frames on both sides of the image form a natural viewing frame. On the right, a half-open light pink door has a black door handle. The background features a light purple wall and bright rectangular window panes. Soft pink-purple sunset light slants in, casting clear door frame shadows on the wall, and the smooth floor reflects the figure and the window light. Refined Japanese animation style, smooth and clear lines, soft gradient shading, elegant dynamic human proportions, serene atmosphere, high detail.",
+  "cat_hint": "插画艺术",
+  "source": "daily-bluesky",
+  "source_url": "https://bsky.app/profile/majorbill.bsky.social/post/3n4354me4as2u",
+  "author": "@majorbill.bsky.social",
+  "model": "",
+  "img": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:j35xsaqwa5euzko5bk4gak2m/bafkreif3zpassx45xv6rjwsogxrlopnilxgnoizxnwefrj6rtjqnlvz3xq",
+  "imgs": [
+   "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:j35xsaqwa5euzko5bk4gak2m/bafkreif3zpassx45xv6rjwsogxrlopnilxgnoizxnwefrj6rtjqnlvz3xq"
+  ],
+  "video": "",
+  "tags": [
+   "Bluesky",
+   "promptshare"
+  ],
+  "likes": 90,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "赤褐长发·暮光湖畔（Bluesky ALT）",
+  "body": "\"high_level_description\": \"A digital illustration of a woman with red hair and freckles wearing a sparkling red gown, standing before a dark lake at twilight with glowing fireflies and a mountainous horizon.\"\n  \"compositional_deconstruction\"\n    \"background\": \"A tranquil twilight scene featuring a calm body of water reflecting a dark blue sky with soft orange and purple hues from the setting sun. Silhouetted hills or mountains line the horizon. The water's surface is dotted with numerous glowing blue fireflies or magical lights. Dark, leafy tree branches frame the top and sides of the composition, creating a natural vignette effect.\"\n    \"elements\": \n        A woman with fair skin and freckles, positioned as the central subject. She has vibrant, wavy red hair styled in a voluminous, shoulder-length bob. Her expression is serene and direct, with large green eyes and a neutral mouth. She is wearing an elaborate, floor-length red gown with a deep V-neckline and long, sheer sleeves. The dress is heavily embellished with intricate patterns of dark red embroidery and shimmering blue and silver sequins or beads that catch the light. The skirt of the dress is voluminous and appears to be made of a sheer, layered tulle or organza fabric, also decorated with the same sparkling details. She is posed in a three-quarter view, looking slightly over her right shoulder toward the viewer.\"\n      }\n    ]\n  }\n}",
+  "cat_hint": "插画艺术",
+  "source": "daily-bluesky",
+  "source_url": "https://bsky.app/profile/cindyfcreations.bsky.social/post/3mua7qzepf22z",
+  "author": "@cindyfcreations.bsky.social",
+  "model": "",
+  "img": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6y47ewdtafyri5vh5vb3yapd/bafkreia2cml3frijncrwp7iudhvnmwy7fchlvq5fja3r2cidb5iootzytu",
+  "imgs": [
+   "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:6y47ewdtafyri5vh5vb3yapd/bafkreia2cml3frijncrwp7iudhvnmwy7fchlvq5fja3r2cidb5iootzytu"
+  ],
+  "video": "",
+  "tags": [
+   "Bluesky",
+   "promptshare"
+  ],
+  "likes": 31,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "微缩瓷砖工厂·小人搬砖（Kling）",
+  "body": "Create a 5-second hyper-realistic animated video of a miniature tile factory scene. Begin with a steady, eye-level camera tracking shot that slowly moves forward into the center of the scene. The workers, each less than 5% the size of the large tile slabs, are engaged in realistic, slow-paced activities — one worker bends to pick up a tile, another gently stacks boxes, a third pushes a small trolley, and a supervisor points while discussing with a colleague. Keep their movements natural, grounded, and appropriately timed to fit the real-time pace. In the background, MARFIL-branded trucks remain parked or slowly back into position. Light ambient factory sounds and soft natural lighting enhance the realism. Use a shallow depth of field to focus on the central action while maintaining miniature details throughout the frame.",
+  "cat_hint": "特效转场",
+  "source": "daily-prompthero",
+  "source_url": "https://prompthero.com/prompt/9cb2394fa8a",
+  "author": "PromptHero",
+  "model": "Kling",
+  "img": "https://cdn.prompthero.com/qzl3iegicfyqe62wz1y1gb4vgq",
+  "imgs": [
+   "https://cdn.prompthero.com/qzl3iegicfyqe62wz1y1gb4vgq"
+  ],
+  "video": "https://cdn.prompthero.com/9iaor9g7a10fbodiid7d1ggjyo6l-kling-v16-create-a-5-second-hyper-realistic-animated-video-of-a-miniature-tile-factory-scene-begin-with-a-steady-eye-level.mp4",
+  "tags": [
+   "PromptHero",
+   "Kling"
+  ],
+  "likes": 10,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "足球模型对比海报·GPT Image 2 vs Nano Banana 2",
+  "body": "{\"type\":\"并排模型对比海报\",\"subject\":\"戏剧性的足球进球庆祝\",\"style\":\"电影感体育摄影对比，高能量，写实，编辑类社交媒体图形\",\"layout\":{\"orientation\":\"垂直\",\"sections\":[{\"title\":\"GPT-image-2\",\"position\":\"上半部分\",\"count\":1,\"labels\":[\"GPT-image-2\"]},{\"title\":\"Nano Banana 2\",\"position\":\"下半部分\",\"count\":1,\"labels\":[\"Nano Banana 2\"]}],\"divider\":\"一条粗水平白线将两张图像分隔开\",\"border\":\"左右边缘带有黑色胶片边框，两侧各有均匀分布的白色链轮孔，每侧约 15 个孔\",\"watermarks\":[{\"text\":\"GPT-image-2\",\"position\":\"顶部面板右下角区域\"},{\"text\":\"Nano Banana 2\",\"position\":\"底部面板右上角区域\"}]},\"scene\":{\"sport\":\"足球\",\"moment\":\"一名球员进球后，双膝跪地滑向镜头，双臂张开，队友从后方奔跑而来\",\"camera\":\"低机位球场视角，略微广角，主角居中，动态透视\",\"environment\":\"夜间满座体育场，明亮的泛光灯下，模糊的欢呼人群，鲜艳的绿草地，飞溅的草皮碎片\"},\"panels\":{\"top\":{\"look\":\"欧冠风格比赛照片，色调较暗且对比度高，具有广播级的写实感\",\"main player\":{\"kit\":\"黑色球衣球裤，带有金色字母和饰边\",\"pose\":\"双膝跪地滑向镜头，躯干略微后仰，双臂张开\"},\"teammates\":{\"count\":4,\"descriptions\":[\"一名队友在后方居中位置向前奔跑\",\"一名队友在右侧张开双臂奔跑，佩戴队长袖标\",\"一名队友在左后方背景中举起双臂\",\"一名远处的队友在右后方背景中\"]},\"crowd\":\"密集的蓝色调体育场人群，高度模糊\",\"text_overlay\":\"大号粗体白色无衬线文字，内容为 GPT-image-2\"},\"bottom\":{\"look\":\"更通用但具有戏剧性的体育照片，明亮的体育场雾气，写实感稍显柔和\",\"main player\":{\"kit\":\"纯浅灰色或白色球衣球裤\",\"pose\":\"双膝跪地滑向镜头，双臂张开，腿部附近踢起泥土和草屑\"},\"teammates\":{\"count\":5,\"descriptions\":[\"一名队友在最左侧向前奔跑\",\"一名队友在中心左侧屈膝跳跃\",\"一名队友在中心右后方奔跑\",\"一名队友在中心右侧向庆祝人群奔跑\",\"一名队友在最右侧双拳高举\"]},\"crowd\":\"欢呼的观众，可见几面红白绿旗帜\",\"lighting\":\"明亮的头顶体育场灯光，带有大气光晕\",\"text_overlay\":\"大号粗体白色无衬线文字，内容为 Nano Banana 2\",\"extra_mark\":\"右下角附近有一个白色小闪光图标\"}},\"quality\":\"高细节，动感，浅景深，逼真的皮肤和织物纹理，戏剧性的体育动作，社交媒体对比美学\",\"avoid\":\"卡通风格，空旷的体育场，静态姿势，特写裁剪，除可见对比文字外的其他标志\"}",
+  "cat_hint": "海报封面",
+  "source": "daily-youmind",
+  "source_url": "https://youmind.com/zh-CN/prompts/soccer-model-comparison-poster-15318",
+  "author": "YouMind",
+  "model": "GPT Image",
+  "img": "https://cms-assets.youmind.com/media/1777022564556_c56e8a_HGlqGIJbAAAF-4x.jpg",
+  "imgs": [
+   "https://cms-assets.youmind.com/media/1777022564556_c56e8a_HGlqGIJbAAAF-4x.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "youmind",
+   "cc-by-4.0"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "夏日花火大会·浴衣少女（PixAI 日文）",
+  "body": "浴衣を着た若い女性、太ももから上が入る構図。夜空に咲く大きな花火を見上げ、穏やかにほほ笑んでいる。淡いパステルカラーで描かれた、ノスタルジックなエディトリアル風アニメイラスト。美しく精細に描かれた瞳、高品質、丁寧な描き込み",
+  "cat_hint": "动漫二次元",
+  "source": "daily-discovery",
+  "source_url": "https://note.com/good_daisy848/n/nb93d02476fe6",
+  "author": "good_daisy848",
+  "model": "PixAI",
+  "img": "https://assets.st-note.com/img/1784612745-fJK1xmBAzIQivkZu3aloUOHs.png?width=1200",
+  "imgs": [
+   "https://assets.st-note.com/img/1784612745-fJK1xmBAzIQivkZu3aloUOHs.png?width=1200"
+  ],
+  "video": "",
+  "tags": [
+   "note.com",
+   "PixAI",
+   "ja"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "满天星空·情侣背影水彩（PixAI 日文）",
+  "body": "若いカップルの後ろ姿、腰から上の構図。星空が大きく広がる。二人は夜空を見上げ、満天の星の間を流れ星が横切っている。静かでロマンチックな夏の夜。ノスタルジックなエディトリアル風アニメイラスト。水彩画風。星空は繊細な点描で丁寧に描かれ、無数の小さな光の粒がきらめいている。自然な手。幻想的で美しい光の表現。高品質、丁寧な描き込み。",
+  "cat_hint": "动漫二次元",
+  "source": "daily-discovery",
+  "source_url": "https://note.com/good_daisy848/n/nb93d02476fe6",
+  "author": "good_daisy848",
+  "model": "PixAI",
+  "img": "https://assets.st-note.com/img/1784612968-XaBgfSRJwHAG8yCvLVDcKnEz.png?width=1200",
+  "imgs": [
+   "https://assets.st-note.com/img/1784612968-XaBgfSRJwHAG8yCvLVDcKnEz.png?width=1200"
+  ],
+  "video": "",
+  "tags": [
+   "note.com",
+   "PixAI",
+   "ja"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "等高线巨浪与小船·编辑版画（GPT Image）",
+  "body": "Create a square 2D editorial print of [LARGE NATURAL FORM] built entirely from rhythmic topographic contour lines in [INK COLOR] on warm ivory paper. Add one very small [SECONDARY SUBJECT] in [ACCENT COLOR] to establish scale. Example: a curling indigo ocean wave and a tiny saffron-orange boat. Clear silhouette, restrained printmaking texture and quiet negative space. No 3D sculpture, real map, people or headline. Exact small signature Ksa8Turky at bottom right.",
+  "cat_hint": "插画艺术",
+  "source": "daily-x",
+  "source_url": "https://x.com/ksa8Turky/status/2135503155005702330",
+  "author": "@ksa8Turky",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HaJx4iUW4AAn0Tx.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HaJx4iUW4AAn0Tx.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "GPT Image",
+   "editorial print"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
  }
 ]
