@@ -1548,5 +1548,294 @@
   "likes": 20,
   "lang": "en",
   "kind": "video"
+ },
+ {
+  "title": "90年代电影剧照·湿发凝视与黄色字幕（Nano Banana Pro）",
+  "body": "{   \"main_prompt\": \"Cinematic 90s film still of a stunning young woman with messy wet-look dark hair strands falling over her face, intense and melancholic gaze directly at the camera, chin resting on her palms with hands framing her face, natural sun-kissed skin with visible film grain, vintage aesthetic with a warm nostalgic color grade, soft bokeh of ocean waves in the background, bright daylight, yellow cinematic subtitles at the bottom center reading 'You never let me tell you the truth', photorealistic, 35mm film photography style, authentic analog texture --ar 3:2 --stylize 200 --v 6 --q 2\",   \"negative_prompt\": \"blurry, deformed, extra limbs, bad anatomy, ugly, overexposed, harsh shadows, heavy filter, smiling, indoor, synthetic look, cartoon, drawing, high-fashion makeup, studio lighting\",   \"style_tags\": [\"90s cinematic aesthetic\", \"vintage beach nostalgia\", \"grainy analog film\", \"wet hair look\", \"melancholic gaze\"],   \"technical\": {     \"aspect_ratio\": \"3:2\",     \"lighting\": \"natural golden hour sun-kissed light\",     \"camera\": \"35mm vintage camera\"   },   \"extra_parameters\": {     \"recommended_model\": \"Flux.1 [dev]\",     \"guidance_scale\": \"7.0\",     \"steps\": \"40\",     \"image_reference\": \"use uploaded reference for the specific messy wet hair, the hand-on-face pose, the intense facial expression, the seaside background, and the yellow subtitle placement\"   } }",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/katmanai/status/2014544731909312726",
+  "author": "@katmanai",
+  "model": "Nano Banana",
+  "img": "https://pbs.twimg.com/media/G_UZwbLXoAA-qAm.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/G_UZwbLXoAA-qAm.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "电影剧照",
+   "90年代"
+  ],
+  "likes": 4,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "雾气花园人像·苔绿电影感（Midjourney）",
+  "body": "Mdjourney cinematic realism, ai garden portrait, foggy atmosphere photography, soft glass reflections, shallow focus aesthetic, moss green tones, cinematic 50mm realism, misty morning light, emotional ai art, diffused daylight mood, rural scene aesthetic, muted color palette, ultra realistic ai image, cinematic composition, ai storytelling photography",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/ChillaiKalan__/status/1984098644237107281",
+  "author": "@ChillaiKalan__",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/media/G4jvMjtaEAArcF4.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/G4jvMjtaEAArcF4.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "花园",
+   "雾气"
+  ],
+  "likes": 276,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "雪原公路·三联画人像（GPT Image 2.6）",
+  "body": "A photorealistic cinematic triptych portrait of a young woman standing alone on a snow-covered country road in winter, three horizontal frames stacked vertically in one image.  Frame 1: Close-up portrait of the woman looking directly at the camera with a quiet, emotional expression, snowflakes falling around her, dark brown windblown hair, thick knitted charcoal grey scarf, dark wool winter coat, soft snowy background.  Frame 2: Wide cinematic shot from behind, the woman walking alone down an empty snow-covered road, vast open fields, distant trees, cold winter atmosphere, soft snowfall, muted blue-grey tones.  Frame 3: Medium portrait of the woman standing sideways with her hands in her coat pockets, looking toward the distant horizon, dark belted winter coat, thick grey scarf, snow falling gently around her.  Overcast winter sky, soft natural daylight, desaturated icy blue and grey color palette, realistic skin texture, shallow depth of field, subtle film grain, emotional cinematic storytelling, quiet and melancholic atmosphere, realistic photography, consistent character and outfit across all three frames, vertical 9:16 composition, no text, no watermark.",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/harboriis/status/2136141427289866736",
+  "author": "@harboriis",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HaUZTZQbEAAvOwA.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HaUZTZQbEAAvOwA.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "雪原",
+   "三联画"
+  ],
+  "likes": 35,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "霓虹棕榈·奢华夏日时尚大片（Midjourney V9）",
+  "body": "surreal luxury summer fashion campaign, 25-year-old East Asian beautiful female idol, naturally refined facial features, short black bob hair, wearing a glossy lime green couture dress and oversized silver accessories, standing among neon tropical palm trees beneath a colossal metallic sun, saturated pink sky, three-quarter portrait, harsh midday sunlight, deep shadows, analog film grain, retro-futuristic fashion photography, psychedelic color blocking",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/BubbleBrain/status/2134928316075507969",
+  "author": "@BubbleBrain",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/media/HaDJy6rbwAA7UKO.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HaDJy6rbwAA7UKO.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaDJy6tbAAAJzrP.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaDJy6vaYAA2ivH.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "时尚",
+   "霓虹"
+  ],
+  "likes": 14,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "月夜荷塘小舟·唐制汉服提灯（Midjourney V9）",
+  "body": "A cinematic photorealistic portrait of a young East Asian woman seated in a small wooden boat on a tranquil lotus pond at night, dressed in an elegant teal-blue Tang dynasty hanfu with peach-pink inner sleeves and intricate antique-gold floral embroidery. Her glossy black hair is arranged in a refined high bun with delicate gold hairpins and dangling ornaments. In profile, she lowers her gaze with a quiet, contemplative expression as she gently adjusts a glowing peach-pink paper lantern resting in her lap; graceful, natural hands with anatomically correct fingers.  Giant ivory lotus blossoms float around the boat, their petals softly illuminated. Behind her, an elaborate golden Chinese palace pavilion rises above the water, its layered roofs, carved railings and ornate details glowing warmly against the deep blue-green night sky. A large luminous full moon hangs in the upper left, with a few soft clouds drifting across it. Golden palace lights shimmer in long reflections on the gently rippling water. Refined composition with the woman in the lower foreground, palace in the middle distance, and ample dark sky above; warm lantern and gold light balanced against cool teal shadows. Dreamlike yet realistic, sumptuous historical Chinese atmosphere, delicate fabric texture, natural skin, subtle film grain, shallow depth of field, soft cinematic lighting, intricate details, elegant and tranquil mood, no modern objects, no text, no watermark --ar 9:16 --v 9",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/liluocheng13/status/2132094077596561563",
+  "author": "@Zidanstudio777",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/media/HZa4GuhaAAEM69q.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HZa4GuhaAAEM69q.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "汉服",
+   "荷塘"
+  ],
+  "likes": 44,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "扫描成像·实验编辑人像（Midjourney V9）",
+  "body": "Create an extraordinary experimental editorial portrait combining analog scanography, chromatic distortion, optical smearing, and contemporary avant-garde photography.  IDENTITY PRESERVATION:  Use the uploaded reference image as the primary identity reference.  Strictly preserve the subject's original facial features, gender, age, skin tone, facial structure, hairstyle, beard, glasses, clothing, and personal accessories.  Maintain instant recognizability despite the surrounding artistic distortions.  MAIN COMPOSITION:  Create a powerful chest-up portrait with a subtle three-quarter head angle, confident expression, and natural posture.  Keep the eyes, nose, mouth, and essential facial features sharp and recognizable.  Gradually transform selected sections of the silhouette, shoulders, and outer facial contours into flowing horizontal scan distortions.  SCANOGRAPHY EFFECT:  Simulate the authentic visual effect of moving a photographic portrait across a flatbed scanner during the scanning process.  Introduce elongated horizontal pigment trails, stretched photographic fragments, displaced color channels, fluid optical smearing, and irregular scanning rhythms.  Combine razor-sharp photographic sections with beautifully blurred and stretched visual fragments.  The distortion must feel organic, intentional, and artistically controlled rather than like a generic digital glitch filter.  COLOR PALETTE:  Electric cobalt blue, vivid vermilion orange, acid lime, intense magenta, deep charcoal black, and soft ivory.  Create dramatic complementary contrasts, luminous chromatic transitions, and overlapping translucent color trails.  BACKGROUND:  A sophisticated minimalist background composed of horizontal color fields, blurred pigment bands, subtle analog scanning textures, and carefully controlled negative space.  Allow selected colors to flow seamlessly between the subject and background.  LIGHTING:  Dramatic directional studio lighting, natural facial illumination, subtle colored rim lighting, rich sculptural shadows, and realistic skin textures.  ARTISTIC DIRECTION:  Experimental analog photography meets contemporary digital fine art, luxury fashion editorial, abstract expressionism, chromatic abstraction, sophisticated optical distortion, and museum-quality visual storytelling.  The final image should feel like a physical photographic artwork transformed through an experimental scanning process.  Natural lip color, no lipstick, no added makeup, no artificial facial retouching, no duplicated eyes, no random pixel glitches, no excessive facial distortion, no typography, no logos.  --ar 4:5 --stylize 600 --chaos 8 --raw --v 9",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/ksa8Turky/status/2134753707522748584",
+  "author": "@ksa8Turky",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/media/HZ7vgohW0AACOo4.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HZ7vgohW0AACOo4.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "实验",
+   "编辑人像"
+  ],
+  "likes": 5,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "白纱窗边·高调柔光人像（Midjourney）",
+  "body": "Dreamy 85mm f/1.4 high-key portrait shot gently through billowing translucent white sheer curtains blurring softly across the immediate foreground edges, eye-level vertical 3:4 thigh-up framing beside a wide-open vintage cream-painted wooden window overlooking soft-focus sunlit spring treetops. Perched lightly sideways on the sunlit window sill with one knee drawn loosely up: her left arm wraps playfully around her bent shin while her right fingertips twist a loose strand of hair near her cheek, tilting her head 10 degrees with a bright, unguarded morning gaze. A delicate 19-year-old East Asian woman with slender balanced proportions, compact head, airy softly tousled dark hair with wispy bangs, and completely spotless clear skin with zero facial moles. Airy ivory cotton-voile off-shoulder sundress with delicate ruffled neckline, slender ribbon ties at the waist, and thin pale-gold chain jewelry. Luminous Japanese early-summer morning atmosphere: crisp warm-white daylight pouring through the open window from back-left to ignite a glowing translucent halo along her hair, sheer white curtains, and bare shoulders while white linen bounce softly lifts her face. 35mm Fuji Pro 400H high-key analog film aesthetic, creamy translucent foreground veil bokeh, whisper-subtle 1/4 Black Pro-Mist highlight bloom, clean pastel highlights and fine film grain. No facial moles, no floating light shafts in mid-air, no stiff studio pose, no harsh dark shadows, no blown-out featureless white skin, no text, no watermark.",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/Alexvhyn/status/2135227579812458562",
+  "author": "@Alexvhyn",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/media/HaEmkeFawAEPS-9.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HaEmkeFawAEPS-9.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaEmkeJbUAASacm.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaEmkh6bIAAfZON.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaEmkhxa4AA7gUI.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "窗边",
+   "柔光"
+  ],
+  "likes": 106,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "奢华编辑人像·深棕卷发（Midjourney）",
+  "body": "Create an ultra-realistic luxury editorial portrait of the same beautiful young adult woman, faithfully preserving the facial identity, natural facial proportions, delicate features and recognizable appearance of the provided reference. She has exceptionally voluminous, naturally curly dark chocolate-brown hair with beautiful soft texture, loose cascading curls framing her face and falling gracefully over her shoulders. Her eyes are warm hazel-green with a captivating gentle gaze directed toward the camera, beautifully shaped natural eyebrows, subtle refined eye makeup, delicate freckles across her cheeks and nose, naturally rosy full lips and luminous realistic skin. Her expression is calm, intelligent and effortlessly captivating. She wears an elegant oversized ivory-white linen shirt with a relaxed open collar, delicate semi-sheer woven fabric, natural folds and softly rolled sleeves. Small elegant silver hoop earrings adorn her ears. She holds an antique dark forest-green hardcover book with intricate vintage golden floral embossing, opened naturally in both hands, creating an authentic literary atmosphere. Capture her seated comfortably in an intimate reading portrait, with the book positioned prominently in the lower foreground while her face remains the central focal point. The background is a beautifully smooth, deep emerald-teal studio backdrop with sophisticated minimalism and subtle atmospheric depth. Introduce soft directional daylight with delicate highlights illuminating her curls, combined with beautifully balanced neutral-white frontal lighting that keeps her face bright and exceptionally clear. Apply premium Midjourney-inspired cinematic color grading, rich emerald and teal background tones, sophisticated contrast, luminous natural skin tones, subtle film grain and beautifully controlled shadows. Prioritize exceptionally sharp eyes, realistic freckles, detailed individual hair strands, natural skin texture, precise facial proportions and beautifully rendered linen and antique book textures. The face must remain the brightest and sharpest focal point. Compose an intimate waist-up editorial portrait with elegant subject separation, professional 85mm portrait lens aesthetics and shallow depth of field. Premium luxury literary fashion campaign, photorealistic, highly detailed, exceptionally sharp focus, 8k quality, vertical composition, aspect ratio 3:4. No cartoon face, no anime face, no animated face. No text, typography, captions, lettering, logos or watermarks.",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/shaw1one/status/2135267718475723220",
+  "author": "@shaw1one",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/media/HaH-qz2acAAcTHI.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HaH-qz2acAAcTHI.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "编辑人像",
+   "卷发"
+  ],
+  "likes": 38,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "兽医院走廊·3D动画喜剧短片（MiniMax H3）",
+  "body": "integrated_multimodal_description: [Shot 1] Stylized 3D Pixar-animated look, soft rounded character design, expressive exaggerated eyes, glossy cartoon textures, warm cinematic lighting, 16:9, fast editorial comedic energy with snap reframes. A veterinary hospital back corridor with scuffed skirting, laminated posters and strip lighting. A medium tracking shot follows OSKAR, a stylized man in his forties in a courier's fleece with a lanyard swinging, arms wrapped around a large cardboard box with airholes punched in the lid. He hurries along scanning door numbers. Oskar (S1) mutters to himself in a fast anxious voice, <d>[English] Reception. Just needs a signature. Reception.</d> [Shot 2] At 00:02.500, the camera cuts to a wide shot as he backs through the wrong door and turns around into a bright operating theatre — four masked surgical staff in scrubs standing around a table under a huge overhead lamp, every pair of eyes above the masks turned toward him in complete silence. A monitor beeps steadily. The box slips an inch in his arms. Oskar (S1) says in a very small voice, <d>[English] Is this not reception.</d> [Shot 3] At 00:05.500, the camera cuts to a medium shot of a formidable surgeon, a woman in her sixties, gloved hands held up and clear, mask pulled tight. She looks him up and down once, then jerks her chin firmly at the empty space beside the table. The surgeon (S2) says in a brisk, completely certain voice, <d>[English] Finally. Scrub in, we're waiting.</d> Trays rattle. Everyone shuffles round to make room for him. [Shot 4] At 00:08.500, the camera cuts to a fast montage of Oskar bluffing at the table, box now abandoned on a stool behind him — snapping on gloves far too enthusiastically, holding out a flat palm with enormous authority, then nodding gravely at a monitor he clearly cannot read. A nurse slaps an instrument into his hand. He holds it up to the light and turns it round twice. Every staff member responds instantly and correctly to each gesture, working faster and more smoothly than before he arrived. Oskar's face cycles through panic, disbelief and delight. [Shot 5] At 00:12.000, the camera cuts to a wide shot as the door swings open and a young vet in scrubs hurries in tying her mask, sees the operation already running, and stops. The whole room turns between the two of them. Oskar is already moving — he peels the gloves off, scoops up the cardboard box, and backs toward the door giving the room a double thumbs up. Oskar (S1) says in a bright rushed voice, <d>[English] Great work everyone, sign here next time.</d> He is gone. The surgeon watches him go with visible approval. The camera holds still on the room.  overall_soundscape: A theatre room tone with a steady monitor beep and the hum of overhead lamps. Footsteps and cardboard shifting in a corridor. A heavy door swinging on its hinge. Complete silence with one instrument tray tick. Wheels rolling on hard flooring. Latex gloves snapping. Metal instruments slapped into a palm. Muffled voices behind masks. Footsteps leaving fast and a door swinging shut.  non_diegetic_music: A light plucked pizzicato strings figure at a brisk tempo opens the video and cuts out completely at 00:02.500 into one beat of total silence. A single low bassoon note follows. From 00:08.500 a tense, mock-serious strings and low percussion figure builds through the montage, playing the situation completely straight while getting more absurd, and cuts off on one hard comedic sting as he reaches the door at 00:14.000.",
+  "cat_hint": "动漫短剧",
+  "source": "daily-x",
+  "source_url": "https://x.com/ManuAGI01/status/2095846567853093063",
+  "author": "@ManuAGI01",
+  "model": "MiniMax",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2095846513448722432/vid/avc1/2560x1440/gkbXkM7pjDjlSGts.mp4?tag=29",
+  "tags": [
+   "3D动画",
+   "喜剧"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "夜行卧铺车厢·手持一镜动作（Kling）",
+  "body": "STYLE: photoreal live-action action film, anamorphic lens, practical lighting, natural motion blur, fine grain. One continuous handheld shot, no cuts. Slow motion only for 0.3 seconds on the two biggest impacts. LOCATION: narrow sleeper-train corridor at night, wood-panel walls, brass rails, compartment doors on the left, windows on the right with city lights streaking past. The carriage sways. HERO: the Courier, an adult woman in her 30s, short black hair, charcoal suit, white shirt, flat boots, a steel briefcase in her left hand. Calm eyes, controlled breathing. OPPONENTS: four adult men in plain black jackets and gloves, no weapons. CHOREOGRAPHY: tight close-quarters style. Elbows, palm strikes, joint locks, sweeps and throws. The briefcase is her shield and lever. Every block turns into a counter. Bodies hit walls and doors, never the camera. Opponents stay down or scramble away. 0-4s: Camera backs down the corridor at chest height ahead of the Courier walking toward us. Behind her, two men step out of a compartment. She hears them, stops, exhales. 4-10s: First man grabs her shoulder. She pivots under his arm, the briefcase blocks the second man's punch with a metal clang, and she sweeps the first man's legs. He lands on the carpet. Camera whips left and right with each move, staying inside arm's reach. 10-17s: Two more men rush from the far end. She kicks a compartment door open into one, grips the brass rail, and swings both feet into the other's chest. Slow motion 0.3 seconds at contact, then full speed. Window light strobes across her face. 17-24s: The second man returns. She traps his wrist against the wall with the briefcase, turns her hips, and throws him over her shoulder past the camera. Camera drops to floor level, then rises with her as she stands. 24-30s: The corridor is still. Four men down, one crawling away. She straightens her jacket, lifts the briefcase, and walks toward the camera, which backs away at her pace into a medium close-up. SOUND: train rumble, cloth and footwork, the clang of the briefcase, a door slam, heavy breathing. No music. KEEP OUT: cuts, blood, wounds, knives, guns, readable text, logos, real people or lookalikes, known film characters, distorted faces, extra fingers.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-x",
+  "source_url": "https://x.com/minchoi/status/2132517562999013593",
+  "author": "@minchoi",
+  "model": "Kling",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2132516568093323265/vid/avc1/1920x1080/sAHJVKkDgE1gSZd2.mp4?tag=29",
+  "tags": [
+   "一镜到底",
+   "动作"
+  ],
+  "likes": 11,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "黄昏快艇追逐·巡逻艇逼近（Kling 3.0）",
+  "body": "A getaway speedboat slicing through choppy open water at dusk, engines roaring and spray blasting over the bow. The pilot flicks anxious glances back as patrol cutters close in fast, blue lights strobing across the waves. Jagged coastline and dark cliffs looming in the distance, low mist rolling over the water. Chase rig cam mounted at the stern shaking with the swell, paired with sweeping overhead drone cuts tracking the pursuit, delivering grounded, visceral tension through real, weighty marine driving.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-x",
+  "source_url": "https://x.com/LudovicCreator/status/2020067564882215232",
+  "author": "@LudovicCreator",
+  "model": "Kling",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/ext_tw_video/2020067514638602240/pu/vid/avc1/1280x720/bqsUd6E6MIvWxBeS.mp4?tag=12",
+  "tags": [
+   "追逐",
+   "快艇"
+  ],
+  "likes": 157,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "蓝色可乐罐能量爆炸广告（Kling + Nano Banana Pro）",
+  "body": "{  \"Ultra-dynamic cinematic advertisement of a blue cola can exploding with energy in mid-air, surrounded by splashing neon turquoise liquid, flying ice cubes, and fresh lime slices. Dramatic radial light streaks and particles bursting outward, high-speed action freeze, glossy water droplets on the can, vibrant electric colors, dark background with glowing effects, hyper-realistic 3D render, studio lighting, depth of field, motion blur on flying elements, premium beverage commercial style, 8k, ultra-detailed, sharp focus\",   \"negative_prompt\": \"blurry, low quality, dull colors, flat lighting, distorted can, deformed text, watermark, logo errors, noise, grain\",   \"style\": \"photorealistic, cinematic, commercial advertising\",   \"aspect_ratio\": \"1:1\" }",
+  "cat_hint": "产品广告",
+  "source": "daily-x",
+  "source_url": "https://x.com/strength04_x/status/2022927596892393555",
+  "author": "@Strength04_X",
+  "model": "Kling",
+  "img": "https://pbs.twimg.com/media/HBLh4TuakAIOOEC.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HBLh4TuakAIOOEC.jpg?name=orig"
+  ],
+  "video": "https://video.twimg.com/ext_tw_video/2022927540139278336/pu/vid/avc1/720x1080/WJdDX57xQXpCT53q.mp4?tag=19",
+  "tags": [
+   "饮料广告",
+   "爆炸"
+  ],
+  "likes": 161,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "沙丘白袍行者·金叶孤树梦境（Veo 3）",
+  "body": "Cinematic Hook (Mood, Style, Camera Framing): Dreamlike tone, surreal aesthetic, wide shot with shallow depth of field.  Visual Elements: A lone, androgynous figure in flowing, translucent white robes walks barefoot across a dune ridge — the fabric trailing like vapor in the wind. Their skin glows with an unnatural luminance, and they leave no footprints behind. The desert is vast and empty, with undulating sand dunes stretching to the horizon, interrupted only by a solitary, gnarled tree with golden leaves that shimmer unnaturally.  Atmosphere and Sensory Detail: Lighting: Hard, high-angle lighting casts exaggerated, sharp shadows; sunlight refracts through heat haze, causing mirage-like ripples. Color Palette: Pale gold, bone white, rose quartz, muted sapphire, soft peach. Atmospheric Conditions: Still air with subtle drifting sand; faint lens flare as the sun flares against the sky. Textures: Fine-grained sand glistening like powdered glass, the bark of the tree cracked and iridescent. Implicit Sounds: Whispers carried on a silent wind, the faint crackle of heat distortion.  Choreographed Movement and Camera Dynamics: Subject Movement: The figure moves slowly and deliberately, arms slightly raised, fingers grazing the air as if tracing unseen currents. Camera Movement: Slow dolly forward with a slight vertical rise, emulating a floating dreamlike perspective; slight parallax effect as dunes drift laterally in the foreground.  Compositional Language: The subject is framed on the lower third line, the horizon bisects the top third; the gnarled tree is placed on the right using the rule of thirds. The use of shallow depth of field isolates the figure from the receding dunes, enhancing the surreal isolation.",
+  "cat_hint": "风景场景",
+  "source": "daily-x",
+  "source_url": "https://x.com/LudovicCreator/status/1960983217806180586",
+  "author": "@LudovicCreator",
+  "model": "Veo",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/ext_tw_video/1960983189553348609/pu/vid/avc1/1270x720/KP38plvV9iz1Mbxg.mp4?tag=12",
+  "tags": [
+   "沙漠",
+   "梦境"
+  ],
+  "likes": 124,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "雪夜山寺·老书法家烛光挥毫（Wan 2.2）",
+  "body": "An elderly calligrapher in flowing indigo robes sits at a low wooden desk in a candlelit mountain hermitage, his white hair tied in a simple knot, brush gliding slowly across rice paper as ink swirls into elegant, deliberate strokes; outside the open window, snow falls silently over pine-covered peaks, the camera beginning with a tight over-the-shoulder shot on the ink’s absorption, then slowly panning to reveal the vast, moonlit valley beyond; lit with warm interior candlelight contrasting with the cool silver glow of the winter night, stylized in a painterly ink-wash visual style with soft gradients and subtle paper textures.  Made in @Alibaba_Wan  #wanvideo #wanboundlessroom",
+  "cat_hint": "角色表演",
+  "source": "daily-x",
+  "source_url": "https://x.com/LudovicCreator/status/1955547382919094578",
+  "author": "@LudovicCreator",
+  "model": "Wan",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/ext_tw_video/1955547371762323456/pu/vid/avc1/1280x720/Y0kaHpuG286lrVoL.mp4?tag=12",
+  "tags": [
+   "书法",
+   "雪夜"
+  ],
+  "likes": 20,
+  "lang": "en",
+  "kind": "video"
  }
 ]
