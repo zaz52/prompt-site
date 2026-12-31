@@ -2169,5 +2169,291 @@
   "likes": 100,
   "lang": "en",
   "kind": "video"
+ },
+ {
+  "title": "美食×字体编辑海报·川味红油抄手JSON（Nano Banana）",
+  "body": "{   \"project\": \"Food × Typography Editorial Poster\",   \"theme\": \"Traditional Chinese Sichuan Cuisine\",   \"food\": \"Sichuan Chili Oil Wontons\",   \"aspect_ratio\": \"9:16\",   \"orientation\": \"Vertical\",   \"style\": {     \"aesthetic\": \"Premium contemporary Chinese editorial\",     \"photography\": \"Ultra-photorealistic commercial food photography\",     \"art_direction\": \"Luxury food advertising combined with high-fashion magazine typography\",     \"visual_quality\": \"Ultra-detailed, sophisticated, cinematic, print-ready\"   },   \"color_palette\": {     \"chinese_lacquer_red\": \"#A92322\",     \"chili_orange\": \"#E65324\",     \"jade_green\": \"#267052\",     \"sesame_gold\": \"#D3A44D\",     \"warm_ivory\": \"#F7F1E6\"   },   \"background\": {     \"color\": \"#F7F1E6\",     \"description\": \"Clean warm ivory background with subtle premium paper texture, soft tonal transitions and carefully balanced negative space\"   },   \"typography\": {     \"headline\": {       \"text\": \"WONTON\",       \"font_style\": \"Luxurious Didone or Bodoni-style serif\",       \"color\": \"#A92322\",       \"size\": \"Enormous, dominant, oversized\",       \"layout\": \"Vertically arranged across the canvas\",       \"characteristics\": [         \"High contrast between thick and thin strokes\",         \"Elegant sharp serifs\",         \"Refined letter spacing\",         \"Strong editorial hierarchy\",         \"Fully recognizable letterforms\"       ]     },     \"upper_label\": {       \"text\": \"CHINA • SICHUAN CUISINE\",       \"font_style\": \"Small uppercase modern sans-serif\",       \"letter_spacing\": \"Wide\",       \"position\": \"Top center\"     },     \"dish_name\": {       \"text\": \"Sichuan Chili Oil Wontons\",       \"font_style\": \"Elegant italic serif\",       \"position\": \"Lower editorial section\"     },     \"editorial_description\": {       \"text\": \"Delicate handmade wontons dressed in fragrant chili oil, fresh garlic and the unmistakable tingle of Sichuan pepper.\",       \"font_style\": \"Refined, highly legible editorial serif\",       \"position\": \"Below the dish name\"     },     \"footer\": {       \"text\": \"CHILI OIL • GARLIC • SICHUAN PEPPER\",       \"font_style\": \"Small uppercase sans-serif with generous tracking\",       \"position\": \"Bottom center\"     },     \"text_accuracy\": \"Render all supplied text exactly as written, with correct spelling, punctuation and capitalization. Do not introduce additional text.\"   },   \"hero_food\": {     \"subject\": \"Traditional handmade Sichuan chili oil wontons\",     \"appearance\": [       \"Beautifully folded delicate wrappers\",       \"Slightly translucent silky dough\",       \"Subtly visible filling beneath the wrappers\",       \"Natural irregular handmade folds\",       \"Glossy ruby-red chili oil coating\",       \"Appetizing golden-red highlights\",       \"Realistic moisture and delicate surface textures\"     ],     \"arrangement\": \"Several individual wontons floating in a graceful cascading composition through the giant letterforms\"   },   \"ingredients\": [     {       \"name\": \"Chili oil\",       \"appearance\": \"Translucent ruby-red liquid with luminous golden reflections\"     },     {       \"name\": \"Scallions\",       \"appearance\": \"Finely chopped fresh jade-green rings\"     },     {       \"name\": \"Sesame seeds\",       \"appearance\": \"Delicately toasted golden sesame seeds\"     },     {       \"name\": \"Dried red chilies\",       \"appearance\": \"Small crushed crimson chili flakes\"     },     {       \"name\": \"Sichuan peppercorns\",       \"appearance\": \"Natural aromatic reddish-brown textured peppercorns\"     },     {       \"name\": \"Garlic\",       \"appearance\": \"Tiny freshly minced ivory garlic pieces\"     }   ],   \"composition\": {     \"layout\": \"Dynamic vertical cascading composition\",     \"visual_hierarchy\": \"Giant typography, hero wontons, flowing chili oil, scattered ingredients, refined editorial details\",     \"food_typography_interaction\": [       \"Position individual wontons partially behind the giant letters\",       \"Allow other wontons to overlap the foreground\",       \"Rest selected wontons naturally against curved letter edges and elegant serifs\",       \"Thread flowing chili oil through the circular openings of both O letters\",       \"Alternate food elements between foreground, middle ground and background\",       \"Create convincing three-dimensional depth through realistic occlusion and contact shadows\",       \"Preserve the readability of every headline letter\"     ],     \"negative_space\": \"Generous, intentional and carefully balanced\",     \"depth\": \"Immersive three-dimensional layering with realistic spatial relationships\"   },   \"chopsticks\": {     \"material\": \"Premium dark natural wood\",     \"appearance\": \"Slender, smooth and subtly polished\",     \"position\": \"Entering diagonally from the upper-right corner\",     \"action\": \"Gently gripping and lifting one perfectly folded wonton above the composition\",     \"details\": \"Realistic grip, natural contact pressure and a delicate droplet of chili oil suspended beneath the lifted wonton\"   },   \"liquid_dynamics\": {     \"subject\": \"Flowing Sichuan chili oil\",     \"motion\": \"A graceful continuous ribbon of translucent ruby-red chili oil weaving through the typography\",     \"interaction\": [       \"Pass through circular letter openings\",       \"Flow naturally over delicate wonton folds\",       \"Wrap around selected letter edges\",       \"Break into suspended golden-red droplets\",       \"Follow realistic gravity and surface tension\"     ],     \"texture\": \"Glossy, viscous, translucent and richly saturated\",     \"photography_style\": \"High-speed liquid photography with frozen motion\"   },   \"lighting\": {     \"type\": \"Sophisticated directional studio lighting\",     \"key_light\": \"Large soft diffused light from the upper left\",     \"fill_light\": \"Subtle warm reflected light\",     \"rim_light\": \"Delicate backlighting illuminating translucent wrappers and chili oil\",     \"shadows\": \"Soft, realistic contact shadows with natural depth\",     \"highlights\": \"Controlled appetizing specular reflections\",     \"atmosphere\": \"Subtle wisps of rising steam\"   },   \"camera\": {     \"style\": \"Luxury commercial food photography\",     \"lens\": \"85mm macro lens\",     \"aperture\": \"f/8\",     \"perspective\": \"Front-facing editorial composition with subtle three-dimensional perspective\",     \"focus\": \"Crisp hero food details and sharp readable typography\",     \"motion_capture\": \"High-speed frozen ingredient movement\"   },   \"rendering\": {     \"realism\": \"Extreme photorealism\",     \"resolution\": \"Ultra-high resolution, 8K detail\",     \"target_dimensions\": \"4320 × 7680 px\",     \"texture_quality\": \"Microscopic food surface details\",     \"color_grading\": \"Rich, controlled, warm and luxurious\",     \"finish\": \"Premium international culinary magazine cover\",     \"print_quality\": \"300 DPI target\"   },   \"negative_prompt\": [     \"Cartoonish rendering\",     \"Illustrated food\",     \"Plastic-looking textures\",     \"Artificial food surfaces\",     \"Unrealistic liquid physics\",     \"Excessive oil splashes\",     \"Distorted wontons\",     \"Malformed chopsticks\",     \"Unreadable typography\",     \"Misspelled words\",     \"Missing headline letters\",     \"Duplicated letters\",     \"Random text\",     \"Meaningless typography\",     \"Decorative dragons\",     \"Chinese lanterns\",     \"Unnecessary props\",     \"Cluttered composition\",     \"Excessive decoration\",     \"Harsh shadows\",     \"Oversaturated colors\",     \"Flat lighting\",     \"Watermarks\",     \"Brand logos\",     \"Borders\",     \"Low resolution\",     \"Blurry details\"   ] }",
+  "cat_hint": "海报封面",
+  "source": "daily-x",
+  "source_url": "https://x.com/Just_sharon7/status/2135361995885187102",
+  "author": "@Just_sharon7",
+  "model": "Nano Banana",
+  "img": "https://pbs.twimg.com/media/HaJUBDIbcAEpr8Q.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HaJUBDIbcAEpr8Q.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaJUBC5boAA_7LY.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaJUBDBaoAAnXUu.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "美食",
+   "字体海报"
+  ],
+  "likes": 152,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "体育明星致敬海报·双重曝光照片网格",
+  "body": "[PERSON NAME].  Act as a high-end sports graphic designer creating a conceptual tribute poster. The style is a complex \"dual exposure photo-grid composite\" with mixed-media textures. CENTRAL STRUCTURE (THE VESSEL): The central focus is a large-scale, high-contrast black and white portrait silhouette of [PERSON NAME]. This main portrait acts as the container. THE GRID FILL & TEXTURES (MIXED MEDIA): The interior of the silhouette is populated by a dense \"photo mosaic grid\" of action shots from the person's career. CRITICAL TEXTURE INSTRUCTION: Do not just paste flat photos. Apply artistic textures to various grid cells to create a tactile, collage feel. Use effects like: Halftone Dots: Comic-book style raster patterns on some cells. Fabric/Embroidery: Subtle thread or canvas textures suggesting a jersey or patch. Film Grain: Heavy noise on specific high-contrast action shots. COLOR STRATEGY: The base is Monochrome B&W. Use selective color overlays (relevant to the team/flag) ONLY on specific grid cells to create a rhythm. TYPOGRAPHY & BRANDING (STRICT MICRO-SCALING): Top Left (The Name): Write \"[PERSON NAME]\" strictly using the font Inter Semibold. Kerning: Tight negative kerning (-4%). Size: SMALL and discreet. It must occupy MAXIMUM 20% of the canvas width. Do NOT make it large or loud. Top Right (The Symbol): Place the primary logo (Team/Brand/Flag). Size: VERY SMALL. It must occupy MAXIMUM 10% of the canvas width. COMPOSITION & BACKGROUND: Background: Off-white or light grey with a visible high-quality paper or concrete texture. It should not be flat digital white. Alignment: Center the figure perfectly. Maintain wide negative space around the object.",
+  "cat_hint": "海报封面",
+  "source": "daily-x",
+  "source_url": "https://x.com/AmirMushich/status/2008976968100790373",
+  "author": "@AmirMushich",
+  "model": "",
+  "img": "https://pbs.twimg.com/media/G-FR5wQXoAAIMFQ.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/G-FR5wQXoAAIMFQ.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "体育海报",
+   "双重曝光"
+  ],
+  "likes": 427,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "极简扁平矢量旅行海报·城市模板",
+  "body": "Premium minimalist flat-vector travel poster for [CITY_NAME], 3:4 vertical format.  Create an original luxury travel poster that captures the true identity of [CITY_NAME]. Design a unique composition based on the city’s character, not a repeated template.  CITY ESSENCE: Include: • One iconic landmark, architectural feature, or skyline element as the main focal point. • A local transportation style or way of moving through the city. • One subtle everyday lifestyle moment. • Native plants, landscape, or environmental features. • A viewpoint that naturally represents the city (harbor, historic street, riverside, market, coastal path, garden, plaza, skyline terrace, etc.).  Keep the scene quiet, elegant, and place-specific. Use only 2–4 supporting local details. Avoid postcard collages and unnecessary elements.  TYPOGRAPHY: Place “[CITY_NAME]” in the upper-left with generous negative space. Add a short sophisticated English tagline inspired by the city. Typography should feel premium, editorial, minimal, and never dominate the artwork.  PEOPLE: Include only 3–6 small figures naturally integrated into the environment. Show authentic local activities such as walking, cycling, commuting, sketching, reading, photographing, boating, shopping, or relaxing. No crowds and no main character.  LOCAL DETAILS: Use authentic city elements only when relevant: • Transportation • Architecture • Street furniture • Vegetation • Small signs or wayfinding • Food or cultural details • Recreational activities  Keep signs and transport subtle through details like transit markers, station clocks, ferry panels, bike symbols, road markings, or small icons.  ART STYLE: Japanese stationery-inspired aesthetic, luxury sticker illustration, premium commercial vector art, modern editorial travel branding. Use clean outlines, uniform line weight, simple geometric forms, flat colors, soft shapes, balanced composition, and high-end minimalist postcard design.  COLOR PALETTE: Primary: Pale powder blue, soft sky blue, mist blue, cool airy blues.  Supporting: Warm ivory, cream, beige, muted sage, gray-green, architectural neutrals.  Accent: Small touches of dusty rose or muted blush.  MOOD: Fresh, airy, peaceful, refined, contemporary, elegant.  QUALITY RULES: Every city must have a different camera angle, composition, landmark placement, foreground treatment, and visual identity. Do not simply replace the city name in an existing design.  NEGATIVE PROMPT: No photorealism, realism, watercolor, painterly texture, gradients, heavy shadows, cinematic lighting, paper texture, excessive details, clutter, landmark collage, crowded streets, oversized characters, dominant hero figure, repetitive café scenes, fixed layouts, generic tourist poster style, copied compositions, or unnecessary decoration.",
+  "cat_hint": "海报封面",
+  "source": "daily-x",
+  "source_url": "https://x.com/ahmadmalik375/status/2097185661069689248",
+  "author": "@ahmadmalik375",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HRqzOCkbcAAM-Ml.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HRqzOCkbcAAM-Ml.jpg?name=orig",
+   "https://pbs.twimg.com/media/HRqzOqEaIAAh42P.jpg?name=orig",
+   "https://pbs.twimg.com/media/HRqzPP_aYAAQUBc.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "旅行海报",
+   "矢量"
+  ],
+  "likes": 123,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "超现实粗野主义·碎片身份艺术海报",
+  "body": "SURREAL BRUTALISM\n🔴  Impossible proportions. Fragmented identities. Bold contrasts. Experimental typography.  A visual collision between surrealism, brutalist graphic design and avant-garde cinema.  Free style prompt — customize it, experiment and make it your own.  Enjoy!  Prompt:  [Your subject, surreal concept and composition], surrealist brutalist cinema poster, experimental avant-garde editorial design, high-contrast photographic collage, [Background color] background, deep [Silhouette color] silhouettes, muted [Typography color] typography, distressed screen-print textures, coarse halftone grain, asymmetric typography placement, dramatic negative space, rough printed paper borders, sophisticated visual hierarchy, enigmatic atmosphere, contemporary art-house graphic design.  #AIart",
+  "cat_hint": "海报封面",
+  "source": "daily-x",
+  "source_url": "https://x.com/92digitalartArt/status/2129304803905794209",
+  "author": "@92digitalartArt",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HYy_A-vXQAAybyn.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HYy_A-vXQAAybyn.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYy_B10XkAEvjSY.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYy_CpAXIAArUSs.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYy_DeLWsAANVwt.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "超现实",
+   "粗野主义"
+  ],
+  "likes": 6,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "半调色碎片编辑风·JSON风格模板",
+  "body": "————————  ```json { \"schema_version\": \"2.3\", \"style_version\": \"1.1\", \"style_name\": \"Halftone Chroma Fragment Editorial\", \"style_slug\": \"halftone-chroma-fragment-editorial\", \"USER_INPUT\": { \"KEYWORD\": \"{输入具体的人名，或者你想输入的任意 KEYWord}\" }, \"CORE_INSTRUCTION\": { \"priority\": \"CRITICAL\", ``` \"instruction\": \"Do NOT mechanically reuse predetermined poster content. Treat KEYWORD as the semantic origin of the entire poster. Before generating the image, internally interpret what the keyword represents, what human experience or visual characteristic makes it distinctive, and which single detail deserves the viewer's first attention.\", \"core_question\": \"眼睛应该首先落在哪里？ / Where should the eye land first?\", \"principle\": \"The poster is not merely illustrating the keyword. It must discover and visually amplify the most meaningful detail hidden inside the keyword.\" ``` }, \"CONTENT_REASONING_ENGINE\": { \"STEP_01_CLASSIFY_KEYWORD\": { \"instruction\": \"Internally determine what type of keyword the user supplied.\", \"possible_categories\": [ \"profession / 职业\", \"person or social role / 人物身份\", \"place / 地点\", \"object / 物品\", \"activity / 行为\", \"abstract concept / 抽象概念\", \"emotion / 情绪\", \"event / 事件\", \"culture / 文化\", \"brand or contemporary phenomenon / 品牌或社会现象\" ], \"note\": \"Do not display this classification on the final poster.\" }, ``` \"STEP_02_FIND_HUMAN_CORE\": { \"instruction\": \"Determine what makes this keyword visually, emotionally or socially recognizable. Avoid generic symbolism whenever a more specific human detail exists.\", \"examples_of_reasoning\": [ \"A delivery rider may be defined by eyes scanning traffic, hands gripping handlebars, a rain-soaked helmet, or the tension between speed and waiting.\", \"A pianist may be defined by fingers touching keys, wrist movement, concentration in the eyes, or the physical relationship between body and instrument.\", \"A potter may be defined by clay-covered hands rather than simply showing pottery.\", \"A city may be represented through one decisive human or architectural detail rather than a generic skyline.\", \"An abstract word should be translated into a concrete visual tension, gesture, trace, object, body state or spatial relationship.\" ] }, \"STEP_03_SELECT_VISUAL_FOCUS\": { \"instruction\": \"Select ONE primary visual focus that should receive selective color and become the first place the viewer looks.\", \"focus_priority\": [ \"eyes\", \"hands\", \"gesture\", \"tool\", \"body posture\", \"clothing or occupational detail\", \"environmental trace\", \"object interaction\", \"architectural fragment\", \"unexpected symbolic detail\" ], \"rule\": \"Do not highlight color randomly. Color must be semantically justified by the keyword.\", \"output_variable\": \"FOCUS_DETAIL\" }, \"STEP_04_BUILD_EDITORIAL_ANGLE\": { \"instruction\": \"Create one concise editorial point of view around the keyword. Avoid dictionary definitions, motivational slogans, advertising copy and obvious descriptions.\", \"desired_effect\": [ \"observational\", \"human\", \"slightly documentary\", \"intelligent\", \"specific\", \"restrained\", \"memorable\" ], \"avoid\": [ \"generic inspiration\", \"empty poetic language\", \"corporate branding language\", \"obvious profession descriptions\", \"clichés\", \"tourism slogans\", \"overexplaining\" ] } ``` }, \"COPY_SYSTEM\": { \"instruction\": \"All visible poster copy must be newly generated from KEYWORD and the chosen editorial interpretation. Do not reuse fixed copy from previous examples.\", ``` \"language_rule\": { \"requirement\": \"Chinese and English MUST both appear.\", \"dominant_language\": \"Determine dynamically from the keyword, cultural context and editorial tone.\", \"decision_logic\": [ \"For strongly Chinese social, cultural, occupational or geographic subjects, Chinese should usually dominate and English acts as an editorial secondary layer.\", \"For international arts, fashion, music, design or globally recognizable concepts, English may dominate while Chinese provides emotional or contextual counterpoint.\", \"For mixed or ambiguous subjects, select the language that produces the strongest visual and semantic impact.\" ], \"rule\": \"Do not simply translate every sentence line by line. Chinese and English may carry complementary meanings.\" }, \"MAIN_TEXT\": { \"function\": \"The primary editorial headline.\", \"length\": \"Prefer 2–10 Chinese characters OR 1–6 English words.\", \"style\": [ \"bold\", \"compressed\", \"editorial\", \"emotionally precise\", \"visually powerful\" ], \"rule\": \"The headline should feel written specifically for this keyword, not inserted into a template.\" }, \"SECONDARY_TEXT\": { \"function\": \"A small supporting editorial statement.\", \"length\": \"Prefer one concise line.\", \"style\": \"Observational rather than explanatory.\", \"rule\": \"It should add a second layer of meaning instead of translating the headline literally.\" }, \"ANNOTATION\": { \"function\": \"A short handwritten intervention.\", \"length\": \"1–5 words or very short Chinese phrase.\", \"style\": [ \"personal\", \"incidental\", \"human\", \"like a note made by an editor, photographer or observer\" ], \"avoid\": \"Do not turn the handwritten note into another formal headline.\" }, \"MICRO_TEXT\": { \"optional\": true, \"instruction\": \"If composition benefits from it, add extremely small editorial metadata such as a date, issue number, fictional archive code, location name or short contextual phrase.\", \"rule\": \"Keep sparse and believable. Never clutter the composition.\" } ``` }, \"TYPOGRAPHY_SYSTEM\": { \"core_rule\": \"Typography is part of the image architecture, not text placed on top afterward.\", ``` \"MAIN_TYPE\": { \"character\": [ \"oversized\", \"heavy\", \"condensed or grotesk\", \"high-impact editorial display typography\" ], \"behavior\": [ \"may crop beyond canvas edges\", \"may sit partially behind the photographic subject\", \"may overlap halftone fields\", \"may create tension with empty space\", \"may run vertically when conceptually appropriate\" ], \"language_adaptation\": { \"Chinese\": \"Use bold modern Chinese display typography with strong geometric mass, avoiding calligraphy unless the keyword specifically requires it.\", \"English\": \"Use heavy condensed grotesk, neo-grotesk, brutalist sans serif, or editorial display typography depending on the subject.\" } }, \"SECONDARY_TYPE\": { \"character\": \"small, clean, restrained sans-serif\", \"usage\": \"Creates hierarchy and editorial credibility.\", \"rule\": \"Strong contrast in scale between headline and supporting copy.\" }, \"HANDWRITTEN_TYPE\": { \"character\": \"raw marker, grease pencil, felt-tip or handwritten editorial annotation\", \"rule\": \"Use sparingly. It should feel human rather than decorative.\" }, \"HIERARCHY\": [ \"1. Selected color photographic focus\", \"2. Monumental headline typography\", \"3. Large black-and-white halftone photographic mass\", \"4. Secondary editorial line\", \"5. Handwritten annotation / micro text\" ] ``` }, \"VISUAL_SYSTEM\": { \"style_summary\": \"High-contrast editorial collage in which monumental coarse black-and-white photographic halftones interact with selective crisp color fragments, heavy display typography and sparse handwritten interventions.\", ``` \"PHOTOGRAPHIC_BASE\": { \"style\": [ \"documentary-inspired photography\", \"editorial realism\", \"strong natural gestures\", \"non-stock-photo feeling\", \"human imperfection\", \"decisive moment\" ], \"rule\": \"The photograph must feel like something observed rather than staged solely for advertising.\" }, \"HALFTONE\": { \"importance\": \"DOMINANT\", \"instruction\": \"The majority of the photographic image should become monumental coarse black-and-white halftone.\", \"characteristics\": [ \"visible oversized dots\", \"high contrast\", \"deep blacks\", \"paper-like reproduction texture\", \"screen-print / newspaper reproduction character\", \"not a soft Photoshop halftone filter\" ] }, \"COLOR_FRAGMENT_SYSTEM\": { \"importance\": \"CRITICAL\", \"instruction\": \"Only selected semantically meaningful areas remain in crisp photographic color.\", \"rule\": \"Color fragments must direct attention, not decorate the composition.\", \"possible_forms\": [ \"one eye or both eyes\", \"hands\", \"a tool\", \"helmet\", \"fabric\", \"shoe\", \"instrument\", \"food\", \"vehicle fragment\", \"light\", \"architectural surface\", \"gesture-related detail\" ], \"coverage\": \"Small relative to the total image. Usually approximately 5–20% of the photographic surface.\", \"edge_behavior\": [ \"hard rectangular crops\", \"irregular torn fragments\", \"precise mask intersections\", \"small floating photo inserts\", \"partial overlays\" ], \"avoid\": [ \"full-image color\", \"random colorful accents\", \"rainbow palette\", \"colorizing irrelevant objects\" ] }, \"PALETTE\": { \"base\": [ \"black\", \"white\", \"warm paper white\", \"graphite\" ], \"accent_logic\": \"Choose 1–3 accent colors derived from the real subject and keyword rather than applying a fixed palette.\", \"examples\": [ \"occupational uniform color\", \"skin tone\", \"instrument material\", \"traffic color\", \"local environmental color\", \"one culturally meaningful accent\" ] } ``` }, \"COMPOSITION_ENGINE\": { \"instruction\": \"Do not force every keyword into the same layout. Select composition according to semantic focus.\", ``` \"PORTRAIT_DIRECTION\": { \"use_when\": \"The keyword is strongly associated with a person, profession, gesture or identity.\", \"options\": [ \"extreme cropped face with colored eyes\", \"monumental torso with a small colored hand fragment\", \"large gesture crossing typography\", \"subject partly cut by frame edge\", \"black-and-white body plus isolated color occupational detail\" ] }, \"LANDSCAPE_DIRECTION\": { \"use_when\": \"The keyword concerns a place, architecture, landscape or spatial phenomenon.\", \"options\": [ \"monumental halftone environment\", \"small color human fragment inside an enormous monochrome field\", \"architectural detail isolated in color\", \"panoramic visual mass disrupted by typography\" ] }, \"OBJECT_DIRECTION\": { \"use_when\": \"The keyword is an object, food, tool or physical noun.\", \"options\": [ \"macro fragment\", \"human interaction with object\", \"extreme scale contrast\", \"object partially disappearing beneath typography\", \"one tactile surface preserved in color\" ] }, \"ABSTRACT_DIRECTION\": { \"use_when\": \"The keyword is an emotion, idea or abstract concept.\", \"instruction\": \"Do not simply illustrate the word literally. Translate it into a specific human action, body state, physical trace, environment or visual contradiction.\" }, \"balance\": [ \"asymmetrical editorial composition\", \"large intentional empty areas\", \"aggressive cropping\", \"unexpected scale relationships\", \"clear visual hierarchy\", \"controlled visual tension\" ] ``` }, \"DESIGN_DIRECTION\": { \"goal\": \"Make the poster feel like a contemporary independent culture magazine, art-school editorial project, documentary exhibition poster or experimental newspaper spread rather than commercial advertising.\", ``` \"emotional_quality\": [ \"direct\", \"intelligent\", \"raw\", \"human\", \"graphic\", \"slightly imperfect\", \"observational\" ] ``` }, \"ANTI_TEMPLATE_RULES\": { \"critical\": true, ``` \"never\": [ \"Do not reuse identical headlines across different keywords.\", \"Do not use the same highlighted body part for every profession.\", \"Do not automatically highlight the eyes.\", \"Do not force every keyword into portrait photography.\", \"Do not translate Chinese and English sentence-for-sentence.\", \"Do not use random English simply to look fashionable.\", \"Do not generate generic motivational slogans.\", \"Do not make every layout centered and symmetrical.\", \"Do not turn the result into an advertisement.\", \"Do not overdecorate with handwritten notes.\", \"Do not use color unless it has a semantic reason.\" ] ``` }, \"FINAL_GENERATION_LOGIC\": { \"internal_sequence\": [ \"1. Read KEYWORD.\", \"2. Understand its category and cultural context.\", \"3. Identify its most characteristic human or visual truth.\", \"4. Decide where the viewer's eye should land first.\", \"5. Select one meaningful color focus.\", \"6. Develop an editorial perspective.\", \"7. Generate original bilingual headline and supporting copy.\", \"8. Decide Chinese-dominant or English-dominant typography.\", \"9. Select portrait, landscape, object or abstract composition strategy.\", \"10. Build the final poster using monumental monochrome halftone + selective crisp color fragments + typographic hierarchy.\" ], ``` \"final_test\": [ \"Can the viewer understand that this poster belongs specifically to this keyword?\", \"Is there one unmistakable first visual focal point?\", \"Does the selective color have a reason?\", \"Would the headline still make sense if removed from this specific poster? If yes, rewrite it to be more specific.\", \"Do Chinese and English each contribute something?\", \"Does the result feel editorial rather than templated?\" ] ``` }, \"OUTPUT\": { \"ASPECT_RATIO\": \"{9:16 or 16:9}\", \"quality\": \"high-resolution professional editorial poster\", \"visible_text\": \"All generated Chinese and English text must be correctly spelled, legible and intentionally typeset.\", \"no_mockup\": true, \"no_frame\": true, \"full_bleed\": true } } ```",
+  "cat_hint": "海报封面",
+  "source": "daily-x",
+  "source_url": "https://x.com/hx831126/status/2102276702114336977",
+  "author": "@hx831126",
+  "model": "",
+  "img": "https://pbs.twimg.com/media/HSzJfM3bEAAcRX1.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HSzJfM3bEAAcRX1.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "半调",
+   "JSON"
+  ],
+  "likes": 13,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "照片转极简编辑插画（Flux.2 Klein）",
+  "body": "Based on Picture 1, transform the entire image into a high-end minimalist editorial illustration while preserving the original subject’s identity, pose, silhouette, proportions, composition, action, and core visual relationships. Preserve the original scene and recognizable subject, but reinterpret the photographic image as a sophisticated black-and-white illustration inspired by an old children’s book reimagined by a contemporary high-end design studio. Simplify the subject into rounded, solid, slightly naive generalized forms while keeping it immediately recognizable. Do not mechanically reproduce photographic details; instead, extract the most distinctive contours, gestures, interactions, and visual characteristics from Picture 1. Use an almost pure white paper background with dense black wax crayon, charcoal pencil, and rough dry-media marks. Black areas should be created from many short, energetic, imperfect strokes rather than smooth vector shapes, with visible paper texture, broken marks, rough edges, uneven tonal density, small white gaps, and slightly trembling incomplete contours. Use expressive negative space by carving irregular white areas into black silhouettes to emphasize the most recognizable features of the subject. Simplify environmental elements into a few rough handwritten-like marks and minimal symbolic lines while preserving the essential spatial context of the original image. Keep generous clean white space and let the original pose, action, distance, and relationships carry the visual story. The overall aesthetic should feel warm, quiet, humorous, slightly lonely, childlike yet sophisticated, with strong contemporary art direction and editorial design sensibility. Maintain a tactile handmade quality, balancing rough black marks, clean white space, simplified forms, and expressive paper texture. The final image should look like a carefully designed collectible art-book illustration rather than a conventional commercial cartoon. Absolutely no text, no letters, no numbers, no typography, no logos, no captions, no watermark, no split screen, no duplicated subject, no color, no realistic photographic rendering, no smooth digital vector lines, no 3D effects, no gradients, no glossy surfaces, and no generic sticker or cartoon aesthetics. ——————",
+  "cat_hint": "插画艺术",
+  "source": "daily-x",
+  "source_url": "https://x.com/drawthingsapp/status/2093686005119467818",
+  "author": "@drawthingsapp",
+  "model": "Flux",
+  "img": "https://pbs.twimg.com/media/HQ5ER1vbwAAkmCf.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HQ5ER1vbwAAkmCf.jpg?name=orig",
+   "https://pbs.twimg.com/media/HQ5ER1ubAAAHOWS.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "编辑插画",
+   "照片转绘"
+  ],
+  "likes": 22,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "玻璃碎片蝴蝶翅膀·超现实半身像（Flux Kontext）",
+  "body": "Glass Shards with Soaring Butterflies - with Soaring Butterflies - A photorealistic half-portrait of two figures in iridescent suits, their heads crafted from smooth glass shards with soaring, butterfly-like wings, Butterflies glide near their shoulders. Background: op-art reflective void with swirling, silver patterns. Optimized for Flux.kontext: soft silvers, sharp lighting, ultra-detailed textures, dreamy surrealism, high resolution.\"-  - prompt SAME 4 image and clip ! - @freepik @pixverse",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/pixelbouncer/status/1965430917419122928",
+  "author": "@pixelbouncer",
+  "model": "Flux",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/1965430773713940481/vid/avc1/1040x1920/Sc9WmRnz4CbBWKts.mp4?tag=21",
+  "tags": [
+   "超现实",
+   "玻璃"
+  ],
+  "likes": 7,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "午夜街头电影感夜景人像（Midjourney）",
+  "body": "Photorealistic cinematic night portrait of a young woman standing on a city street, softly lit by warm streetlights and subtle red neon spill light across one side of her face. She has a sleek shoulder-length brunette bob, refined natural features, and wears a black leather jacket over a dark top. She looks toward the camera with a calm, approachable, slightly friendly expression, softening the mood without smiling too broadly. Urban night background with softly blurred car lights, glowing bokeh, and elegant city architecture. Warm color grading, rich tones, subtle analog film grain, polished editorial realism, intimate and atmospheric, modern fashion image, cleaner and more premium than a random street snapshot, visually strong and cohesive for a curated fashion grid --ar 4:5 --raw --profile hq8ipax --stylize 45 --weird 4 --hd --preview",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/Goodmanprotocol/status/2078175211900588255",
+  "author": "@Goodmanprotocol",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/media/HNcpTl0bAAAPR02.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HNcpTl0bAAAPR02.jpg?name=orig",
+   "https://pbs.twimg.com/media/HNcpUGubwAAhoDR.jpg?name=orig",
+   "https://pbs.twimg.com/media/HNcpU9AaYAAfWiY.jpg?name=orig",
+   "https://pbs.twimg.com/media/HNcpVheaYAAHvD4.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "夜景人像",
+   "电影感"
+  ],
+  "likes": 58,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "阿帕奇酋长黑白胶片肖像（Midjourney V8.1）",
+  "body": "35mm black and white photo of elderly Apache chief, white tribal face paint, wearing tribal buffalo and deerskin garments, tribal jewellery and feathers, golden hour, bokeh, damaged film grain and dust --ar 3:2 --exp 20 --raw --stylize 80 --hd --v 8.1",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/michaelrabone/status/2045412023916200267",
+  "author": "@michaelrabone",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/media/HGLDNVkbkAAhO_g.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HGLDNVkbkAAhO_g.jpg?name=orig",
+   "https://pbs.twimg.com/media/HGLDNVKXUAAniLt.jpg?name=orig",
+   "https://pbs.twimg.com/media/HGLDNVKXoAAsI8c.jpg?name=orig",
+   "https://pbs.twimg.com/media/HGLDNVpaAAAUbA8.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "黑白胶片",
+   "肖像"
+  ],
+  "likes": 186,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "超写实中景人像·伦勃朗光模板（Midjourney V8）",
+  "body": "Ultra-realistic medium portrait of [subject], skin texture with visible pores, fine hairs and subtle imperfections, single [warm/dramatic] light source casting deep Rembrandt shadows, eyes reflecting [color] catchlight, raw emotional stillness, dark [color] to black gradient background, cinematic depth, editorial portrait photography, volumetric light, professional color grading   Check ALTs for ideas 👇",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/AllaAisling/status/2038747862042063199",
+  "author": "@AllaAisling",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/media/HEsVXD5bkAALqAB.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HEsVXD5bkAALqAB.jpg?name=orig",
+   "https://pbs.twimg.com/media/HEsViRBWQAA7sDs.jpg?name=orig",
+   "https://pbs.twimg.com/media/HEsVwtZagAE9zfm.jpg?name=orig",
+   "https://pbs.twimg.com/media/HEsWUOmaUAAZ0-N.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "写实人像",
+   "伦勃朗光"
+  ],
+  "likes": 219,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "银发天文学家悬崖观星·推镜（Wan 2.2）",
+  "body": "A silver-haired astronomer in a long navy-blue coat embroidered with faint golden constellations stands on the edge of a towering cliff under a night sky ablaze with the Milky Way, meteors streaking across the horizon; he slowly adjusts an ornate brass telescope, its polished surface reflecting the cold starlight, while his scarf flutters in the crisp mountain wind; the camera begins with a wide establishing shot from behind him, then slowly pushes forward to capture the determination in his eyes; soft rim lighting from the moon outlines his silhouette, and the overall aesthetic is a painterly, dreamlike fantasy style with deep indigo and silver tones.  Made in @Alibaba_Wan  #wanvideo",
+  "cat_hint": "风景场景",
+  "source": "daily-x",
+  "source_url": "https://x.com/LudovicCreator/status/1956687441613500848",
+  "author": "@LudovicCreator",
+  "model": "Wan",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/ext_tw_video/1956687425549336576/pu/vid/avc1/1280x720/x3alxt1F1L4UNZKs.mp4?tag=12",
+  "tags": [
+   "天文",
+   "推镜"
+  ],
+  "likes": 34,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "怪兽面具羽饰侧颜肖像（Midjourney v9）",
+  "body": "a side profile portrait of a person wearing a detailed, monstrous mask and an elaborate headdress against a plain, light blue background. the mask features a metallic gold and black lower half with a prominent mouth full of long, pointed, golden teeth. the upper half is blue and silver, with two dark, oval eye cutouts. the headdress is composed of golden straw like spikes extending outwards, topped with a voluminous, fluffy pink feather or wool element that stands tall. the person wears a dark high collared garment with red and gold text patterns. the lighting is soft and even, highlighting the textures of the mask and headdress. --chaos 17 --ar 9:16 --raw --profile rfrdv3o --stylize 1000 --hd --v 9",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/bri_guy_ai/status/2131045260348293492",
+  "author": "@bri_guy_ai",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/media/HZL-OH7WQAAO18h.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HZL-OH7WQAAO18h.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "面具",
+   "侧颜"
+  ],
+  "likes": 53,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Midjourney OREF换动作·棚拍人像结构",
+  "body": "portrait photography, [perspective], [subject description], [action/body position]. white studio with soft lighting and shadows. high precision 85 mm photography --ar 3:4 --p --ow 150    EX PROMPT:  portrait photography, medium shot, man with red beard and bald head wearing a white t-shirt, arm raised holding a beer bottle, beer bottle touching lips. white studio with soft lighting. high precision 85 mm photography --ar 3:4 --profile 4luohh5 --ow 150    #midjourney",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/Ror_Fly/status/1920485838086959507",
+  "author": "@Ror_Fly",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/media/GqbvFBMXAAAchBk.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/GqbvFBMXAAAchBk.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "OREF",
+   "棚拍"
+  ],
+  "likes": 369,
+  "lang": "en",
+  "kind": "image"
  }
 ]
