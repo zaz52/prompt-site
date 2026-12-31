@@ -419,5 +419,285 @@
   "likes": 44,
   "lang": "en",
   "kind": "image"
+ },
+ {
+  "title": "钢桥三联画·时尚编辑拼贴肖像",
+  "body": "A cinematic fashion editorial photo collage featuring the same young woman across three horizontal frames on an old steel bridge. She has pale skin, natural makeup, soft pink lips, and long dark brown hair blowing gently in the wind. She wears an oversized dark brown wool coat with a thick, fluffy cream fur collar and a silver statement ring.\n\nFrame 1: A slightly tilted medium shot of the woman leaning against a large riveted steel beam, looking back toward the camera. Industrial bridge structures and an overcast city skyline in the background.\n\nFrame 2: An intimate close-up of her face, windblown hair crossing her cheeks, soft green-gray eyes, slightly parted lips, holding her fluffy collar. Shallow depth of field with blurred warm orange city lights behind her.\n\nFrame 3: A wider portrait of her leaning against the bridge, arms crossed over her coat, looking thoughtfully into the distance. Large steel beams and rivets create depth in the foreground.\n\nMuted earthy brown, gray and cream tones, soft natural overcast daylight, vintage analog film grain, subtle motion in the hair, realistic skin texture, moody European street photography, luxury fashion campaign, candid editorial poses, shot on 35mm film, photorealistic, cinematic composition, vertical 3:4 aspect ratio, three stacked horizontal panels, no text, no watermark.",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/harboriis/status/2138285456836231230",
+  "author": "@harboriis",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/Hay3R-JbYAAuoRH.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/Hay3R-JbYAAuoRH.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "三联画",
+   "时尚编辑"
+  ],
+  "likes": 27,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "直闪胶片·敞篷车后座婚礼情侣（Midjourney）",
+  "body": "direct flash photography, wedding couple, sitting in the backseat of a convertible kissing, bokeh motion, 35mm film photography, muted teal, natural colors, and white, low light --chaos 5 --ar 3:4 --profile kma6ewh uiav56q --stylize 225",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/Ror_Fly/status/1928267607477735804",
+  "author": "@Ror_Fly",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/media/GsKVEs3W0AEHMfx.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/GsKVEs3W0AEHMfx.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "直闪",
+   "胶片"
+  ],
+  "likes": 630,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "金色逆光·侧颜编发肖像",
+  "body": "A highly detailed photorealistic portrait of a young woman in profile facing right, eyes gently closed in a serene expression. She has fair skin, delicate features, and slightly parted red lips. Long wavy chestnut-brown hair is loosely braided over her left shoulder with many flyaway strands catching the light. Soft golden sunlight streams from the right, creating a strong rim light and glowing highlights on her hair and face, with visible lens flare and floating golden dust particles.  She wears a black sleeveless top or dress with a large cream-white fabric rose pinned at the chest. The background is softly out of focus through a window: hanging decorations, colorful paper leaves, wooden frames, and faint architectural details, all bathed in warm afternoon light. Dreamy, ethereal atmosphere with cinematic bokeh, high dynamic range, and a warm golden color grade. Shot on a 85mm lens, shallow depth of field, ultra-detailed skin texture and hair strands..",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/woleswoosh/status/2096146314371457083",
+  "author": "@woleswoosh",
+  "model": "Grok Imagine",
+  "img": "https://pbs.twimg.com/media/HRWTh5uaAAAum0y.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HRWTh5uaAAAum0y.jpg?name=orig",
+   "https://pbs.twimg.com/media/HRWTh58aQAAaYVa.jpg?name=orig",
+   "https://pbs.twimg.com/media/HRWTh6OaUAAwMB9.jpg?name=orig",
+   "https://pbs.twimg.com/media/HRWTh5xa8AAMJTA.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "逆光",
+   "侧颜"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "直闪自拍·白沙发金发肖像（多模型对比）",
+  "body": "Ultra-detailed beautiful young woman with long blonde hair, striking light blue eyes, and fair skin tone, wearing a black ribbed crop top with a white ornate graphic, a black lace floral choker, a silver pendant necklace, and small silver heart stud earrings.    She is looking directly at the camera with a neutral expression, taking a selfie. She is seated on a white leather sofa with black and white stiped cushion visible on the left.    The background is a softly blurred, warm-lit luxurious interior with chandeliers, mirrors, and dark furniture. Realistic, high resolution photograph, soft ambient lighting.  Sony A7R IV photography with direct flash, natural perspective, clean aesthetic, bright and airy composition.  High-resolution image; natural details in skin, sub surface scattering, and hair. No filters or AI effects",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/tealdog2/status/2131859221255975234",
+  "author": "@tealdog2",
+  "model": "Z-Image",
+  "img": "https://pbs.twimg.com/media/HZXhih6asAAhUDr.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HZXhih6asAAhUDr.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZXhnT6aoAAMR_j.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZXhsf0aIAAQpO6.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZXhwzrbkAAurPO.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZXh1rMa0AAKcz1.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZXiDgGawAAfOQr.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "自拍",
+   "直闪"
+  ],
+  "likes": 15,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "塔莉娅·紫暮巨月女剑士（Midjourney）",
+  "body": "Talia Cinematic film still, low angle, full body, violet twilight with a huge moon behind. Talia, a legendary swordswoman, a tall elegant woman of 25, a narrow delicate face, large upturned amber eyes, warm deep-brown skin, very long white-gold braids, calm half smile, mid-swing with an impossibly long slim silver sword, longer than she is tall, wearing a sleeveless ivory coat with long split tails, a navy corset top, fitted navy trousers, tall ivory boots. Palette: ivory, navy, silver; white-gold glow. AAA game cinematic trailer, pre-rendered CG, stylized semi-realistic character with an idealized face, large luminous eyes, smooth skin with subsurface glow, individually simulated hair strands, real fabric with weave and wear, volumetric god rays, flying debris and sparks, bloom, deep contrast, anamorphic lens, shallow depth of field, motion blur, subtle film grain",
+  "cat_hint": "角色设定",
+  "source": "daily-x",
+  "source_url": "https://x.com/itsPixieVerse/status/2138056202164809793",
+  "author": "@itsPixieVerse",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/media/Havka88a8AAYWcn.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/Havka88a8AAYWcn.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "女剑士",
+   "游戏CG"
+  ],
+  "likes": 2,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "银发流浪者·雾崖荧光丛林（Wan 2.2）",
+  "body": "A tall, silver-haired wanderer in a tattered crimson cloak, carrying a weathered staff adorned with dangling charms, stands at the edge of a misty cliff overlooking a vast, bioluminescent jungle; the air is filled with drifting luminous spores and the distant hum of unseen creatures, as the wanderer’s cloak sways gently in the cold wind; the camera begins with a low-angle, wide-lens shot, slowly pushing forward until the wanderer’s expression of quiet awe fills the frame; moonlight filters through the mist, creating soft rim lighting on the wanderer’s silhouette, while faint blue glows from the jungle canopy ripple across the scene; stylized in painterly fantasy realism, with rich texture and high contrast between the silver hair and the dark, mysterious background.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-x",
+  "source_url": "https://x.com/LudovicCreator/status/1954637642991100299",
+  "author": "@LudovicCreator",
+  "model": "Wan",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/ext_tw_video/1954637626721353730/pu/vid/avc1/1280x720/KXlB6WVc0KILb3ee.mp4?tag=12",
+  "tags": [
+   "奇幻",
+   "推镜"
+  ],
+  "likes": 61,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "混沌都市滑板·15秒一镜到底（Seedance）",
+  "body": "Create a 15-second hyper-realistic cinematic video of a stylish young woman skateboarding through a chaotic, crowded modern city during daytime.  0–3 sec: Start with a low-angle close-up of her skateboard wheels rapidly rolling over wet asphalt. Cars, motorcycles, buses, and pedestrians rush past in the background. Natural handheld camera movement.  3–7 sec: Pull back to reveal the girl confidently weaving through a busy city street on her skateboard, narrowly passing between moving vehicles while maintaining perfect balance. Her hair and oversized jacket move naturally with the wind.  7–11 sec: Dynamic tracking shot from the side as she accelerates, jumps onto a low roadside ramp, performs a smooth 180° aerial trick, and lands cleanly. Vehicles continue moving around her, creating controlled chaos.  11–15 sec: Camera swings to the front and moves backward as she skates directly toward the lens through the crowded street. She gives a subtle confident smile, then sharply turns around a car and disappears into the busy city.  Visual style: photorealistic, cinematic urban atmosphere, realistic physics, natural skin and hair movement, detailed traffic, motion blur, dramatic depth of field, dynamic camera work, realistic lighting, high-end commercial cinematography, 4K, smooth continuous motion.  Important: Keep the girl’s face, hairstyle, clothing, skateboard, and physical appearance consistent throughout the entire 15 seconds. No sudden morphing, duplicate people, distorted limbs, floating objects, or unrealistic vehicle movement.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-x",
+  "source_url": "https://x.com/iamrealsnow/status/2089566719065149611",
+  "author": "@iamrealsnow",
+  "model": "Seedance",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2089566527091863552/vid/avc1/2560x1440/_MN6yWfhzkFoH1zr.mp4?tag=29",
+  "tags": [
+   "滑板",
+   "都市"
+  ],
+  "likes": 52,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "雨夜金融区·空无一人大道（Leonardo）",
+  "body": "Rainy financial district at night, empty avenue between towering glass skyscrapers, wet asphalt reflecting white and blue office lights, illuminated corporate towers, distant fog drifting through buildings, cinematic urban loneliness, modern business center, photorealistic architecture, moody atmosphere, volumetric rain, ultra realistic, masterpiece, ultra detailed, 8k cinematic photography\nNegative Prompt: people, crowd, traffic jam, vehicles, daylight, sunlight, cartoon, anime, illustration, painting, low quality, blurry, pixelated, text, logo, watermark, oversaturated colors, distorted buildings, low resolution",
+  "cat_hint": "风景建筑",
+  "source": "daily-leonardo",
+  "source_url": "https://app.leonardo.ai/generation/image/prompt-visual-rainy-financial-district-night-empty-55dc2475-6bae-4c9f-83b8-7e5f98abf6b0",
+  "author": "MonaZenMona8332 (Leonardo)",
+  "model": "GPT Image",
+  "img": "https://cdn.leonardo.ai/users/3a47188e-6ba4-45e3-be70-ee3570a6db9b/generations/1f16e541-55b0-61b0-8316-1d85aa2b2523/gpt-image-1.5_a_cinematic_photo_of_Prompt_Visual_Rainy_financial_district_at_night_empty_avenu-0.jpg",
+  "imgs": [
+   "https://cdn.leonardo.ai/users/3a47188e-6ba4-45e3-be70-ee3570a6db9b/generations/1f16e541-55b0-61b0-8316-1d85aa2b2523/gpt-image-1.5_a_cinematic_photo_of_Prompt_Visual_Rainy_financial_district_at_night_empty_avenu-0.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "雨夜",
+   "都市"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "伊斯坦布尔·博斯普鲁斯金色航拍（Leonardo）",
+  "body": "A breathtaking cinematic aerial view of Istanbul in all its glory, majestic panorama of the Bosphorus stretching through the city, iconic Hagia Sophia, Blue Mosque and Galata Tower beautifully visible, elegant historic architecture blending with the vibrant modern city, golden sunset light reflecting on the water, ferries gliding across the Bosphorus, soft atmospheric haze, warm glowing sky, dramatic clouds, rich natural colors, luxurious travel photography, ultra-realistic, highly detailed, authentic city atmosphere, professional National Geographic style photography, cinematic composition, realistic scale and architecture, vertical 9:16 composition, 4K, HDR, sharp focus, breathtaking depth and perspective, no text, no watermark, no AI artifacts",
+  "cat_hint": "风景建筑",
+  "source": "daily-leonardo",
+  "source_url": "https://app.leonardo.ai/generation/image/prompt-breathtaking-cinematic-aerial-view-istanbul-48375bb9-7b49-408b-95ca-e44428aebbf3",
+  "author": "CogFluxNet1552 (Leonardo)",
+  "model": "Lucid Origin",
+  "img": "https://cdn.leonardo.ai/users/056caa76-d09e-431d-a72b-aaa26a21a5fb/generations/1f1a2605-5dfd-6a90-8bcf-59cbc0a3bc4d/lucid-origin_Prompt_A_breathtaking_cinematic_aerial_view_of_Istanbul_in_all_its_glory_majesti-0.jpg",
+  "imgs": [
+   "https://cdn.leonardo.ai/users/056caa76-d09e-431d-a72b-aaa26a21a5fb/generations/1f1a2605-5dfd-6a90-8bcf-59cbc0a3bc4d/lucid-origin_Prompt_A_breathtaking_cinematic_aerial_view_of_Istanbul_in_all_its_glory_majesti-0.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "航拍",
+   "伊斯坦布尔"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "棕色皮质飞行员夹克·短发全身像（Lexica）",
+  "body": "Beautiful woman in brown leather pilot jacket, very short hair, photography, extreme detail, full body, denim pants, short hairstyle",
+  "cat_hint": "人像写真",
+  "source": "daily-lexica",
+  "source_url": "https://lexica.art/prompt/1907553b-3ef9-474c-915f-70a9888125c9",
+  "author": "Lexica 社区",
+  "model": "Aperture v2",
+  "img": "https://image.lexica.art/full_jpg/59270fdc-8077-4228-a0f8-5e61e7680a13",
+  "imgs": [
+   "https://image.lexica.art/full_jpg/59270fdc-8077-4228-a0f8-5e61e7680a13",
+   "https://image.lexica.art/full_jpg/9571b8b3-f455-42ec-bca7-f844455274a2",
+   "https://image.lexica.art/full_jpg/9118525f-86ae-4498-9152-f714617916d4",
+   "https://image.lexica.art/full_jpg/230c15bb-c3ef-438a-bf74-26a69ffab93c"
+  ],
+  "video": "",
+  "tags": [
+   "飞行员夹克",
+   "全身"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "奶奶的红围巾·毛毡定格30秒",
+  "body": "Grandma's Knitting · 30 seconds · soft stop-motion felt and yarn. A grandma is knitting a scarf that never ends. It crosses the whole world and finds her grandson, alone and far from home. Love doesn't care about distance. Prompt: 30 seconds, 16:9 widescreen, text-to-video. Handmade stop-motion animation made of felt, wool and yarn, gentle and cozy, wordless. STYLE: everything is needle-felted wool and knitted yarn, with visible fuzzy fibers, stitches and tiny imperfections, like a real handmade stop-motion film, moving at a slightly stepped stop-motion rhythm. Soft warm lamp light indoors, cool blue moonlight outdoors. Miniature handmade sets: felt houses, yarn trees, knitted hills, a wool sea with felt waves. THE GRANDMA: a small round felt grandma with white wool hair in a bun, round glasses, a cardigan, kind dot eyes, sitting in an armchair. THE GRANDSON: a young man made of felt, in a gray hoodie, sitting alone in a small, bare apartment in a big gray felt city. THE SCARF: a hand-knitted scarf in bright RED wool with a simple white heart pattern, the brightest color in the film. 0-4s: close on the grandma's hands, knitting the red scarf by a window at night, needles clicking. The finished scarf piles at her feet and trails out of the open window. 4-10s: the camera flies along the scarf: out the window, down her snowy village street, over knitted hills and yarn forests, the red line stretching on and on. 10-15s: it keeps going across the wool sea, bobbing over felt waves, past a lighthouse, then up and over a felt mountain under the moon. 15-20s: it reaches a huge gray felt city at night. Inside a small bare apartment, the grandson sits alone by the window, hood up, looking at an old photo of his grandma, cold and sad. 20-25s: the end of the red scarf slips softly through a crack in his window, floats over, and wraps gently around his neck. He freezes, touches it, sees the white heart pattern, and his eyes fill with tears as he holds it to his face. 25-30s: cross-cut: the grandma pauses her knitting and smiles. Then a slow, wide pull back and up: one thin red line runs across the whole felt world, from her glowing window to his, under the same moon. Hold. AUDIO: 0-4s: a soft clock ticking, the gentle click-click of knitting needles, a cozy crackling fireplace. 4-10s: a soft wool swish as the scarf flies, wind over snowy hills, a distant dog bark in the village. 10-15s: gentle sea waves, a soft seagull, a distant foghorn from the lighthouse. 15-20s: muffled city sounds, a far-away siren, rain against the apartment window, then quiet. 20-25s: a soft rustle of wool, one shaky breath from the grandson, silence. 25-30s: the knitting needles click once more, then stop. Only the music remains. Throughout: a delicate music-box melody with soft acoustic guitar, starting small and cozy, growing gently with the journey, quieter and lonely in the city, then swelling warm and emotional at 20s when the scarf reaches him, and resolving softly at the end. No dialogue, no voices, no text.",
+  "cat_hint": "动漫短剧",
+  "source": "daily-telegram",
+  "source_url": "https://t.me/video_ai_prompt/250",
+  "author": "@video_ai_prompt (Telegram)",
+  "model": "",
+  "img": "https://cdn4.telesco.pe/file/Aa3k-_wQKIx5U-fwjHp1Mn9KBMUkN9AMbe6KRm_5p7TSDPF2S_NGFmxhGvbhgvCKiSOlOiQdY7qonsBusDI0-ws8bxYeg2eHzYQ2uhUifu5g_yCWQqgviEzZhsO6qnXpzyee7SynupJBMUP3dZFFRU7xKp_Jr0ThNroEzz2B2R41CF9n4ehra6EVSr3oLhUHpUfxiHPO3pBELl0WWZNtYHxrNd9M4Ve-BoRScA8bDqWHSFFhOfVwLBB9WZPsj-hExyJb1NwrmzMSkyNDLJalfwjosiVGmlaYaJvw_XDA-VR3boCRkpf1eBl1Qp3EQoXsadxjrpete6iNDh2aBoeDVw",
+  "imgs": [
+   "https://cdn4.telesco.pe/file/Aa3k-_wQKIx5U-fwjHp1Mn9KBMUkN9AMbe6KRm_5p7TSDPF2S_NGFmxhGvbhgvCKiSOlOiQdY7qonsBusDI0-ws8bxYeg2eHzYQ2uhUifu5g_yCWQqgviEzZhsO6qnXpzyee7SynupJBMUP3dZFFRU7xKp_Jr0ThNroEzz2B2R41CF9n4ehra6EVSr3oLhUHpUfxiHPO3pBELl0WWZNtYHxrNd9M4Ve-BoRScA8bDqWHSFFhOfVwLBB9WZPsj-hExyJb1NwrmzMSkyNDLJalfwjosiVGmlaYaJvw_XDA-VR3boCRkpf1eBl1Qp3EQoXsadxjrpete6iNDh2aBoeDVw"
+  ],
+  "video": "",
+  "tags": [
+   "定格动画",
+   "毛毡"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "手机UI 3D动态广告·Apple风（HappyWan）",
+  "body": "Create a dynamic 10-second premium 3D motion graphics video using the attached Instagram profile screenshot. A realistic smartphone dramatically appears against a pure black background. Use dynamic camera orbits, extreme close-ups, smooth rotations and aggressive speed ramps. Profile elements, avatars and post thumbnails emerge from the screen as floating 3D objects, move through space and seamlessly return to their original positions. Apply elastic spring physics, motion blur, realistic reflections and cinematic lighting. Strictly preserve the original profile layout, images, typography, colors and username. Finish with an elegant animated profile name and username reveal. Apple-style product animation, sophisticated transitions, energetic rhythm, photorealistic CGI, 16:9.",
+  "cat_hint": "产品广告",
+  "source": "daily-telegram",
+  "source_url": "https://t.me/video_ai_prompt/248",
+  "author": "@video_ai_prompt (Telegram)",
+  "model": "",
+  "img": "https://cdn4.telesco.pe/file/paI2dd1ouKGAyDbo3CF6qiU699wc_7Q5zMXqSzRoWIw7ReQkfhKYiJsBN9qNjcGwbIuevzEl_M5VuMfQkM_kwbn5sCFzPMcBef-RFq_IkzZfHHE09EFG6qAklO-aqR2SHrFqmpOUjVscfSK2XfQ6VPaQg48irasZOd4N-E4DzV3DBI8_dNJm9v9aH3B6v3ywRmgQFTATPjBwICeTJ88ByFVYbyn6x2kArclydFEnjkWK-q1Jc30hiMMFlOreUOVEf5zli63NOK-WhGjTd1VI6KsR_i9kswj940YqCKSMcAbtb1T3Dp5z0tYN7O4lR4-nxfVPf_VPlCIhw2waEpGcwg",
+  "imgs": [
+   "https://cdn4.telesco.pe/file/paI2dd1ouKGAyDbo3CF6qiU699wc_7Q5zMXqSzRoWIw7ReQkfhKYiJsBN9qNjcGwbIuevzEl_M5VuMfQkM_kwbn5sCFzPMcBef-RFq_IkzZfHHE09EFG6qAklO-aqR2SHrFqmpOUjVscfSK2XfQ6VPaQg48irasZOd4N-E4DzV3DBI8_dNJm9v9aH3B6v3ywRmgQFTATPjBwICeTJ88ByFVYbyn6x2kArclydFEnjkWK-q1Jc30hiMMFlOreUOVEf5zli63NOK-WhGjTd1VI6KsR_i9kswj940YqCKSMcAbtb1T3Dp5z0tYN7O4lR4-nxfVPf_VPlCIhw2waEpGcwg"
+  ],
+  "video": "",
+  "tags": [
+   "产品广告",
+   "3D动态"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "冰湖黄昏·雾中孤影 JSON 提示词（Nano Banana）",
+  "body": "{ \"image_generation_prompt\": { \"subject\": { \"description\": \"Lone young woman\", \"action\": \"Standing in shallow water\", \"details\": [ \"Wind gently moving her hair and coat\", \"Emotional expression\" ] }, \"environment\": { \"location\": \"Frozen lake\", \"background\": \"Dark pine forest fading into fog\", \"time_of_day\": \"Dusk\", \"atmosphere\": [ \"Soft mist rising around legs\", \"Fog\" ] }, \"lighting\": { \"type\": \"Volumetric lighting\", \"style\": \"Dramatic\", \"color_temperature\": \"Cold blue\" }, \"technical_specs\": { \"lens\": \"85mm\", \"aperture\": \"f1.8\", \"focus\": \"Shallow depth of field\", \"resolution\": \"8k\" }, \"style\": { \"genre\": \"Cinematic portrait\", \"grading\": \"Cinematic color grading\", \"realism\": [ \"Ultra realistic\", \"Photorealistic\" ] } } }",
+  "cat_hint": "人像写真",
+  "source": "daily-reddit",
+  "source_url": "https://reddit.com/r/HiggsfieldAI/comments/1qfo87j/frozen_dusk_pushin_on_a_lone_figure_kling_26_and",
+  "author": "u/GearOkBjork (Reddit)",
+  "model": "Nano Banana",
+  "img": "https://preview.redd.it/y356wrs71zdg1.jpeg?width=1696&format=pjpg&auto=webp&s=554aa173f1473439d12d14c57769e930a65d850d",
+  "imgs": [
+   "https://preview.redd.it/y356wrs71zdg1.jpeg?width=1696&format=pjpg&auto=webp&s=554aa173f1473439d12d14c57769e930a65d850d"
+  ],
+  "video": "",
+  "tags": [
+   "冰湖",
+   "JSON提示词"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
  }
 ]
