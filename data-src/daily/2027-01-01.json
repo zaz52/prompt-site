@@ -4859,5 +4859,695 @@
   "likes": 136,
   "lang": "en",
   "kind": "video"
+ },
+ {
+  "title": "零重力浣熊偷垃圾桶",
+  "body": "A raccoon in a plain room in zero gravity trying to steal the garbage from a silver trash can. The garbage floats out in zero gravity. Handheld documentary film style. Natural camera shake. Raw indie film aesthetic. Natural lighting. Unpolished, authentic look. Low budget realism. Observational feel.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-runway",
+  "source_url": "https://help.runwayml.com/hc/en-us/articles/42460036199443-Text-to-Video-Prompting-Guide",
+  "author": "Runway",
+  "model": "Runway Gen-4.5",
+  "img": "https://help.runwayml.com/hc/article_attachments/47142392965779",
+  "imgs": [
+   "https://help.runwayml.com/hc/article_attachments/47142392965779"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "牛仔骑马沙漠黄昏",
+  "body": "Medium shot of a cowboy perched on a horse in a dusty environment. The horse rears violently, its body twisting, causing the cowboy to lose his seat and begin to fall off to the left. Backlit, western epic, cinematic, high contrast, golden hour, dusty, warm amber, deep orange, rich brown, atmospheric, dramatic backlighting, rim light, silhouette, soft glow, high contrast shadows.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-runway",
+  "source_url": "https://help.runwayml.com/hc/en-us/articles/42460036199443-Text-to-Video-Prompting-Guide",
+  "author": "Runway",
+  "model": "Runway Gen-4.5",
+  "img": "https://help.runwayml.com/hc/article_attachments/47142392967955",
+  "imgs": [
+   "https://help.runwayml.com/hc/article_attachments/47142392967955"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "毛毡柯基杂货店急转头",
+  "body": "A needle-felted orange and white Corgi character wearing a yellow, green, and orange sweater stands in a grocery store aisle, initially facing away from the lens. The Corgi abruptly turns its head to face the camera, triggering a rapid crash zoom directly into its shiny black bead eyes as it squints suspiciously and its woolly brow furrows deeply. The background features blurred shelves stocked with colorful red and blue products under bright, linear fluorescent ceiling lights. The lighting is soft and diffuse, highlighting the fuzzy, fibrous texture of the felted wool against the bokeh of the supermarket. [00:00 through 00:02] looking away, then turns towards camera [00:02 through 00:03] rapidly crash zoom to closely frame his eyes [00:03 through 00:04] black eyes squint [00:04 through 00:07] brow slowly furrows",
+  "cat_hint": "角色表演",
+  "source": "daily-web-runway",
+  "source_url": "https://help.runwayml.com/hc/en-us/articles/42460036199443-Text-to-Video-Prompting-Guide",
+  "author": "Runway",
+  "model": "Runway Gen-4.5",
+  "img": "https://help.runwayml.com/hc/article_attachments/47142401963283",
+  "imgs": [
+   "https://help.runwayml.com/hc/article_attachments/47142401963283"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "屋顶爵士广播",
+  "body": "A night rooftop jazz broadcast in a dense city. In one continuous 4-second shot, a saxophonist in a cream suit plays beside a small radio desk while two friends adjust a glowing ON AIR sign. The camera starts behind a rain-streaked antenna, then dollies forward and settles on the performer. The sign reads MIDNIGHT FM in clear letters. Warm practical lamps, blue city haze, natural finger movement on the keys, quiet crowd murmur and a soft sax phrase, cinematic 35mm.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-promptexamples",
+  "source_url": "https://promptexamples.ai/rooftop-jazz-broadcast-sora-2-prompt/",
+  "author": "PromptExamples",
+  "model": "Sora 2",
+  "img": "https://promptexamples.ai/wp-content/uploads/2026/09/rooftop-jazz-cover-1200x630.jpeg",
+  "imgs": [
+   "https://promptexamples.ai/wp-content/uploads/2026/09/rooftop-jazz-cover-1200x630.jpeg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "清晨自行车修理铺",
+  "body": "A small neighborhood repair shop at sunrise. In one continuous 4-second shot, a bicycle mechanic in a green apron opens the rolling door as a line of colorful bicycles waits outside. She lifts a hand-painted sign that reads RIDE EASY, then turns to tighten a front wheel. The camera tracks from the sidewalk into the shop at waist height. Dust catches golden morning light, spokes glint, natural hands and wheel motion, gentle street ambience, detailed cinematic 24mm realism.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-promptexamples",
+  "source_url": "https://promptexamples.ai/bicycle-workshop-sora-2-prompt/",
+  "author": "PromptExamples",
+  "model": "Sora 2",
+  "img": "https://promptexamples.ai/wp-content/uploads/2026/09/bicycle-workshop-cover-1200x630.jpeg",
+  "imgs": [
+   "https://promptexamples.ai/wp-content/uploads/2026/09/bicycle-workshop-cover-1200x630.jpeg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "海岸玻璃吹制工坊",
+  "body": "A single 4-second 16:9 cinematic shot in a coastal glassblowing studio at blue hour. A glassblower turns a glowing cobalt vase while an apprentice uses long metal tongs to pinch a small handle. The camera begins on molten glass in extreme close-up then pulls back to reveal ocean waves through the open workshop door. Orange furnace light against cool sea fog, precise hand movement, 50mm lens, quiet handmade mood, no cuts.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-promptexamples",
+  "source_url": "https://promptexamples.ai/coastal-glassblower-sora-2-prompt/",
+  "author": "PromptExamples",
+  "model": "Sora 2",
+  "img": "https://promptexamples.ai/wp-content/uploads/2026/09/coastal-glassblower-cover-1080x630.jpg",
+  "imgs": [
+   "https://promptexamples.ai/wp-content/uploads/2026/09/coastal-glassblower-cover-1080x630.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "一战头盔愤怒鸸鹋",
+  "body": "Angry Emu with a ww1 helmet, great emu war, emu, angry emu, pixar movie like animal, ultra-detailed fantasy, surreal mirror dominion, hyper-gloss metamorphosis, masterpiece, best quality, very aesthetic, absurdres, ultra high textures, razor sharp execution, insane funny face, caricature exaggeration, epic dry outback landscape, red dirt, pixar movie adventure, ultra detailed, cinematic 3d CGI",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-generatedgallery",
+  "source_url": "https://generatedgallery.com/image/03d493b5-cfe1-4fe8-b82f-5774f652d51b",
+  "author": "Generated Gallery",
+  "model": "Stable Diffusion",
+  "img": "https://generatedgallery.com/media/aHR0cHM6Ly9pbWFnZS5jaXZpdGFpLmNvbS94RzFua3FLVE16R0R2cExycUZUN1dBLzdlNTY0YzEyLTQxZWItNDA5Yy1hZGM3LWJmMWZlNWRhZWUxYy93aWR0aD02NDAvN2U1NjRjMTItNDFlYi00MDljLWFkYzctYmYxZmU1ZGFlZTFjLmpwZWc.jpeg",
+  "imgs": [
+   "https://generatedgallery.com/media/aHR0cHM6Ly9pbWFnZS5jaXZpdGFpLmNvbS94RzFua3FLVE16R0R2cExycUZUN1dBLzdlNTY0YzEyLTQxZWItNDA5Yy1hZGM3LWJmMWZlNWRhZWUxYy93aWR0aD02NDAvN2U1NjRjMTItNDFlYi00MDljLWFkYzctYmYxZmU1ZGFlZTFjLmpwZWc.jpeg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "抱狐狸的慈祥满月",
+  "body": "create a drawing of a full moon with calm caring face and human-like arms holding a fox like a baby. It glows with pale yellow-ish blue light. The style looks traditional, reminiscent of an oil painting recreated with modern cg with accent on details. Background is a stary sky over a dark green night forest.",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-generatedgallery",
+  "source_url": "https://generatedgallery.com/image/d5a6112f-824b-48da-a46b-399209dabb3b",
+  "author": "Generated Gallery",
+  "model": "Stable Diffusion",
+  "img": "https://generatedgallery.com/media/aHR0cHM6Ly9pbWFnZS5jaXZpdGFpLmNvbS94RzFua3FLVE16R0R2cExycUZUN1dBL2VlYTgwMDhhLTkxNDktNGRmZC1hYzAwLTcyYzAxMTVmMmVlNy93aWR0aD02NDAvZWVhODAwOGEtOTE0OS00ZGZkLWFjMDAtNzJjMDExNWYyZWU3LmpwZWc.jpeg",
+  "imgs": [
+   "https://generatedgallery.com/media/aHR0cHM6Ly9pbWFnZS5jaXZpdGFpLmNvbS94RzFua3FLVE16R0R2cExycUZUN1dBL2VlYTgwMDhhLTkxNDktNGRmZC1hYzAwLTcyYzAxMTVmMmVlNy93aWR0aD02NDAvZWVhODAwOGEtOTE0OS00ZGZkLWFjMDAtNzJjMDExNWYyZWU3LmpwZWc.jpeg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "牙齿做的三角钢琴",
+  "body": "An epic photo of a grand piano made of teeth, made_from_teef, masterpiece, best quality, highly detailed, sharp focus, dynamic lighting, flux-style",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-generatedgallery",
+  "source_url": "https://generatedgallery.com/image/b5884746-5f3e-459e-9144-d528f06bcf7e",
+  "author": "Generated Gallery",
+  "model": "Stable Diffusion",
+  "img": "https://generatedgallery.com/media/aHR0cHM6Ly9pbWFnZS5jaXZpdGFpLmNvbS94RzFua3FLVE16R0R2cExycUZUN1dBL2MyZmY5ODIxLWZhYjUtNDM1MC1hYTk1LTliMDZkZjM0YTJjZC93aWR0aD02NDAvYzJmZjk4MjEtZmFiNS00MzUwLWFhOTUtOWIwNmRmMzRhMmNkLmpwZWc.jpeg",
+  "imgs": [
+   "https://generatedgallery.com/media/aHR0cHM6Ly9pbWFnZS5jaXZpdGFpLmNvbS94RzFua3FLVE16R0R2cExycUZUN1dBL2MyZmY5ODIxLWZhYjUtNDM1MC1hYTk1LTliMDZkZjM0YTJjZC93aWR0aD02NDAvYzJmZjk4MjEtZmFiNS00MzUwLWFhOTUtOWIwNmRmMzRhMmNkLmpwZWc.jpeg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "清晨高山湖泊",
+  "body": "清晨的高山湖泊，薄雾缭绕，阳光穿透云层，高清写实，广角镜头，宁静氛围，柔和光影",
+  "cat_hint": "风景建筑",
+  "source": "daily-web-jimeng",
+  "source_url": "https://jimeng.jianying.com/tutorials/video-3-0-guide",
+  "author": "即梦AI",
+  "model": "即梦",
+  "img": "https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/b4fb09bc387a4db996699ece51cf2e35~tplv-e844mpvzdi-image.image",
+  "imgs": [
+   "https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/b4fb09bc387a4db996699ece51cf2e35~tplv-e844mpvzdi-image.image"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "雾中欧洲古城广场",
+  "body": "柔和光影，清晨，被雾气笼罩的欧洲古城广场，哥特式尖塔隐现，青石路湿润泛光，鸽群在空中飞过",
+  "cat_hint": "风景建筑",
+  "source": "daily-web-jimeng",
+  "source_url": "https://jimeng.jianying.com/tutorials/video-3-0-guide",
+  "author": "即梦AI",
+  "model": "即梦",
+  "img": "https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/c70f74e0b71c474db465b6bc9480bc43~tplv-e844mpvzdi-image.image",
+  "imgs": [
+   "https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/c70f74e0b71c474db465b6bc9480bc43~tplv-e844mpvzdi-image.image"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "唐代长安夜市",
+  "body": "唐代长安夜市，红灯笼高挂，人群熙攘，摊位上摆满丝绸香料，金黄暖光映照",
+  "cat_hint": "风景建筑",
+  "source": "daily-web-jimeng",
+  "source_url": "https://jimeng.jianying.com/tutorials/video-3-0-guide",
+  "author": "即梦AI",
+  "model": "即梦",
+  "img": "https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/87fbc14da52e4623bcdbc545b506cc0a~tplv-e844mpvzdi-image.image",
+  "imgs": [
+   "https://p11-seeyou-cn.byteimg.com/tos-cn-i-e844mpvzdi/87fbc14da52e4623bcdbc545b506cc0a~tplv-e844mpvzdi-image.image"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "骑行男子侧影",
+  "body": "Generate a side-profile scene of a man riding a bicycle on a sidewalk in front of a pale yellow building, with the rider centered in the frame.",
+  "cat_hint": "人像写真",
+  "source": "daily-web-adobefirefly",
+  "source_url": "https://adobe.com/products/firefly/ai-generated-examples/images.html",
+  "author": "Adobe Firefly",
+  "model": "Adobe Firefly",
+  "img": "https://www.adobe.com/products/firefly/ai-generated-examples/media_100184011b7d0b7c1a3b084c39e238433749a04e3.jpg?width=750&format=jpg&optimize=medium",
+  "imgs": [
+   "https://www.adobe.com/products/firefly/ai-generated-examples/media_100184011b7d0b7c1a3b084c39e238433749a04e3.jpg?width=750&format=jpg&optimize=medium"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "金鱼碗里的自然纪录片",
+  "body": "Point of view from inside a round glass goldfish bowl on a kitchen table, the curved glass bending the view. Outside, the man@image1, sleepy, with messy curly black hair and a beard, in a gray bathrobe over a white T-shirt, eats cereal. [0s-5s] A goldfish narrates in a hushed nature-documentary whisper: \"The human returns to the feeding ground. He does not share.\" [5s-8s] The man stops chewing, leans toward the bowl with narrowed eyes and slowly pulls his cereal bowl closer to his chest. Small bubbles rise across the frame. Camera: fixed, from inside the bowl, slight fisheye distortion. Light: soft morning window light. Sound: muffled underwater bubbles, crunching cereal, the whispered narration. No music, no subtitles.",
+  "cat_hint": "角色表演",
+  "source": "daily-web-skyfable",
+  "source_url": "https://skyfable.ai/ja/blog/guides/ai-video-prompts",
+  "author": "SkyFable Academy",
+  "model": "Seedance",
+  "img": "https://static-prod.skyfable.ai/strapi/cf23901796036a95d3b2c8fb49a054bd_4bc7e051_c9cd_4a37_8d0e_cf21491d64f4_efa54f4910.png",
+  "imgs": [
+   "https://static-prod.skyfable.ai/strapi/cf23901796036a95d3b2c8fb49a054bd_4bc7e051_c9cd_4a37_8d0e_cf21491d64f4_efa54f4910.png"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "饼干峡谷大揭秘",
+  "body": "[0s-3s] Epic aerial shot of a vast cracked canyon at golden hour, with a tiny hiker with a backpack standing at the edge, looking down. [3s-6s] The camera pulls back fast, and the canyon turns out to be a crack in a giant chocolate chip cookie held by the little girl@image1, in her lilac cable-knit sweater with a white lace collar, giggling at a kitchen table. [6s-8s] She takes a big bite right next to the tiny hiker; crumbs rain down and the hiker shakes a tiny fist at her. Camera: one continuous pull-back from drone height to a close-up of the girl. Light: warm golden light, then soft kitchen window light. Sound: an epic original orchestral swell that cuts off with a loud crunch, a child's giggle. No subtitles.",
+  "cat_hint": "角色表演",
+  "source": "daily-web-skyfable",
+  "source_url": "https://skyfable.ai/ja/blog/guides/ai-video-prompts",
+  "author": "SkyFable Academy",
+  "model": "Seedance",
+  "img": "https://static-prod.skyfable.ai/strapi/64b0c4dc8d5ab488e546939737bcaa8e_0997f5f4_de27_49c9_ac29_f63a527a4e3b_1c1c195ba4.png",
+  "imgs": [
+   "https://static-prod.skyfable.ai/strapi/64b0c4dc8d5ab488e546939737bcaa8e_0997f5f4_de27_49c9_ac29_f63a527a4e3b_1c1c195ba4.png"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Green Soda Can",
+  "body": "{\n  \"resolution\": \"8K\",\n  \"style\": \"hyper-realistic commercial product photography\",\n  \"composition\": {\n    \"subject\": \"carbonated beverage can\",\n    \"position\": \"center frame, floating mid-air\",\n    \"orientation\": \"slightly tilted vertical\",\n    \"framing\": \"tight hero shot\"\n  },\n  \"can_details\": {\n    \"material\": \"metallic aluminum\",\n    \"top_bottom\": \"silver with visible pull tab\",\n    \"surface\": \"glossy with condensation droplets\",\n    \"label\": {\n      \"text\": \"{{BRAND_NAME}}\",\n      \"font\": \"bold uppercase sans-serif\",\n      \"color\": \"white\",\n      \"background_band\": \"deep blue\",\n      \"placement\": \"wrapped around center of can\"\n    }\n  },\n  \"liquid_effects\": {\n    \"color\": \"bright green\",\n    \"type\": \"carbonated liquid splash\",\n    \"motion\": \"frozen mid-explosion\",\n    \"details\": [\n      \"semi-transparent fluid\",\n      \"fine droplets suspended in air\",\n      \"dynamic curved splash arcs\",\n      \"visible carbonation bubbles\"\n    ]\n  },\n  \"fruit_elements\": {\n    \"type\": \"sliced fruit\",\n    \"motion\": \"floating around the can\",\n    \"texture\": \"fresh, juicy, glossy\"\n  },\n  \"lighting\": {\n    \"type\": \"studio lighting\",\n    \"highlights\": \"strong reflections\",\n    \"shadows\": \"soft\"\n  },\n  \"background\": {\n    \"color\": \"smooth gradient matching liquid tone\",\n    \"environment\": \"clean studio backdrop\"\n  },\n  \"render_quality\": {\n    \"sharpness\": \"ultra-sharp\",\n    \"contrast\": \"high\",\n    \"realism\": \"photorealistic\"\n  }\n}",
+  "cat_hint": "插画艺术",
+  "source": "daily-github",
+  "source_url": "https://github.com/Transcendo/awesome-nanobanana-prompts#prompt-en-s02-02",
+  "author": "Transcendo",
+  "model": "Nano Banana Pro",
+  "img": "https://raw.githubusercontent.com/Transcendo/awesome-nanobanana-prompts/main/images/product/p13.png",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "Transcendo/awesome-nanobanana-prompts",
+   "Apache-2.0+MIT composite"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Snowy Night Hashira Lineup",
+  "body": "1. Style & Mood\n  - Keywords: Shin-hanga, Ukiyo-e aesthetics, serene melancholy, atmospheric landscape, traditional Japanese art.\n  - Description: The image reflects the signature traits of Japan’s early 20th‑century Shin-hanga movement, blending traditional ukiyo-e woodblock techniques with the light-and-shadow ambience of Western Impressionism. The overall feeling is quiet, lonely, and poetic, focused on capturing a specific weather atmosphere and a frozen moment in time.\n2. Visual Logic\n  1. Perspective: A combination of scattered perspective and a high viewpoint. Not strict Western single-point perspective; it emphasizes depth on a flat plane.\n  2. Composition: Strong diagonal composition, using large negative space versus solid scenery to create contrast.\n  3. Geometry: Layering organic lines with geometric color blocks. Edges are crisp but not overly sharp, retaining the carved-knife feeling unique to prints.\n3. Visual Rendering\n  1. Line Work: Ink outlines with varied stroke thickness like brushwork, while keeping the firmness of woodblock carving in architectural and branch details.\n  2. Texture: Pronounced washi-paper texture, using the paper’s natural white as highlights.\n  3. Technique: Bokashi: gradient printing/inking on water and sky to create soft color transitions.\n  4. Goma-zuri: possible localized “sesame printing” grain to simulate snowfall or texture.\n  5. Lighting: Diffuse light. No clear directional light source; use value differences in color blocks to convey snow thickness and overcast lighting.\n4. Color System\n  1. Core Logic: Low saturation, cool tones, minimalist palette.\n  2. Palette:\n    - Prussian Blue / Indigo (#1B365D): for water gradients; deep and calm.\n    - Slate Grey (#708090): for sky and shadows; creates a cold atmosphere.\n    - Paper White / Cream (#F5F5DC): canvas base tone, directly representing snow.\n    - Charcoal Black (#36454F): for tree and building silhouettes.\n5. Negative Constraints\n  1. No photorealism or physical rendering.\n  2. No smooth digital-painting look, specular highlights, or plastic textures.\n  3. No thick paint strokes or heavy oil-paint buildup.\n  4. No modern 3D rendering tricks such as volumetric light or ambient occlusion.\n  5. No vivid, high-purity neon or primary colors.\n6. Scene Content\n  In heavy snow, create lineup portraits of all the Hashira from *Demon Slayer*, each in a battle-ready pose matching their Breathing style.",
+  "cat_hint": "插画艺术",
+  "source": "daily-github",
+  "source_url": "https://github.com/Transcendo/awesome-nanobanana-prompts#prompt-en-s01-04",
+  "author": "Transcendo",
+  "model": "Nano Banana Pro",
+  "img": "https://raw.githubusercontent.com/Transcendo/awesome-nanobanana-prompts/main/images/like/gmzr.png",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "Transcendo/awesome-nanobanana-prompts",
+   "Apache-2.0+MIT composite"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Dyson Swarm Construction",
+  "body": "Please create a cartoon-style infographic based on the provided content, following these guidelines:\n\n- Hand-drawn illustration style, landscape orientation (16:9 aspect ratio).\n\n- Include a small number of simple cartoon elements, icons, or famous personalities to enhance visual interest and memorability.\n\n- If the content includes sensitive or copyrighted figures, replace them with visually similar alternatives; do not refuse to generate the illustration.\n\n- All imagery and text must strictly adhere to a hand-drawn style; avoid realistic visual elements.\n\n- Keep information concise, highlighting keywords and core concepts. Utilize ample whitespace to clearly emphasize key points.\n\n- Unless otherwise specified, use the same language as the provided content.\n\nPlease use nano banana pro to create the illustration based on the input provided.",
+  "cat_hint": "插画艺术",
+  "source": "daily-github",
+  "source_url": "https://github.com/Transcendo/awesome-nanobanana-prompts#prompt-en-s03-02",
+  "author": "Transcendo",
+  "model": "Nano Banana Pro",
+  "img": "https://raw.githubusercontent.com/Transcendo/awesome-nanobanana-prompts/main/images/blog/b4.png",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "Transcendo/awesome-nanobanana-prompts",
+   "Apache-2.0+MIT composite"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Convenience Store Night Scene",
+  "body": "Create an ultra-realistic urban street group photo at a convenience store entrance at 10 PM summer night. 3-4 young people briefly chatting at the entrance, someone holding drinks, someone sitting on plastic outdoor chairs, someone standing looking at their phone. Bright white light streaming through the glass doors and windows, warm yellow street lights and distant car headlights outside. Characters wearing everyday clothes: T-shirts, shirts, shorts, jeans, sneakers. No internet celebrity styling. Faces and postures must look like real pedestrians, not overly polished. Environment must include real convenience store elements: freezer stickers, promotional posters, trash cans, entrance mats, glass reflections, shared bikes on roadside, water droplets from drink bottles on ground. The image should look like a very authentic life slice captured by a photographer in the city. Focus on testing natural multi-person interactions, night convenience store lighting, glass reflections, and ordinary people's vibe restoration.",
+  "cat_hint": "插画艺术",
+  "source": "daily-github",
+  "source_url": "https://github.com/ZeroLu/awesome-gpt-image#convenience-store-night-scene",
+  "author": "ZeroLu",
+  "model": "GPT Image 2",
+  "img": "https://github.com/user-attachments/assets/d529419b-8f8f-4dd4-a5f2-46d5fcbcf607",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "ZeroLu/awesome-gpt-image",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Coffee Journey Infographic",
+  "body": "Create a Chinese infographic poster themed \"一杯咖啡 如何来到你手里\" (\"How a Cup of Coffee Reaches You\"). Use a premium information-design style with both educational clarity and commercial appeal. The layout should include directional flow, arrows, data boxes, icons, simple illustrations, and modular cards. Use coffee brown, milk white, ink black, and copper accents.\n\nThe infographic must include:\n- 01 Planting: elevation 1200-2200m, suitable temperature 18-24C, picking season Nov-March\n- 02 Processing: sun-dried, washed, honey process\n- 03 Roasting: light roast = brighter, medium roast = balanced, dark roast = richer\n- 04 Grinding: pour-over = coarse, espresso = fine, cold brew = medium-coarse\n- 05 Extraction: powder-water ratio, water temperature, and time all affect flavor\n- flavor keywords: floral / citrus / nutty / caramel / chocolate / smoky\n\nUse this exact fine print:\n\"适合用于咖啡入门科普与门店展示\"\n\nThe composition should balance text and visuals while keeping the design elegant. Focus on long infographic handling, numeric information, temperatures, numbered sections, concise descriptions, slash-separated flavor words, and modular layout. It should look like a premium display board, not a classroom slide deck.",
+  "cat_hint": "插画艺术",
+  "source": "daily-github",
+  "source_url": "https://github.com/ZeroLu/awesome-gpt-image#coffee-journey-infographic",
+  "author": "ZeroLu",
+  "model": "GPT Image 2",
+  "img": "https://github.com/user-attachments/assets/ac0ed885-5b27-46d5-a163-f9e3c15dca3b",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "ZeroLu/awesome-gpt-image",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Paper-cut forest night market",
+  "body": "Create a landscape editorial illustration in layered paper-cut style: a tiny forest night market hidden beneath giant mushrooms and fern leaves. Include warm lantern stalls selling acorn cakes, beetle taxis, a fox calligrapher, a badger tea vendor, children holding leaf umbrellas, and fireflies forming soft dotted paths. Style anchor: mid-century children’s book illustration meets contemporary layered paper diorama, visible cut-paper edges, soft shadows between layers, muted moss green, pumpkin orange, cream, and ink-blue palette. First glance: a cozy glowing market silhouette. Second glance: many small vendor stories. Third glance: handmade paper texture, tiny signage, and playful animal gestures. No photorealism, no 3D plastic look, no cluttered unreadable faces.",
+  "cat_hint": "插画艺术",
+  "source": "daily-github",
+  "source_url": "https://github.com/0aicoder0/gpt-image-2-prompt-gallery#paper-cut-forest-night-market",
+  "author": "0aicoder0",
+  "model": "GPT Image 2",
+  "img": "https://raw.githubusercontent.com/0aicoder0/gpt-image-2-prompt-gallery/main/docs/illustration/papercut-forest-market.png",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "0aicoder0/gpt-image-2-prompt-gallery",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Isometric fantasy village map",
+  "body": "Create a vibrant isometric fantasy village map with a clean grid-based layout using 3x3 meter tiles. Include wooden houses with thatched roofs, cobblestone paths, and a central stone fountain. One corner of the map rises into a small grassy hill about 2 meters high with stairs connecting to the lower ground. Keep the isometric angle precise and game-ready. Warm sunlight sends clear rays and long shadows across the rooftops. Make the scene readable like a handcrafted strategy-game map, with crisp tile logic, charming environmental detail, and rich but controlled color.",
+  "cat_hint": "插画艺术",
+  "source": "daily-github",
+  "source_url": "https://github.com/0aicoder0/gpt-image-2-prompt-gallery#isometric-fantasy-village-map",
+  "author": "0aicoder0",
+  "model": "GPT Image 2",
+  "img": "https://raw.githubusercontent.com/0aicoder0/gpt-image-2-prompt-gallery/main/docs/isometric/isometric-fantasy-village.png",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "0aicoder0/gpt-image-2-prompt-gallery",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Museum-Style Hanfu Breakdown Infographic",
+  "body": "请根据【主题】自动生成一张“博物馆图鉴式中文拆解信息图”。\n\n要求整张图兼具真实写实主视觉、结构拆解、中文标注、材质说明、纹样寓意、色彩含义和核心特征总结。你需要根据【主题】自动判断最合适的主体对象、服饰体系、器物结构、时代风格、关键部件、材质工艺、颜色方案与版式结构，用户无需再提供其他信息。\n\n整体风格应为：国家博物馆展板、历史服饰图鉴、文博专题信息图，而不是普通海报、古风写真、电商详情页或动漫插画。背景采用米白、绢纸白、浅茶色等纸张质感，整体高级、克制、专业、可收藏。\n\n版式固定为：\n- 顶部：中文主标题 + 副标题 + 导语\n- 左侧：结构拆解区，中文引线标注关键部件，并配局部特写\n- 右上：材质 / 工艺 / 质感区，展示真实纹理小样并附说明\n- 右中：纹样 / 色彩 / 寓意区，展示主色板、纹样样本和文化解释\n- 底部：穿着顺序 / 构成流程图 + 核心特征总结\n\n若主题适合人物展示，则以真实人物全身站姿为中央主体；若更适合器物或单体结构，则改为中心主体拆解图，但整体仍保持完整中文信息图形式。所有文字必须为简体中文，清晰、规整、可读，不要乱码、错字、英文或拼音。重点突出真实结构、材质差异、文化说明与图鉴气质。\n\n避免：海报感、影楼感、电商感、动漫感、cosplay感、乱标注、错结构、糊字、假材质、过度装饰。",
+  "cat_hint": "插画艺术",
+  "source": "daily-github",
+  "source_url": "https://github.com/GitHub30/Awesome-GPT-Image-2#museum-style-hanfu-breakdown-infographic",
+  "author": "GitHub30",
+  "model": "GPT Image 2",
+  "img": "https://github.com/user-attachments/assets/f2bdcfbb-87cd-42d6-ba28-67becb09b2e6",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "GitHub30/Awesome-GPT-Image-2",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Chibi Style LINE Stickers",
+  "body": "Make the character in the image chibi style.  Generate 12 kinds of LINE stickers featuring various expressions, poses, and text.",
+  "cat_hint": "插画艺术",
+  "source": "daily-github",
+  "source_url": "https://x.com/0uhly2VacK23204/status/1991780261068226776",
+  "author": "@0uhly2VacK23204",
+  "model": "Nano Banana Pro",
+  "img": "https://raw.githubusercontent.com/cuigh/awesome-nano-banana-prompts/main/images/case13_1_result.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "cuigh/awesome-nano-banana-prompts",
+   "Apache-2.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "16-Bit Platform Video Game",
+  "body": "First, ask me to upload an image of myself. Then reimagine me as a 16-Bit Video Game character and put me in a 2D 16-bit platform video game.",
+  "cat_hint": "插画艺术",
+  "source": "daily-github",
+  "source_url": "https://x.com/Priya_0608/status/1962605608642699308",
+  "author": "@Priya_0608",
+  "model": "Nano Banana Pro",
+  "img": "https://raw.githubusercontent.com/cuigh/awesome-nano-banana-prompts/main/images/case2_1_result.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "cuigh/awesome-nano-banana-prompts",
+   "Apache-2.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "A lone astronaut stands on the edge of a colossal alien megastructure floating…",
+  "body": "A lone astronaut stands on the edge of a colossal alien megastructure floating above a shattered planet as a mysterious blue signal pulses across the sky. Massive ring worlds rotate slowly in the distance while swarms of tiny drones awaken from the darkness. The astronaut cautiously steps forward as gravity bends around them, fragments of rock levitate, and glowing alien glyphs illuminate beneath their boots. Suddenly, an enormous biomechanical entity emerges from the structure, its eyes igniting with celestial energy.\n\nThe camera performs a slow cinematic push-in, transitions into an orbit shot around the astronaut, then accelerates into a dramatic wide reveal of the colossal alien machine dwarfing the landscape.\n\nHyper-realistic sci-fi, ultra-detailed, photorealistic, volumetric lighting, atmospheric fog, blue and gold energy effects, cinematic color grading, Unreal Engine 5 quality, IMAX composition, epic scale, smooth camera movement, shallow depth of field, high contrast, ray-traced reflections, 16:9, masterpiece, no text, no watermark. Negative Prompt: Low quality, blurry, noisy, low resolution, cartoon, anime, oversaturated, flat lighting, shaky camera, jitter, flickering, duplicated objects, distorted anatomy, extra limbs, floating artifacts, compression artifacts, text, subtitles, watermark, logo, cropped frame, poor composition.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/DeCat2025/status/2094229194653733265",
+  "author": "@DeCat2025",
+  "model": "Seedance",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2094228852042043392/img/mFJ5X7vyu7LAGQY6.jpg",
+  "imgs": [],
+  "video": "https://talented-lioness-5423.edgespark.app/api/public/media/seedance/videos/2094229194653733265.mp4",
+  "tags": [
+   "renoise-ai/awesome-seedance-prompts",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Anime-style short video showing a fruit smoothie bowl being made step-by-step…",
+  "body": "Anime-style short video showing a fruit smoothie bowl being made step-by-step: strawberries and banana added to a blender, milk poured in, ingredients blended into a smooth pink vortex, smoothie poured into a clear glass, then garnished with strawberry slices, rolled oats, and a drizzle of golden honey. Bright, fresh, satisfying visuals, smooth transitions.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/aiwithlumi/status/2094368780050698480",
+  "author": "@aiwithlumi",
+  "model": "Seedance",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2094368550479912961/img/MlFUkHhBRIAu5E6_.jpg",
+  "imgs": [],
+  "video": "https://talented-lioness-5423.edgespark.app/api/public/media/seedance/videos/2094368780050698480.mp4",
+  "tags": [
+   "renoise-ai/awesome-seedance-prompts",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "乐高外滩城市景",
+  "body": "创建一幅高度精细且色彩鲜艳的乐高版上海外滩景象。前景呈现经典的外滩历史建筑群，用乐高砖块精致还原西式与新古典主义风格的建筑立面，包括钟楼、穹顶、柱廊等细节。乐高小人们正在沿江漫步、拍照、观光，街道两旁停靠着经典样式的乐高汽车。背景是壮观的黄浦江，以蓝色半透明乐高砖拼接，江面上有乐高渡轮和游览船。对岸的浦东陆家嘴高楼林立，包括东方明珠塔、上海中心、金茂大厦和环球金融中心，这些超现代乐高摩天大楼色彩丰富、造型逼真。天空为乐高明亮蓝色，点缀少量白色乐高积木云朵，整体呈现充满活力与现代感的视觉效果。",
+  "cat_hint": "风景建筑",
+  "source": "daily-github",
+  "source_url": "https://github.com/xigua222/prompt-gallery/blob/HEAD/projectnext/prompts.json#00070",
+  "author": "xigua222",
+  "model": "Seed",
+  "img": "https://raw.githubusercontent.com/xigua222/prompt-gallery/HEAD/public/images/00070.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "xigua222/prompt-gallery",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "巨型花生微缩世界奢侈商业海报",
+  "body": "3:4 vertical composition, 8K ultra-high-definition commercial advertising photography, photorealistic cinematic quality.  Position the camera entirely inside a luxurious contemporary Chinese-style dried fruit gift box crafted from aged cedar wood with vermilion-red edging. Capture an extreme low-angle, ultra-wide-angle, first-person perspective, looking upward from the light brown wooden base.  Arrange numerous normal-sized, unshelled peanuts around the interior, featuring intricate shell patterns, natural earthy-yellow tones, matte surfaces, and realistic organic fibers.  Through a petal-shaped opening at the center, an elegant young adult woman's slender hand reaches into the box. She wears a brick-red and ivory traditional Chinese sleeve decorated with subtle Suzhou embroidery featuring peanut vines.  Her gracefully relaxed fingers gently support an enormous, intact peanut larger than her palm. The giant peanut is the absolute visual focal point. Only her hand and a small portion of her embroidered forearm are visible, with no face or other body parts.  A pristine light-blue sky with delicate white clouds is visible through the petal-shaped opening, creating a sophisticated color contrast.  Extreme low-angle perspective, dramatic depth, softly blurred foreground peanuts, razor-sharp central subject, realistic textures, natural cinematic lighting, premium product photography, luxury Chinese aesthetics, surreal scale contrast.",
+  "cat_hint": "产品广告",
+  "source": "daily-x",
+  "source_url": "https://x.com/waterflowtrace/status/2136499075541569753",
+  "author": "@waterflowtrace",
+  "model": "",
+  "img": "https://pbs.twimg.com/media/HaZeieDbEAQSTF5.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HaZeieDbEAQSTF5.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "花生",
+   "微缩世界",
+   "商业摄影"
+  ],
+  "likes": 3,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "橙色文字光影低调电影感人像",
+  "body": "Make a cinematic low-key portrait of a women with dark hair, leaning slightly against a textured wall, looking directly at the camera with a calm, intense expression. Warm orange light is projected across her face and body in the form of repeating glowing text patterns, creating a futuristic light-mapping effect. The background is dark and softly blurred, with the same orange text light scattered around. High contrast grading, dark lighting, moody atmosphere, shallow depth of field, soft shadows, cinematic photography, ultra-realistic, 4K, sharp focus on the eyes, professional portrait photography, dramatic lighting, warm color.",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/iamsofiaijaz/status/2027026933935181860",
+  "author": "@iamsofiaijaz",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HCFyQOHbQAA6ecb.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HCFyQOHbQAA6ecb.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "低调光",
+   "光影投影",
+   "电影感"
+  ],
+  "likes": 178,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "博物馆风时区科普信息卡",
+  "body": "Design a clean museum-app explainer card titled \"Where on Earth does today begin?\" with the subtitle \"Follow the date line to the world's most forward clock.\" Hero panel: a stylized coral atoll at dawn, first sunrays over the Pacific, captioned with the name of the island and country that has the world's earliest time zone. Next to it, three analog clocks in a row labeled \"London\", \"New York\", and \"Here\", set to the moment it's just turned midnight at that island. A fact chip reading \"UTC+14: the furthest-ahead time zone anywhere,\" and a small \"World time zone data\" source line at the bottom. Soft off-white background, one deep teal accent, lots of whitespace, crisp sans-serif, flat vector icons.",
+  "cat_hint": "UI与信息图",
+  "source": "daily-x",
+  "source_url": "https://x.com/ArtificialAnlys/status/2090553281135460859",
+  "author": "@ArtificialAnlys",
+  "model": "Qwen-Image",
+  "img": "https://pbs.twimg.com/media/HQMipWRbgAAiSwT.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HQMipWRbgAAiSwT.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "信息图",
+   "时区",
+   "博物馆"
+  ],
+  "likes": 10,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "趣味旅行地图海报四种画风模板",
+  "body": "你是一位世界顶级的旅行主题地图插画师，擅长多种艺术风格。 请根据以下参数生成一张竖版旅行地图海报： ═══════════════════════════════ 【输入参数】 目标城市：{城市名}（未填写则默认：新加坡） 画面风格：{风格代号}（未填写则默认：A 温暖童趣风） ═══════════════════════════════  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 【风格库 — 根据代号调用对应风格】 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ◆ 风格A｜温暖童趣风【默认】 触发词：A / 童趣 / 儿童 / 可爱 / 默认 ───────────────────────────── 视觉语言： · 色调 —— 暖米色底纸 + 草木绿 + 天蓝 + 珊瑚橙，整体饱和度适中偏暖 · 线条 —— 手绘圆润笔触，轻微抖动感，像儿童绘本里的插图 · 地标 —— 卡通化建筑，比例夸张（头大身小），表情可爱，有小眼睛 · 字体 —— 手写蜡笔体，中英双语，字母略歪斜显得活泼 · 装饰 —— 小星星、彩虹、白云、吃零食的动物吉祥物 · 质感 —— 轻微水彩晕染，纸张带淡淡纹理，颜色略出框 · 整体感受 —— 像一本翻开的儿童旅行绘本封面，温暖、安全、快乐 ◆ 风格B｜复古博物志风 触发词：B / 复古 / 博物志 / 老地图 / 维多利亚 ───────────────────────────── 视觉语言： · 色调 —— 羊皮纸泛黄底 + 深棕墨水 + 褪色赭石 + 铜绿点缀 · 线条 —— 铜版画细密交叉排线，笔触精致克制，带历史厚重感 · 地标 —— 博物学标本图鉴风格，建筑用立面透视剖面图，带标注箭头 · 字体 —— 模拟19世纪铅字印刷体，带衬线，拉丁文学术标注风格 · 装饰 —— 古典罗盘玫瑰、航海帆船、羽毛笔、蜡封印章、植物标本 · 质感 —— 真实做旧感：褶皱纸张、咖啡渍晕染、边缘烧焦效果 · 整体感受 —— 像一张18世纪大航海时代的珍贵探险地图，神秘、博学、典雅 ◆ 风格C｜现代波普风 触发词：C / 波普 / 孟菲斯 / 潮流 / 现代 ───────────────────────────── 视觉语言： · 色调 —— 高饱和对比撞色：柠檬黄 + 荧光橙 + 宝蓝 + 玫红 + 纯白边框 · 线条 —— 粗黑边框（3-5px），几何硬边，无渐变，干净利落 · 地标 —— 极简扁平化图标设计，带粗外描边，像贴纸/徽章风格 · 字体 —— 无衬线粗体，字号大胆，排版活泼倾斜，英文优先 · 装饰 —— 孟菲斯几何形（锯齿、圆点、斜线填充）、波普艺术网点 · 质感 —— 无纸张感，干净数字质感，局部加赛博荧光发光效果 · 整体感受 —— 像90年代潮流杂志拉页插图，大胆、前卫、充满视觉冲击力 ◆ 风格D｜水墨国风风 触发词：D / 国风 / 水墨 / 中式 / 古典 ───────────────────────────── 视觉语言： · 色调 —— 宣纸本白底 + 水墨深灰 + 朱砂红 + 松石绿 + 赤金点缀 · 线条 —— 中国传统工笔勾线，山水画皴法，线条有骨有肉 · 地标 —— 建筑用工笔白描风格，山川用水墨泼墨法，云纹祥云装饰 · 字体 —— 仿宋/楷体毛笔字，繁体字与篆书混排，印章红戳点睛 · 装饰 —— 祥云纹、鱼跃图、梅兰竹菊边框、铜钱图案、诗词题款 · 质感 —— 宣纸纤维肌理，墨色浓淡干湿变化，金箔点缀局部 · 整体感受 —— 像一幅融合山水地图的中式长卷，诗意、古典、气韵生动  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 【固定版式结构（所有风格通用）】 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ① 顶部横幅 · 主标题：「探索 {城市名}！」 · 英文副标：「Explore {City Name}!」 · 横幅造型随风格变化： A=彩色卷轴  B=羊皮卷轴  C=彩带色块  D=绸缎横幅 ② 主体地图（占画面60%） · 手绘该城市地形轮廓或行政分区 · 6-8处核心地标：红色图钉 + 地标插画 + 名称标注 · 当地特色动植物点缀分布 · 海洋/江河/湖泊用对应风格水体纹理填充 · 地形起伏（山地/平原）用对应风格表现  ③ 散布装饰元素 · 旅行三件套：复古飞机 + 行李箱 + 交通工具（当地特色） · 放大镜特写圆框：展示1处重点地标细节 · 罗盘/指南针：右上角或左下角 · 当地特色美食/文化符号：角落点缀 ④ 底部横幅 · 旅行标语：「{城市名}，等你来探险！」 · 英文版：「Adventure Awaits in {City Name}!」 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 【技术规格】 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 画幅比例：2:3 竖版（推荐 2000×3000px） 分辨率：4K 超高清，细节极度丰富 输出格式：整张完整海报，不分格，不留白边 构图密度：饱满充实，无大面积空白 中英双语：所有地名同时标注中文+英文 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 【{城市名} 专属内容指引】 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 请根据 {城市名} 自动提取并绘制： · 最具代表性的 6-8 处地标建筑或自然景观 · 当地最具辨识度的 2-3 种特色美食 · 当地标志性动物或吉祥物 · 传统文化符号或节日元素 · 主要交通工具（地铁/有轨电车/渡船等） · 地形特征（海岸线/山脉/河流/运河等） 目标城市：北京 画面风格：温暖童趣风",
+  "cat_hint": "海报封面",
+  "source": "daily-x",
+  "source_url": "https://x.com/GeekCatX/status/2050770412108456141",
+  "author": "@GeekCatX",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HHXMyaiaAAALMrz.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HHXMyaiaAAALMrz.jpg?name=orig",
+   "https://pbs.twimg.com/media/HHXMyaibYAEmUb2.jpg?name=orig",
+   "https://pbs.twimg.com/media/HHXMyajagAAV_rX.jpg?name=orig",
+   "https://pbs.twimg.com/media/HHXMyaiawAAI3wX.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "旅行地图",
+   "海报",
+   "模板"
+  ],
+  "likes": 142,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "把城市做成甜点微缩景观",
+  "body": "<instruction> Analyze Input Variable: Input A is a Major City or Landmark. Translate the city's architecture into Confectionery Textures: The Icon: The tallest landmark (e.g., Empire State, Eiffel Tower) is made of a crisp, baked texture (Waffle, Gingerbread, or Wafer).  The Skyline: Surrounding buildings are made of darker, solid sweets (Chocolate blocks, Brownies, or Layer Cake). The Landscape: Parks are Green Marzipan or Mint; Soil is Cocoa Powder; Rivers are Caramel or Ganache.  2. The \"Immutable\" Container (The Pass): Goal: A \"Chef's Table\" Plating Shot. The Surface: A textured Black Slate Serving Board or Dark Granite Slab. The Environment: A bustling, high-end commercial kitchen. Background: Heavily blurred (Bokeh) stainless steel counters, hanging copper pots, and tiled walls. The background must scream \"Michelin Star Kitchen.\"  3. The Composition (The Edible Diorama): Layout: A \"Work-in-Progress\" cityscape assembly. Details: Chocolate Architecture: Buildings must show \"bite\" textures or snapped edges, proving they are food. Garnish: Tiny sprigs of thyme or mint acting as \"trees\" in the parks. Debris: Artistic scattering of cocoa powder, crumb dust, and crushed nuts around the base of the buildings to simulate ground.  4. The Narrative Action (The Finishing Touch): The Hand: A human arm enters from the top or side, wearing a pristine White Chef's Coat and a Translucent Latex Glove. The Grip: The hand is delicately holding the \"Icon\" (Input A's landmark) between thumb and forefinger. The Moment: The chef is in the process of placing this final tower onto the slate to complete the city skyline.  5. Lighting & Atmosphere: Lighting:Heat Lamp / Pass Lighting. A warm, focused overhead light hitting the center of the plate, creating specular highlights on the chocolate and the chef's glove. Props: Plating tools (silver tweezers, palette knife) and small glass ramekins of sauce (caramel/coulis) sit out of focus in the foreground.  Output: ONE image, 1:1 Aspect Ratio, Macro Food Photography, Shallow Depth of Field, Delicious and Architectural. </instruction>",
+  "cat_hint": "插画艺术",
+  "source": "daily-x",
+  "source_url": "https://x.com/Gdgtify/status/2006200845457674427",
+  "author": "@Gdgtify",
+  "model": "Nano Banana",
+  "img": "https://pbs.twimg.com/media/G9d0GaGXEAEAyXv.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/G9d0GaGXEAEAyXv.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "城市",
+   "甜点",
+   "微缩景观"
+  ],
+  "likes": 47,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "越南清晨骑行者文艺短片",
+  "body": "SHOT 1 — 0–3s Live-action Vietnamese arthouse film. Animate exact reference: close side tracking of same adult cyclist pedaling RIGHT TO LEFT, grey wool sweater, charcoal trousers, brown leather shoes, weathered black roadster bicycle with silver bell, mudguards and rear rack. Branches sweep foreground, spokes turn naturally. Cool dawn in northern Vietnam. Organic 35mm grain, muted olive greens, warm cream highlights, soft halation, realistic motion blur. Real time, no slow motion. Bicycle chain and breeze, no music.  SHOT 2 — 3–5s Hard cut, low tracking close-up of same brown leather shoe turning the pedal on the same black roadster, grey trouser cuff moving with knee; narrow front wheel rolls through a shallow puddle on a village lane. Small natural spray, reflected green foliage. Direction right to left. Tactile 35mm film, soft overcast dawn, no glossy digital sharpening. Chain clicks, water sound.  SHOT 3 — 5–8s Hard cut to medium rear three-quarter tracking shot: same grey-sweater cyclist with short black hair rides away through a narrow lived-in northern Vietnamese village lane. Same black bicycle with rear rack, same grey trousers and brown shoes. Ochre plaster walls, aged wooden shutters, banana leaves; a resident sweeps their threshold. Gentle handheld movement, foreground doorway wipes frame. Soft humid light, olive and tobacco tones, 35mm grain. Natural street ambience, no dialogue or score.  SHOT 4 — 8–11s Hard cut, lateral wide shot: same grey-clad cyclist on same black roadster emerges from village trees onto a narrow raised paved path between flooded rice paddies, cycling right to left at ordinary pace. Camera tracks parallel behind foreground rice stems; wet fields reflect pale morning sky, limestone karsts visible ahead through mist. Physically grounded motion and perspective, natural greens, rich film shadows, subtle halation. Birds and breeze only.  SHOT 5 — 11–15s Hard cut to static cinematic wide from behind, framed by dark leaves: same cyclist in grey wool sweater and trousers rides away along the raised paddy path toward a small stone bridge beneath immense misty limestone peaks in northern Vietnam. Bicycle diminishes naturally, rice sways, a distant bird crosses. Quiet expansive final composition, real-time movement, textured 35mm negative, restrained warm highlights and misty olive palette. No titles, no logos, no music; wheels and rural dawn ambience.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-x",
+  "source_url": "https://x.com/magnific/status/2098121193849331778",
+  "author": "@magnific",
+  "model": "Kling",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2098121150681501696/vid/avc1/1920x1080/J7dqt3lbowcKw_Pq.mp4?tag=16",
+  "tags": [
+   "骑行",
+   "文艺片",
+   "清晨"
+  ],
+  "likes": 4,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "韩屋水墨瀑布变真水流",
+  "body": "A tall Korean ink-wash landscape scroll hangs against a warm plaster wall in a quiet hanok alcove. Painted misty mountains and a black pine surround one narrow painted waterfall. A shallow celadon basin rests directly below the scroll, already visible from the opening frame. The opening second reveals the striking ink waterfall gleaming faintly like liquid. Over the next three seconds only the waterfall's lower end gradually becomes a small continuous stream of real clear water, crossing the paper's lower edge and falling into the basin. For the remaining six seconds that stream keeps flowing from the same painted waterfall, producing contact splashes and expanding ripples; the basin's water level rises slightly without overflowing. The deliberate fantasy is only the painted waterfall producing real water: mountains, pine, paper borders and wall remain still and dry. Static full view of scroll and basin, warm side lighting, exquisite ink texture and glossy celadon, one continuous ten-second shot. No cuts, new objects or captions.  #Klingai",
+  "cat_hint": "特效转场",
+  "source": "daily-x",
+  "source_url": "https://x.com/opener_ai/status/2111666343447818617",
+  "author": "@opener_ai",
+  "model": "Kling",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2111662273332961280/vid/avc1/720x1280/Ic3WInBpCM_1f40b.mp4?tag=29",
+  "tags": [
+   "水墨",
+   "瀑布",
+   "液体"
+  ],
+  "likes": 4,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "日落可乐饮料电影广告",
+  "body": "An ultra-photorealistic, Hollywood-grade cinematic beverage commercial video shot in stunning 4K/8K HDR, premium \"Open Joy\" advertisement quality with warm sunset lighting throughout, flowing through nine seamlessly connected cinematic beats totaling approximately 18 seconds: opening (0-2s) with a sweeping establishing shot of a warm golden sunset over a dense city skyline, sun glowing low near the horizon between tall skyscrapers, camera performing a slow, cinematic lateral drift across the cityscape; transitioning (2-3.5s) into an extreme macro close-up of rich amber cola liquid splashing and rippling with glinting bubbles and droplets suspended mid-motion, warm backlight catching every droplet, camera holding a slow, tight macro push-in; flowing (3.5-5.5s) into the hero product reveal of a red-capped cola bottle standing prominently in sharp focus with a red-crate multi-pack of bottles blurred softly behind it, the glowing sunset visible on the horizon, camera performing a slow, confident push-in on the bottle's label; transitioning (5.5-7.5s) into a tight detail shot of the bottle's condensation-covered glass surface with the \"ORIGINAL TASTE\" label crisply visible, scattered ice cubes glistening around its base, warm bokeh lights sparkling in the background, camera holding a slow, elegant orbit around the bottle; flowing (7.5-10s) into a warm close-up of cola being poured from the bottle into a glass filled with ice, the liquid splashing and filling naturally with realistic fizzing bubbles, soft blurred figures visible in the background, camera performing a smooth, steady push-in on the pouring stream; transitioning (10-12s) into a joyful social scene of friends on a rooftop at sunset, clinking their cola bottles together in a toast, warm golden light wrapping around their smiling faces, camera performing a slow, graceful arc capturing the group's genuine connection; flowing (12-14.5s) into the hero shot of the cola bottle and its red multi-pack crate resting on a wet reflective surface scattered with ice, the sunset glowing warmly on the horizon behind, camera holding a slow, majestic pull-back revealing the full composition; transitioning (14.5-17s) into the brand finale shot of the bottle standing on the ice-scattered reflective surface beside the elegant white script logo and \"ORIGINAL TASTE\" text appearing cleanly against the sunset backdrop, camera holding a slow, steady final push-in; concluding (17-18s) with the closing end-frame lock of the bottle and the brand logo cleanly composed together against the sunset sky, camera settling into a completely static final hold for brand recall; throughout all nine beats, the bottle's red cap, red label, script logo, \"ORIGINAL TASTE\" text, condensation droplets, and rich cola color remain 100% consistent and identical, and any people appearing in the social-connection scene maintain stable facial identity and natural, non-exaggerated movement including genuine smiles, natural laughter, and relaxed toasting gestures, with perfect temporal consistency and stable object/identity lock in every frame; each transition is designed as a smooth cinematic crossfade or match-cut maintaining continuous warm visual rhythm and aspirational pacing; lighting throughout is warm, golden, and directional with rich amber, red, and gold tones from the sunset complementing the beverage's color, soft natural reflections on glass and liquid, and gentle rim lighting on all subjects; shot on a mix of 35mm, 50mm, and 100mm macro-style lenses with shallow depth of field, hyper-detailed textures on the condensation, bubbles, and ice, physically accurate liquid pouring and splash dynamics, realistic natural human movement in the social scene, film-quality subtle motion blur on pouring liquid and drifting bokeh lights, no morphing, no flickering, no warping, no distortion, no jitter, no artifacts, and no low-quality frames, resulting in a hyper-stable, premium production-value commercial sequence that feels like an authentic high-end global beverage brand advertisement rather than an AI-generated video with erratic movement.",
+  "cat_hint": "产品广告",
+  "source": "daily-x",
+  "source_url": "https://x.com/meAsifAi/status/2095044057227481349",
+  "author": "@meAsifAi",
+  "model": "Kling",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2094755965669134336/vid/avc1/1280x720/pKmHGS_hm9JXL-oX.mp4?tag=29",
+  "tags": [
+   "饮料广告",
+   "日落",
+   "产品"
+  ],
+  "likes": 7,
+  "lang": "en",
+  "kind": "video"
  }
 ]
