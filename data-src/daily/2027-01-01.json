@@ -2778,72 +2778,6 @@
   "kind": "image"
  },
  {
-  "title": "冰柠气泡饮料广告海报",
-  "body": "Drink advertising poster. Subject: a bottle of citrus sparkling water with orange slices and ice. Palette: orange yellow and ice blue. Product centered, surrounded by dynamic splashes and fresh ingredients; main title \"冰柠气泡\" (Iced Lemon Fizz) in a rounded handwritten font. Commercial photography mixed with a few hand-drawn lines, fresh and clear. Vertical 4:5, high detail, no watermark, no real brands or logos; only the text specified in this prompt may appear, and it must be clear and accurate.",
-  "cat_hint": "产品广告海报",
-  "source": "daily-web-promptkite",
-  "source_url": "https://promptkite.com/ja/gallery/g-b01-drink-01",
-  "author": "PromptKite",
-  "model": "GPT Image",
-  "img": "https://promptkite.com/static/assets/gallery/b01-drink-01.webp",
-  "imgs": [
-   "https://promptkite.com/static/assets/gallery/b01-drink-01.webp"
-  ],
-  "video": "",
-  "tags": [
-   "poster",
-   "drink",
-   "open-sample"
-  ],
-  "likes": 0,
-  "lang": "en",
-  "kind": "image"
- },
- {
-  "title": "高山湖泊黄金日出",
-  "body": "Breathtaking travel landscape photograph of an emerald alpine lake mirroring snowy peaks and pine forests, at sunrise with golden light washing the land and a peach-pink sky. Layered depth from foreground to horizon, natural colors, rich detail and a sense of quiet wonder. No text, no logos, no watermark. Vertical 4:5.",
-  "cat_hint": "风景",
-  "source": "daily-web-promptkite",
-  "source_url": "https://promptkite.com/ja/gallery/g-b02-landscape-01a",
-  "author": "PromptKite",
-  "model": "GPT Image",
-  "img": "https://promptkite.com/static/assets/gallery/b02-landscape-01a.webp",
-  "imgs": [
-   "https://promptkite.com/static/assets/gallery/b02-landscape-01a.webp"
-  ],
-  "video": "",
-  "tags": [
-   "landscape",
-   "travel",
-   "open-sample"
-  ],
-  "likes": 0,
-  "lang": "en",
-  "kind": "image"
- },
- {
-  "title": "金毛幼犬黄金逆光",
-  "body": "Charming animal photograph of a golden retriever puppy tilting its head with soft floppy ears, in golden evening backlight with glowing fur edges and a soft blurred background. Tack-sharp focus on the eyes, finely detailed fur or feathers, natural behavior and gentle storytelling. No text, no logos, no watermark. Vertical 4:5.",
-  "cat_hint": "动物",
-  "source": "daily-web-promptkite",
-  "source_url": "https://promptkite.com/ja/gallery/g-b02-animals-01a",
-  "author": "PromptKite",
-  "model": "GPT Image",
-  "img": "https://promptkite.com/static/assets/gallery/b02-animals-01a.webp",
-  "imgs": [
-   "https://promptkite.com/static/assets/gallery/b02-animals-01a.webp"
-  ],
-  "video": "",
-  "tags": [
-   "animal",
-   "dog",
-   "open-sample"
-  ],
-  "likes": 0,
-  "lang": "en",
-  "kind": "image"
- },
- {
   "title": "羊群中的未来机器人",
   "body": "A photorealistic wide shot of a peaceful flock of sheep grazing in a green field, and in the middle of them stands a sleek futuristic humanoid robot, perfectly still. Soft natural daylight, high realism, surreal contrast. high snowy mountain peak in the back, very beautiful landscape scene, play of shadow and light",
   "cat_hint": "超现实场景",
@@ -2904,48 +2838,6 @@
    "animal",
    "surreal",
    "showcase"
-  ],
-  "likes": 0,
-  "lang": "en",
-  "kind": "image"
- },
- {
-  "title": "宇航员猫凝望地球",
-  "body": "A realistic cat in a micro-spacesuit looking out at Earth from a spacecraft window.",
-  "cat_hint": "动物",
-  "source": "daily-web-spaceprompts",
-  "source_url": "https://spaceprompts.com/gallery#astronaut-cat-gazing-at-earth",
-  "author": "@spaceprompts_",
-  "model": "",
-  "img": "https://cdn.spaceprompts.com/images/2546/full/astronaut-cat-gazing-at-earth.webp",
-  "imgs": [
-   "https://cdn.spaceprompts.com/images/2546/full/astronaut-cat-gazing-at-earth.webp"
-  ],
-  "video": "",
-  "tags": [
-   "cat",
-   "astronaut"
-  ],
-  "likes": 0,
-  "lang": "en",
-  "kind": "image"
- },
- {
-  "title": "霓虹小巷遛猫",
-  "body": "A man and his cat on a neon-lit urban street at night.",
-  "cat_hint": "城市夜景",
-  "source": "daily-web-spaceprompts",
-  "source_url": "https://spaceprompts.com/gallery#neon-alley-walk-with-a-cat",
-  "author": "@spaceprompts_",
-  "model": "",
-  "img": "https://cdn.spaceprompts.com/images/2544/full/neon-alley-walk-with-a-cat.webp",
-  "imgs": [
-   "https://cdn.spaceprompts.com/images/2544/full/neon-alley-walk-with-a-cat.webp"
-  ],
-  "video": "",
-  "tags": [
-   "cat",
-   "neon"
   ],
   "likes": 0,
   "lang": "en",

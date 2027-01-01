@@ -7,7 +7,6 @@ GEO 类提示词不收录；做图/做视频类纯文本无图条目不上站（
 部署：Cloudflare Worker `prompt-site` + KV namespace `prompt-site-assets`
 （cc986acba44848b6bb3fa8fc8a9acf46），自定义域名 prompt.lyyhome.cv
 （Workers custom domain API 绑定，未改根域名 lyyhome.cv 的任何记录）。
-备用地址：https://prompt-site.504628394.workers.dev/
 站长 X：[@ailyy888](https://x.com/ailyy888)（页头右上角、页脚、/about/ 均有链接）
 GitHub：https://github.com/zaz52/prompt-site （页头右上角「GitHub 仓库」入口与页脚均有链接；
 站点代码 + 脚本 + 规范化数据；原始抓取与生成产物不入库，见 .gitignore。
@@ -139,6 +138,11 @@ https://popost.ai/?ref=vpgoItxx ，模板在 Popost 使用。页脚与 /about/ �
 - 每条必须有效果图；视频条目必须有预览图或可播视频。纯文本不上站（指每日搜集的做图/做视频类）。
 - 成人向/NSFW 过滤；每条保留作者与原帖链接（`source_url` 必填，管线会拒绝无链接的每日条目）。
 - 单日新增上限 **60 条**，质量优先，宁缺毋滥；同一作者单日最多 5 条防刷屏。
+- **整源不用登记（条款禁止，任何轮次都不要收，不要逐条精选绕过）**：
+  PromptKite（promptkite.com，条款禁止批量再分发成提示词库）、
+  SpacePrompts（spaceprompts.com，禁止聚合再发布）。
+  2027-01-01 曾误收 PromptKite 3 条、SpacePrompts 2 条，已删除；
+  对应 URL 保留在 `seen-urls.txt` 台账防重抓，后续发现同站条目直接跳过并登记台账。
 
 ### 搜集渠道
 
