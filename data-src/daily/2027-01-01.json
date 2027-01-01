@@ -8445,5 +8445,718 @@
   "likes": 11,
   "lang": "en",
   "kind": "video"
+ },
+ {
+  "title": "超逼真第一人称僵尸生存视频提示，适用于 Seedance 2.0",
+  "body": "超逼真的第一人称视角僵尸生存动作场景，电影级画质，4K，24fps，浅景深\n\n镜头：\n真实的第一人称视角，与眼睛齐平\n无 HUD，无 UI，无准星\n前景可见双手和武器，手持现代战术步枪\n未瞄准，无瞄准镜叠加\n自然的持握运镜，头部轻微晃动\n脚步、后坐力和呼吸引起的微小镜头抖动\n快速运镜，急转弯和快速目标追踪\n\n角色动作：\n逼真的人物动作\n移动和停止时，武器自然摆动\n射击时，后坐力受控但强烈\n呼吸动作轻微影响瞄准\n快速调整瞄准目标\n战术移动：冲刺、停止、扫射、压力下后退\n\n敌人（僵尸）：\n清晰可见的人形僵尸，灵感来自生化危机风格的生物\n腐烂的皮肤，破损的衣物，不自然的抽搐动作\n积极地接近玩家\n一些僵尸冲刺，另一些则不可预测地蹒跚而行\n近距离威胁，侵入个人空间\n\n战斗：\n玩家向接近的僵尸开火\n可见的击中反应（身体冲击、蹒跚、倒地）\n短促的枪声，而非持续扫射\n后坐力使武器略微向上推，然后恢复\n僵尸对射击做出动态反应\n\n环境：\n废弃医院或破败建筑内部\n黑暗的走廊，破损的墙壁，散落的碎片\n高细节纹理（血迹、污垢、裂缝）\n空气中漂浮的灰尘颗粒\n透过破损窗户射入的体积光束\n\n灯光：\n电影级，高对比度照明\n昏暗的环境，强烈的阴影\n闪烁的灯光或不稳定的光源\n开火时枪口火焰短暂照亮周围环境\n\n动作/节奏：\n快节奏的生存战斗\n持续扫描威胁\n僵尸突然从角落或黑暗中出现\n激烈的近距离遭遇\n攻击之间短暂的停顿\n\n效果：\n枪口火焰，枪声烟雾\n灰尘和碎片对移动和射击做出反应\n快速动作时细微的运动模糊\n景深在敌人和武器之间切换\n\n风格：\n超现实、电影级的僵尸生存恐怖\nAAA 游戏真实感，生化危机风格\n\n负面：\n无 HUD，无 UI，无文字，无第三人称视角，无卡通风格，无不真实的动画",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-seedance2studio",
+  "source_url": "https://seedance-2.studio/cases/3099-seedance-20",
+  "author": "@タナベ | 動画・音声生成AI解説",
+  "model": "Seedance 2.0",
+  "img": "https://avatars.moses.run/seedance-2-cases/3099/cover.jpg",
+  "imgs": [
+   "https://avatars.moses.run/seedance-2-cases/3099/cover.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "Seedance 2.0"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "video"
+ },
+ {
+  "title": "\"Demon Slayer\" Live-Action Movie Video Prompt",
+  "body": "【Style】Hollywood Live-Action Blockbuster, IMAX movie quality, 8K ultra-clear, Photorealistic, Dark Fantasy, Unreal Engine 5 realistic rendering, no anime feel.\n【Duration】15 seconds\n【Scene】Misty forest under moonlight, ground with moist soil and real fallen leaves.\n\n[00:00-00:05] Shot 1: Realistic Water FX.\n【Close-up】An Asian young swordsman (real actor with visible facial pores), wearing a green-black plaid rough fabric haori (clear fabric texture).\nAction: Holding a sword with both hands under moonlight, lowering his center of gravity.\nEffects: As he breathes, the blade does not show cartoon water flow, but instead concentrates **Hyper-realistic Fluid Simulation**, transparent and glowing high-pressure water flow. The water flow wraps around the real blade like a living dragon, water droplets splashing on the lens, refracting moonlight.\n\n[00:05-00:10] Shot 2: Lightning Plasma.\n【Medium/High-speed photography】Opposite is a blonde young swordsman (real hair flowing), wearing a yellow triangular textured outer coat.\nAction: Preparing for a draw cut, the mud beneath his feet explodes due to excessive force.\nEffects: **Real Plasma Arcs** burst in the air, not yellow cartoon lightning. The current pierces through the surrounding real trees, leaving burn marks.\n\n[00:10-00:15] Shot 3: Destiny Clash, Physics Collision.\n【Slow motion/Big explosion】Two people collide at high speed in the center of the frame.\nAction: Solid water flow great sword and lightning blade clash fiercely.\nEffects: No manga lines, only **real physical particle explosion**. Large amounts of water vapor, mud, broken tree branches, and dazzling electric sparks scatter in the air. The shockwave raises ripples of water around their feet. The image is extremely weighty and destructive.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-sjinn",
+  "source_url": "https://sjinn.ai/seedance-prompts",
+  "author": "SJinn",
+  "model": "Seedance 2.0",
+  "img": "https://customer-qs6wnyfuv0gcybzj.cloudflarestream.com/b68ef87baba667e396542bfb75bf8143/thumbnails/thumbnail.jpg",
+  "imgs": [
+   "https://customer-qs6wnyfuv0gcybzj.cloudflarestream.com/b68ef87baba667e396542bfb75bf8143/thumbnails/thumbnail.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "Seedance 2.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Ice and fire epic disaster action hint",
+  "body": "【Style】Epic Disaster Action, Live-Action VFX, Extreme Environments of Ice and Fire, Gritty Battle-Worn Visual Quality, High-Speed Photography, Realistic Physical Destruction. 【Duration】15 seconds 【Scene】The center of an island with permanently altered climate. On the left, an erupting volcano and flowing lava rivers; on the right, millennia-old glaciers and howling blizzards. In the middle, a steam-filled death zone. 【Characters (Humanized Description)】 Magma Admiral: Wearing a burnt dark-red suit, baseball cap, with a stern and resolute face, half of his body elementally transformed into scorching lava. Ice General: Wearing a frost-covered white vest, tall and languid, with breath that freezes into ice crystals. [00:00-00:05] Shot 1: Elemental Awakening and Environmental Reshaping. Wide-angle/Surrounding Shot. Two facing off. 【Magma Side】The ground beneath the Magma Admiral instantly melts into a boiling red lava pool, emitting billowing black smoke, and with a raised hand, a small volcano erupts behind him. 【Ice Side】The Ice General with one hand in his pocket, instantly spreads an ultra-fast freezing ice layer, turning the surging lava into black obsidian, with sharp ice shards instantly filling the air. [00:05-00:10] Shot 2: Ice and Fire Close Quarters Combat. Rapid Action Cuts. Intense close-range physical combat. 【Action Design】The Ice General instantly materializes a massive Ice Saber, striking at high speed. The Magma Admiral blocks with an elementally transformed Magma Fist. 【Physical Feedback】The ice blade strikes the lava fist, instantly vaporizing into high-pressure steam, accompanied by shattering ice fragments and sizzling lava droplets. Each collision triggers a small-scale steam explosion. [00:10-00:15] Shot 3: Fateful Ultimate Move Collision. Extreme Long Shot/Devastating Destruction. Both pull apart and simultaneously release ultimate moves. 【Visual Spectacle】A massive, roaring Magma Hellhound (Lava Giant Dog Form) charges towards the opponent; facing it, a gigantic Ice Bird (Blizzard Form) composed of countless ice blocks collides head-on. 【Ending】The two collide at the center of the frame, with extreme red-hot temperature and absolute zero blue-white color clashing. Instantly creating a super steam mushroom cloud connecting heaven and earth, with a massive shockwave simultaneously shattering the glaciers and volcano. The scene ends in white steam and energy flashes.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-sjinn",
+  "source_url": "https://sjinn.ai/seedance-prompts",
+  "author": "SJinn",
+  "model": "Seedance 2.0",
+  "img": "https://customer-qs6wnyfuv0gcybzj.cloudflarestream.com/7a723bf92d235861783936e0d0eac4ca/thumbnails/thumbnail.jpg",
+  "imgs": [
+   "https://customer-qs6wnyfuv0gcybzj.cloudflarestream.com/7a723bf92d235861783936e0d0eac4ca/thumbnails/thumbnail.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "Seedance 2.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "UGC ad prompt",
+  "body": "A 5-second UGC-style ad, 9:16. A woman in her twenties sits on her bed and holds a yellow lip balm tube up to her phone camera, smiling. Voice-over: \"I keep one of these in every bag.\" Handheld selfie framing, window daylight, a lived-in bedroom behind her. Natural skin, no filter, no captions.",
+  "cat_hint": "产品广告",
+  "source": "daily-web-vizoo",
+  "source_url": "https://vizoo.ai/prompts/ugc-ad",
+  "author": "VizooAI",
+  "model": "",
+  "img": "https://vizoo.ai/media/prompts/ugc-ad.jpg",
+  "imgs": [
+   "https://vizoo.ai/media/prompts/ugc-ad.jpg"
+  ],
+  "video": "https://vizoo.ai/media/prompts/ugc-ad.mp4",
+  "tags": [
+   "AI video"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Lo-fi loop video prompt",
+  "body": "A 5-second lo-fi loop, 16:9. A desk by a window at night: rain on the glass, a warm lamp, an open notebook, steam rising from a cup, a tabby cat asleep on the sill with its tail twitching. Soft 2D illustration, muted teal and amber, locked camera, the last frame matches the first. No text.",
+  "cat_hint": "角色表演",
+  "source": "daily-web-vizoo",
+  "source_url": "https://vizoo.ai/prompts/lofi-loop-video",
+  "author": "VizooAI",
+  "model": "",
+  "img": "https://vizoo.ai/media/prompts/lofi-loop-video.jpg",
+  "imgs": [
+   "https://vizoo.ai/media/prompts/lofi-loop-video.jpg"
+  ],
+  "video": "https://vizoo.ai/media/prompts/lofi-loop-video.mp4",
+  "tags": [
+   "AI video"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "The Penthouse Morning",
+  "body": "Vertical cinematic shot of a stylish young woman waking up in a luxury glass penthouse at sunrise, sheer curtains moving, city skyline and infinity pool outside, she walks to the window in a white robe, warm golden light, slow dolly-in, photorealistic, premium lifestyle vlog.",
+  "cat_hint": "人物口播",
+  "source": "daily-web-lumosaistudio",
+  "source_url": "https://lumosaistudio.com/en/prompts/penthouse-morning",
+  "author": "Lumos AI Studio",
+  "model": "",
+  "img": "https://lumosaistudio.com/inspirations/penthouse-morning.webp",
+  "imgs": [
+   "https://lumosaistudio.com/inspirations/penthouse-morning.webp"
+  ],
+  "video": "https://lumosaistudio.com/inspirations/penthouse-morning.mp4",
+  "tags": [
+   "AI video"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "City to Coast",
+  "body": "Vertical premium AI influencer video: a confident woman in a silk blouse and tailored trousers poses between glass skyscrapers, then a seamless cut to her in a white summer dress and straw hat on a sunny seaside terrace, consistent face, photorealistic, aspirational lifestyle content.",
+  "cat_hint": "人物口播",
+  "source": "daily-web-lumosaistudio",
+  "source_url": "https://lumosaistudio.com/en/prompts/city-to-coast",
+  "author": "Lumos AI Studio",
+  "model": "",
+  "img": "https://lumosaistudio.com/inspirations/city-to-coast.webp",
+  "imgs": [
+   "https://lumosaistudio.com/inspirations/city-to-coast.webp"
+  ],
+  "video": "https://lumosaistudio.com/inspirations/city-to-coast.mp4",
+  "tags": [
+   "AI video"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "The Mirror Room",
+  "body": "Vertical fashion video of an AI influencer in an infinite mirror room, reflections multiply as her outfit changes from gold to white to a violet evening gown, glossy studio lighting, smooth camera glide, photorealistic.",
+  "cat_hint": "人物口播",
+  "source": "daily-web-lumosaistudio",
+  "source_url": "https://lumosaistudio.com/en/prompts/mirror-room",
+  "author": "Lumos AI Studio",
+  "model": "",
+  "img": "https://lumosaistudio.com/inspirations/mirror-room.webp",
+  "imgs": [
+   "https://lumosaistudio.com/inspirations/mirror-room.webp"
+  ],
+  "video": "https://lumosaistudio.com/inspirations/mirror-room.mp4",
+  "tags": [
+   "AI video"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Pika 2.5 example - A surreal high-fashion full-figure portrait o",
+  "body": "A surreal high-fashion full-figure portrait of a striking model with short cropped spiky black hair, seated on the mossy overgrown limbs of a twisting sculptural branch in a mountain meadow under a vivid blue sky with puffy white clouds. She wears a chartreuse-green knit mini turtleness dress with matching long gloves, layered pearl necklaces, tall white knee socks and silver heeled shoes. Around her float oversized felted-wool flowers in coral, salmon and dusty pink on thorned vines. Clear silhouette, editorial and painterly, saturated and dreamlike. Warm analog film grade, lifted milky blacks, pigmented (not neon) midtones, fine 35mm grain and halation, premium retro-futurist creative-studio look. Square 1:1 composition. No text, no logos, no wordmarks, no watermarks.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-pikadev",
+  "source_url": "https://dev.pika.art/models/pika/pika-2.5/text-to-video/examples",
+  "author": "Pika",
+  "model": "Pika 2.5",
+  "img": "https://cdn.pika.art/v2/files/agent/c9462701-9ffa-4fd0-b485-d2cb9817d23d/b6cac0d4b2f3b1f6.jpg",
+  "imgs": [
+   "https://cdn.pika.art/v2/files/agent/c9462701-9ffa-4fd0-b485-d2cb9817d23d/b6cac0d4b2f3b1f6.jpg"
+  ],
+  "video": "https://cdn.pika.art/v2/media/media_137b16cf-09bc-4f17-a3f6-93a48c56a661/output.mp4",
+  "tags": [
+   "Pika 2.5"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Pika 2.5 example - A frozen mirror-still mountain lake reflectin",
+  "body": "A frozen mirror-still mountain lake reflecting jagged peaks at blue hour, minimal editorial, cool tones.",
+  "cat_hint": "风景场景",
+  "source": "daily-web-pikadev",
+  "source_url": "https://dev.pika.art/models/pika/pika-2.5/text-to-video/examples",
+  "author": "Pika",
+  "model": "Pika 2.5",
+  "img": "https://cdn.pika.art/v2/files/agent/93ad50d9-fe2b-4222-8d65-8d80fef6efc0/917b8e50fc6b6247.jpg",
+  "imgs": [
+   "https://cdn.pika.art/v2/files/agent/93ad50d9-fe2b-4222-8d65-8d80fef6efc0/917b8e50fc6b6247.jpg"
+  ],
+  "video": "https://cdn.pika.art/v2/media/uploads/a7112d4d-62ed-4a11-8dee-74e89c2ec037/d340fffbb9544701b226a0bb57d288b0.mp4",
+  "tags": [
+   "Pika 2.5"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Galaxy Hair",
+  "body": "Surreal digital portrait of a woman whose hair dissolves into a swirling galaxy of stars and nebulae, deep blues and purples, fine art illustration",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-picandprompt",
+  "source_url": "https://picandprompt.com/pics/galaxy-hair.html",
+  "author": "Pic and Prompt",
+  "model": "",
+  "img": "https://picandprompt.com/images/media-generation-pp-galaxy-portrait-0-0fa55ab7-a03c-413a-b868-4e1323b6a12e.webp",
+  "imgs": [
+   "https://picandprompt.com/images/media-generation-pp-galaxy-portrait-0-0fa55ab7-a03c-413a-b868-4e1323b6a12e.webp"
+  ],
+  "video": "",
+  "tags": [
+   "AI Art"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Neon Samurai",
+  "body": "A lone samurai standing in a rain-soaked neon Tokyo alley at night, katana at side, glowing signs reflected in puddles, cinematic cyberpunk photography",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-picandprompt",
+  "source_url": "https://picandprompt.com/pics/neon-samurai.html",
+  "author": "Pic and Prompt",
+  "model": "",
+  "img": "https://picandprompt.com/images/pp-neon-samurai.webp",
+  "imgs": [
+   "https://picandprompt.com/images/pp-neon-samurai.webp"
+  ],
+  "video": "",
+  "tags": [
+   "AI Art"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Sunken City",
+  "body": "Ancient underwater city with glowing bioluminescent coral towers, a diver swimming toward the light, rays of sun piercing deep blue water, epic fantasy digital art",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-picandprompt",
+  "source_url": "https://picandprompt.com/pics/sunken-city.html",
+  "author": "Pic and Prompt",
+  "model": "",
+  "img": "https://picandprompt.com/images/pp-underwater-city.webp",
+  "imgs": [
+   "https://picandprompt.com/images/pp-underwater-city.webp"
+  ],
+  "video": "",
+  "tags": [
+   "AI Art"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Luxury Perfume Advertisement",
+  "body": "An elegant black and gold perfume bottle standing on a polished marble pedestal, surrounded by floating golden particles and delicate black silk fabric, luxurious dark background, dramatic studio lighting, sophisticated reflections, high-end commercial product photography, premium advertising campaign aesthetic, 16:9 landscape, no text, no watermark.",
+  "cat_hint": "产品电商",
+  "source": "daily-web-prompix",
+  "source_url": "https://prompix.net/gallery/#featured-templates-luxury-perfume-advertisement",
+  "author": "Prompix",
+  "model": "Google Flow",
+  "img": "https://images.prompix.net/featured-templates/Perfume_bottle_on_marble_pedestal.webp",
+  "imgs": [
+   "https://images.prompix.net/featured-templates/Perfume_bottle_on_marble_pedestal.webp"
+  ],
+  "video": "",
+  "tags": [
+   "Prompix"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Enchanted Fantasy Forest",
+  "body": "A magical enchanted forest filled with glowing mushrooms, ancient giant trees, floating luminous butterflies, turquoise streams and a mysterious stone gateway, soft sunlight filtering through the canopy, dreamy atmosphere, cinematic fantasy environment, intricate natural details, immersive composition, 16:9 landscape, no text, no watermark.",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-prompix",
+  "source_url": "https://prompix.net/gallery/#featured-templates-enchanted-fantasy-forest",
+  "author": "Prompix",
+  "model": "Google Flow",
+  "img": "https://images.prompix.net/featured-templates/Magical_forest_with_glowing.webp",
+  "imgs": [
+   "https://images.prompix.net/featured-templates/Magical_forest_with_glowing.webp"
+  ],
+  "video": "",
+  "tags": [
+   "Prompix"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Astronaut Exploring an Alien Planet",
+  "body": "A lone astronaut exploring a mysterious alien planet, enormous Saturn-like rings dominating the sky, purple crystalline mountains, glowing blue terrain, distant stars and cosmic dust, epic cinematic scale, realistic spacesuit textures, dramatic science fiction concept art, volumetric lighting, 16:9 landscape, no text, no watermark.",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-prompix",
+  "source_url": "https://prompix.net/gallery/#featured-templates-astronaut-exploring-an-alien-planet",
+  "author": "Prompix",
+  "model": "Google Flow",
+  "img": "https://images.prompix.net/featured-templates/Astronaut_exploring_alien_planet.webp",
+  "imgs": [
+   "https://images.prompix.net/featured-templates/Astronaut_exploring_alien_planet.webp"
+  ],
+  "video": "",
+  "tags": [
+   "Prompix"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Recreate ad with different product",
+  "body": "Recreate this ad concept using my product instead of theirs. Keep the same mood, lighting, composition, and overall vibe. Remove all competitor branding.\nReplace the product with the one from my uploaded image and adapt all background elements, props, and surrounding textures to be visually relevant to my product’s brand, flavor profile, and aesthetic — not the original brand’s. Maintain photorealism and accurate product proportions.",
+  "cat_hint": "人像",
+  "source": "daily-github",
+  "source_url": "https://x.com/VibeMarketer_/status/1993757724564189225",
+  "author": "@VibeMarketer_",
+  "model": "Nano Banana 2",
+  "img": "https://raw.githubusercontent.com/ZizheRuan/awesome-nanobanana2/main/images/37_o.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "ZizheRuan/awesome-nanobanana2",
+   "Apache-2.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Change people on album cover",
+  "body": "Donald Trump, Sydney Sweeney, Elon Musk, and Steve Jobs walk across a pedestrian crossing like in the Beatles' Abbey Road photo,",
+  "cat_hint": "人像",
+  "source": "daily-github",
+  "source_url": "https://x.com/Parul_Gautam7/status/1992965275160019102",
+  "author": "@Parul_Gautam7",
+  "model": "Nano Banana 2",
+  "img": "https://raw.githubusercontent.com/ZizheRuan/awesome-nanobanana2/main/images/33_o.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "ZizheRuan/awesome-nanobanana2",
+   "Apache-2.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "ABC of Jobs Poster",
+  "body": "Create a colorful ‘ABC of Jobs’ poster for kids with cute illustrations for each letter A–Z. Bright colors, bold letters, simple details, clean layout",
+  "cat_hint": "信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/LamarMandrews/status/1998460480852291892",
+  "author": "@LamarMandrews",
+  "model": "Nano Banana Pro",
+  "img": "https://res.cloudinary.com/dv1xdafx2/image/upload/v1765339624/nbp-prompts/0eeed208821354b6dadff45005580379.png",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "cmd8/awesome-nano-banana-pro-prompts",
+   "CC0 1.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Daily Readiness Infographic",
+  "body": "Make a cute, minimalist 3D render “Daily readiness” infographic. Soft clay and ceramic textures. Import the current weather in SF and use my readiness stats. Recommend a workout and lunch",
+  "cat_hint": "信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/nbrichtova/status/1996991112662360263",
+  "author": "@nbrichtova",
+  "model": "Nano Banana Pro",
+  "img": "https://res.cloudinary.com/dv1xdafx2/image/upload/v1765336119/nbp-prompts/f49e790058c06b15c93793e121f7d1f3.png",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "cmd8/awesome-nano-banana-pro-prompts",
+   "CC0 1.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "K45-23 · 8s Seoul Penthouse Continuous FLF Drama (Plykit Lab Original)",
+  "body": "Smooth melancholic 8-second 16:9 Korean-cinema single-take transition interpolating seamlessly from the start frame (the man on the left and the woman on the right standing apart near the rain-streaked Seoul skyline window) to the exact end frame (the man gone, and the woman standing alone closer to center-left facing right toward the rain-streaked city lights, with the minimalist 'plykit.ai' magazine and black cup steady on the dark walnut side table in the lower-right foreground). [0.0s-3.0s] Slow deliberate cinematic camera drift slightly inward while raindrops stream down the floor-to-ceiling glass; the man turns quietly away and walks out of frame toward the shadowed left exit while the woman watches him leave in silence. [3.0s-5.6s] Once the man exits cleanly to the left, the woman steps slowly leftward toward center frame and turns right to face the rain-streaked glass, keeping the foreground 'plykit.ai' magazine, black cup, and room architecture rock-steady without distortion. [5.6s-8.0s] She settles quietly into stillness gazing out at the shimmering midnight Seoul skyline lights to match the exact end frame. Native audio: steady atmospheric rain pattering on tall glass windows, distant muted midnight city hum, soft footsteps fading away, and quiet room breath. Zero background music, zero subtitles.",
+  "cat_hint": "产品广告",
+  "source": "daily-github",
+  "source_url": "https://x.com/IamEmily2050/status/2131738668889247793",
+  "author": "@IamEmily2050",
+  "model": "Kling 4.5",
+  "img": "https://raw.githubusercontent.com/plykitai/awesome-kling-4-5-prompts/main/assets/previews/k45-23-preview.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "plykitai/awesome-kling-4-5-prompts",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Destroyed Futuristic City Sci-Fi Action",
+  "body": "Create a 45-second ultra-realistic Hollywood sci-fi action sequence set in a destroyed futuristic city. Cracked asphalt, burning vehicles, shattered glass, smoke, sparks, and falling debris create a dramatic battlefield atmosphere.\n\nCHARACTER: Use the adult Caucasian male from image1. Preserve 100% facial identity, hairstyle, and facial structure. His face is covered in dust and battle wounds. He wears a damaged brown high-neck shirt and dark trousers.\n\nARMOR: Advanced streamlined cobalt-blue mechanical armor with matte-black components, carbon-fiber textures, hydraulic joints, glowing blue circuits, and a circular chest reactor. The chest insignia must match image2 exactly. Maintain realistic adult male proportions.\n\nENEMIES: Aggressive grey-black hunting beasts with rough skin, metallic claws, and glowing eyes, attacking from multiple directions.\n\nACTION SEQUENCE:\n\n- 0–8s: The protagonist runs through the destroyed streets while beasts chase him. Blue armor modules fly toward him. Boots attach first, followed by leg armor. He jumps over an attacking beast.\n- 8–16s: Waist, hip, and abdominal armor assemble mechanically. He slides beneath a destroyed truck while avoiding enemy attacks.\n- 16–25s: Chest, back, and shoulder armor lock into position. He blocks a beast's claw attack, creating realistic metallic sparks. The chest reactor activates with glowing blue light.\n- 25–34s: Arm, elbow, forearm, and glove modules attach sequentially. Finally, the helmet seals around his head and the blue visor illuminates. The entire suit activates.\n- 34–41s: Several beasts charge. He blocks an attack, grabs one creature, and throws it into a burning vehicle, causing realistic destruction.\n- 41–45s: He delivers a powerful palm strike to another beast, sending it crashing onto the asphalt. He slides into a half-kneeling hero pose as flames rise behind him. Finish with a dramatic low-angle camera push toward his glowing helmet and chest reactor.\n\nVISUAL QUALITY: Photorealistic 4K, cinematic lighting, realistic physics, detailed mechanical movements, smooth camera transitions, natural motion blur, and Hollywood-level action choreography.\n\nSTRICT RULES: Exact facial identity from image1, exact insignia from image2, one protagonist only, progressive armor assembly, consistent armor design, no duplicated characters, no morphing, no magical effects, no subtitles.\n\nAUDIO: Epic sci-fi orchestral music, mechanical locking sounds, hydraulic movements, beast growls, metallic impacts, explosions, and realistic battle ambience.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/Goodmanprotocol/status/2132544359795146935",
+  "author": "@Goodmanprotocol",
+  "model": "Kling 4.5",
+  "img": "https://raw.githubusercontent.com/BeatAPI/awesome-kling-4-5-prompts/main/assets/readme-previews/destroyed-futuristic-city-scifi-battle.webp",
+  "imgs": [],
+  "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/destroyed-futuristic-city-scifi-battle/video-69f96febc730f108.webm",
+  "tags": [
+   "BeatAPI/awesome-kling-4-5-prompts",
+   "CC BY 4.0（文档；第三方提示词/媒体归原作者）"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Crimson Thunder: 2D Anime Fight",
+  "body": "TITLE: CRIMSON THUNDER\n\nDURATION: 45 seconds\nASPECT RATIO: 16:9\n\nPremium hand-drawn Japanese 2D action anime, theatrical animation quality, exceptional sakuga, intricate character designs, sharp expressive linework, dramatic cel shading, hand-painted environments and spectacular elemental effects.\n\nTwo warriors confront each other on the rooftop of an ancient Japanese fortress during a violent thunderstorm.\n\nThe first warrior is a young swordsman with messy black hair, a torn black kimono with crimson details and a katana surrounded by red lightning.\n\nHis opponent is a tall silver-haired female warrior wearing elegant white and indigo battle armor, wielding a long sword charged with blue electricity.\n\n0–7 SECONDS:\nExtreme close-ups of their eyes, rain dripping from their faces, fingers tightening around sword handles. The camera travels rapidly between them at ground level. Lightning illuminates the fortress. Both warriors suddenly disappear from their positions.\n\n7–17 SECONDS:\nExplosive high-speed sword combat across the rooftop. Rapid parries, spinning attacks, precise evasions and powerful counterattacks. Red and blue electrical trails follow every blade movement. Roof tiles explode into the air. Dynamic tracking shots, dramatic foreshortening, aggressive perspective changes and hand-drawn speed lines.\n\n17–27 SECONDS:\nThe female warrior launches her opponent into the air. He rotates backward, lands against a vertical tower wall and immediately pushes himself forward. Both collide above the fortress courtyard. The camera performs a spectacular orbit around their intersecting blades. Brief slow motion reveals individual raindrops suspended around them.\n\n27–38 SECONDS:\nBoth warriors unleash their elemental techniques. Crimson lightning forms a gigantic serpentine energy silhouette around the male warrior, while blue electricity expands into enormous luminous wings behind the female warrior. They accelerate toward each other, tearing through the rain. Abstract black-and-white impact frames, explosive color inversion and enormous concentric shockwaves.\n\n38–45 SECONDS:\nTheir swords collide in a devastating final impact. A gigantic electrical explosion illuminates the entire mountain landscape. Silence follows. The camera slowly approaches the two warriors standing back to back on the damaged rooftop, their swords lowered, electricity fading from their blades.\n\nVISUAL DIRECTION:\nAuthentic hand-drawn 2D anime throughout. Fluid full-body animation, expressive poses, spectacular sakuga choreography, detailed atmospheric backgrounds, strong silhouettes, cinematic composition, animated debris, smear frames and carefully timed impact frames.\n\nMaintain exact character designs, costumes, weapons and elemental colors throughout.\n\nOnly two characters. No dialogue, subtitles, logos or text. No photorealism, no 3D CGI appearance, no video game aesthetic.\n\nAUDIO:\nThunder, heavy rain, metallic sword clashes, electrical discharges, powerful cinematic Japanese percussion and orchestral action music synchronized with the choreography.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/Artedeingenio/status/2132758545770680358",
+  "author": "@Artedeingenio",
+  "model": "Kling 4.5",
+  "img": "https://raw.githubusercontent.com/BeatAPI/awesome-kling-4-5-prompts/main/assets/readme-previews/crimson-thunder-theatrical-anime-fight.webp",
+  "imgs": [],
+  "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/crimson-thunder-theatrical-anime-fight/video-309e9b1bc67b92a5.webm",
+  "tags": [
+   "BeatAPI/awesome-kling-4-5-prompts",
+   "CC BY 4.0（文档；第三方提示词/媒体归原作者）"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "红卫衣耳机滑板少年 3D 风格化动画",
+  "body": "Create a stunning, high-quality stylized 3D anime animation featuring a young boy with dark hair, wearing a vibrant red hoodie, headphones, dark trousers, and skateboarding shoes.\n\nSCENE & ACTION:\n\n0–8 seconds: The boy stands on his skateboard on a lively urban street during golden hour. He puts on his headphones, adjusts his hoodie, pushes off, and accelerates smoothly down the street.\n\n8–17 seconds: He confidently weaves through the street, passing graffiti-covered brick buildings, street art, parked cars, and pedestrians. His hoodie moves naturally with the wind as the camera follows him from behind and then transitions to a dynamic side-tracking shot.\n\n17–28 seconds: He approaches a staircase with a long metal handrail. He crouches, gains speed, and launches into the air, landing perfectly on the railing and performing an impressive extended skateboard grind. Sparks subtly fly as the board makes contact with the metal.\n\n28–37 seconds: He reaches the end of the railing, launches into a stylish aerial trick, performs a smooth mid-air board rotation, and lands perfectly on the pavement. Capture the landing in dramatic slow motion.\n\n37–45 seconds: He continues riding toward the sunset, passing colourful graffiti walls. The camera pulls back to reveal a beautiful city skyline glowing in golden light. He briefly looks toward the camera with a confident smile before skating into the distance.\n\nVISUAL STYLE: Beautiful stylized 3D anime, expressive character animation, detailed urban environments, vibrant colours, cinematic golden-hour lighting, realistic skateboard physics, smooth camera tracking, dynamic angles, fluid movement, and stunning environmental detail.\n\nCONTINUITY: Maintain the same character design, red hoodie, headphones, skateboard, and environment throughout. Natural body movement, accurate skateboard contact, no character morphing or duplicated limbs.\n\nAUDIO: Energetic upbeat hip-hop music, realistic skateboard wheels, pavement sounds, railing grind, and subtle city ambience.\n\nFINAL IMPRESSION: A visually spectacular anime skateboarding sequence that feels like a scene from a premium animated movie.",
+  "cat_hint": "电影 / 剧情",
+  "source": "daily-github",
+  "source_url": "https://x.com/Goodmanprotocol/status/2132907645254426916",
+  "author": "@Goodmanprotocol",
+  "model": "Kling",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2132907475179638784/img/Knuyvyhfz62VzbV7.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/amplify_video_thumb/2132907475179638784/img/Knuyvyhfz62VzbV7.jpg"
+  ],
+  "video": "https://github.com/genspark-ai/awesome-kling-4.5-prompts/releases/download/videos/kl-032.mp4",
+  "tags": [
+   "xianyu110/awesome-kling-prompts",
+   "MIT（上游逐条标注，提示词/图归原作者）"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Infographic Poster Explaining Rain Cycle",
+  "body": "Traditional still-life composition of modern electronic gadgets arranged on a simple table, similar to an art school drawing exam setup. The arrangement includes a smartphone, a pair of wireless earbuds in an open charging case, a smartwatch placed flat beside it, and a tablet slightly tilted against a small stand. The objects are carefully positioned for balanced composition, with overlapping forms and clear perspective. Soft directional studio lighting from one side creates gentle shadows and highlights, emphasizing shapes, edges, and reflections.\nThe background is plain and uncluttered, like a studio backdrop or classroom wall, with subtle tonal variation. The surface of the table is simple wood or neutral matte texture.\nStyle: hand-drawn pencil sketch with light watercolor shading or soft gouache wash. Focus on realism, proportion, and observation of form—like a school still-life drawing exercise. Clean linework, minimal color palette, and emphasis on structure, volume, and light-shadow study. No branding, no text, no people.",
+  "cat_hint": "插画",
+  "source": "daily-github",
+  "source_url": "https://github.com/tejasashinde/awesome-image-prompts#infographic-poster-explaining-rain-cycle",
+  "author": "tejasashinde",
+  "model": "",
+  "img": "https://raw.githubusercontent.com/tejasashinde/awesome-image-prompts/main/assets/painting_illustration_still_life_electronic_gadgets.png",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "tejasashinde/awesome-image-prompts",
+   "Apache-2.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Dragon rider soaring above floating alien jungle cliffs",
+  "body": "Create an 8-second photorealistic Hollywood fantasy movie scene inspired by the visual world of Avatar. A young blue-skinned humanoid warrior with long braided black hair, wearing tribal leather clothing, sits firmly on the back of a gigantic blue-and-orange dragon-like flying creature. The rider is clearly seated astride the creature's back, holding onto its body and riding it like a mount, not flying independently. The enormous creature spreads its powerful wings and launches from a towering cliff above a breathtaking alien jungle. The rider leans forward naturally as they soar into the open sky. Vast green forests, gigantic floating mountains, waterfalls, and misty valleys stretch far below. Camera: cinematic wide shot from behind, followed by a close side view showing the rider sitting securely on the creature's back and the creature's wings beating powerfully. Ultra-realistic CGI, Avatar-inspired alien environment, epic Hollywood cinematography, realistic anatomy, detailed scales and feathers, dramatic sunlight, natural motion blur, 4K, widescreen 16:9.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/zakiraicoder/status/2110185188747796530",
+  "author": "@zakiraicoder",
+  "model": "Veo 3.1 Lite",
+  "img": "https://raw.githubusercontent.com/freebeatfit/awesome-veo-3-prompts/main/previews/x-2110185188747796530.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "freebeatfit/awesome-veo-3-prompts",
+   "MIT（提示词/预览归原作者）"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "街拍紫发咖啡少女人像",
+  "body": "一位时尚的年轻女性站在现代极简咖啡店门口，手拿一杯插着红色吸管的塑料杯冰咖啡。她留着齐肩的薰衣草紫短发，戴黑色佩斯利印花头巾、小号椭圆黑色墨镜、银色圈形耳环和一条精致项链。身穿一件超大廓形、带醒目字体的黑白赛车风 polo 衫，搭配开衩黑色短裙。柔和自然日光，干净白色背景，浅景深，高端街头时尚摄影，自然抓拍姿势，超写实肤质，锐利对焦，专业单反，背景虚化，时尚大片风格，85mm 镜头，f/1.8，高分辨率，照片级写实。",
+  "cat_hint": "案例提示词",
+  "source": "daily-github",
+  "source_url": "https://github.com/Lizhizhiyi/awesome-ai-image-prompts/blob/main/data/prompt-image-index.json#example-366",
+  "author": "Lizhizhiyi",
+  "model": "gpt-image-2",
+  "img": "https://media.githubusercontent.com/media/Lizhizhiyi/awesome-ai-image-prompts/main/assets/66f669938211a2e3a4f4.png",
+  "imgs": [
+   "https://media.githubusercontent.com/media/Lizhizhiyi/awesome-ai-image-prompts/main/assets/66f669938211a2e3a4f4.png"
+  ],
+  "video": "",
+  "tags": [
+   "Lizhizhiyi/awesome-ai-image-prompts",
+   "CC BY-NC-SA 4.0"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "https://t.co/IOJOxHuStf make me an epic cinematic scroll site about this…",
+  "body": "https://t.co/IOJOxHuStf make me an epic cinematic scroll site about this futuristic car racing on a grand prix track, use this image , awred winning",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/AICre8dev/status/2095583829113098695",
+  "author": "@AICre8dev",
+  "model": "Seedance",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2095583596715089921/img/FM2mSXSSlL4_e_eM.jpg",
+  "imgs": [],
+  "video": "https://talented-lioness-5423.edgespark.app/api/public/media/seedance/videos/2095583829113098695.mp4",
+  "tags": [
+   "renoise-ai/awesome-seedance-prompts",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "いらすとや照片转绘",
+  "body": "将照片中的人物转换成いらすとや风格的日式卡通插画，保留原照片的人物数量、站位关系、动作姿势和整体构图，人物表情自然亲切，五官极简，黑色粗线条勾勒，圆润脸型，小点眼睛，简单鼻子和嘴巴，脸颊带淡淡粉色腮红，扁平化上色，低细节服装褶皱，色块干净，配色柔和明快，整体简洁可爱、温馨治愈、轻松日常的日本免费素材插画风，白色或浅色纯净背景，画面干净留白，无复杂光影，无真实皮肤纹理，无写实细节，像儿童教材或生活场景说明插图。",
+  "cat_hint": "avatar_redraw",
+  "source": "daily-github",
+  "source_url": "https://github.com/xigua222/prompt-gallery/blob/HEAD/projectnext/prompts.json#00011",
+  "author": "xigua222",
+  "model": "General",
+  "img": "https://raw.githubusercontent.com/xigua222/prompt-gallery/HEAD/public/images/00011.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "xigua222/prompt-gallery",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "Seedance实拍特效金属战甲空中组装变身15秒",
+  "body": "Style: 8K IMAX. Photorealistic — no 3D render, no game engine, no game-cutscene aesthetic. Cinematography: Emmanuel Lubezki × Roger Deakins. Lighting: Natural light only — contre-jour backlight, camera on shadow side, atmospheric haze throughout. Key light from sky and windows only. Color: 60:30:10 — dominant / secondary / accent. Camera: Physical cine lens. 180° shutter motion blur. Skin: Pore-level realism — vellus hair, asymmetric moles, capillary flush, pore-shadow matching on-set light. Acting: Hollywood — micro-pauses before reactions, precise eye-line, wet living eyes with catch-lights, visible breath and chest rise. Physics: Gravity and inertia respected — mass has real weight, correct contact shadows. No floating props. Composition: Rule of thirds + golden ratio. Every person moving from frame one. Continuity: Characters, props, environment identical across every cut. No identity drift. Technical: 24fps smooth motion. 8K detail. No jitter. Audio: Environmental SFX only. No music. No subtitles.  SUBJECT — <<<580cbf5c-4d9d-48b4-bd6d-ca414ac81650>>>, character matches input 100%, <<<d8cb3bc0-32c8-45bd-a5ea-13fa3c59fc7e>>> can in right hand. By end fully transformed into <<<13ce0872-5dbd-4f81-9d78-bb440b750841>>> — armor assembled mid-air, <<<13ce0872-5dbd-4f81-9d78-bb440b750841>>> matches input 100%. WB 6500K. EPIC transformation. MULTISHOT — fast cinematic cutting, escalating energy across the full 15s.  PRACTICAL VFX — In-camera, practical-effects approach: real metal armor pieces on rigs and wires, real interactive light, real haze and atmospheric particles, real sparks and lens artifacts. The armor assembles from FLYING PIECES OF METAL — solid hard-surface plates, panels and components — that streak in through the air and lock together onto his body, NOT from nano-particles, NOT digital dust. Think practical hero-suit pieces snapping into place with weight and impact, shot for real.  LOCATION — <<<781dadcd-7026-4651-a9a2-181c3fc22064>>> is a STYLE REFERENCE ONLY, not a fixed keyframe. Use it for look, mood, architecture and lighting — a deserted NYC-type avenue in hard midday sun. Seedance freely generates and extends the world; the character TRAVELS through space. Do not reproduce the reference frame 1:1. Keep all motion natural and believable — describe it broadly, real weight and gravity, no broken physics.  ACTION — SHOT 1 (0:00–0:02) — EXTREME CLOSE, chin to forehead. <<<580cbf5c-4d9d-48b4-bd6d-ca414ac81650>>> takes a deep pull from <<<d8cb3bc0-32c8-45bd-a5ea-13fa3c59fc7e>>>. Hard cut. SHOT 2 (0:02–0:03) — Same close framing. Can lowers, eyes snap open sharp and alert (natural, no glow), a wide genuine grin builds, deep inhale, chest rises. He is electric. Hard cut. SHOT 3 (0:03–0:05) — WIDE low. <<<580cbf5c-4d9d-48b4-bd6d-ca414ac81650>>> explodes forward into a sprint, same direction he was facing, straight down the avenue, dust kicking off the asphalt. Hard cut. SHOT 4 (0:05–0:06) — FPV DRONE chase shot flying fast right behind/over him as he sprints, swooping with the run, buildings rushing past. Building speed. Hard cut. SHOT 5 (0:06–0:07) — He plants and jumps — a strong athletic human leap, explosive but grounded, real arc and weight. Hard cut. SHOT 6 (0:07–0:09) — WIDE airborne, body in full motion at the apex. The transformation IGNITES — hard metal armor pieces streak in fast through the air from around him and begin slamming onto his body, sparks flying on each impact. Hard cut. SHOT 7 (0:09–0:10) — CLOSE on the torso: the chest plate and back plate fly in and CLAMP onto him with a heavy metallic impact, side panels locking around the ribs. Sparks and a flash of hard light. Hard cut. SHOT 8 (0:10–0:11) — CLOSE on an arm: pauldron, forearm gauntlet and hand plates streak in and SNAP into place one after another as the arm extends, metal hitting metal. Hard cut. SHOT 9 (0:11–0:12) — FPV DRONE whips around the airborne body in a fast orbit as the leg armor and shin plates lock on, capturing the full suit coming together from all sides mid-air. Hard cut. SHOT 10 (0:12–0:13) — TIGHT on the face: the helmet pieces fly in and assemble, visor descends and SLAMS shut with a sharp metallic CRACK, visor LED ignites blue. Hard cut. SHOT 11 (0:13–0:15) — WIDE. <<<13ce0872-5dbd-4f81-9d78-bb440b750841>>> lands hard in a crouch, both feet hitting the asphalt, dust ring bursting out, last plates settling. He rises, flexes his gauntleted fists, glances down at the chest plate. Muffled laugh from behind the sealed visor. Hard cut to black.  CAMERA — SUPER-DYNAMIC: mix of aggressive HANDHELD (strong operator shake, organic jitter, no stabilization) and fast FPV DRONE moves. Pronounced DUTCH ANGLE throughout, tilting harder as energy builds. Vary the angles for epic rhythm. SHOT 1: extreme close, hard dutch, violent micro-shake. SHOT 2: extreme close, dutch flips to the other side, jittery. SHOT 3: wide low, whip into the sprint, strong dutch. SHOT 4: FPV DRONE chasing the run, fast swoop, motion blur. SHOT 5: low, snap-tilt up tracking the launch, strong dutch. SHOT 6: fast handheld arc around the airborne body, hard dutch, catching the first pieces hit. SHOT 7: tight handheld on the torso, hard jolt on each plate impact. SHOT 8: handheld whip along the arm, shallow DoF on the snapping plates. SHOT 9: FPV DRONE fast orbit around the airborne body. SHOT 10: tight handheld push-in on the face, snap as the visor seals. SHOT 11: hard jolt on landing, then loose handheld breathing on the suit.  STYLE — Dominant: bleached asphalt grey and building canyon 60%. Secondary: navy/cream outfit becoming chrome armor 30%. Accent: grin, dust, sparks and hard chrome flashes on each plate impact, visor LED blue on landing 10%. WB 6500K. NO glowing eyes — eyes lit by natural sunlight only.  CONSTRAINTS — Cut to black at end. 16:9. MULTISHOT with hard cuts. Practical in-camera VFX feel — armor assembles from FLYING METAL PIECES that slam and lock onto him with weight and sparks, NOT nano-particles, NOT digital dust. NO slow-motion — full speed throughout, especially the transformation. Camera mixes super-dynamic handheld and FPV drone shots, always with strong dutch — NEVER static or locked. NO eye glow. <<<781dadcd-7026-4651-a9a2-181c3fc22064>>> is a style reference only — do NOT lock to the input frame. Keep motion natural with real weight and gravity. Grin must be established before the sprint begins.",
+  "cat_hint": "特效转场",
+  "source": "daily-x",
+  "source_url": "https://x.com/Sairah_0/status/2078002468856762522",
+  "author": "@Sairah_0",
+  "model": "Seedance",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2078002424799981568/vid/avc1/1024x576/0qatKzcH9zAM0r16.mp4?tag=29",
+  "tags": [],
+  "likes": 37,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "空中瑜伽V形柔韧姿势手机抓拍人像",
+  "body": "Create an extraordinarily photorealistic candid smartphone photograph of a beautiful adult woman performing an advanced aerial yoga flexibility pose inside a sunlit wooden studio.  Vertical 3:4 composition, extremely close frontal perspective, pronounced natural depth and authentic smartphone photography.  POSE AND BODY GEOMETRY — HIGHEST PRIORITY:  She maintains a suspended seated V-shaped flexibility pose, with her upper body reclining slightly backward against a wooden wall.  Her hips are noticeably closer to the camera than her shoulders.  Both legs are elevated extremely high, forming a moderately open, tall V shape.  Her knees are naturally bent approximately 15 degrees and positioned close to either side of her shoulders.  Her lower legs rise almost vertically toward the upper corners of the photograph.  Her feet extend partially beyond the TOP edge of the frame.  Her feet remain farther apart than her hands.  Both arms extend upward inside the V-shaped opening, partially concealed behind her elevated legs, with naturally relaxed, slightly bent elbows.  Her torso rotates subtly by approximately 10 degrees, creating a natural asymmetrical composition.  Her head tilts gently toward one shoulder.  Her face remains clearly visible between her elevated legs.  RED STRAP PLACEMENT — STRICT VISUAL REQUIREMENTS:  Exactly two separate, narrow, flat red aerial yoga straps.  Each hand grips one individual strap above her head.  Both straps descend independently from the upper edge of the photograph.  The image-left strap descends from the left hand diagonally outward toward the left knee.  The image-right strap descends from the right hand diagonally outward toward the right knee.  Each strap briefly overlaps the front of its corresponding leg near the knee, then disappears behind that same leg.  The visible portions of both straps end at knee level.  The two straps remain completely separate throughout the image.  The lower portion of the photograph remains free of external suspension equipment.  Both thighs remain visually unobstructed below the knee contact points.  CAMERA AND COMPOSITION:  Extremely close handheld smartphone photography from a low frontal position.  Approximately 55 centimeters away, angled slightly upward, natural 24mm wide-angle perspective.  Strong realistic perspective foreshortening and dimensional depth.  Her face occupies a prominent position near the upper center of the photograph.  Her body fills almost the entire frame with minimal surrounding empty space.  Slightly off-center composition, natural handheld framing.  CHARACTER AND OUTFIT PRESERVATION:  Preserve the exact original adult character identity, facial features, hairstyle, makeup, body proportions, costume design, fabric textures, accessories, gloves, hosiery and footwear from the supplied character reference.  Maintain all original clothing construction and decorative details.  Direct eye contact, slightly playful expression, relaxed lips and natural facial asymmetry. Realistic skin pores, subtle imperfections, natural skin folds and believable muscle tension.  ENVIRONMENT: Horizontal honey-colored wooden wall panels with visible natural pine grain and knots. Strong afternoon sunlight entering from the upper right, casting distinct diagonal shadows across her body and the wooden wall. Warm highlights, realistic ambient shadows, authentic unedited smartphone photography. NEGATIVE PROMPT:  U-shaped suspension belt, connected straps, continuous loop, hammock, pelvic harness, straps beneath hips, additional suspension equipment, crossed straps, excessive leg spread, horizontal splits, parallel legs, rigid elbows, perfectly symmetrical posing, fused limbs, duplicated arms, malformed feet, twisted joints, overhead photography, top-down view, distant camera, flat perspective, excessive background, costume redesign, identity drift, CGI, anime, plastic skin, beauty filter, text, watermark.",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/rexxarbpk/status/2138856955380678992",
+  "author": "@rexxarbpk",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/Ha6_Dk6WAAABRGg.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/Ha6_Dk6WAAABRGg.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 210,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "复古赛璐璐动画飞蛾裁缝与甲虫新娘",
+  "body": "Retro cel animation style, a bespectacled moth tailor caught nibbling the crescent-shaped hem of a velvet cape in a moonlit fitting room with a beetle bride waiting on a pincushion, hand-painted background, visible cel lines, muted plum and sage green palette, soft grain, gentle lighting, expressive character design, vintage animation frame aesthetic",
+  "cat_hint": "动漫二次元",
+  "source": "daily-x",
+  "source_url": "https://x.com/Diplomeme/status/2131321772717006900",
+  "author": "@Diplomeme",
+  "model": "Nano Banana",
+  "img": "https://pbs.twimg.com/media/HZP52Zxb0AAxoqU.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HZP52Zxb0AAxoqU.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZP52ZsbsAAV_XN.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZP52Zua0AAYD8E.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZP52ZraEAA9UyW.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 119,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "超写实折纸雕塑特写模板",
+  "body": "hyper-realistic close-up of a stunning origami sculpture of **[thing]** made from intricately folded paper, displayed on a minimalist wooden table, extremely detailed and precise paper folds, crisp edges, subtle shadows in every crease, realistic paper texture with visible fibers and slight translucency, soft natural window light casting gentle dramatic shadows that highlight the origami structure, elegant and artistic composition, clean background, masterpiece, ultra detailed, photorealistic paper art",
+  "cat_hint": "插画艺术",
+  "source": "daily-x",
+  "source_url": "https://x.com/ToshiArte/status/2036865701294858277",
+  "author": "@ToshiArte",
+  "model": "Nano Banana",
+  "img": "https://pbs.twimg.com/media/HERRqELW8AAuRwF.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HERRqELW8AAuRwF.jpg?name=orig",
+   "https://pbs.twimg.com/media/HERRqE2aYAAe5HP.jpg?name=orig",
+   "https://pbs.twimg.com/media/HERSSFoXUAA-qtj.jpg?name=orig",
+   "https://pbs.twimg.com/media/HERSWOwbUAAraGc.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 70,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Seedance重力横移城市接天空海洋10秒",
+  "body": "FORMAT: 10s / continuous camera drift / 1 invisible match cut  A crowded downtown street at golden hour. People walking normally.  Suddenly, gravity shifts sideways.  Pedestrians begin sliding along buildings while still walking naturally, as if unaware. Cars tilt and drive vertically along glass facades. A woman calmly sips coffee while standing sideways on a skyscraper wall.  CAMERA: Slow floating dolly that gradually rotates 90 degrees with the world, revealing the shift without cutting.  MATCH CUT: A man jumping across a gap → cut mid-air → becomes a diver entering an upside-down “sky ocean” above the city.  ACTION AFTER CUT: Fish swim between skyscrapers as clouds ripple like water.  STYLE: Hyperreal cinematic, soft golden light, long shadows, subtle lens bloom.  AUDIO: City ambience morphs into underwater muffled sound, distant whale-like echoes.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-x",
+  "source_url": "https://x.com/guicastellanos1/status/2042955657511313774",
+  "author": "@guicastellanos1",
+  "model": "Seedance",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2042955324923990016/vid/avc1/1470x630/0DLWTzUYxFS_a7Yq.mp4?tag=21",
+  "tags": [],
+  "likes": 42,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Veo3深海载人潜水器鲸落POV探索",
+  "body": "1 · Embody the viewer Cocooned in the one-person sub Hadal-1, you sink through black water toward a hadal trench at 9 800 m. The world outside your acrylic dome is a snowfall of marine snow; every hull creak feels like a whispered warning.  2 · Pure POV shot Viewport cam (f/1.6). Manipulator claws and a ring of cold LED lamps edge the frame; particulate drifts across the beams like stars in slow motion. A laser scale paints twin red dots on silt a few metres ahead; the seafloor ripples into view, matte and endless.  3 · Action & sensory rush You feather the thrusters—silt plumes spiral, then collapse. A cloud of amphipods bursts into blue biolum, winking out in your wake. Sonar pings—tunk… tunk…—return a long, soft silhouette; the sub shivers as a downslope current slides past, and the dome fogs at the edges before the defogger clears it.  4 · Quick insert / systems check HUD readouts: Depth 9 812 m · External P 981 bar · O₂ 3 h 14 m · Battery 61 % · CO₂ scrub 78 % · Hull integrity GREEN. Pitch −3°, roll +1°. Comms: acoustic link nominal. Manipulator A: sample vial loaded. External temp 1.6 °C. You trim ballast and arm the core sampler.  5 · Reveal & consequence The silt clears to reveal a whale-fall—a cathedral of bone, rib arcs half-buried and mantled in white bacterial mats. Hadal snailfish flicker like translucent flags between vertebrae while amphipods swarm the marrow shadows. You ease in, snip a mat sample—then the sub trembles as a micro-quake thrums the trench wall. Slope sediment slumps in a slow-motion avalanche. You pulse upward, riding your own silt cloud, deploy a strobe beacon on the site, and back away as the haze folds over the skeleton like a curtain.  6 · Style & delivery Ink-black hadal palette: cobalt lamp cones, chalk-white mats, glassy blues of biolum. Audio stack: distant sonar pings, thruster murmurs, gentle hull groans, soft particulate hiss on the dome. Capture 60 fps HFR, 2.39:1 anamorphic; natural vignetting only. Negative prompts: no third-person exterior shots, no artificial lens flares, no slow-mo ramps, no added film grain.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-x",
+  "source_url": "https://x.com/LudovicCreator/status/1960737851919777816",
+  "author": "@LudovicCreator",
+  "model": "Veo",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/ext_tw_video/1960737822547099648/pu/vid/avc1/1270x720/Pe3oj9evSeHEJoBf.mp4?tag=12",
+  "tags": [],
+  "likes": 66,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Kling元素武术姐妹对战雷电兽30秒",
+  "body": "Cinematic 30-second hyper-extreme elemental martial arts fight in an apocalyptic thunderstorm. Two sister warriors: fire sister with blazing orange gauntlets and roaring flame qi, storm sister with silver hair controlling violent wind, rain, and lightning. Versus a swarm of living lightning beasts that can only be wounded when the storm sister instantly encases their crystalline cores in dense frozen rain spheres, which the fire sister then detonates.  0-4s: Immediate mid-chaos hook. Extreme low-angle tracking shot already in the middle of the crumbling stone bridge. Lightning strikes explode around them as living lightning beasts lunge from both sides. Storm sister snaps her hands, rain instantly compressing into glowing blue frozen orbs that trap two beasts; fire sister punches through them in the same second, creating massive steam-and-electric explosions. Debris and rain fly toward camera. Volumetric lightning, heavy rain streaks, high contrast.  4-14s: Relentless high-density combat. Camera does aggressive 360 orbits and impact slow-motions. Sisters sprint and flip along the cracking bridge. Storm sister creates multiple frozen rain cages in rapid succession; fire sister chain-detonates them with flaming elbows and kicks, sending electric shards and steam blasts outward. Beasts discharge chain lightning that the sisters redirect into hybrid fire-lightning strikes. Bridge stones shatter and fly. Extreme particle density: rain, ice, fire, steam, sparks, motion blur, anamorphic flares.  14-21s: Bridge collapses. Sisters and beasts plummet through the storm. Storm sister blasts wind to control their fall. A colossal thunder wyrm the size of a city block erupts from the clouds below, its rocky back thrashing violently with glowing electric veins. They slam onto its moving spine as it banks hard and rolls, trying to throw them off.  21-30s: Fight continues on the thrashing wyrm’s back at massive scale. Camera crashes from wide to extreme close. Sisters use the wyrm’s violent banking and the storm sister’s wind for impossible momentum, sprinting up its spine while it tries to buck them. Storm sister encases a large beast in a giant frozen rain shell; fire sister leaps with a full spinning flaming kick that detonates it as the wyrm suddenly dives. Final freeze-frame: both sisters locked in mid-air combat pose on the wyrm’s back, one beast exploding in steam and lightning directly behind them, the wyrm’s massive head turning with jaws open, lightning illuminating their determined faces against the raging storm. Pure visual, no text.  Style: Hyper-realistic cinematic 8K, apocalyptic volumetric storm lighting, extreme elemental VFX density, violent realistic physics, dynamic anamorphic camera, high-motion intensity optimized for viral short-form.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-x",
+  "source_url": "https://x.com/Moneychin1990/status/2130496331118719341",
+  "author": "@Moneychin1990",
+  "model": "可灵",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2130496283395969024/vid/avc1/1920x1080/NcrNp4ph5XXBd5aL.mp4?tag=29",
+  "tags": [],
+  "likes": 9,
+  "lang": "zh",
+  "kind": "video"
+ },
+ {
+  "title": "花开山坡麦秆帽白裙夏日人像",
+  "body": "【画像生成プロンプト】  主題： 花咲く坂と麦わら帽子  主体： 20代の成人女性。長身の全身が右寄りを大きく占め、長い脚が画面下へ伸びる。胴体は右を向く側面寄りで、顔だけ肩越しにカメラへ振り向く。  人物・表情： 小さめの卵形顔、細く絞られた顎、横長の茶色い瞳、細めの眉、小さな鼻、薄く開いた桃色の唇。落ち着いた直視。胸下へ届く長いライトブラウンの波打つ髪、薄い前髪。日差しで髪の縁が明るい。明るいニュートラルな肌。肩と脚に強い白い直射光、頬には柔らかな淡い桃色。  服装・ポーズ： 白い細肩紐の短いワンピース。胴に横の細かな段、裾は重なるカットワークレースと長短差。白いくしゅっとした靴下と白ハイカットスニーカー。手前の腕は体側を長く下ろし、白リボン付き麦わら帽子を太腿の横で持つ。反対の腕は胴体の後ろに隠れる。脚は近い側が手前へ出て靴が大きい。  背景・光： 石畳の坂を下方左奥へ見下ろす背景。右に石壁と木扉、上に緑葉とピンクの花。左の青空に電線・街灯、遠くに海と街。  構図・カメラ： 縦2対3。地面近くから極端に低く見上げる側面三四分の一。頭上に空間、靴まで入る全身。手前の靴と脚が強く拡大され、坂の奥が収束する。  質感・スタイル： 明るく鮮やかな夏の写真調。青空・緑・白の明快な色。石と帽子の網目は細かく、肌はなめらかで影の境界は柔らかい。",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/CyberTotal2026/status/2127133244390863217",
+  "author": "@CyberTotal2026",
+  "model": "",
+  "img": "https://pbs.twimg.com/media/HYN2MRCbYAAyKAv.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HYN2MRCbYAAyKAv.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 48,
+  "lang": "ja",
+  "kind": "image"
  }
 ]
