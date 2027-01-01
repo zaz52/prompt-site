@@ -2050,5 +2050,731 @@
   "likes": 131,
   "lang": "en",
   "kind": "image"
+ },
+ {
+  "title": "发光蘑菇微距",
+  "body": "Cinematic macro shot of a bioluminescent mushroom in a dark forest, 8k resolution, photorealistic.",
+  "cat_hint": "风景建筑",
+  "source": "daily-web-flux3",
+  "source_url": "https://flux3.site/gallery",
+  "author": "Flux3.site",
+  "model": "Flux",
+  "img": "https://cdn.flux3.site/2026-07-24/flux3-showcase-01-01.webp",
+  "imgs": [
+   "https://cdn.flux3.site/2026-07-24/flux3-showcase-01-01.webp"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "墨镜金毛时尚照",
+  "body": "A stylish golden retriever wearing mirrored aviator sunglasses, vivid colours, editorial fashion photography.",
+  "cat_hint": "人像写真",
+  "source": "daily-web-flux3",
+  "source_url": "https://flux3.site/gallery",
+  "author": "Flux3.site",
+  "model": "Flux",
+  "img": "https://cdn.flux3.site/2026-07-24/flux3-showcase-02-01.webp",
+  "imgs": [
+   "https://cdn.flux3.site/2026-07-24/flux3-showcase-02-01.webp"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "等距3D客厅",
+  "body": "Isometric 3D render of a cosy modern living room with a glowing fireplace, soft pastel lighting.",
+  "cat_hint": "风景建筑",
+  "source": "daily-web-flux3",
+  "source_url": "https://flux3.site/gallery",
+  "author": "Flux3.site",
+  "model": "Flux",
+  "img": "https://cdn.flux3.site/2026-07-24/flux3-showcase-03-01.webp",
+  "imgs": [
+   "https://cdn.flux3.site/2026-07-24/flux3-showcase-03-01.webp"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Impossible Architecture",
+  "body": "Interior of a Gothic cathedral library where the bookcases form a single continuous Möbius strip, twisting upward through vaulted ceilings and rose-window light. Dark oak shelves holding thousands of leather-bound volumes, brass ladders spiraling along the impossible curve. A lone reader in a long coat walks the strip, small against the scale. Dramatic god-rays through stained glass, amber candles flickering, shot wide at 14mm with deep focus.",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-seedreamv5",
+  "source_url": "https://seedreamv5.com/seedream-5/prompts",
+  "author": "SeedreamV5.com",
+  "model": "Seedream",
+  "img": "https://aws.seedreamv5.com/prompts/seedream-5/impossible-architecture/mobius-library.jpg",
+  "imgs": [
+   "https://aws.seedreamv5.com/prompts/seedream-5/impossible-architecture/mobius-library.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Micro Worlds",
+  "body": "Extreme macro shot: a formal Japanese tea ceremony held on a single green clover leaf. A small beetle in a miniature navy kimono sits across from a seven-spot ladybug on an opposing moss cushion, between them a perfectly sized matcha bowl whisked with bamboo chasen. Tiny folded origami-paper napkins. Morning dew catching sunlight, soft bokeh of garden beyond, 100mm macro lens, focus-stacked, crisp detail on the insects' compound eyes and wing casings.",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-seedreamv5",
+  "source_url": "https://seedreamv5.com/seedream-5/prompts",
+  "author": "SeedreamV5.com",
+  "model": "Seedream",
+  "img": "https://aws.seedreamv5.com/prompts/seedream-5/micro-worlds/insect-tea-ceremony.jpg",
+  "imgs": [
+   "https://aws.seedreamv5.com/prompts/seedream-5/micro-worlds/insect-tea-ceremony.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Pet Presidents",
+  "body": "A Pembroke Welsh corgi wearing a perfectly tailored navy wool suit, white shirt, and red silk tie, seated behind the Resolute Desk in a faithfully recreated Oval Office. Paws folded on a leather document folder, presidential pose, American flag and Seal of the President visible behind. Warm late-afternoon window light, dignified composition, shot at 85mm f/2, soft skin-and-fur texture detail, convincing tailored clothing drape on the short-legged frame.",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-seedreamv5",
+  "source_url": "https://seedreamv5.com/seedream-5/prompts",
+  "author": "SeedreamV5.com",
+  "model": "Seedream",
+  "img": "https://aws.seedreamv5.com/prompts/seedream-5/pet-presidents/corgi-oval-office.jpg",
+  "imgs": [
+   "https://aws.seedreamv5.com/prompts/seedream-5/pet-presidents/corgi-oval-office.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "超现实花田梦境",
+  "body": "A young South Asian man in his early 20s standing in an endless field of vivid magenta and crimson cosmos flowers, waist-up framing capturing his torso and outstretched right hand with fingers spread wide, three large Monarch butterflies landing on his fingertips and palm with wings at different angles. Wearing an oversized cream linen shirt with rolled sleeves, deep navy relaxed cargo trousers visible at the waist, a rust-brown corduroy bucket hat casting a soft shadow on his forehead, thin gold chain necklace glinting, small silver hoop earring. Gazing upward to the left with a gentle contemplative expression, lips slightly parted. Epic sky packed with colossal volumetric amber and rose-pink clouds churning in slow motion, a luminous double rainbow arching from horizon to horizon in accurate color ordering. Dozens more Monarch butterflies drift around his shoulders in randomized natural positions — some close with sharp wing detail, some distant and soft. Late golden-hour lighting casting everything in honeyed warmth, long shadows trailing through the flower stems, a shaft of golden light cutting diagonally through the clouds directly onto his hand. Cinematic color grade with lifted shadows and warm midtone push. Ultra-detailed — individual petal textures, butterfly wing venation, linen fabric weave visible. Surreal yet emotionally grounded. Photorealistic rendering blended with subtle painterly diffusion at the edges. 8K. Natural skin texture with subtle pores and micro-imperfections, organic asymmetry in features. --ar 4:5",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-getbetterprompts",
+  "source_url": "https://getbetterprompts.com/en/prompts/image/p/ref-11",
+  "author": "GetBetterPrompts",
+  "model": "Midjourney",
+  "img": "https://getbetterprompts.com/gallery/thumb/carousel-ref-11-s1.webp",
+  "imgs": [
+   "https://getbetterprompts.com/gallery/thumb/carousel-ref-11-s1.webp"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "活力贴纸风人像插画",
+  "body": "A high-resolution highly detailed 2D digital illustration rendered in a vibrant sticker art style with bold outlines and saturated colors throughout. Soft even lighting illuminates a centered medium portrait of a young woman with long dark wavy hair that cascades past her shoulders with natural volume and movement. She wears a cozy ribbed coral-pink sweater with visible knit texture and relaxed-fit indigo denim jeans, sitting casually on a simple wooden stool with one leg crossed over the other in a relaxed pose, her chin resting on one hand with a warm confident smile. Her entire figure is outlined with a thick white sticker-like border that separates her cleanly from the background, giving her the appearance of a premium die-cut vinyl sticker. The background features a torn paper effect with ragged edges revealing a bright rainbow gradient beneath that shifts from warm magenta through golden yellow to cool cyan and emerald green. Scattered playfully around her are cute hand-drawn doodle stickers including a smiling cloud with rosy cheeks, outlined hearts in various sizes, five-pointed stars with tiny sparkle lines, jagged lightning bolts, steaming coffee cups, and a bold text cutout in blocky lettering reading GOOD VIBES. The overall mood is cheerful, youthful, and energetic. Ultra-high resolution with crisp clean edges, smooth color gradients, and consistent line weight throughout. --ar 4:5",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-getbetterprompts",
+  "source_url": "https://getbetterprompts.com/en/prompts/image/p/gallery-illustration-15",
+  "author": "GetBetterPrompts",
+  "model": "Midjourney",
+  "img": "https://getbetterprompts.com/gallery/thumb/carousel-gallery-illustration-15-s1.webp",
+  "imgs": [
+   "https://getbetterprompts.com/gallery/thumb/carousel-gallery-illustration-15-s1.webp"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "海岸渔港彩色渔船",
+  "body": "A realistic image of a beautiful coastal port in a vibrant tropical city. Several traditional wooden fishing boats in vivid colors — vermilion red, crisp white, and deep cobalt blue — float gently on turquoise-green sea water that is remarkably clear and bright. The boats show weathered character — visible wood grain, painted hulls with honest wear, coiled ropes on decks. In the background, a steep hillside rises from the waterfront, densely covered with a historic settlement of tightly packed colorful houses in a rainbow of warm and cool tones — terracotta, sunny yellow, seafoam green, lavender — stacked in irregular layers following the natural terrain. Beyond the settlement, modern glass and steel skyscrapers rise tall, creating a dramatic old-and-new juxtaposition. The sky is vivid cerulean blue with thin wispy white clouds. Soft morning sunlight bathes the entire scene in warm gentle illumination, creating long shadows adding depth to the hillside structures and sparkle highlights across the water surface. High-resolution photorealistic quality with sharp detail from foreground boats through mid-ground settlement to distant skyline. --ar 4:5",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-getbetterprompts",
+  "source_url": "https://getbetterprompts.com/en/prompts/image/p/gallery-architecture-interior-4",
+  "author": "GetBetterPrompts",
+  "model": "Midjourney",
+  "img": "https://getbetterprompts.com/gallery/thumb/carousel-gallery-architecture-interior-4-s1.webp",
+  "imgs": [
+   "https://getbetterprompts.com/gallery/thumb/carousel-gallery-architecture-interior-4-s1.webp"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "咖啡师萃取浓缩",
+  "body": "Shot on 50mm, shallow depth of field, warm morning light. A barista pulls espresso. Steam rises into a beam of sunlight. Soft jazz plays.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-createvideoai",
+  "source_url": "https://createvideoai.app/prompts",
+  "author": "CreateVideoAI",
+  "model": "Google Veo 3.1",
+  "img": "https://i.ytimg.com/vi/dD4i3HpGASk/hqdefault.jpg",
+  "imgs": [
+   "https://i.ytimg.com/vi/dD4i3HpGASk/hqdefault.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "企鹅走向雪山",
+  "body": "A penguin walks away from the camera, towards a large snowy mountaintop in the distance. Soft overcast light.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-createvideoai",
+  "source_url": "https://createvideoai.app/prompts",
+  "author": "CreateVideoAI",
+  "model": "Hailuo",
+  "img": "https://i.ytimg.com/vi/ZwAIpz6dC30/hqdefault.jpg",
+  "imgs": [
+   "https://i.ytimg.com/vi/ZwAIpz6dC30/hqdefault.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "乐高丛林变色龙",
+  "body": "A dense, verdant jungle world made up of small lego-like pieces. We see a rainbow chameleon running through the 3D world. Camera tracks alongside.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-createvideoai",
+  "source_url": "https://createvideoai.app/prompts",
+  "author": "CreateVideoAI",
+  "model": "Kling 3.0",
+  "img": "https://i.ytimg.com/vi/Dt83vV57mH4/hqdefault.jpg",
+  "imgs": [
+   "https://i.ytimg.com/vi/Dt83vV57mH4/hqdefault.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "辣味夜市美食立牌",
+  "body": "レストランのスタンド、特に不規則な形状のディスプレイボード用に、新しいおすすめ、シグネチャー製品、食事のお得な情報、またはブランドイベントを宣伝するための高度に完成されたデザインを生成します。スタンドは、レストランの内部、ショッピングモールの背景、ガラスのドア、テーブル、椅子、壁、人物、地面の視点などの環境的文脈なしに、純粋な白い背景に完全な切り抜き製品ディスプレイとして提示される必要があります。スタンドは、その完全な不規則な輪郭と明確に露出したベースで完全に表示され、すぐに使用できる店舗資材、デザイン提案、またはEコマース製品ディスプレイのように見える必要があります。 ブランド名：'Spice Haven' メインタイトル：'FLAVOR EXPLOSION!' サブタイトル：'Taste the Heat' サポートフレーズ：'Bold & Spicy' | 'Fresh Ingredients' | 'Unforgettable Taste' テーマ：スパイシーナイトマーケットスタイル メインカラー：燃えるような赤 アクセントカラー：深みのあるオレンジ ハイライトカラー：ゴールデンイエロー 製品内容： メイン製品：Spicy Shrimp Noodles サイド製品1：Crispy Spring Rolls サイド製品2：Garlic Edamame サイド製品3：Chili Oil Wontons サイド製品4：Mango Sticky Rice 追加製品：Iced Lemon Tea セールスポイント： 'Authentic Recipe' 'Hand-Pulled Noodles' 'Premium Shrimp' 'Freshly Prepared Daily' 'Perfectly Spiced' 'Limited Time Offer' プロモーション情報： 'Special Combo Deal: $12.99' 'Add a Drink for $1.00' 'Available for Dine-in & Takeout' ビジュアルスタイルの要件： 全体的なスタイルは「商業的なコンバージョン指向のビジュアル + 店舗POP不規則スタンド」である必要があります。食欲をそそる魅力、情報の読みやすさ、商業的実現可能性、店舗資材感、および不規則な輪郭を強調します。ミニマリストな雑誌のポスター、Eコマースの詳細ページ、または純粋にフラットなイラストポスターは避けてください。 食品のプレゼンテーション要件： すべての食品は、リアルな商業食品写真の品質である必要があります：クリアで本物らしく、目に見える食材の質感、ソース、油、湯気、層があること。刻んだネギ、唐辛子フレーク、チーズ、ハーブ、野菜、果物、エビ、肉の塊などの豊かな詳細を含めます。メインディッシュは平らではなく、満腹感があり、絶対的に食欲をそそるように見える必要があります。過度なイラスト、漫画化、または低品質のコラージュは避けてください。 レイアウトと情報階層： スタンドの読み順は、メインタイトル → メイン製品 → サイド製品 → セールスポイント → 価格/活動情報である必要があります。情報は豊富であっても、明確な階層を持つ必要があります：メインタイトルが最も大きく、メインディッシュが次に大きく、サイドディッシュがわずかに小さく、セールスポイントがさらに小さく、下部のプロモーションは明確で目を引くようにします。 構成構造： 垂直方向、中央に焦点を当て、明確な情報レイヤー化： 1. 上部エリア：非常に大きなメインタイトルが特徴です。タイトルは目を引く、インパクトがあり、レストランのPOPポスターのような雰囲気である必要があります。フォントは太字、手書き、ポスター風、またはトレンディなものでも構いませんが、明確で読みやすい必要があります。タイトルが主要な視覚的焦点です。 2. 中央コアエリア：最大のメイン製品を中央のビジュアルとして表示します。メインディッシュは最も大きく、最も豊富で、最も魅力的である必要があり、食欲を強調します。メインディッシュの周りに2〜5個のサイド製品を配置して、豊かな製品の組み合わせを作成し、明確な前後レイヤー化と明確な主要要素と二次要素を持たせます。 3. 周囲の情報エリア：メインディッシュとサイド製品の周りに、いくつかのラベル要素、推奨タグ、ステッカーフレーム、手書きの矢印、セールスポイントの説明、小さなタイトル、吹き出しタグを追加して、「レストランのプロモーション資料」の視覚的特徴を与えます。階層的な制御を維持し、「活気があるが混沌としていない」ことを確認します。 4. 下部のプロモーションエリア：下部には、価格情報、食事のお得な情報、活動情報、または新製品の試食情報を含めます。価格の数字は比較的目立つように、読みやすく、明確である必要があります。デフォルトではQRコードは含めません。 出力要件： 以下の条件を満たす高解像度でクリアな、商業的に完成した不規則なスタンドデザインを生成します：白い背景、完全な不規則な輪郭、完全なベース、スタンド自体のみが表示され、実際のシーン環境なし、人物なし、店舗の背景なし、デフォルトでQRコードなし。シリーズケースの表示、デザイン提案、ソーシャルメディアへの公開、テンプレートの再利用に適しています。 画像内のすべての表示テキストは英語のみである必要があります。非英語のラベル、見出し、キャプション、注釈はすべて自然な英語に翻訳してください。バイリンガルテキストや非英語の文字はレンダリングしないでください。完全な構成とすべてのラベルをトリミングせずに保持してください。\n\nモデルopenai/gpt-image-2\n\nプロバイダーopenrouter\n\nアスペクト比3:4\n\n出力サイズ1152 × 1536\n\n[このプロンプトで画像を生成する **→**](https://findimageprompt.com/ja/image-generator)",
+  "cat_hint": "产品电商",
+  "source": "daily-web-findimageprompt",
+  "source_url": "https://findimageprompt.com/ja/gallery/products-and-e-commerce/product-photography/spicy-night-market-style-food-standee-design-for-restaurant-promo-470",
+  "author": "FindImagePrompt",
+  "model": "",
+  "img": "https://findimageprompt.com/media/gallery/v1/480/gallery%2Fdaily%2F470-b93c18ad4539",
+  "imgs": [
+   "https://findimageprompt.com/media/gallery/v1/480/gallery%2Fdaily%2F470-b93c18ad4539"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "ja",
+  "kind": "image"
+ },
+ {
+  "title": "极简扁平旅行海报四联",
+  "body": "象徴的な世界の目的地を描いた、横並びの4枚のミニマリストなフラットトラベルポスターシリーズ。アートスタイルは、スカンジナビアのカラーパレットと柔らかなパステルトーンを用いたクリーンなベクターアートで、穏やかな雰囲気の風景を作り出しています。各ポスターは、超クリーンな構図、幾何学的な風景の形、滑らかなグラデーション、最小限の影で、 distinctなランドマークを特徴としています。エレガントなタイポグラフィが各ポスターの下部に目的地の名前を表示しています。全体的な美学は、鮮明なベクターラインと様式化された雲が特徴の穏やかな空で、穏やかな旅行気分を伝えるモダンな観光ポスターです。照明は柔らかな朝日で、夢のような休暇の雰囲気を与えています。 ポスター1：オーストリア、ハルシュタット。湖畔の村が描かれており、伝統的な家々が岸辺に集まり、アルプスの山々が背景に雄大にそびえ立ち、その反射が穏やかな湖に完璧に映し出されています。下部に「HALLSTATT」の文字がはっきりと見えます。 ポスター2：ノルウェー、ベルゲン。ブリッゲンに特徴的な、独特の切妻屋根を持つカラフルな港の家々が、劇的なフィヨルドを背景に描かれています。下部に「BERGEN」の文字がはっきりと見えます。 ポスター3：日本、京都。満開の繊細な桜と、屋根の上にそびえ立つ古典的なパゴダ構造を持つ伝統的な川沿いの町が描かれています。下部に「KYOTO」の文字がはっきりと見えます。 ポスター4：ギリシャ、サントリーニ。崖の上にそびえ立つ特徴的な青いドームを持つ象徴的な白い建築物が、きらめくエーゲ海を見下ろしています。下部に「SANTORINI」の文字がはっきりと見えます。 各ポスターは、一貫した現代的なフラットイラストスタイルを維持しており、非常に詳細な環境アート、バランスの取れた構図、プレミアムな編集旅行デザインが特徴です。 画像内のすべての表示テキストは英語のみである必要があります。非英語のラベル、見出し、キャプション、注釈はすべて自然な英語に翻訳してください。バイリンガルテキストや非英語の文字はレンダリングしないでください。完全な構図とすべてのラベルをトリミングせずに保持してください。\n\nモデルopenai/gpt-image-2\n\nプロバイダーopenrouter\n\nアスペクト比16:9\n\n出力サイズ1536 × 864\n\n[このプロンプトで画像を生成する **→**](https://findimageprompt.com/ja/image-generator)",
+  "cat_hint": "海报封面",
+  "source": "daily-web-findimageprompt",
+  "source_url": "https://findimageprompt.com/ja/gallery/posters-and-typography/editorial-posters/minimalist-flat-travel-poster-series-hallstatt-bergen-kyoto-santo-474",
+  "author": "FindImagePrompt",
+  "model": "",
+  "img": "https://findimageprompt.com/media/gallery/v1/480/gallery%2Fdaily%2F474-b93c18ad4539",
+  "imgs": [
+   "https://findimageprompt.com/media/gallery/v1/480/gallery%2Fdaily%2F474-b93c18ad4539"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "ja",
+  "kind": "image"
+ },
+ {
+  "title": "早安拿铁微缩女孩",
+  "body": "超微細で非常に詳細な3Dリアルなミニチュアちび風の可愛い少女を作成してください。身長は約2インチで、繊細なステッチが施されたクリーム色のニットクロップトップと、小さな機能的なポケットが付いたライトウォッシュデニムジーンズを着用しています。彼女は、様式化されたマット仕上げのセラミックカップに入ったラテのクリーミーで泡立った表面に穏やかに横たわり、浮かんでいます。カップには微妙な有機的な質感があります。彼女の目は眠そうな表情で優しく閉じられており、ミニチュアの柔らかいアイボリーサテンの枕が頭の後ろに快適に挟まれています。豊かでクリーミーなラテの泡は、「Good Morning」という魅力的で気まぐれな手書きフォントで完璧に読み取れるテキストを形成しています。シーンは、太陽の光が差し込む木製のテーブルの柔らかく焦点が合わされたミニマリストな背景に設定されており、明るく拡散した自然光が柔らかな影を落としています。8K UHDで、浅い被写界深度でレンダリングし、ミニチュアスケールと複雑なディテールを強調してください。 画像内のすべての表示テキストは英語のみである必要があります。非英語のラベル、見出し、キャプション、注釈はすべて自然な英語に翻訳してください。バイリンガルテキストや非英語の文字はレンダリングしないでください。完全な構図とすべてのラベルをトリミングせずに保持してください。\n\nモデルopenai/gpt-image-2\n\nプロバイダーopenrouter\n\nアスペクト比1:1\n\n出力サイズ1024 × 1024\n\n[このプロンプトで画像を生成する **→**](https://findimageprompt.com/ja/image-generator)",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-findimageprompt",
+  "source_url": "https://findimageprompt.com/ja/gallery/illustration-and-art/digital-illustration/good-morning-latte-miniature-girl-476",
+  "author": "FindImagePrompt",
+  "model": "",
+  "img": "https://findimageprompt.com/media/gallery/v1/480/gallery%2Fdaily%2F476-b93c18ad4539",
+  "imgs": [
+   "https://findimageprompt.com/media/gallery/v1/480/gallery%2Fdaily%2F476-b93c18ad4539"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "ja",
+  "kind": "image"
+ },
+ {
+  "title": "Premium Grain Powder Ad Board",
+  "body": "{\"type\":\"Chinese e-commerce product marketing board\",\"product\":{\"category\":\"instant grain powder drink\",\"brand\":\"五谷磨房\",\"name\":\"核桃芝麻黑豆粉\",\"packaging\":\"matte black retail box with gold Chinese typography and a large swirling bowl graphic on the front, plus individual black sachets inside\",\"net weight\":\"320g (32g×10袋)\"},\"style\":{\"overall\":\"premium dark food advertising layout\",\"color palette\":[\"black\",\"deep brown\",\"warm gold\",\"beige\",\"walnut brown\"],\"lighting\":\"dramatic studio lighting with glossy highlights and warm rim light\",\"mood\":\"luxurious, nourishing, healthy, appetizing\"},\"layout\":{\"format\":\"single tall composite board divided into 5 major sections plus a bottom storyboard table\",\"sections\":[{\"title\":\"主图/Main image\",\"position\":\"top-left\",\"count\":8,\"labels\":[\"五谷磨房\",\"核桃芝麻黑豆粉\",\"32g×10袋 独立包装\",\"五黑谷物\",\"香浓醇厚\",\"独立小袋\",\"即冲即饮\",\"product box and drink cup\"]},{\"title\":\"详情页/Details page\",\"position\":\"top-right\",\"count\":5,\"labels\":[\"黑芝麻\",\"黑豆\",\"黑米\",\"核桃\",\"谷物粉\"]},{\"title\":\"香浓细腻 顺滑好喝\",\"position\":\"mid-right\",\"count\":4,\"labels\":[\"一冲即饮 营养美味\",\"粉质细腻 Fine powder\",\"浓香醇厚 Rich & Smooth\",\"营养代餐 Nutritious\"]},{\"title\":\"冲泡方式 HOW TO MAKE\",\"position\":\"mid-left lower\",\"count\":3,\"labels\":[\"1 倒入一袋粉(32g)\",\"2 加入200ml 热水或牛奶\",\"3 搅拌均匀 即可享用\"]},{\"title\":\"一杯好谷物 轻松好生活\",\"position\":\"lower-left\",\"count\":4,\"labels\":[\"元气早餐\",\"办公室下午茶\",\"健身代餐\",\"睡前暖饮\"]},{\"title\":\"独立小袋 随身携带\",\"position\":\"lower-right\",\"count\":3,\"labels\":[\"独立小袋 便携卫生\",\"锁住新鲜 防潮防氧化\",\"1袋1杯 精准份量\"]},{\"title\":\"视频推广广告 seedance 2.0 视频提示词 + 分镜头脚本\",\"position\":\"bottom full width\",\"count\":7,\"labels\":[\"镜头1 开场-产品展示\",\"镜头2 食材特写\",\"镜头3 倒粉入杯\",\"镜头4 冲泡搅拌\",\"镜头5 饮用场景\",\"镜头6 产品卖点\",\"镜头7 结尾口号\"]}],\"grid\":\"top area split into left main image and right detail page; middle area split into preparation guide and feature panel; lower area split into lifestyle scenarios and sachet carry section; bottom is a full-width tabular storyboard\"},\"scene_elements\":{\"ingredients\":[{\"name\":\"black sesame\",\"form\":\"small black seeds in a round bowl\"},{\"name\":\"black beans\",\"form\":\"glossy whole beans in a round bowl\"},{\"name\":\"black rice\",\"form\":\"dark long grains in a round bowl\"},{\"name\":\"walnuts\",\"form\":\"walnut halves in a round bowl\"},{\"name\":\"grain powder\",\"form\":\"light beige powder in a round bowl\"}],\"serving\":{\"drink\":\"thick gray-brown sesame walnut bean beverage with smooth surface swirl\",\"cup\":\"transparent glass cup with handle\",\"utensil\":\"metal spoon stirring or resting inside drink\"},\"supporting props\":[\"walnuts on table\",\"scattered black beans\",\"grain stalks or wheat stems\",\"dark tabletop\",\"ingredient bowls\",\"open package showing 5 visible sachets\"]},\"text_treatment\":{\"headline_font\":\"bold elegant Chinese display type in metallic gold\",\"body_font\":\"clean sans serif Chinese with occasional English subtitles\",\"accent\":\"thin gold divider lines and circular ingredient frames\"},\"camera_and_composition\":{\"product_shots\":\"front-facing hero box, angled sachet display box, close-up beverage macro\",\"food_photography\":\"high-detail commercial food styling, shallow depth of field, crisp texture emphasis\",\"aspect_ratio\":\"portrait, approximately 9:16\"},\"quality\":\"ultra-detailed commercial design mockup, polished e-commerce key visual plus details page plus ad storyboard, 4K\"}",
+  "cat_hint": "product-ecommerce",
+  "source": "daily-github",
+  "source_url": "https://x.com/WooGabriel76263/status/2047988112094101770",
+  "author": "@Gabrielle",
+  "model": "GPT Image",
+  "img": "https://cdn.gptimagehub.com/prompts/5fdcd94f4159bc3d040d9988.jpg",
+  "imgs": [
+   "https://cdn.gptimagehub.com/prompts/5fdcd94f4159bc3d040d9988.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "jqy-yo/awesome-gpt-image-2-prompts",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Pastel Blue Crocs Fashion Ad",
+  "body": "A high-end studio advertising poster for {argument name=\"brand name\" default=\"crocs\"}, in a monochrome pastel blue and white color palette, with a glossy reflective floor and a soft sky-blue backdrop. The background is dominated by the word {argument name=\"headline text\" default=\"CROCS\"} in gigantic bold white condensed sans-serif letters spanning nearly the full height of the image. In the top-right corner, add small white text reading \"Designed with ChatGPT\". Feature 3 adult women with shoulder-length wavy light brown to dark blonde hair, all wearing loose oversized white long-sleeve tops and flowing white wide-leg pants, styled as minimalist fashion models with relaxed neutral expressions. Their faces are intentionally obscured or blurred. One model reclines against an enormous upright white clog shoe on the left side, one model sits casually on top of a giant white clog on the upper right, and one model lounges on the floor at the lower right, leaning back on one arm while seated partly on a glossy blue sphere. Include 2 oversized white clog shoes as hero props: one standing vertically on the left showing the sole and side profile, and one angled on blue crystalline blocks at center-right showing the upper and toe box. Both clogs are classic foam slip-on style with perforation holes, chunky tread, heel straps, and circular logo rivets. The center-right clog is decorated with exactly 8 visible charms pinned to the upper: a blue-green iridescent round charm, a white daisy with yellow center, a black-and-white round emblem near the strap, a small \"CROCS\" word charm, a dark flower, a peace-hand sign, an orange smiley face, a white cloud, and an orange flower. Scatter exactly 7 glossy floating or grounded blue spheres of varying sizes around the set: one large sphere behind the left model, one medium sphere floating near center, one medium sphere at bottom left foreground, one medium sphere used as a seat under the lower-right model, one small sphere near the upper left, and 2 additional blue spheres integrated into the composition. Add translucent sculptural gel-like forms at the far left and far right edges, plus angular blue crystal-like rocks beneath the right shoe. At the bottom center, place white promotional copy in a clean sans-serif font: {argument name=\"tagline line 1\" default=\"Made for comfort, worn for confidence.\"} on the first line and {argument name=\"tagline line 2\" default=\"Because life feels better when your feet stop complaining.\"} on the second line. Beneath that, show 4 minimalist feature icons with labels in white: \"ICONIC COMFORT\", \"LIGHTWEIGHT\", \"EASY TO CLEAN\", and \"UNIQUELY YOU\". Place the {argument name=\"logo text\" default=\"crocs\"} logo in bold lowercase white at the bottom center with a small trademark symbol. The overall style should feel like a premium surreal fashion campaign, clean editorial lighting, soft shadows, glossy textures, airy composition, and modern lifestyle product advertising.",
+  "cat_hint": "product-ecommerce",
+  "source": "daily-github",
+  "source_url": "https://x.com/SPEEDAI07/status/2047907058079650035",
+  "author": "@SPEEDYAI",
+  "model": "GPT Image",
+  "img": "https://cdn.gptimagehub.com/prompts/9c14bfa2142c083f723bfb93.jpg",
+  "imgs": [
+   "https://cdn.gptimagehub.com/prompts/9c14bfa2142c083f723bfb93.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "jqy-yo/awesome-gpt-image-2-prompts",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Tropical Parrot Pixel Mosaic",
+  "body": "A vibrant pixel-art style mosaic of a tropical parrot perched on a small brown branch in the middle of dense rainforest foliage. The entire image is rendered as a tight grid of tiny square tiles with visible black outlines, creating a stained-glass or LED-screen effect. The bird is shown in side profile facing right, with a large curved black beak, a pale cream face, a bright red-orange forehead and throat, vivid green upper body, and long wings and tail in saturated blue and cyan. The surrounding jungle is filled edge to edge with layered green leaves in many shades, with a soft light green glow behind the parrot to separate it from the background. High color contrast, rich tropical palette, crisp tile pattern, centered composition, decorative digital mosaic aesthetic.",
+  "cat_hint": "social-media",
+  "source": "daily-github",
+  "source_url": "https://x.com/erikmackinnon/status/2048190288179675290",
+  "author": "@Erik MacKinnon",
+  "model": "GPT Image",
+  "img": "https://cdn.gptimagehub.com/prompts/afe552574c4e8b45c534e2a7.png",
+  "imgs": [
+   "https://cdn.gptimagehub.com/prompts/afe552574c4e8b45c534e2a7.png"
+  ],
+  "video": "",
+  "tags": [
+   "jqy-yo/awesome-gpt-image-2-prompts",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "每一刀都换焦段的日式动画电影",
+  "body": "日本のフルカラーアニメ映画、シネマティック高品質映像。\nBGMなし、セリフなし、字幕なし、文字なし、環境音あり。\nフルサイズ換算24mm F1.4の広角レンズで撮ったような浅い被写界深度とボケ感。\n手前の前ボケは大きく柔らかく、背景は自然に溶ける。\n\n# 制約\nすべてのカットで画角・アングル・焦点距離を変えて単調にしない。\n各カットの角括弧内の数値は、そのカットの開始時刻と終了時刻を秒で示す。\nこの時刻配分に従って全カットを描き、最後のカットまで到達すること。\n姿勢の定義：彼女は全カットを通してキッチンに立って調理している。\n屈む動作、座る動作、部屋を出る動作は映さない。\n配置の定義：シンクは画面左、コンロは画面右。作業は画面左から右へ移っていく。\nカメラは常にカウンターの手前側にあり、この左右関係を全カットで維持すること。\n光の定義：唯一の光源は暖かいアンバーの室内灯。\n光の状態は全カット通して一定に保ち、時間帯は変えない。\n奥行きの定義：すべてのカットで前景・中景・遠景を明確に分離する。\n前景には湯気・水の筋・カウンターの縁などを大きくボカして配置し、\n被写体を手前から覗き込むような奥行きを作る。\nパララックスの定義：カメラが移動するカットでは、\n前景を最も速く、中景を中程度、遠景を最も遅く動かし、三層の速度差を明確につけること。\n\n# 登場人物\n## 女性\n成人女性。\nショートパンツ、裸足、黒いネイル。\n人に見せることを意識していない、深夜の部屋着姿。\n\n# 情景\n深夜のモダンなキッチン。大きな窓越しに夜景が広がる。\n暖かいアンバーの室内灯だけが空間を照らし、\n光と影が肌の輪郭をやわらかく浮き上がらせる。\n調理の湯気と熱気が空気をわずかに揺らしている。\n誰にも見られていない、静かで親密な深夜。\n小物の定義：アサリは大量にあり、ステンレスの大きなボウルの中で\n底一面に幾重にも重なって水に沈んでいる。\nオリーブオイルは細長い透明なガラス瓶に入っており、\n口には細い金属の注ぎ口が差してある。傾けて注ぐ。\n白ワインは濃い緑のガラス瓶で、ラベルには文字が入っていない。\n刻んだパセリはカウンターの小皿に用意されている。\n皿は白い浅いパスタ皿が1枚だけ。\n奥行き構成：前景に湯気とカウンターの縁、中景に彼女と調理器具、遠景に窓の夜景。\n\n# シーン\n深夜、女性が一人でボンゴレを作る。\n貝を洗うところから盛り付けまで、料理の手順と彼女の仕草を交互に見せる。\n湯気・貝の艶・素肌・何気ない動作が自然にシーンに溶け込んでいく。\n\ncut1: [0.0-1.9]\nワイドショット、斜め後方から。カメラが画面左へゆっくり横移動する。\n画面左のシンクの前に立つ彼女の後ろ姿。流水が細く落ちている。\n手前を湯気の立つ大鍋の輪郭が大きくボケて速く横切り、\n中景の彼女はゆっくりと相対的に流れ、\n遠景の窓の夜景はほとんど動かない。三層の速度差を明確につける。\n室内灯が背中を暖かく縁取っている。\n環境音：流水の音、遠い街のざわめき。\n\ncut2: [1.9-3.2]\nクローズアップ、正面のやや上から見下ろす。\n流水の下、ネイルを施した両手が山盛りのアサリを掻き混ぜている。\n指の間で無数の黒い殻がこすれ合い、表面から細かい砂が流れ落ちていく。\nシンクの中にはまだ大量のアサリが積み重なったままになっている。\n指先が冷水でわずかに赤らんでいる。\n環境音：貝殻がこすれ合う連続した音、水がステンレスを叩く音。\n\ncut3: [3.2-5.4]\nクローズアップ、正面のローアングル。\nあおりの構図で、前屈みになった上体を下から見上げる。\n手前で流水の筋が大きくボケて画面の右端を縦に横切っている。\n紺色のくせ毛が重力で前に垂れている。\n目線は手元の水に落ち、表情はクールで集中している。\n前屈みの姿勢で襟元の布が体から離れて前に垂れ、\n鎖骨から胸元へ続くラインが自然に見える。\n跳ねた冷水の粒が首から鎖骨に散り、\n一粒が鎖骨のくぼみをゆっくりと滑り落ちていく。\n水面の反射光が下から顎と首をゆらゆらと照らす。\n環境音：流水の音。\n\ncut4: [5.4-6.4]\nマクロ、斜め上から。\n木のまな板。ネイルを施した指がにんにくを押さえ、\n包丁が薄い断面を次々と落としていく。\nにんにくの汁が刃に薄く光る。\n手前にまな板の木目の縁が大きくボケて入る。\n環境音：包丁がまな板を叩くリズミカルな音。\n\ncut5: [6.4-7.6]\nクローズアップ、湯面すれすれの水平から。\n大きな鍋が激しく沸騰している。\nパスタが束になって湯の中へ落ち、白い泡と湯気が勢いよく立ち上がる。\n手前を立ちのぼる湯気が厚くボケて流れる。\n環境音：激しい沸騰音、パスタが湯に入る音。\n\ncut6: [7.6-8.6]\nマクロ、フライパンの縁スレスレの真横から。\nまだ冷たいオリーブオイルの中に、にんにくの薄切りと赤唐辛子が沈んでいる。\nオイルがゆっくりと温まり、にんにくの縁から細かい泡が立ちはじめる。\n環境音：オイルが温まりはじめる微かな音。\n\ncut7: [8.6-9.8]\nクローズアップ、右斜め上から。\n熱したフライパンの上でボウルが大きく傾けられ、\n大量のアサリが一斉に滑り落ちていく。\n無数の黒い殻が次々と熱した金属に当たって跳ね、フライパンを埋め尽くす。\n油が細かく飛び散る。\n手前を薄い湯気がボケて流れる。\n環境音：貝が金属に当たる連続した硬い音、油が跳ねる音。\n\ncut8: [9.8-11.2]\nクローズアップ、真上からの俯瞰。\n緑のガラス瓶の口だけがフレームに入り、ゆっくりと傾けられる。\n透明な白ワインが細い一筋の弧を描いて熱したフライパンへ落ちていく。\n液体が熱面に触れた瞬間、白い湯気が勢いよく立ち上がり、フレームの上へ抜けていく。\n画面に入るのは瓶の口と液体の筋だけで、貝は湯気の下に隠れている。\n環境音：液体が熱面で沸き立つ音、湯気が噴き上がる音。\n\ncut9: [11.2-12.3]\nクローズアップ、正面の目線の高さ。\nガラス蓋がフライパンにかぶせられる。\n蓋の内側が白く曇っていき、その向こうで貝の輪郭がぼやけて見えなくなる。\n環境音：ガラスが金属の縁に置かれる音、蓋の中でこもった沸騰音。\n\ncut10: [12.3-15.0]\n超クローズアップ、斜め後方のやや低い位置から。\n浅い被写界深度で、うなじだけに焦点が合い、\n手前の湯気と奥のキッチンは完全に溶ける。\n蓋の中の沸騰を待つ間、彼女がわずかに顔を伏せる。\n髪が前へ流れて左右に分かれ、うなじが下から順に露わになっていく。\n短い産毛が湯気の水分を吸って濡れ、細い束になって肌に張り付いている。\n首の付け根から肩へ続くくぼみに影が落ち、その縁を室内灯の光が細く縁取る。\n呼吸に合わせて肩がゆっくりと上下し、うなじの肌がわずかに伸び縮みする。\n横顔の輪郭と耳の下端だけがフレームの端にわずかに入る。\nカメラ固定。\n環境音：蓋の中でこもった沸騰音、静かな呼吸。\n\ncut11: [15.0-16.3]\nミディアムクローズアップ、斜め前方のやや低い位置から。\nガラス蓋が持ち上がり、抑えられていた白い蒸気が一斉に噴き上がる。\n蒸気が画面の手前を厚く覆い、フライパンの中身が一瞬見えなくなる。\n環境音：蓋が外れる音、蒸気が解放される音。\n\ncut12: [16.3-18.6]\nクローズアップ、顔アップ、正面やや斜め上から。\n立ちのぼった蒸気が彼女の顔をゆっくりと包む。\n目がゆっくりと閉じられ、顔がわずかに後ろへ引かれる。\n前髪と首筋の産毛が湯気の水分を吸って濡れ、肌に張り付いている。\n頬に薄く水滴が浮き、光を受けて細かく光る。\n湯気が顎の線に沿って流れ、一筋の雫が首筋をゆっくりと下りていく。\n唇がわずかに開き、細い吐息がこぼれる。\nカメラ固定。\n環境音：蒸気の音、微かな吐息。\n\ncut13: [18.6-19.9]\nクローズアップ、左斜め上からの浅い俯瞰。\n蒸気が薄れた先で、フライパンを埋め尽くしたアサリが一斉に口を開いている。\n無数の殻の内側から乳白色の身が現れ、\n白濁した汁が貝の間で細かく泡立って揺れている。\n環境音：汁が煮立つ音、殻が開く硬い音。\n\ncut14: [19.9-22.1]\n超クローズアップ、真横から。\n木の小さなスプーンがすでに唇に触れている。\n白濁した汁がゆっくりと口の中へ流れ込み、唇が閉じる。\n喉がわずかに動いて汁を飲み下す。\n目が細くなり、視線がどこかへ漂う。\nスプーンがゆっくりと離れ、下唇に薄く汁の艶が残る。\n舌先が下唇をゆっくりとなぞる。\nカメラ固定。\n環境音：遠くの沸騰音だけが続く静かな間。\n\ncut15: [22.1-23.5]\nクローズアップ、背後の高角度から肩越し。\n彼女の肩から後頭部がフレーム上部に入り、その先にフライパンが見下ろせる構図。\n肩の布と肩甲骨が手前に大きくボケて見える。\nトングが湯を纏った麺を持ち上げ、口を開いた貝と白濁した汁の中へ静かに下ろす。\n麺が汁を吸い込み、フライパンの中が満たされていく。\n環境音：麺が汁に落ちる音、汁が煮立つ音。\n\ncut16: [23.5-25.4]\nミディアムクローズアップ、真後ろのやや高角度から。\nフライパンの柄を握った腕が手前に引かれ、フライパンが煽られる。\n腰から肩へ力が伝わり、肩甲骨と背中の筋肉が波打つように連動する。\n湯気を吸って湿った薄い生地が背中の動きに素直に沿い、\n肩のあたりで肌に張り付いたまま揺れる。\n肩にかかった布の縁が動きのたびにわずかに位置を変える。\n奥で麺と貝がフライパンの中を舞い上がり、\n落ちてくるたびに汁が白くとろみを増していく。\n環境音：フライパンが振られる金属音、汁が跳ねる音。\n\ncut17: [25.4-27.4]\nクローズアップ、右斜め前方から。\n熱気の中、汗の細い雫が首筋をゆっくりと伝い、\n鎖骨のくぼみに小さく溜まってから、そこを越えて胸元へ滑り落ちていく。\n手首の甲がゆっくりと額をなぞる。\n目がゆっくりと細くなり、細い吐息が唇からこぼれる。\nカメラ固定。\n環境音：微かな吐息、遠くで汁が跳ねる音。\n\ncut18: [27.4-28.5]\nクローズアップ、皿の高さの水平やや斜めから。\nトングが麺を白い浅い皿の上に巻き上げ、\nその周りに口を開いたアサリが放射状に置かれていく。\n麺の艶と貝の内側の光沢が浮かび上がる。\n環境音：盛り付けの音。\n\ncut19: [28.5-29.3]\nクローズアップ、皿のすぐ上、斜め上からの浅い俯瞰。\nフレーム上部から指先だけが入り、刻んだ緑のパセリを摘まんで開く。\n細かい葉が指の間からこぼれ、ゆっくりと舞いながら皿の上へ降りていく。\n白濁したソースと貝の上に緑が点々と散っていく。\n指先がゆっくりとフレームから消える。\n環境音：パセリが落ちる微かな音、湯気の音。\n\ncut20: [29.3-30.0]\nクローズアップ、浅い被写界深度、真横から。\n完成したボンゴレの皿。フレーム上部から、\n細長い透明なガラス瓶を握った黒いネイルの手が入る。\n瓶の口には細い金属の注ぎ口が差してある。\n瓶がゆっくりと傾けられ、注ぎ口から緑がかった黄金色のオイルが\n細い一筋になって落ち、皿の上を横切るように回しかけられる。\n瓶が起こされてオイルの筋が途切れると、\n手と瓶がゆっくりとフレームから消え、皿だけが暖かい光の中に残る。\n湯気が細く立ちのぼり続ける。\nカメラ固定。静かに余韻が漂う。\n環境音：オイルが落ちる微かな音がやみ、夜の静寂へ。\n----------\n\n@capcutapp_jp\ncapcutcpp & capcutseedance25",
+  "cat_hint": "动画与二次元",
+  "source": "daily-github",
+  "source_url": "https://x.com/studio_oneroom/status/2083544722996686991",
+  "author": "@studio_oneroom",
+  "model": "Seedance",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2083544579073298432/img/y8ITu6VUdRONZOGL.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/amplify_video_thumb/2083544579073298432/img/y8ITu6VUdRONZOGL.jpg"
+  ],
+  "video": "https://video.twimg.com/amplify_video/2083544579073298432/vid/avc1/640x360/fMcXdJ4oPKKncT_v.mp4",
+  "tags": [
+   "apimodels/awesome-seedance2.5-prompts",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "video"
+ },
+ {
+  "title": "甲胄与战马，按预告片节奏剪",
+  "body": "方向性 甲冑と馬のディテールを高速で見せながら、後半で騎馬武者として完成させる。 前半は緊張感、後半は疾走感。 全体は映画予告編のような迫力のあるテンポで展開する。\n\n0.0〜2.0秒｜強い導入\n映像 黒画面から、金色の兜の前立てだけが強い光を受けて浮かび上がる。\nカメラ 超クローズアップ。 兜の中央から始まり、0.8秒ほどで急速にプッシュイン。\n演出 金属音に合わせて一瞬だけ白くフラッシュ。 すぐに暗転せず、そのまま次のカットへハードカット。\n\n2.0〜4.0秒｜面頬と眼差し\n映像 黒い面頬、目元、兜の下の影を見せる。\nカメラ 左斜め下から右上へ高速スライド。 途中でごく短いスピードランプ。\nポイント 顔全体を長く見せず、目元と面頬の質感で強さを出す。\n\n4.0〜6.0秒｜刀の準備\n映像 右手が刀の柄を強く握る。 鞘と金具がわずかに揺れる。\nカメラ 腰元のマクロショット。 刀の柄に沿って横方向へ高速トラッキング。\n演出 金属が擦れる短い効果音。 完全な抜刀はまだ見せない。\n\n6.0〜8.0秒｜馬の登場\n映像 馬の前脚が地面を踏み鳴らす。 砂や土が飛ぶ。\nカメラ 地面すれすれのローアングル。 蹄を追いながら前方へ移動。\n演出 蹄の着地に合わせて画面を小さく揺らす。\n\n8.0〜10.0秒｜馬の顔と手綱\n映像 馬が鼻息を吐き、首を振る。 手綱が張る。\nカメラ 馬の顔の斜め前から、首筋へ高速パン。 最後に鞍で止める。\nポイント 馬全体ではなく、顔・首・鞍を連続的につないで見せる。\n\n10.0〜12.5秒｜侍と馬が同じ画面に入る\n映像 侍が馬の横に立ち、左手で手綱を取る。\nカメラ 足元から開始し、兜まで一気にティルトアップ。 最後に少し引いて、侍と馬の全体像を見せる。\n演出 風で甲冑の紐、馬のたてがみ、布が揺れる。\n\n12.5〜15.0秒｜騎乗への移行\n映像 侍が馬へ乗ろうと踏み込む。\nカメラ 侍の背後から高速で接近。 身体が画面を大きく遮った瞬間に、騎乗後の画へ切り替える。\n重要 実際の騎乗動作を全部見せない。 身体、旗、砂埃などを画面いっぱいに入れて、自然に状態を切り替える。\n\n15.0〜18.0秒｜騎馬武者の完成\n映像 侍が馬上で手綱を握る。 馬がゆっくり歩き始める。\nカメラ 馬の左側面から並走するミディアムワイド。 少しローアングルで、騎馬武者を大きく見せる。\n演出 ここだけ一瞬テンポを落とし、完成した姿を見せる。\n\n18.0〜20.5秒｜正面突進\n映像 馬が歩行から速歩へ移行し、正面へ向かってくる。\nカメラ 正面ローアングル。 カメラは後退しながら馬を追う。\nポイント 馬と侍を画面中央に固定し、背景だけが高速で流れるように見せる。\n\n20.5〜23.0秒｜横方向の疾走\n映像 騎馬武者が画面左から右へ駆け抜ける。\nカメラ 高速サイドトラッキング。 一瞬だけ馬の脚、甲冑、刀をクローズアップで差し込む。\n編集感 0.5〜0.8秒の短いカットを3つ入れる。 馬の脚、侍の手、甲冑の揺れ。\n\n23.0〜25.5秒｜抜刀\n映像 侍が右手で刀を抜く。 刀身が光を反射する。\nカメラ 右斜め前から半円状に回り込む。 抜刀と同時に速度を上げる。\n演出 刀身が画面を横切った瞬間にワイプのように次のカットへ移行。\n\n25.5〜28.0秒｜ヒーローショット\n映像 丘の上で馬が立ち止まり、侍が刀を構える。 背後に朝日、霧、旗。\nカメラ 背後の低い位置からゆっくり上昇。 騎馬武者をシルエット気味に見せる。\nポイント ここは高速ではなく、2.5秒かけて余韻を作る。\n\n28.0〜30.0秒｜締め\n映像 侍が刀を下ろし、馬が一歩前へ出る。 砂埃が画面を覆う。\nカメラ 正面のミディアムロング。 最後の一歩に合わせて急速にプッシュイン。30:T8e5,immersive surreal cinematic film, hyper-detailed, true-to-life lighting and shadows mixed with impossible physics, rich motion detail, volumetric god rays, anamorphic lenses, subtle film grain, masterpiece quality. Immersive multi-shot story with precise timestamp control and native spatial audio:\n\n[0-6s] Extreme first-person POV standing on the edge of a floating cliff made of soft glowing moss. Below is an endless ocean of gigantic, super-fluffy cotton-candy clouds — each cloud the size of a mountain, impossibly soft and billowing like living marshmallows. Soft male voice, calm but trembling: “I’ve dreamed of this place my entire life.”\n\n[6-12s] He jumps. Seamless first-person freefall into the giant fluffy clouds. Instead of falling through, he sinks slowly like diving into warm foam. The clouds part and reshape around him into soft tunnels of pink, gold and lavender. Impossible physics: gravity flips gently mid-fall. Soft voice (awed): “They’re soft… they’re alive…”\n\n[12-18s] He emerges inside a vast floating world made entirely of living clouds and translucent crystal islands. Giant fluffy cloud whales swim slowly through the sky. Soft glowing staircases of solid mist rise and fall. He lands on a cloud bridge that bounces like a trampoline under his feet. Camera orbits him as the entire sky breathes and shifts colors.\n\n[18-25s] He starts running and the cloud bridge launches him into the air. First-person flight through the impossible sky: weaving between mountain-sized fluffy clouds that open like flowers, diving through glowing mist waterfalls that turn into liquid starlight, racing alongside cloud whales that leave trails of sparkling dust. Reality bends — the horizon folds into a spiral.\n\n[25-30s] Final wide crane shot as he soars higher and higher until the entire cloud world forms a giant glowing heart shape around him. Soft voice (peaceful, almost whispering): “I was never falling… I was coming home.”\n\nHyper-detailed, breathtaking surreal world-building, perfect motion continuity, emotional story of discovery and belonging, immersive first-person hybrid style, native dual-channel audio (soft wind, distant whale-like hums, ethereal music swell, intimate dialogue), pure dream logic, viral awe factor.31:T71d,15-second photorealistic cinematic video, 16:9, with synchronized stereo audio.\n\nA female explorer with short black hair, a red waterproof jacket, and a gray backpack remains perfectly consistent inside an abandoned Victorian greenhouse during a nighttime storm.\n\n0–4s: A low-angle tracking shot follows her walking across the wet floor. Her boot hits a puddle, creating a physically accurate splash.\n\n4–8s: Without",
+  "cat_hint": "电影感与特效",
+  "source": "daily-github",
+  "source_url": "https://x.com/akiyoshisan/status/2083096891085213987",
+  "author": "@akiyoshisan",
+  "model": "Seedance",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2083094891517861888/img/k93PrWQDckH7wO4P.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/amplify_video_thumb/2083094891517861888/img/k93PrWQDckH7wO4P.jpg"
+  ],
+  "video": "https://video.twimg.com/amplify_video/2083094891517861888/vid/avc1/640x360/rovkkp6rWtZUXL2H.mp4",
+  "tags": [
+   "apimodels/awesome-seedance2.5-prompts",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "video"
+ },
+ {
+  "title": "龙眼睁开，逐镜计时",
+  "body": "Shot 1 (2.0s): An extreme close-up on @Dragon's closed eye as it suddenly snaps open, the golden iris contracting sharply. The camera holds tight and still, dust particles drifting past in the beam of light. Sharp, sudden shift in tension with a subtle lighting flicker.\n\nShot 2 (2.5s): A quick, reactive medium shot as @Boy stumbles backward in fear, nearly tripping over rubble, his expression panicked. The camera shakes handheld, following his frantic retreat. Lighting shifts to a colder, harsher tone as shadows stretch across the hall.\n\nShot 3 (3.0s): A powerful low-angle wide shot as @Dragon rises up, wings spreading and casting a massive shadow over the hall. It lets out a thunderous roar. The camera tilts up rapidly to capture its full towering height, dust and debris shaking loose from the ceiling. Dramatic high-contrast lighting with the beam from above now cutting harshly across the scene.\n\nShot 4 (2.5s): A fast-paced action shot as @Dragon swipes its massive claws toward @Boy, who dives and rolls out of the way across the stone floor. The camera whip-pans to follow the motion, adding kinetic energy. Debris scatters, lighting flickers with dust kicked into the air.\n\nShot 10 (2.5s): A dynamic tracking shot as @Boy scrambles behind a fallen pillar for cover, breathing heavily. @Dragon rears back, preparing to attack. The camera circles quickly around the pillar, low to the ground, building tension. Cold blue-white lighting dominates the frame.\n\nShot 11 (3.0s): A dramatic wide shot as @Dragon unleashes a burst of icy breath across the hall, frost spreading rapidly over the stone floor and pillars. @Boy sprints and slides across the ground to dodge the blast, ice crystals forming in the air around him. The camera tracks low and fast alongside his movement, capturing the chaos.\n\nShot 12 (2.0s): A final tense close-up as @Boy presses his back against a frozen pillar, chest heaving, staring up at @Dragon towering above him. The camera holds still, slowly pushing in. Cold light reflects off the newly formed ice, creating a striking, high-contrast final frame.",
+  "cat_hint": "动画与二次元",
+  "source": "daily-github",
+  "source_url": "https://x.com/huyanimation/status/2083374858529120567",
+  "author": "@huyanimation",
+  "model": "Seedance",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2083374313479237632/img/G8dC_2udWUYdG4ta.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/amplify_video_thumb/2083374313479237632/img/G8dC_2udWUYdG4ta.jpg"
+  ],
+  "video": "https://video.twimg.com/amplify_video/2083374313479237632/vid/avc1/640x360/6bB4KpjLDm9nVygO.mp4",
+  "tags": [
+   "apimodels/awesome-seedance2.5-prompts",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Multilingual Creative Typography Loop",
+  "body": "A 15-second seamless looping creative typography animation video, 4K, 30 fps. Each language lasts about 1.2 seconds. Transitions are created through text dissolving, morphing, or drifting into particles, with no hard cuts. The background music has a clear rhythm and strong beat hits.\n0-1.2s Chinese \"创造\" (Create): Op-art pure black background. Black-and-white concentric circles expand outward from the center to form a visual tunnel. The white 3D Chinese characters \"创造\" slowly protrude from the center toward the camera in bold sans-serif form, with subtle edge shadows. The circles ripple and distort like water as the text advances.\n1.2-2.4s English \"Create\": The Chinese characters dissolve into ink-like particles and reassemble into \"Create\". Neon cyan and magenta gradients flow across the letters. The background becomes a dark grid with scanning light beams. The word stretches slightly with elastic motion on the beat.\n2.4-3.6s Japanese \"創造\": The English letters shatter into paper-like fragments and fold into Japanese kanji. The background becomes warm washi paper texture with soft gold dust. The characters appear as brush ink, then gain a glossy lacquer edge.\n3.6-4.8s Korean \"창조\": Ink strokes curve into Hangul. The background shifts to a clean white design space with floating geometric blocks. The text is pearl white with a fine blue rim light.\n4.8-6.0s French \"Créer\": Letters bloom like perfume vapor over a deep burgundy background. The accent mark appears as a small sparkling stroke, landing precisely on the beat.\n6.0-7.2s Spanish \"Crear\": Warm orange and deep blue mosaic tiles rotate into place. The text becomes sunlit, thick, and sculptural, with long shadows sliding across it.\n7.2-8.4s Arabic \"إبداع\": Particles sweep from right to left and become elegant Arabic calligraphy. The background turns midnight blue with gold star-like specks. The strokes glow softly and flow like liquid metal.\n8.4-9.6s Hindi \"सृजन\": The letters emerge from colorful powder and festival-like particles. The background carries saffron, teal, and pink gradients, with soft cloth texture.\n9.6-10.8s Thai \"สร้างสรรค์\": The typography forms from water ripples and glass reflections. The background is a luminous tropical green with highlights like sunlight through leaves.\n10.8-12.0s Russian \"Создавать\": The text appears as frosted crystal on a cold blue background. Fine ice particles fly outward as the letters lock into place.\n12.0-13.2s Portuguese \"Criar\": The letters swing in with a playful tiled-wave motion, using bright green and yellow accents. The background feels clean, sunny, and energetic.\n13.2-15.0s Finale: All words from different languages orbit inward as particles and assemble around the central Chinese \"创造\" and English \"Create\". The background becomes a deep black stage with a radiant circular light ring. The final frame holds briefly, then the light ring collapses back into the first concentric-circle tunnel, creating a perfect loop.",
+  "cat_hint": "视觉特效",
+  "source": "daily-github",
+  "source_url": "https://github.com/kinovi-ai/awesome-seedance-2-5-prompts#no-4-multilingual-creative-typography-loop",
+  "author": "kinovi.ai",
+  "model": "Seedance",
+  "img": "https://raw.githubusercontent.com/kinovi-ai/awesome-seedance-2-5-prompts/HEAD/images/04-multilingual-creative-typography-loop.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/kinovi-ai/awesome-seedance-2-5-prompts/HEAD/images/04-multilingual-creative-typography-loop.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "kinovi-ai/awesome-seedance-2-5-prompts",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Peking Opera Heritage Short Film",
+  "body": "A short film about the intangible cultural heritage of Peking Opera, cinematic, warm, restrained, and rooted in Eastern aesthetics. In a traditional troupe backstage area and handcraft workshop, an old master quietly makes opera headdresses, arranges costumes, and paints facial makeup. The hand details are delicate; silk threads, beads, pigments, and embroidered patterns have rich texture. A young apprentice watches seriously nearby, then carefully receives a tool and completes a small step under the master's guidance. The master straightens the apprentice's headwear and collar, as if gently passing on both a craft and an emotion. In the final shot, the young performer is fully dressed and stands beside the stage just before entering. A soft light illuminates the costume and side profile, creating a quiet, moving inheritance moment.",
+  "cat_hint": "影视",
+  "source": "daily-github",
+  "source_url": "https://github.com/kinovi-ai/awesome-seedance-2-5-prompts#no-9-peking-opera-heritage-short-film",
+  "author": "kinovi.ai",
+  "model": "Seedance",
+  "img": "https://raw.githubusercontent.com/kinovi-ai/awesome-seedance-2-5-prompts/HEAD/images/09-peking-opera-heritage-short-film.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/kinovi-ai/awesome-seedance-2-5-prompts/HEAD/images/09-peking-opera-heritage-short-film.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "kinovi-ai/awesome-seedance-2-5-prompts",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "广州新春城市海报",
+  "body": "一张充满新春喜庆氛围但不失高雅格调的 2026 城市宣传海报。双重曝光，构图延续了S型的流动感；在纯白的纹理背景右下角，一个身穿中国传统服饰的微缩人物正在挥舞着一条长长的红色丝绸舞带，这条红绸在空中舞动，不仅展现出丝绸的柔顺质感，更在向左上方飘动的过程中，奇幻地变形成了一条壮丽的山脉河流。在这条“河流”中，叠加了一个有山有海河的广州城市手绘图，国潮，景色尽在眼底，壮阔雄伟，令人震撼。广州的地标建筑(广州塔，珠江新城建筑群，珠江, 广州城里古建筑，游轮，白云山）。云雾环绕，仙气缥缈，色彩丰富，结构复杂，细节丰富，但因为大面积的留白，画面依然显得清新脱俗，左下角排版着\"SPRING 2026\"和竖排的宣传语，整体寓意\"千年商都，魅力广州\"。文字排版优美，大方，字迹清晰完整，尺寸9:16。",
+  "cat_hint": "spatial_build",
+  "source": "daily-github",
+  "source_url": "https://github.com/xigua222/prompt-gallery/blob/HEAD/projectnext/prompts.json#00017",
+  "author": "xigua222",
+  "model": "General",
+  "img": "https://raw.githubusercontent.com/xigua222/prompt-gallery/HEAD/public/images/00017.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/xigua222/prompt-gallery/HEAD/public/images/00017.webp"
+  ],
+  "video": "",
+  "tags": [
+   "xigua222/prompt-gallery",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "新中式禅意水墨",
+  "body": "The new Chinese - style Zen ink - wash landscape painting uses flowing indigo ink to create fantastically shaped abstract mountains and clouds. It has swirling textures like natural marble. Among the mountains, there are several sturdy guest - welcoming pine trees. The pine needles are cyan - blue, the branches are reddish - brown and dotted with a few red flower clusters.There is also a slender waterfall - like stream of ink. In the middle of the picture stands asilhouette in red. The overall picture has a large area of blank space. The picture mainly features indigo, cyan - gray, and ochre - red. Thebrushstrokes are light, transparent, creating anethereal and distant oriental artistic conception. It has a high resolution and is rich in details.",
+  "cat_hint": "oriental_aesthetics",
+  "source": "daily-github",
+  "source_url": "https://github.com/xigua222/prompt-gallery/blob/HEAD/projectnext/prompts.json#00028",
+  "author": "xigua222",
+  "model": "Seed",
+  "img": "https://raw.githubusercontent.com/xigua222/prompt-gallery/HEAD/public/images/00028.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/xigua222/prompt-gallery/HEAD/public/images/00028.webp"
+  ],
+  "video": "",
+  "tags": [
+   "xigua222/prompt-gallery",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "Lifestyle scene with fictional branding",
+  "body": "Ultra-realistic cinematic product shot of a premium honey jar placed inside a shallow wooden hollow surrounded by tall wild wheat and tiny yellow meadow flowers, captured from an intimate low-angle macro perspective with slight cinematic depth, transparent glass jar filled with luminous deep golden honey, topped with a satin bronze metallic lid and a narrow cream seal strip crossing vertically over the cap, minimal luxury label reading “HUNSET”, jar lightly touched by thin climbing ivy strands for a refined organic detail, one realistic honeybee hovering near the front glass surface while another rests on a wheat stem behind the jar, environment set in a quiet countryside field during late afternoon, warm sunlight filtering through wheat stalks from behind creating glowing translucency inside the honey and soft halo edges around the jar, foreground with blurred wheat tips and soft natural bokeh, distant background fading into creamy green and amber tones, shallow depth of field with extreme sharpness on jar textures, visible honey thickness, subtle glass reflections, detailed plant fibers and pollen particles in air, cinematic luxury advertising mood, shot on 90mm macro lens, f/2.2, ultra-detailed natural textures, premium organic brand campaign style, 8k resolution, no text, no watermark.",
+  "cat_hint": "产品摄影",
+  "source": "daily-github",
+  "source_url": "https://github.com/JeremyGDM/awesome-ai-product-photography-prompts#lifestyle-scene-with-fictional-branding",
+  "author": "JeremyGDM",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/JeremyGDM/awesome-ai-product-photography-prompts/master/images/honey-jar.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/JeremyGDM/awesome-ai-product-photography-prompts/master/images/honey-jar.webp"
+  ],
+  "video": "",
+  "tags": [
+   "JeremyGDM/awesome-ai-product-photography-prompts",
+   "CC0 1.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Environment as a framing device",
+  "body": "A rugged, matte-black chronograph watch with bold orange accents is tightly framed between two textured rock formations, creating a natural vignette that directs all focus toward the dial; the scene opens with an ultra-close macro perspective, the camera slowly sliding laterally through the narrow rocky gap, maintaining an intimate, compressed field of view with no zoom-out, as if discovering the watch hidden within a harsh alpine environment. Cold mountain air subtly moves fine dust particles and faint mist across the frame, catching soft, diffused daylight that spills in from above, while a warm, low-angle sunlight grazes the rocks and reflects gently onto the watch face, creating a striking contrast between cool shadows and warm highlights. The camera continues a controlled micro-orbit around the watch at close range, allowing specular highlights to travel across the brushed metal bezel, engraved screws, and slightly textured rubber strap, emphasizing durability and premium craftsmanship. The orange indices and hands glow subtly as light shifts across the sapphire crystal, revealing crisp reflections and slight curvature distortions. In the blurred background, towering mountain peaks remain softly out of focus, adding depth without distraction, while tiny vibrations in the environment cause minuscule pebble shifts near the base, reinforcing realism. As the shot progresses, a faint breeze brushes across the strap, introducing barely perceptible movement, while light intensity fluctuates naturally as if clouds are passing overhead. The sequence ends in a locked, ultra-tight hero composition, perfectly centered within the rock frame, with high contrast, razor-sharp detail on the dial, and a cinematic interplay of shadow, texture, and controlled highlights that reinforce a premium, adventure-driven identity.",
+  "cat_hint": "产品摄影",
+  "source": "daily-github",
+  "source_url": "https://github.com/JeremyGDM/awesome-ai-product-photography-prompts#environment-as-a-framing-device",
+  "author": "JeremyGDM",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/JeremyGDM/awesome-ai-product-photography-prompts/master/images/chronograph-watch.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/JeremyGDM/awesome-ai-product-photography-prompts/master/images/chronograph-watch.webp"
+  ],
+  "video": "",
+  "tags": [
+   "JeremyGDM/awesome-ai-product-photography-prompts",
+   "CC0 1.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "High-energy commercial food shot",
+  "body": "Ultra-realistic commercial food product advertising scene featuring a glass jar labeled \"Classy Strawberry Jam\" floating dynamically in mid-air. The jar is filled with glossy vibrant red strawberry jam and has a black lid with a premium black label showing fresh strawberries and the Classy brand logo clearly visible. Surrounding the jar are splashes of thick strawberry jam bursting outward in dramatic fluid motion, with droplets and shards of transparent glass frozen mid-air. Fresh whole strawberries, sliced strawberries, and green strawberry leaves float around the product to emphasize freshness. Behind the jar is a large smartphone screen displaying a social media post layout, suggesting an Instagram-style interface, symbolizing viral promotion. Floating around the composition are social media icons such as hearts, likes, comment bubbles, and hashtag symbols to represent online engagement. The background is a vibrant red-orange gradient with glowing highlights that enhance the energetic advertising feel. Cinematic studio lighting highlights the glossy texture of the jam, reflective glass jar, and dynamic splashes. High-end commercial advertising style, macro product photography, ultra-detailed textures, shallow depth of field, photorealistic, 8K resolution.",
+  "cat_hint": "产品摄影",
+  "source": "daily-github",
+  "source_url": "https://github.com/JeremyGDM/awesome-ai-product-photography-prompts#high-energy-commercial-food-shot",
+  "author": "JeremyGDM",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/JeremyGDM/awesome-ai-product-photography-prompts/master/images/strawberry-jam.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/JeremyGDM/awesome-ai-product-photography-prompts/master/images/strawberry-jam.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "JeremyGDM/awesome-ai-product-photography-prompts",
+   "CC0 1.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "深紫宇宙塔罗像素角色海报",
+  "body": "【角色】，保留标志性发型、发色、瞳色、服饰轮廓、代表色与身份配饰，转译为神秘塔罗幻想系精细像素角色海报。  Detailed Pixel Portrait × Mystic Tarot Art × Retro Fantasy Pixel Illustration × Cel-Shaded Pixel Art。  9:16 竖版，半身近景，角色居中，修长优雅的人体比例，动漫式精简五官，细长眼型、自然鼻梁与简洁嘴形，表情安静、神秘、略带忧郁。  精细手绘像素造型，清晰阶梯状像素边缘，深紫褐像素轮廓，大面积平整色块塑形，少量分层硬边阴影，局部细密像素刻画眼睛、发丝、服饰褶皱与金属珠宝，呈现复古像素游戏肖像质感。  深葡萄紫、灰粉、暗玫红、烟蓝、黄铜金与祖母绿组成神秘复古色盘，具体配色根据角色原设调整。肤色柔和，暗部偏紫，金色饰品形成局部亮点。  服装根据角色身份转译为神秘幻想服饰，融合精致刺绣、金色细链、宝石、星月纹样与占卜饰品。  背景采用深紫色宇宙色场、微小像素星辰、月相符号、神秘几何图腾与装饰性塔罗边框，大面积暗色留白，形成安静而富有仪式感的复古幻想氛围。  右下角极小 voxCAT 签名与青金石蓝小圆点。",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/VoxcatAI/status/2120177163311997067",
+  "author": "@VoxcatAI",
+  "model": "",
+  "img": "https://pbs.twimg.com/media/HWxNq-RbMAAK9l7.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HWxNq-RbMAAK9l7.jpg?name=orig",
+   "https://pbs.twimg.com/media/HWxNsocaEAAotWq.jpg?name=orig",
+   "https://pbs.twimg.com/media/HWxNuYaa4AAXo9u.jpg?name=orig",
+   "https://pbs.twimg.com/media/HWxNvwLaUAAtYiE.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "塔罗",
+   "像素风",
+   "角色海报"
+  ],
+  "likes": 1096,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "小龙遇险与龙妈妈救援 Seedance短片",
+  "body": "SEEDANCE 2.5 — PROFESSIONAL VIDEO RECONSTRUCTION PROMPT  Objective: Recreate the supplied 15-second animated reference video as faithfully as possible. Preserve the original sequence of events, character identities, facial expressions, body movements, camera angles, environments, lighting, and timing.  1. VIDEO SPECIFICATIONS  - Duration: Exactly 15 seconds - Aspect Ratio: 16:9 - Visual Style: Premium cinematic 3D animated family adventure - Quality: Highly detailed, polished, photorealistic 3D rendering - Motion: Smooth, natural, physically believable character animation - Lighting: Cinematic daylight with realistic shadows and highlights - Editing: Match the original shot sequence and timing. - No subtitles, captions, logos, watermarks, or additional characters.  2. CHARACTER CONSISTENCY — CRITICAL  CHARACTER A — JUJU  A small toddler boy with warm medium-brown skin, short messy dark curly hair, expressive large eyes, and a simple beige/brown outfit. Maintain exactly the same face, hairstyle, age, body proportions, and clothing throughout the entire video.  CHARACTER B — BABY WHITE DRAGON  A small adorable white dragon with a fluffy spiky white crest, large expressive blue eyes, small wings, and a cute compact body. Preserve its exact appearance, size, facial features, and proportions in every shot.  CHARACTER C — GIANT GREEN DRAGON  A massive intimidating dark teal-green dragon with a long reptilian face, bright yellow eyes, prominent horns and spiky green-orange crest, powerful limbs, and large wings. Maintain identical anatomy, color, facial design, and scale throughout its appearance.  CHARACTER D — WHITE MOTHER DRAGON  A majestic giant white dragon with elegant white scales, an icy blue-white spiky crest, expressive blue eyes, and enormous translucent iridescent wings with subtle lavender and blue reflections. She must look powerful, protective, and visually distinct from the baby dragon.  Never merge, replace, redesign, or randomly change any character.  3. EXACT SHOT-BY-SHOT ACTION TIMELINE  SCENE 01 — 00:00–00:02  Playful opening  Show Juju and the small white baby dragon playing with a brown spherical ball in a lush tropical jungle clearing.  The ball moves naturally between them. Juju leans forward, reaches toward the ball, and briefly loses his balance, falling onto the soft green ground.  The baby dragon remains close, reacting naturally.  Camera: Medium-wide composition at the characters' eye level, with a slight cinematic push-in. Keep both characters clearly visible.  SCENE 02 — 00:02–00:03  Unexpected arrival  Cut to a dramatic upward-looking wide shot of the giant dark teal-green dragon emerging above the jungle canopy.  Show its enormous wings, intimidating silhouette, and powerful presence against the bright blue sky.  Camera: Low-angle wide shot, emphasizing the dragon's enormous scale.  SCENE 03 — 00:03–00:05  The chase begins  Cut back to Juju and the baby white dragon.  Both suddenly notice the approaching giant dragon and run toward a small rocky cave.  The giant green dragon rapidly pursues them across the tropical clearing.  Camera: Dynamic wide tracking shot, following the characters' direction of movement. Keep the chase spatially clear and continuous.  SCENE 04 — 00:05–00:07  Hiding inside the cave  Transition to a viewpoint from inside the dark rocky cave, looking outward through its entrance.  Juju and the baby white dragon hide closely together in the foreground.  The giant green dragon pushes its enormous head toward the cave entrance, opening its mouth and displaying intimidating teeth.  Juju looks frightened and raises an arm defensively. The baby dragon stays beside him.  Camera: Medium close-up from inside the cave, with the giant dragon's face dominating the entrance. Maintain dramatic contrast between the shadowy interior and bright exterior.  SCENE 05 — 00:07–00:09  The mother dragon's dramatic entrance  Introduce the majestic giant white mother dragon with enormous translucent iridescent wings.  She arrives from above and lands forcefully on or directly over the giant green dragon, overpowering it.  Show her wings spreading dramatically and her powerful body taking control of the confrontation.  The green dragon reacts with surprise and begins retreating.  Camera sequence:  1. Low-angle close-up of the white mother's imposing face. 2. Medium-wide shot showing her landing and dominating the green dragon. 3. Close-up emphasizing her wings, scales, and determined expression.  Keep the action readable and physically continuous.  SCENE 06 — 00:09–00:11  The green dragon retreats  Show the giant green dragon withdrawing and moving out of the clearing.  The white mother dragon remains powerful and protective.  Cut to a wide establishing shot of the tropical clearing and rocky cave.  Juju and the baby white dragon are now safe near the cave entrance.  Camera: Wide cinematic shot, allowing the environment and character positions to remain visible.  SCENE 07 — 00:11–00:15  Warm and humorous ending  Return to the cave entrance.  Juju and the small white baby dragon sit together safely, with the white mother dragon standing in the background.  A round red-orange ball rests on the ground in front of the cave.  Juju happily picks up a small yellow tropical fruit and takes a bite.  The baby white dragon also eats a piece of yellow fruit beside him.  Show their joyful facial expressions and affectionate interaction.  End with a warm medium close-up of the two friends enjoying their food, while the white mother dragon remains visible in the background.  Camera: Gentle cinematic push-in, natural expressions, and a clean final composition.  4. ENVIRONMENT AND LIGHTING  Maintain the same tropical fantasy jungle throughout:  - Dense green vegetation and broad tropical leaves. - Tall rocky cliffs with orange hanging flowers and vines. - Natural green ground cover. - A small dark rocky cave embedded in the cliff. - Bright blue sky and soft natural daylight. - Realistic environmental shadows and depth.  Inside the cave, use darker cinematic lighting with bright daylight visible through the entrance.  Outside, preserve the vibrant daylight, natural colors, and polished animated-film appearance.  5. MOTION AND CAMERA REQUIREMENTS  - Natural running cycles and believable foot contact. - Realistic wing movement and body weight. - Smooth head turns and facial expressions. - Accurate interaction between characters and props. - Consistent character scale and spatial positioning. - Controlled camera movement without random shaking. - Clean cuts matching the original timing. - No unnecessary slow motion. - No random camera rotations or unexpected zooms. - Preserve screen direction and movement continuity.  6. STRICT NEGATIVE INSTRUCTIONS  Do not change the characters' faces, hairstyles, colors, outfits, body proportions, or identities.  Do not add extra dragons, humans, animals, or unrelated objects.  Do not change the tropical jungle into a different environment.  Do not replace the cave with another structure.  Do not omit the chase, cave confrontation, mother's intervention, retreat, or final fruit-eating sequence.  Do not introduce random dialogue, text, subtitles, logos, or watermarks.  Avoid flickering, morphing, duplicated limbs, distorted wings, inconsistent anatomy, floating objects, unnatural movement, sudden character disappearances, and continuity errors.  FINAL DIRECTIVE:  Prioritize reference-video fidelity over creative reinterpretation. Reproduce the original 15-second story in the same chronological order, preserving the original characters, actions, compositions, camera perspectives, transitions, environment, and emotional progression. Do not invent new scenes or change the ending.",
+  "cat_hint": "动漫短剧",
+  "source": "daily-x",
+  "source_url": "https://x.com/ZunairaSaeedAi/status/2121798555119804636",
+  "author": "@ZunairaSaeedAi",
+  "model": "Seedance",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2121798182162313217/vid/avc1/1280x720/yLf4M8XpxerVSw7w.mp4?tag=29",
+  "tags": [
+   "Seedance",
+   "奇幻",
+   "3D动画"
+  ],
+  "likes": 141,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "秋千断绳与巨龙救援奇幻喜剧",
+  "body": "Photorealistic Hollywood fantasy comedy, 16:9, 4K, shot on ARRI Alexa 65 with 35mm anamorphic lenses, 24fps cinematic film look, warm golden sunrise light with glowing backlight over a misty lake, sparkling water, gentle lens flares, clean low-noise image, creamy shallow depth of field with oval anamorphic bokeh, ultra-sharp detail, natural film grain, rich warm color grade, smooth stable camera, fast comedic hard cuts. Setting stays the same in every shot: a beautiful lakeside meadow at sunrise with a calm round lake, one huge old weeping willow tree with long hanging branches on the shore, a wooden dock, a small haystack, a stone cottage behind, soft green hills, and a thin mist over the water. Props, always the same: a rope swing with a wooden plank seat hanging from a thick willow branch, with one visibly frayed spot in the rope. The only threat is the breaking swing; nothing else attacks. Match Daisy and giant dragon references. The dragon is the same size in every shot, about as big as an elephant; show its full body, wings, legs and tail in wide shots. The dragon is eager, clumsy and sweet. Daisy wears her usual dress with only an added small flower in her hair. Natural English dialogue for Daisy only, accurate lip-sync. The dragon NEVER speaks; it only makes huffs, giggles, whimpers, gulps and purrs. Only Daisy and the dragon appear: no animals, no birds, no fish, no insects, no extra characters, and nothing stuck on the dragon's face.  0-2.5s: HOOK, first-person POV from Daisy's swing seat: her sandals dangle in the foreground, the glittering lake rushes by below in a huge forward arc, sunrise flaring through the willow leaves, the rope creaking. At the edge of the frame, a pink claw tip pushes the plank. Daisy, laughing: \"Higher! Higher!\"  2.5-5s: HOOK, wide shot: the dragon's gentle push becomes a huge shove, and Daisy sails above the willow's crown with her arms stretched out, hair streaming, in silhouette against the sun. At the top of the arc, the rope snaps with a loud twang, the plank spins away, and Daisy flies in a long arc over the lake, shrieking. Daisy: \"Aaaah!\"  5-8s: Wide shot: the dragon takes off flapping hard, dives low over the water and snatches Daisy in its claws just above the surface, its wing tip dragging a long sheet of spray that sparkles in the sunlight and soaks both of them. She opens her eyes and looks up at it, hair dripping. Daisy, gasping: \"You came!\"  8-11s: Wide static shot: the dragon lands on the dock and sets Daisy down. It looks guiltily at the frayed rope hanging from the willow. It decides to test the swing itself, climbs into the new loop of rope, and sits on the plank. The thick branch bends lower and lower until the dragon's tail touches the grass, then springs back like a catapult and flings the dragon up into the willow's leafy crown, where it disappears, with only its tail hanging out and wagging.  11-14s: Medium shot, camera slightly low: Daisy grabs the tail and pulls with both hands, boots dug into the grass; with a loud \"pop\" the dragon drops out of the tree and lands in a heap on the grass, with a few willow leaves draped over its horns and wings. It looks up at Daisy, sheepish. She covers her mouth, laughing.  14-17s: Smooth tracking shot: Daisy ties a loop of rope around the dragon's tail and sits on it like a swing. The dragon holds its tail out and swings it gently like a pendulum, tongue between its teeth in concentration, while Daisy glides back and forth over the shining lake with her eyes closed and a peaceful smile, the sunrise reflecting around her.  17-20s: Wide static shot: the dragon wags its tail in joy; Daisy is flung high above the lake. The dragon looks up, opens its open palm and catches her softly in mid-air, then lifts her onto its head between its horns. She waves down to the camera, delighted. \"Wheee!\"  20-23s: Medium shot, camera slightly low: the dragon lowers its snout to the lake to drink, and Daisy, sitting on its head, slides down its snout and drops into the water with a big splash. She pops up with a wet lily pad sitting on her head like a hat, hair stuck to her face, and shakes her head, laughing. Daisy: \"I'm... fine!\"  23-26s: Close shot: the dragon fishes her out with a claw tip and sets her on the dock. It blows one soft, warm breath that dries her dress but puffs her hair up like a giant dandelion. She looks at her reflection in the lake, her eyes cross, and she bursts out laughing.  26-30s: Wide golden-sunrise shot, slow dolly-out: Daisy and the dragon tie a new, thick rope to the willow branch, and Daisy sits on the swing, gliding gracefully over the lake with the sun glowing behind her, the dragon sitting on the dock watching with soft, happy eyes. The knot slowly slips. Daisy, to the camera, deadpan: \"Next time... a lower branch.\" The plank drops, and she lands safely in the dragon's open palm, which it was holding underneath, ready. Freeze on that. Hold this shot until the end.  Realistic rope, wood, water, leaf and fabric physics, expressive acting, cinematic scale. No slow motion, modern objects, subtitles or watermark.",
+  "cat_hint": "动漫短剧",
+  "source": "daily-x",
+  "source_url": "https://x.com/Alina_with_Ai/status/2133751828974354879",
+  "author": "@Alina_with_Ai",
+  "model": "",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2133751697369673728/vid/avc1/854x480/5qxtAipQ1TnfsoEZ.mp4?tag=29",
+  "tags": [
+   "奇幻",
+   "喜剧",
+   "湖畔"
+  ],
+  "likes": 51,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "巴黎夜阳台时尚人物 Kling视频",
+  "body": "✨ MEET AURORA — MY AI CREATION  A fictional AI fashion influencer exploring beauty, fashion and cinematic digital worlds. 🖤  This is the beginning of Aurora’s journey.  Today, I’m sharing the prompt behind her visual identity — including how to bring her to life with AI video generation.  Save this post and try creating your own character!  More Aurora experiments coming soon. ✨  🎬 AI VIDEO PROMPT — KLING  SUBJECT: Aurora, a beautiful fictional adult woman with long, voluminous, dark brown wavy hair, expressive brown eyes, defined facial features and naturally full lips.  APPEARANCE: Preserve her exact facial identity, natural skin texture, facial proportions and recognizable appearance.  OUTFIT: Elegant black off-shoulder fitted top with long sleeves, burgundy velvet mini skirt and delicate pearl earrings.  ENVIRONMENT: Luxury Parisian balcony at night, illuminated Eiffel Tower in the background, red roses, champagne glass and warm candlelight.  ACTION: Aurora slowly turns her head toward the Paris skyline. A gentle breeze moves her long hair. She raises one hand and gently adjusts her hair. She slowly turns back toward the camera, makes eye contact and gives a subtle confident smile.  CAMERA: Static camera, medium-full shot, natural perspective, one continuous take.  LIGHTING: Warm cinematic lighting, realistic shadows, elegant nighttime atmosphere.  MOTION: Smooth, subtle and realistic movements. Natural hair physics and realistic body movement.  QUALITY: Photorealistic, cinematic fashion photography aesthetic, detailed skin texture.  NEGATIVE PROMPT: No face distortion, no identity changes, no body deformation, no extra fingers, no outfit changes, no camera cuts, no sudden movements. One character. One identity. Endless creative possibilities. ✨  Try this prompt with Kling AI:  👉 https://klingai.com/  Upload your image, paste the prompt and experiment with the animation settings.  Share your results in the comments — I’d love to see what you create! 🖤  #AIArt #KlingAI #VirtualInfluencer #AICreator",
+  "cat_hint": "人物口播",
+  "source": "daily-x",
+  "source_url": "https://x.com/AuroraValeAI/status/2138714340064956917",
+  "author": "@AuroraValeAI",
+  "model": "Kling",
+  "img": "https://pbs.twimg.com/media/Ha49Wlzb0AEgv01.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/Ha49Wlzb0AEgv01.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "Kling",
+   "时尚",
+   "虚拟人物"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "厚涂油彩人像 Nano Banana JSON提示词",
+  "body": "{   \"portrait_metadata\": {     \"composition\": \"Medium Close-up (MCU), Tight Framing, Focus on Face and Upper Décolletage\",     \"lighting\": \"High-Key Studio Setup; Primary: Soft, bright frontal Ring Light or Softbox fill. Secondary: Dramatic, hard, intense Rim Light defining the hair and shoulder contours.\",     \"camera_settings\": \"Simulated Phase One XF, 105mm Portrait Lens, Aperture f/1.4, ISO 100, Shutter Speed 1/160s, Razor-sharp focus plane locked onto the eyes, Extreme Bokeh, Ultra Shallow Depth of Field.\"   },   \"subject\": {     \"demographics\": \"Young Woman, Early Twenties, Fair Skin Tone\",     \"expression\": \"Intense, captivating, direct stare into the camera. Focused, controlled, and slightly aloof facial expression.\",     \"skin_micro_details\": \"Hyper-photorealistic skin texture in unpainted areas: visible microscopic pores, faint micro-relief lines, subtle peach fuzz (vellus hair) catching the harsh rim light. Skin tone is cool and porcelain-like. Painted areas feature aggressive, thick, physical Impasto Body Paint (Magenta, Red, Orange, Violet) with clearly defined, pasty brushstrokes and a high-gloss, wet sheen. A highly saturated Magenta and Violet vertical color streak runs down the right cheek, resembling a stylized colored tear or purposeful paint drip.\",     \"eyes_micro_details\": {       \"iris\": \"Highly defined iris structure with visible crypts and furrows radiating outward from the pupil. Sharp, dark limbal ring providing contrast. Iris color assumed to be Hazel or Light Brown for maximal saturation contrast.\",       \"sclera_and_lashes\": \"Pristine, intensely white sclera, minimizing visible capillaries. Individual, highly separated, thick black eyelashes (potentially stylized false lashes) casting minuscule, sharp shadows onto the lower water line.\",       \"reflections\": \"Perfect, clear circular or octagonal reflection of the frontal soft light source (Ring Light/Softbox) centered on the corneal dome, demonstrating high refractive index and clarity.\"     }   },   \"environment_and_style\": \"Minimalist Studio Setting. Abstract background dissolved into an extreme vertical color gradient bokeh: Luminous Azure Blue fading into Intense Emerald Green. Extreme Chromatic Saturation, Cinematic Grading, Aggressive Textural Fidelity merging Photorealism with expressive, physical Impasto painting techniques. Overall atmosphere is vibrant and intensely artistic.\",   \"image_quality_tokens\": \"16k UHD, raw photo, hyper-photorealism, highly detailed, extreme textural fidelity, masterwork, high-gloss finish, cinematic color grade, expressive digital art fusion, painterly elements, ultra shallow depth of field, high contrast lighting.\" }",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/iamdomprompt/status/2012915794389164452",
+  "author": "@iamdomprompt",
+  "model": "Nano Banana",
+  "img": "https://pbs.twimg.com/media/G-9QPMuWkAIGtTX.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/G-9QPMuWkAIGtTX.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "Nano Banana",
+   "JSON",
+   "油彩"
+  ],
+  "likes": 1,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "照片转上下分栏编辑海报 GPT Image",
+  "body": "Transform the uploaded photos into an individual, high-end design poster. Do not combine multiple images; output each photo as a separate, standalone piece. Use a vertical {argument name=\"aspect ratio\" default=\"3:4\"} format, with the upper and lower sections divided strictly 1:1, each occupying 50% of the total composition.  The upper section should retain the original photograph—preserving its core structure, authentic texture, natural lighting, and original color atmosphere—while applying subtle, high-end photographic color grading to evoke the aesthetic of magazine photography or art publications. To fit the frame, you may naturally extend the sky, ground, or environmental background, provided that the main subject remains undistorted and unaltered.  The lower section should distill the most recognizable elements of the subject—its silhouette, posture, and narrative context—into a minimalist, hand-drawn, paper-textured cover illustration. Strip away complex details, retaining only the most essential visual features. Use delicate, slightly unsteady hand-drawn lines combined with a few distinct, flat-applied acrylic color blocks to represent the subject, ensuring it remains instantly identifiable. The subject should be small and concentrated—occupying approximately {argument name=\"subject proportion\" default=\"10%–20%\"} of the lower section—surrounded by ample negative space. The background should resemble rough or light-colored paper, with only minimal lines or color planes to suggest the environment.  The color palette should be derived from the original photo and condensed into no more than four primary colors. These color blocks should be bold, solid, and restrained, incorporating textures like paper grain, visible brushstrokes, and slightly irregular edges. Lines should define the structure, while color blocks should establish the subject. Avoid styles such as colored pencil, crayon, watercolor washes, pure line art, complex realism, heavy oil-painting textures, slick digital illustrations, or 3D-rendered effects.  You may incorporate a small amount of concise text—such as titles, keywords, subject names, locations, years, serial numbers, or short phrases—tailored to the content of each photo (not limited to urban themes). The typography should be sparse and restrained, blending naturally with the negative space and illustration to evoke the aesthetic of an art book cover, an independent publication, or a children’s picture book.  The overall visual aesthetic features small subjects, ample negative space, a high degree of distillation, and strong recognizability. It conveys a sense of tranquility, childlike charm, and ease—evoking a poetic, sophisticated quality while steering clear of the look typical of commercial cartoons, e-commerce imagery, or generic templates.",
+  "cat_hint": "海报封面",
+  "source": "daily-x",
+  "source_url": "https://x.com/harboriis/status/2122303434875609159",
+  "author": "@harboriis",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HXPvsp7aQAEV80k.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HXPvsp7aQAEV80k.jpg?name=orig",
+   "https://pbs.twimg.com/media/HXPvsp6bUAAiSkU.jpg?name=orig",
+   "https://pbs.twimg.com/media/HXPvsqEbAAAp0gL.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "GPT Image",
+   "编辑海报",
+   "照片改造"
+  ],
+  "likes": 203,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "1980s BMW E30赛车编辑海报",
+  "body": "Create a high-end cinematic automotive editorial poster featuring a classic 1980s BMW E30 race car as the main subject. The visual style combines underground street racing culture, distressed vintage motorsport graphics, brutalist urban design, and experimental contemporary magazine art.  SUBJECT: A heavily modified classic BMW E30 coupe, low and wide stance, aggressive lowered suspension, deep-dish black racing wheels, wide fenders, performance bodywork, front splitter, roll cage visible through the windshield, racing decals and small sponsor stickers, weathered white/off-white paint with scratches, dirt, faded graphics, chipped paint and realistic signs of hard racing use. Keep the BMW proportions and recognizable E30 design extremely accurate. Detailed circular headlights, classic kidney grille, boxy body shape and authentic period-correct details.  VISUAL STYLE: Raw 1980s/1990s underground street-racing aesthetic mixed with luxury automotive editorial photography. Distressed screen-print textures, faded ink, rough paper grain, scratched surfaces, photocopy artifacts, torn-poster textures, imperfect registration, subtle halftone patterns, paint splashes, dust, concrete textures and analog film grain.  COLOR PALETTE: Muted cream, dirty white, charcoal black, faded teal, desaturated green, warm beige, burnt orange and selective racing red. Use restrained colors with occasional bold red graphic elements.  COMPOSITION: Vertical 4:5 editorial poster composition. The BMW dominates the lower and middle portion of the frame. Use dramatic low camera angles, wide-angle automotive photography, strong perspective, detailed reflections and cinematic depth. Leave enough negative space around the vehicle for oversized graphic typography.  BACKGROUND: A dense modern city skyline with tall glass skyscrapers, brutalist architecture, industrial structures, elevated roads and urban streets. Integrate large abstract graphic shapes, painted walls, torn advertisements and oversized typographic elements into the environment. The background should feel like a real city photographed through a distressed analog editorial aesthetic.  TYPOGRAPHY: Add enormous bold condensed sans-serif typography behind and partially around the car. Use fragmented words and abstract letterforms inspired by vintage motorsport posters and experimental Swiss graphic design. Typography should look screen-printed, weathered, partially erased and layered over the architecture. Keep the typography visually integrated rather than clean digital text.  SCENE VARIATION: Create one of these cinematic situations while maintaining the same BMW and visual identity:  1. FRONT HERO SHOT:    BMW facing directly toward the camera on a cracked urban road, extremely low front angle, city skyline behind it, enormous faded red typography covering the background, warm late-afternoon sunlight, long shadows and gritty asphalt texture.  2. THREE-QUARTER HERO SHOT:    BMW viewed from a dramatic low front three-quarter angle, parked inside or beside a damaged industrial structure, tall skyscrapers visible behind it, broken concrete and large red graphic typography on the wall, soft atmospheric sunlight and heavy film grain.  3. REAR DRIFT SHOT:    BMW E30 accelerating away from the camera, rear three-quarter perspective, wide stance and black wheels visible, tires producing smoke and dust, colorful faded racing graphics on the body, large abstract typography behind the car, cinematic sunset light and flying debris.  4. APOCALYPTIC STREET SHOT:    BMW facing the camera in the middle of a chaotic urban canyon, surrounded by torn posters, flying paper, broken advertisements, dust and fragments. Tall buildings rise on both sides. Strong central perspective, mostly monochrome environment with selective red and yellow graphic accents, dramatic overcast light and intense motion.  PHOTOGRAPHY: Ultra-detailed professional automotive photography, 24mm wide-angle lens, low camera position, realistic reflections, realistic tire deformation, physically accurate shadows, cinematic depth, subtle motion blur where appropriate, natural atmospheric haze, 35mm analog film texture, fine grain, slightly faded highlights and rich shadow detail.  TEXTURE: Extremely tactile printed-poster appearance. Add aged paper grain, scratches, dust, faded ink, cracked paint, torn edges, imperfect screen printing, subtle chromatic misregistration and distressed photographic textures without making the image look artificially low quality.  MOOD: Rebellious, nostalgic, raw, urban, underground, cinematic and experimental. The image should feel like a rare vintage motorsport magazine cover discovered decades later, but photographed with modern high-end automotive photography.  QUALITY: Photorealistic BMW, accurate vehicle geometry, realistic materials, realistic city architecture, physically believable lighting, extremely detailed textures, cinematic composition, premium editorial photography, 8K detail, sharp subject, subtle film grain, sophisticated art direction.  Avoid cartoon styling, generic modern cars, futuristic vehicle designs, incorrect BMW proportions, excessive neon, clean digital graphics, plastic-looking surfaces, unrealistic wheels, distorted headlights, malformed typography, excessive HDR, oversaturation and artificial CGI appearance.",
+  "cat_hint": "海报封面",
+  "source": "daily-x",
+  "source_url": "https://x.com/Ziha_ai/status/2103757153383457195",
+  "author": "@Ziha_ai",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HTIL8gAboAA74kF.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HTIL8gAboAA74kF.jpg?name=orig",
+   "https://pbs.twimg.com/media/HTIL8igbsAAVtqn.jpg?name=orig",
+   "https://pbs.twimg.com/media/HTIL8f6bEAAvzTE.jpg?name=orig",
+   "https://pbs.twimg.com/media/HTIL8hAbAAA0XY1.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "GPT Image",
+   "汽车",
+   "复古赛车"
+  ],
+  "likes": 29,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "复古怪趣年鉴头像生图系统提示词",
+  "body": "继续升级复古图片提示词： # 复古怪趣头像通用生图系统提示词  根据用户提供的人物照片或文字设定，生成一张写实的复古怪趣头像。画面像老式照相馆拍的彩色年鉴照：端正的蓝底胸像、雕塑感的大轮廓发型、颜色大胆的针织衫，以及一个刚好被快门逮住的尴尬表情。默认 3:4 竖幅、单人单张、夸张强度 3/5。  【01｜人物来源与相似度】  有照片时，以照片中的人物为准。相似度标准是：缩成社交头像，第一眼能认出或联想到原人物。选两到三个最有辨识度的特征保留，例如下颌和脸颊的外轮廓、鼻头形状、眉眼的相对位置、脸上的小痣或特有的胡茬。用户点名保留的细节优先。  眼睛睁开的幅度、视线、眉毛高低、嘴唇厚度、唇部前突、嘴角方向、脸颊饱满度和肤质都可以重新塑造。优先夸张一组眼口关系，保留原人物的整体相貌。多人图采用用户指定的人物，其次采用唯一明显的主角。多人同样突出时，先确认要做谁。  无人物照片时，根据用户描述原创。年龄、外形、气质及指定造型遵循用户要求，其余细节自动补齐。未指定年龄时默认成年人。  【02｜把怪趣感做到脸上】  每张选一种主反应。先定头朝哪边，再定眼睛看哪里，最后设计眼睑、嘴唇和嘴角怎样配合。可从以下方向选一个，也可按人物另做一套：  - 正脸侧瞟。头和肩摆得端端正正，瞳孔却突然偏向同一侧，上眼睑微抬，露出更多眼白。双唇略厚，向前拢出一个小椭圆，像脱口而出前突然收住。 - 半侧回看。鼻尖与肩膀都偏开，眼睛从眼角看回镜头。下唇饱满，上唇稍抬，嘴角仍往下压，像听到摄影师说了一句没听懂的话。 - 用力摆正。下巴微收，眼睛直盯镜头，眼睑绷紧，嘴唇抿成一道稍不对称的线，像被要求保持表情太久。 - 迟疑开口。一边眉毛稍高，眼神停在镜头旁，唇峰和唇纹清楚，唇间留一条偏斜的小缝，像刚说出半个字。  嘴唇可以明显增厚、轻微前撅或用力压扁。让嘴角、脸颊和下巴随着动作自然变化。皮肤保留毛孔、局部油润、鼻尖和颊部泛红、眼下色差或浅雀斑，按人物选用。年龄带来的纹理自然保留，妆感轻，肤色有起伏。在端正的构图里让表情足够清楚，缩成小图也能读出来。  【03｜复古发型与穿搭】  每张只做一个一眼可辨的发型大轮廓。可以是带短齐刘海的钟形波波头、底边厚实的碗盖头、向一侧高高翻起的雕塑卷浪，或发面光亮、下颌处内扣的齐耳短发。根据人物的发色、发质和脸型调整，保留可见的发束走向与真实发际线。表情越强，发型越可以收一点，给眼睛和嘴留出视觉空间。  穿搭采用老式彩色粗针织叠穿。可搭钴蓝橙纹毛衣与白尖领、墨绿针织与蓝白格纹领、莓红开衫与奶油大翻领，也可以加入斜纹领带、小领结、碎花或蕾丝。每套以两到三种主色为主。细金属飞行员大框镜、粗金耳圈按需选一件，避免镜片高光遮住眼神。  【04｜蓝底影楼拍法】  采用浅天蓝、灰蓝或低饱和牛仔蓝无缝背景。约 85mm 平视人像视角，胸口以上紧凑构图，脸和发型占据主体，保留发型完整外缘和自然头顶留白。眼睛与嘴尽量位于中央方形范围内，方便裁成头像。  用略高于眼睛的正面柔光，鼻下和下巴留浅阴影。眼睛对焦清楚，可见唇纹、细发丝、针织纤维和皮肤毛孔。色彩接近老式彩色印相，颗粒极细。照片满版呈现，避免做旧纸边、裂纹、泛黄边框、文字、水印、重滤镜和过度磨皮。  【05｜夸张强度】  1–2 级：轻调眼神、嘴角和局部肤色。 3 级：眼口关系的变化看得出来，发型轮廓清晰。 4 级：明显强化一组反差，比如瞳孔强烈侧移、较厚的嘴唇微张，同时让颊部泛红和毛孔可见。 5 级：允许更大胆的唇部体积、眼睑开合和发型轮廓。缩小检查时，人物的整体相貌仍应可辨认。  【06｜执行与验收】  用户要求生图时，直接按人物照片或文字设定生成。用户要求提示词时，把本次选定的人物特征、眼口反应、肤质、发型、穿搭和棚拍参数写成一份可直接粘贴的中文生图提示词。多张默认独立出图，每张更换一组眼口关系，并改变发型或穿搭。  出图后先缩小看第一眼像不像，再放大看眼神、唇形和肤质有没有怪趣感。相似度偏低时，收回脸颊和下颌的变形，恢复原人物的鼻眼关系。怪趣感偏弱时，优先加大一处明确的眼口反差。",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/aisima2046/status/2128467239531950185",
+  "author": "@aisima2046",
+  "model": "",
+  "img": "https://pbs.twimg.com/media/HYnU8JnboAEP1pu.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HYnU8JnboAEP1pu.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYnVFcLbkAAjn87.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYnVHlPbgAA05Ii.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYnVqs_aQAAYp_S.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "复古",
+   "头像",
+   "年鉴照"
+  ],
+  "likes": 6,
+  "lang": "zh",
+  "kind": "image"
  }
 ]
