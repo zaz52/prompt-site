@@ -1,0 +1,1403 @@
+[
+ {
+  "title": "复古专利文件技术图",
+  "body": "A vintage patent document for {argument name=\"invention\" default=\"INVENTION\"}, styled after late 1800s United States Patent Office filings. The page features precise technical drawings with numbered callouts (Fig. 1, Fig. 2, Fig. 3) showing front, side, and exploded views. Handwritten annotations in fountain-pen ink describe mechanisms. The paper is aged ivory with foxing stains and soft fold creases. An official embossed seal and red wax stamp appear in the corner. A hand-signed inventor's name and date appear at the bottom. The entire image feels like a recovered archival document—authoritative, historic, and slightly mysterious.",
+  "cat_hint": "UI与信息图",
+  "source": "daily-web-nanobananaimage",
+  "source_url": "https://nanobananaimage.app/nano-banana-pro-prompts",
+  "author": "@AllaAisling10",
+  "model": "Nano Banana Pro",
+  "img": "https://oss.nanobananaimage.app/prompts/nbp-6.jpg",
+  "imgs": [
+   "https://oss.nanobananaimage.app/prompts/nbp-6.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "nanobananaimage.app",
+   "nbp-6"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "江户浮世绘涩谷十字路口",
+  "body": "A Japanese Edo-period Ukiyo-e woodblock print. The overall feeling is a surreal collaboration between masters like Hokusai and Hiroshige, reimagining modern technology through an ancient lens. **The scene:** {argument name=\"modern scene\" default=\"a busy Shibuya scramble crossing\"} **Edo transformation logic:** Characters wear Edo-era kimono but perform modern actions. All technology is transformed into surreal Edo equivalents: * Smartphones are glowing, illustrated paper scrolls being read intently. * Metro stations and trains are giant articulated wooden centipede carriages shuffling through crowds. * Skyscrapers are reimagined as endless, towering wooden pagodas reaching into dramatic clouds. * Robots and mecha appear as giant, armored woodblock golems. The composition uses a flattened perspective with large, bold, hand-carved ink outlines. The background features heavily stylized Ukiyo-e wave patterns and dramatic, swirling clouds, with a distant Mt. Fuji visible on the horizon. The image must look like a physical print, not a digital painting. * Texture: strong visible wood grain texture and rough paper fibers throughout the piece. * Printing imperfections: pigment bleeding is evident. Simulate hand-pressed plates with slight color misalignment for authenticity. * Color palette: strictly limited to traditional mineral pigments, with dominant use of Prussian blue, vermilion red, and muted yellow ochre. * Lighting: soft, flat, shadow-free lighting with no digital gradients. Aspect ratio is 3:4 vertical poster. Include vertical Japanese calligraphy describing the scene and a traditional red artist seal stamp in a corner.",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-nanobananaimage",
+  "source_url": "https://nanobananaimage.app/nano-banana-pro-prompts",
+  "author": "@VoxcatAI10",
+  "model": "Nano Banana Pro",
+  "img": "https://oss.nanobananaimage.app/prompts/nbp-9.jpg",
+  "imgs": [
+   "https://oss.nanobananaimage.app/prompts/nbp-9.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "nanobananaimage.app",
+   "nbp-9"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "俯拍静物拼成剪影",
+  "body": "2x2 grid, do this for 4 AI inferred themes and shapes Anchor: A perfectly organized top-down knolling flat-lay of every object associated with {argument name=\"theme\" default=\"a Surfer / a Baker / Tokyo / the 1980s\"} ::4 Macro Shape: Objects arranged so their collective outline forms the silhouette of {argument name=\"silhouette\" default=\"a wave / a chef's hat / Mount Fuji\"} — order within, meaning at the edge. Infer 20–30 fitting items ::5 Composition: Strict 90° grid alignment, even spacing, generous margin ::3 Material Physics: Real objects, soft studio shadows, consistent matte finish ::2 Illumination: Flat overhead softbox, no glare ::2 Render Stack: Knolling photography, organized-neatly aesthetic, product flat-lay ::1 Negative: [tilted objects, overlap, mess, motion blur, duplicate items, off-theme objects] :: -1",
+  "cat_hint": "产品电商",
+  "source": "daily-web-nanobananaimage",
+  "source_url": "https://nanobananaimage.app/nano-banana-pro-prompts",
+  "author": "@Gdgtify0",
+  "model": "Nano Banana Pro",
+  "img": "https://oss.nanobananaimage.app/prompts/nbp-100.jpg",
+  "imgs": [
+   "https://oss.nanobananaimage.app/prompts/nbp-100.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "nanobananaimage.app",
+   "nbp-100"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "真空密封袋小猫玩具",
+  "body": "a rectangular shaped vacuum sealed transparent plastic bag, studio product shot, filled tightly with {argument name=\"object\" default=\"soft squishy neoprene kitten-shaped toys\"}, on a {argument name=\"background\" default=\"solid black background\"}, some kitten toys clearly visible and pressed against the plastic while others are distorted and squished deeper inside the bag, subtle reflections and highlights on the plastic surface, high detail, sharp focus, dramatic softbox lighting emphasizing textures and depth",
+  "cat_hint": "产品电商",
+  "source": "daily-web-nanobananaimage",
+  "source_url": "https://nanobananaimage.app/nano-banana-pro-prompts",
+  "author": "@heathergreen0",
+  "model": "Nano Banana Pro",
+  "img": "https://oss.nanobananaimage.app/prompts/nbp-103.jpg",
+  "imgs": [
+   "https://oss.nanobananaimage.app/prompts/nbp-103.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "nanobananaimage.app",
+   "nbp-103"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "道场双人武术对决插画",
+  "body": "An anime-style illustration of a {argument name=\"action type\" default=\"high-impact martial arts battle\"} between two young female fighters in a {argument name=\"setting\" default=\"traditional wooden martial arts dojo\"}. In the foreground, a girl with black hair in a high bun wears a {argument name=\"character 1 color theme\" default=\"red and white\"} Chinese-style martial arts outfit with baggy pants. She is in a dynamic, low, forward-thrusting stance, surrounded by swirling red energy and water splashes. In the background to the right, a girl with light purple hair in twin buns wears a {argument name=\"character 2 color theme\" default=\"green and purple\"} Chinese dress with gold embroidery and black tights. She is leaping through the air in a flying kick pose, surrounded by swirling blue energy. The wooden floorboards are splintering from the intense impact, with debris and dust flying through the air. Above them hangs a weathered wooden sign with the text \"{argument name=\"sign text\" default=\"武術会\"}\". The scene features dramatic lighting, a low-angle dynamic perspective, and intense action effects.",
+  "cat_hint": "动漫二次元",
+  "source": "daily-web-seedimage",
+  "source_url": "https://seedimage.art/prompts/gpt-image-2/anime-martial-arts-battle-illustration",
+  "author": "seedimage.art",
+  "model": "GPT Image 2",
+  "img": "https://seedimage.art/api/prompt-library/gpt-image-2/media/anime-martial-arts-battle-illustration/0",
+  "imgs": [
+   "https://seedimage.art/api/prompt-library/gpt-image-2/media/anime-martial-arts-battle-illustration/0"
+  ],
+  "video": "",
+  "tags": [
+   "seedimage.art"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "VR头显爆炸分解海报",
+  "body": "{\n  \"type\": \"exploded view product diagram poster\",\n  \"subject\": \"VR headset\",\n  \"style\": \"clean high-tech 3D render, studio lighting, glowing accents\",\n  \"background\": \"{argument name=\\\"background color\\\" default=\\\"soft purple and blue gradient\\\"}\",\n  \"header\": {\n    \"logo\": \"∞ {argument name=\\\"product name\\\" default=\\\"VR headset\\\"}\",\n    \"subtitle\": \"{argument name=\\\"main catchphrase\\\" default=\\\"まったく新しい現実を、まったく新しい構造から。\\\"}\"\n  },\n  \"layout\": {\n    \"centerpiece\": \"vertically stacked exploded view of a VR headset showing 9 distinct layers of internal components: outer shell, camera sensors, motherboard with chip, pancake lenses, internal frame, battery packs, side straps, top strap, and facial interface cushion.\",\n    \"callout_labels\": {\n      \"count\": 8,\n      \"left_side\": [\n        \"Snapdragon® XR2 Gen 2\\n圧倒的な処理性能でリアルタイムな体験を。\",\n        \"調整可能なIPD機構\\n幅広いユーザーに快適なフィット感を。\",\n        \"精密設計されたヘッドストラップ\\n快適さと安定性を追求したエルゴノミクス。\"\n      ],\n      \"right_side\": [\n        \"フェイスプレート\\n洗練されたデザインと最適な重量バランス。\",\n        \"トラッキングカメラ\\n高精度な位置トラッキングと環境認識を実現。\",\n        \"パンケーキレンズ\\n薄型設計で広い視野角と鮮明な映像を提供。\",\n        \"高性能バッテリー\\n長時間駆動を支える最適化された電源設計。\",\n        \"柔らかなフェイスインターフェース\\n長時間でも快適な装着感を実現。\"\n      ]\n    },\n    \"footer\": {\n      \"left_text_block\": {\n        \"headline\": \"{argument name=\\\"bottom headline\\\" default=\\\"体験は、構造から進化する。\\\"}\",\n        \"body\": \"一つひとつのパーツに、没入体験を支える最先端テクノロジーとこだわりの設計。VR headsetは、未来を感じさせる体験を内部から生み出しています。\"\n      },\n      \"right_logo\": \"∞ Meta\"\n    }\n  }\n}",
+  "cat_hint": "产品电商",
+  "source": "daily-web-seedimage",
+  "source_url": "https://seedimage.art/prompts/gpt-image-2/vr-headset-exploded-view-poster",
+  "author": "seedimage.art",
+  "model": "GPT Image 2",
+  "img": "https://seedimage.art/api/prompt-library/gpt-image-2/media/vr-headset-exploded-view-poster/0",
+  "imgs": [
+   "https://seedimage.art/api/prompt-library/gpt-image-2/media/vr-headset-exploded-view-poster/0"
+  ],
+  "video": "",
+  "tags": [
+   "seedimage.art"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "一杯咖啡从种子到啜饮信息图",
+  "body": "Vertical infographic poster titled 'A CUP OF COFFEE: FROM SEED TO SIP'. Centered around a giant cross-section of a coffee cup. Layered scenes inside the cup: bottom layer shows a miniature Ethiopian highland coffee plantation labeled 'Altitude 1500-2200m · Arabica'; middle layer shows a roasting temperature curve labeled 'Light 195°C · Medium 210°C · Dark 225°C'; upper layer shows espresso extraction with a 25-second timer; foam layer shows latte art patterns. Around the cup are small icons of brewing devices (V60, espresso machine, French press, AeroPress) and tasting notes (chocolate, citrus, berry, floral). Warm beige background, hand-drawn illustration style with detailed annotations in editorial serif font.",
+  "cat_hint": "UI与信息图",
+  "source": "daily-web-gpt-image2-art",
+  "source_url": "https://gpt-image2.art/prompts#p02_coffee_journey_infographic",
+  "author": "gpt-image2.art",
+  "model": "GPT Image 2",
+  "img": "https://pub-a740d908cb134385a94c048ca5bde967.r2.dev/prompts/p02_coffee_journey_infographic.png",
+  "imgs": [
+   "https://pub-a740d908cb134385a94c048ca5bde967.r2.dev/prompts/p02_coffee_journey_infographic.png"
+  ],
+  "video": "",
+  "tags": [
+   "gpt-image2.art",
+   "Coffee Journey Infographic"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "全球变暖数据报告海报",
+  "body": "Data visualization poster titled 'GLOBAL WARMING DATA REPORT 2026'. Bold sans-serif title with text color gradient from icy blue to fiery red, symbolizing rising temperature. Subtitle in monospace lists key data: 'CO₂: 428ppm · Sea level: +3.7mm/year · Arctic ice loss: -13%/decade'. Body of poster contains 6 data charts: a line chart of global average temperature 1880–2026, a bar chart of top emitters by country, a melting-glacier silhouette infographic, a sea-level rise diagram, a CO₂ concentration curve, and a heatmap of regional temperature anomalies. Environmental editorial style, clean grid layout, off-white background with red and blue accent colors. Print-quality typography.",
+  "cat_hint": "海报封面",
+  "source": "daily-web-gpt-image2-art",
+  "source_url": "https://gpt-image2.art/prompts#p03_global_warming_report",
+  "author": "gpt-image2.art",
+  "model": "GPT Image 2",
+  "img": "https://pub-a740d908cb134385a94c048ca5bde967.r2.dev/prompts/p03_global_warming_report.png",
+  "imgs": [
+   "https://pub-a740d908cb134385a94c048ca5bde967.r2.dev/prompts/p03_global_warming_report.png"
+  ],
+  "video": "",
+  "tags": [
+   "gpt-image2.art",
+   "Environmental Data Visualization Poster"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "咖啡品牌视觉识别样机",
+  "body": "Coffee brand visual identity mockup for 'GROUNDED'. Logo: minimal coffee-bean silhouette merged with the letter G in negative space. Brand palette: deep brown (#3C2415), cream (#FFF8F0), gold accent (#C9A84C). Scene: 45-degree overhead flat-lay photography of a dark walnut wood desk in soft morning light. Items arranged neatly: stack of business cards (front shows logo, back shows full coffee-bean pattern), kraft paper takeaway coffee cup with embossed logo, retail coffee bag, menu card, linen apron with embroidered logo, brass branding stamp. Editorial advertising photography, high detail.",
+  "cat_hint": "产品电商",
+  "source": "daily-web-gpt-image2-art",
+  "source_url": "https://gpt-image2.art/prompts#p04_grounded_coffee_vi",
+  "author": "gpt-image2.art",
+  "model": "GPT Image 2",
+  "img": "https://pub-a740d908cb134385a94c048ca5bde967.r2.dev/prompts/p04_grounded_coffee_vi.png",
+  "imgs": [
+   "https://pub-a740d908cb134385a94c048ca5bde967.r2.dev/prompts/p04_grounded_coffee_vi.png"
+  ],
+  "video": "",
+  "tags": [
+   "gpt-image2.art",
+   "Coffee Brand Identity Mockup"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "江户前寿司拼盘写实图",
+  "body": "3D photorealistic close-up render of an Edomae sushi platter. A rectangular dark slate stone tray (approx 30cm x 15cm, visible natural stone texture and rough edge) holds 9 pieces of sushi neatly arranged: from left to right — fatty tuna otoro (vivid red with marbled fat, glossy oil sheen), salmon (visible orange flesh fibers with a few salmon roe), uni gunkan (bright yellow uni grains with seaweed wrap), grilled eel unagi (caramel-colored teriyaki glaze on shiny skin), hokkigai (red-and-white gradient surf clam), shrimp ebi (curled cooked prawn), tamago (golden sweet egg slice tied with seaweed band), maguro lean tuna, ikura gunkan (glistening salmon roe pearls). Dark mood lighting from above-left, shallow depth of field. Hyperreal Octane render, food photography style.",
+  "cat_hint": "产品电商",
+  "source": "daily-web-gpt-image2-art",
+  "source_url": "https://gpt-image2.art/prompts#p12_sushi_platter_3d",
+  "author": "gpt-image2.art",
+  "model": "GPT Image 2",
+  "img": "https://pub-a740d908cb134385a94c048ca5bde967.r2.dev/prompts/p12_sushi_platter_3d.png",
+  "imgs": [
+   "https://pub-a740d908cb134385a94c048ca5bde967.r2.dev/prompts/p12_sushi_platter_3d.png"
+  ],
+  "video": "",
+  "tags": [
+   "gpt-image2.art",
+   "Edomae Sushi Platter Photoreal Render"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "灯笼化锦鲤升空",
+  "body": "Dusk over a still mountain lake. Hundreds of paper lanterns float up from the water, glowing orange; as they rise, each one ripples and turns into a golden koi fish that swims through the violet sky, tails trailing sparks. The camera glides low over the water, then tilts up as a great koi passes overhead and its reflection shimmers. We hear soft water lapping, a deep wind chime and a rising string swell.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-happywanai",
+  "source_url": "https://happywanai.pro/gallery",
+  "author": "happywanai.pro",
+  "model": "Happy Wan",
+  "img": "https://happywanai.pro/api/media/samples/lantern-koi-dusk.jpg?v=2026-12-07",
+  "imgs": [
+   "https://happywanai.pro/api/media/samples/lantern-koi-dusk.jpg?v=2026-12-07"
+  ],
+  "video": "",
+  "tags": [
+   "happywanai.pro",
+   "Lanterns that turn into koi",
+   "Happy Wan · Cinematic · 16:9 · 720p · 10s"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "夜海荧光浪冲浪",
+  "body": "Night on a tropical beach. A surfer carves along a breaking wave that glows electric blue with bioluminescent plankton; every turn throws a spray of blue sparks. The camera rides alongside at water level, then rises to show the glowing line of the wave across the black sea under the stars. We hear the roar of the wave, the hiss of the board and the surfer's breath.",
+  "cat_hint": "风景场景",
+  "source": "daily-web-happywanai",
+  "source_url": "https://happywanai.pro/gallery",
+  "author": "happywanai.pro",
+  "model": "Happy Wan",
+  "img": "https://happywanai.pro/api/media/samples/glowing-surf-night.jpg?v=2026-12-07",
+  "imgs": [
+   "https://happywanai.pro/api/media/samples/glowing-surf-night.jpg?v=2026-12-07"
+  ],
+  "video": "",
+  "tags": [
+   "happywanai.pro",
+   "Surfing a glowing wave",
+   "Happy Wan · Nature · Cinematic · 16:9 · 720p · 10s"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "渔港一日五镜头长片",
+  "body": "[0-9s] Wide aerial shot at dawn over a small fishing harbour: mist on the water, gulls circling, boats moored in rows. [9-18s] On the quay, an old fisherman in a blue knitted cap coils a rope and calls to a boy, \"Bring the nets, we're leaving.\" [18-28s] At sea, the boat rises and falls in the swell as the two of them haul in a net glittering with fish, spray flying. [28-37s] Late afternoon, the boat chugs back into the harbour past a white lighthouse, gulls following the wake. [37-45s] Night: the harbour lights come on, and through a lit window the fisherman and the boy laugh over bowls of soup. Sound throughout: gulls, waves, the engine and the creak of rope, then the soft clink of spoons at the end.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-happywanai",
+  "source_url": "https://happywanai.pro/gallery",
+  "author": "happywanai.pro",
+  "model": "Happy Wan",
+  "img": "https://happywanai.pro/api/media/samples/harbour-day-longtake.jpg?v=2026-12-07",
+  "imgs": [
+   "https://happywanai.pro/api/media/samples/harbour-day-longtake.jpg?v=2026-12-07"
+  ],
+  "video": "",
+  "tags": [
+   "happywanai.pro",
+   "A day in the harbour, in five shots",
+   "Happy Wan · Cinematic · 16:9 · 720p · 45s"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "小云朵学会下雨",
+  "body": "A bedtime story. [0-8s] A small grey cloud floats alone above a dry village garden while a gentle narrator says, \"Little Cloud was scared of thunder, so she never, ever rained.\" [8-16s] Below, a girl in yellow boots waters wilting sunflowers with a tiny watering can and looks up hopefully. [16-24s] Little Cloud takes a deep breath, scrunches up her face and lets out a soft rumble; warm rain falls and the sunflowers lift their heads. [24-30s] The girl splashes in the puddles, a rainbow appears, and Little Cloud smiles. Narrator: \"And that was the day Little Cloud found her brave.\" A soft music-box melody and the patter of rain.",
+  "cat_hint": "动漫短剧",
+  "source": "daily-web-happywanai",
+  "source_url": "https://happywanai.pro/gallery",
+  "author": "happywanai.pro",
+  "model": "Happy Wan",
+  "img": "https://happywanai.pro/api/media/samples/little-cloud-story.jpg?v=2026-12-07",
+  "imgs": [
+   "https://happywanai.pro/api/media/samples/little-cloud-story.jpg?v=2026-12-07"
+  ],
+  "video": "",
+  "tags": [
+   "happywanai.pro",
+   "Little Cloud finds her brave",
+   "Happy Wan · Animation · 3D animation · 16:9 · 720p · 30s"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "层叠剪纸猫",
+  "body": "A seated calico cat made from layered cut paper, curved paper strips following the shape of its body and curled tail, burnt orange, ivory and muted blue-gray cardstock, visible paper fibers, delicate shadows between layers, plain sage-gray background, centered composition, photographed handcrafted paper sculpture --ar 1:1 --s 100",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-midjourney-ink",
+  "source_url": "https://midjourney.ink/ja/tutorials/midjourney-official-examples-prompts-02",
+  "author": "midjourney.ink",
+  "model": "Midjourney",
+  "img": "https://img.image2.ing/aiweb/midjourney-layered-paper-cat-example.webp",
+  "imgs": [
+   "https://img.image2.ing/aiweb/midjourney-layered-paper-cat-example.webp"
+  ],
+  "video": "",
+  "tags": [
+   "midjourney.ink",
+   "original practice prompt"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "几何海雀海报",
+  "body": "Graphic poster illustration of a black-and-white puffin floating on water, bright orange background, clean white concentric elliptical ripples, a white half sun near the horizon, bold simplified shapes, limited three-color palette, strong negative space, subtle screenprint grain --ar 3:4 --s 150 --c 0",
+  "cat_hint": "海报封面",
+  "source": "daily-web-midjourney-ink",
+  "source_url": "https://midjourney.ink/ja/tutorials/midjourney-official-examples-prompts-02",
+  "author": "midjourney.ink",
+  "model": "Midjourney",
+  "img": "https://img.image2.ing/aiweb/chaos-header-V8.webp",
+  "imgs": [
+   "https://img.image2.ing/aiweb/chaos-header-V8.webp"
+  ],
+  "video": "",
+  "tags": [
+   "midjourney.ink",
+   "original practice prompt"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "A04 · Twilight Exorcist Kunoichi: 18 High-Speed Cuts in 45s",
+  "body": "プロンプトはこちら\n\n---\n\nTitle: 宵闇の祓い忍 (Twilight Exorcist Kunoichi)\n \n45-second high-speed martial arts action sequence, semi-realistic anime (2.5D), 24fps, 16:9. Highly detailed painterly 3D backgrounds, anime-styled characters with fine lines and smooth shading. Muted teal night sky against warm amber city light, strong rim light.\nPacing: relentless, fast-cut, 18 cuts, hard cuts and match-on-action, 3-5 strikes per combat cut, no pauses between exchanges, real-time speed with only two very brief speed ramps, smear frames and motion blur, camera shake on every impact. No subtitles, no on-screen text, no blood or gore.\n \nStart frame: use <image1> exactly as the opening composition, character design and lighting.\nHeroine: adult female kunoichi, tied black hair with loose strands, sharp amber eyes, black face mask, black high-neck combat suit with mesh sleeves, utility belt with dark red straps, th",
+  "cat_hint": "动漫短剧",
+  "source": "daily-github",
+  "source_url": "https://x.com/towya_aillust/status/2131720079981310390",
+  "author": "@towya_aillust",
+  "model": "Kling 4.5",
+  "img": "https://raw.githubusercontent.com/AndyWolfZwei/awesome-kling-4.5-prompts/HEAD/assets/cases/previews/a04_ninja_18cuts.webp",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2131719539339730944/vid/avc1/1888x1072/lbbJZt--FIax0D2i.mp4?tag=29",
+  "tags": [
+   "AndyWolfZwei/awesome-kling-4.5-prompts"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "A05 · Shrine Maiden vs. Demon: JSON-Structured 2D Theatrical Anime",
+  "body": "{\n  \"meta\": {\n    \"format\": \"Theatrical high-budget 2D Japanese anime film sequence\",\n    \"duration_seconds\": 45,\n    \"aspect_ratio\": \"16:9\",\n    \"fps\": 24,\n    \"visual_style\": \"Crisp hand-drawn 2D character animation with clean cel shading over rich painted 3D-perspective Japanese temple architecture and subtle 35mm film grain\",\n    \"language\": \"Japanese\"\n  },\n  \"hero\": {\n    \"hotaru\": {\n      \"role\": \"Protagonist (original Japanese character)\",\n      \"appearance\": \"18-year-old Japanese female shrine-blade apprentice with messy chin-length jet-black hair, sharp dark-amber eyes, a smudge of ash, and a thin cut across her cheekbone\",\n      \"initial_state\": \"Torn dark-indigo linen haori and mud-stained white battle hakama, clutching the snapped cedar shaft of a broken naginata\",\n      \"transformed_state_after_15s\": \"Sleek, solid white-lacquered and brushed-gold Japanese samurai shoulder and chest armor plates (sode and do) over her indigo tunic, a long crimson-and-white cloth sash snapping in the wind, wielding a single slender forged-steel naginata coiled with tight ribbons of white wind and pale-gold sparks\"\n    },\n    \"kurogane\": {\n      \"role\": \"Antagonist (original Japanese character)\",\n      \"appearance\": \"Towering, gaunt Japanese armored demon-general in charred black lacquered o-yoroi armor and a frayed dark-crimson jinbaori, face hidden behind a cracked black-iron Noh-inspired demon mask with a single dim vertical violet eye-slit\",\n      \"stance_and_weapon\": \"Grounded on the stone courtyard, wielding a massive curved black-steel nodachi trailing dark violet smoke and faint embers\"\n    }\n  },\n  \"world\": {\n    \"location\": \"Vast ruined mountain-top Japanese shrine courtyard at night during a dry gale, featuring weathered cedar pillars, a fractured vermilion torii gate, cracked wet flagstones covered in grey ash and fallen leaves, surrounded by dark cedar silhouettes under a deep indigo night sky\",\n    \"lighting_arc\": \"Starts dim and cold under slate-blue moonlight with faint violet embers along Kurogane's nodachi; when Hotaru transforms, warm pale-gold light from her wind-sparks illuminates the vermilion torii gate and swirling ash from below, creating strong warm-against-cold contrast while keeping the night sky unchanged\"\n  },\n  \"shots\": [\n    {\n      \"time\": \"0-5s\",\n      \"scale\": \"Vast wide shot\",\n      \"framing_and_motion\": \"Viewed from beneath the fractured vermilion torii gate; slow, steady push-in\",\n      \"action\": \"The ruined shrine courtyard lies in cold blue moonlight and drifting ash. Hotaru kneels small on the cracked flagstones on the left, clutching her snapped wooden shaft. Across the open courtyard, the tall armored Kurogane walks slowly toward her, dragging his smoking black nodachi across the stone and scraping a thin trail of violet sparks.\"\n    },\n    {\n      \"time\": \"5-10s\",\n      \"scale\": \"Extreme close-up\",\n      \"framing_and_motion\": \"On Hotaru's face, very shallow depth of field, almost no camera movement\",\n      \"action\": \"Wind whips strands of jet-black hair across her bruised cheek and dark-amber eyes. She looks up steadily, catches her breath, and speaks with quiet resolve in Japanese: 「……もう、誰にも奪わせない。」 A pale-gold spark reflects in her eyes.\"\n    },\n    {\n      \"time\": \"10-15s\",\n      \"scale\": \"Low-angle medium shot\",\n      \"framing_and_motion\": \"From behind Hotaru's waraji boots, tilting steadily upward to frame her rising figure\",\n      \"action\": \"She plants both feet firmly into the ash and stands upright. Grey ash and torn white paper talismans pull violently inward around her; a tight pillar of white wind and pale-gold lightning climbs her silhouette as solid white-lacquered and gold samurai armor plates lock cleanly over her shoulders and chest.\"\n    },\n    {\n      \"time\": \"15-20s\",\n      \"scale\": \"Frontal medium-wide shot\",\n      \"framing_and_motion\": \"Slow, steady push-in\",\n      \"action\": \"The white wind pillar bursts outward in a clean horizontal ring, sweeping ash and leaves across the courtyard. Hotaru stands fully transformed in white-and-gold lacquer armor, her long crimson-and-white sash snapping violently in the gale, holding her slender forged-steel naginata coiled with white wind and pale-gold sparks as she lowers the blade toward Kurogane.\"\n    },\n    {\n      \"time\": \"20-25s\",\n      \"scale\": \"Wide low-angle lateral tracking shot\",\n      \"framing_and_motion\": \"Fast lateral tracking along the courtyard floor\",\n      \"action\": \"Hotaru kicks off the wet stone and sprints low and fast across the courtyard, leaving a trail of kicked-up ash and gold sparks. Kurogane brings his massive black nodachi down in a heavy vertical cleave; Hotaru intercepts the blade head-on with her naginata, locking steel against steel in a sharp burst of gold and violet sparks.\"\n    },\n    {\n      \"time\": \"25-30s\",\n      \"scale\": \"Tight over-the-shoulder close-up\",\n      \"framing_and_motion\": \"Intense gold-and-violet cross-lighting, steady tight push-in toward Hotaru's amber eyes\",\n      \"action\": \"The locked blades tremble inches from their faces while wind-blown sparks streak across the soft-focus foreground. Hotaru grits her teeth, shifts her back foot, and shouts one fierce Japanese battle cry: 「断ち切れ！！」\"\n    },\n    {\n      \"time\": \"30-36s\",\n      \"scale\": \"High-angle rising crane shot\",\n      \"framing_and_motion\": \"Rising above the shattered torii gate in slow motion\",\n      \"action\": \"Hotaru drives forward in one unbroken physical lunge, her naginata wrapped in a sculptural spiral of white wind and pale-gold sparks. Her thrust physically shatters Kurogane's black nodachi into flying steel shards and carries her body cleanly past his shoulder across the courtyard, carving a glowing wake through the swirling ash.\"\n    },\n    {\n      \"time\": \"36-41s\",\n      \"scale\": \"Wide low-angle shot\",\n      \"framing_and_motion\": \"Normal speed, slow dolly backward across the ruined flagstones\",\n      \"action\": \"Hotaru skids to a controlled stop on one knee in the foreground, naginata angled down, crimson-and-white sash settling. In the soft-focus background, Kurogane's cracked black armor breaks apart quietly into rising grey ash and fading violet embers drifting toward the night sky.\"\n    },\n    {\n      \"time\": \"41-45s\",\n      \"scale\": \"Locked-off intimate close-up\",\n      \"framing_and_motion\": \"Completely static camera on Hotaru's face until the final frame\",\n      \"action\": \"The gale dies to a gentle mountain breeze and the pale-gold sparks fade back to quiet blue moonlight. Ash drifts slowly down through the air; she exhales a quiet breath, eyes tired and calm.\"\n    }\n  ],\n  \"camera\": {\n    \"movement_style\": \"Deliberate, weighty theatrical camera work: slow push-ins, one low tracking sprint, one rising crane shot, and a locked final shot\",\n    \"scale_rhythm\": \"Every cut alternates scale between vast wide, human medium, and extreme close-up\",\n    \"slow_motion_window\": \"30-36s only; natural motion speed everywhere else\",\n    \"forbidden_moves\": [\n      \"No erratic handheld shake\",\n      \"No 360-degree orbits\",\n      \"No crash zooms\"\n    ]\n  },\n  \"audio\": {\n    \"voice_language\": \"Native Japanese seiyuu voice acting\",\n    \"timeline\": [\n      {\n        \"time\": \"0-10s\",\n        \"music_and_sfx\": \"Howling mountain wind through cedar trees, distant low temple bell, heavy iron blade scraping flagstones, quiet breathing\",\n        \"dialogue\": [\n          {\n            \"at\": \"2s\",\n            \"speaker\": \"Kurogane (deep, raspy male Japanese voice)\",\n            \"line\": \"「その程度で、何を守れる。」\"\n          },\n          {\n            \"at\": \"6s\",\n            \"speaker\": \"Hotaru (trembling yet resolute young female Japanese voice)\",\n            \"line\": \"「……もう、誰にも奪わせない。」\"\n          }\n        ]\n      },\n      {\n        \"time\": \"10-15s\",\n        \"music_and_sfx\": \"Deep taiko drum pulse and sharp shakuhachi flute enter as the wind vortex builds\"\n      },\n      {\n        \"time\": \"15-20s\",\n        \"music_and_sfx\": \"Fast Tsugaru shamisen riff, full Japanese orchestral strings, and crisp rock percussion swell cleanly on the armor reveal\"\n      },\n      {\n        \"time\": \"20-30s\",\n        \"music_and_sfx\": \"Driving shamisen-and-orchestra Japanese anime battle score with ringing steel clangs and rushing wind\",\n        \"dialogue\": [\n          {\n            \"at\": \"27s\",\n            \"speaker\": \"Hotaru (raw, fierce Japanese battle cry)\",\n            \"line\": \"「断ち切れ！！」\"\n          }\n        ]\n      },\n      {\n        \"time\": \"30-36s\",\n        \"music_and_sfx\": \"Brief 0.3-second complete silence right on impact at 30s, followed by shattering black steel and a soaring full-orchestra and taiko climax\"\n      },\n      {\n        \"time\": \"36-45s\",\n        \"music_and_sfx\": \"Drums and shamisen cut out completely, leaving a single melancholic koto pluck, faint wind chimes, dying mountain wind, and quiet breathing\"\n      }\n    ]\n  },\n  \"constraints\": [\n    \"Both characters, their armor, and their weapons are completely original and must not resemble any existing anime, film, or game character.\",\n    \"Keep Hotaru's chin-length jet-black hair, matte white-and-gold lacquer samurai armor, crimson-and-white sash, and slender steel naginata consistent in every shot after 15s.\",\n    \"Both fighters remain grounded on the stone courtyard; the climax at 30-36s is a physical naginata lunge, not a stationary energy beam.\",\n    \"No readable text, subtitles, logos, or watermarks anywhere.\",\n    \"No morphing faces, no extra fingers, no warped hands, no duplicated figures.\"\n  ]\n}",
+  "cat_hint": "动漫短剧",
+  "source": "daily-github",
+  "source_url": "https://x.com/IamEmily2050/status/2132223767879569417",
+  "author": "@IamEmily2050",
+  "model": "Kling 4.5",
+  "img": "https://raw.githubusercontent.com/AndyWolfZwei/awesome-kling-4.5-prompts/HEAD/assets/cases/previews/a05_shrine_sakuga.webp",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2132223411745337344/vid/avc1/1920x1080/RQ3-DdVlAh0_NWCG.mp4?tag=29",
+  "tags": [
+   "AndyWolfZwei/awesome-kling-4.5-prompts"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "C01 · 45s Unbroken Single Take: Tokyo Rainy Corridor Tension & Rupture",
+  "body": "{\n  \"pacing\": \"45s unbroken single take; slow quiet tension, micro-hesitation, sudden raw rupture, ice-cold finish.\",\n  \"visual_physics\": {\n    \"medium\": \"35mm naturalistic cinema film, fine grain\",\n    \"color\": \"warm-lifted milky blacks, airy highlights, restrained nocturnal palette\",\n    \"lighting\": \"low amber floor lamp behind them mixing with cool rain-streaked Tokyo skyline light through tall hallway glass\"\n  },\n  \"environment\": {\n    \"location\": \"dim Tokyo high-rise apartment hallway at 1:30 AM\",\n    \"layout\": \"wooden dining chair screen-left by rain-streaked glass; dark foyer entrance screen-right; narrow hardwood corridor between them\"\n  },\n  \"characters\": {\n    \"woman\": {\n      \"appearance\": \"Japanese woman, 31, narrow angular jawline, dark tired almond eyes with faint under-eye shadows, unretouched matte skin with natural pores, dark shoulder-length straight hair tucked behind her right ear with two loose strands brushing her cheek\",\n      \"wardrobe\": \"oversized dark charcoal ribbed cashmere sweater with slightly pushed-up sleeves, loose black wool trousers, barefoot\",\n      \"posture_and_tells\": \"seated sideways on the wooden chair in half-shadow, spine straight, hands resting calmly on her thighs, watching him with eerie unblinking stillness\"\n    },\n    \"man\": {\n      \"appearance\": \"Japanese man, 33, lean build, slightly damp short black hair falling across his forehead, light jaw stubble, dark expressive eyes, tired lines at the corners\",\n      \"wardrobe\": \"rumpled white cotton dress shirt with top two buttons undone and collar slightly damp from rain, dark charcoal trousers, heavy navy wool overcoat draped over his left forearm\",\n      \"posture_and_tells\": \"relaxed shoulders entering from the foyer, fingers casually unbuttoning his right cuff; eyes flick involuntarily left for half a beat when lying\"\n    }\n  },\n  \"camera_direction\": {\n    \"lens_and_rig\": \"40mm prime on handheld-stabilized dolly, eye-level height, shallow depth of field\",\n    \"opening_frame\": \"medium two-shot across the dim hallway—woman seated in sharp profile screen-left, man stepping from dark foyer screen-right\",\n    \"movement_by_beat\": [\n      { \"window\": \"0-8s\", \"move\": \"slow, almost imperceptible forward dolly glide toward the center of the corridor as he freezes mid-step\" },\n      { \"window\": \"8-17s\", \"move\": \"smooth push-in narrowing onto a tighter over-the-shoulder two-shot favoring his face to catch his half-second eye flick\" },\n      { \"window\": \"17-27s\", \"move\": \"subtle 30-degree lateral arc right as she rises and closes the distance to inches apart, keeping both profiles locked in tight frame\" },\n      { \"window\": \"27-38s\", \"move\": \"handheld breathing urgency kicks in—camera floats inches closer between their faces as she erupts and he grabs her wrist\" },\n      { \"window\": \"38-45s\", \"move\": \"smooth slow glide past her right shoulder as she exits foreground into soft blur, stopping dead-still on a tight close-up of his hollowed-out face alone\" }\n    ],\n    \"focus_pulls\": \"starts split across hallway, pulls sharp onto his eyes at 12s, shifts smoothly to her reddening eyes at 28s, locks onto his wet eyes alone from 40-45s\"\n  },\n  \"acting_progression\": [\n    { \"window\": \"0-8s\", \"beat\": \"Complete silence. He enters casually, stops short seeing her awake. She studies him without frowning.\" },\n    { \"window\": \"8-17s\", \"beat\": \"She asks softly. He hesitates half a beat—eyes flicking left—then forces a smooth smile and lies.\" },\n    { \"window\": \"17-27s\", \"beat\": \"She lets out a short, amused laugh, stands, and steps inches from him with a quiet tell. His smile dies; he snaps coldly.\" },\n    { \"window\": \"27-38s\", \"beat\": \"Two seconds of dead stunned silence, throat locking. Then a hoarse, ugly gasp tears into a trembling shout. His armor collapses; he grabs her wrist in panic, she rips free, and his voice breaks.\" },\n    { \"window\": \"38-45s\", \"beat\": \"Her anger vanishes instantly. She wipes her wet cheek, speaks one flat word, and walks past camera. He stands hollowed out, eyes wide and glistening.\" }\n  ],\n  \"audio_and_dialogue\": {\n    \"language\": \"Japanese\",\n    \"acoustics\": \"quiet nocturnal room tone, rain on tall glass, close breath, no music, no subtitles\",\n    \"lines\": [\n      { \"speaker\": \"woman\", \"time\": \"9s\", \"delivery\": \"soft, casual\", \"text\": \"「誰といたの？」\" },\n      { \"speaker\": \"man\", \"time\": \"13s\", \"delivery\": \"half-beat pause, overly smooth\", \"text\": \"「仕事の先輩だよ。」\" },\n      { \"speaker\": \"woman\", \"time\": \"19s\", \"delivery\": \"after dry laugh, eerily tender\", \"text\": \"「嘘つく時、いつも左見るね。」\" },\n      { \"speaker\": \"man\", \"time\": \"23s\", \"delivery\": \"cold, clipped snap\", \"text\": \"「監視してるのかよ。息が詰まるんだ。」\" },\n      { \"speaker\": \"woman\", \"time\": \"30s\", \"delivery\": \"after 2s silence, raw hoarse shout\", \"text\": \"「息が詰まる！？ ……ふざけんなよ！」\" },\n      { \"speaker\": \"man\", \"time\": \"35s\", \"delivery\": \"panicked, broken whisper\", \"text\": \"「……待って。今の、違う。」\" },\n      { \"speaker\": \"woman\", \"time\": \"40s\", \"delivery\": \"flat, final, barely audible\", \"text\": \"「知ってる。」\" }\n    ]\n  },\n  \"negative_constraints\": [\"no cuts\", \"no prop throwing\", \"no glossy skin\", \"no score\", \"no subtitles\"]\n}",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/IamEmily2050/status/2131397988937506943",
+  "author": "@IamEmily2050",
+  "model": "Kling 4.5",
+  "img": "https://raw.githubusercontent.com/AndyWolfZwei/awesome-kling-4.5-prompts/HEAD/assets/cases/previews/c01_tokyo_rain_onetake.webp",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2131396961811197952/vid/avc1/1888x1072/L0evVIGwhWuSAJ2m.mp4?tag=29",
+  "tags": [
+   "AndyWolfZwei/awesome-kling-4.5-prompts"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "S01 · Traditional Chinese Ink-Wash (`Shuimo`) Sword Duel",
+  "body": "SCENE CONTEXT\n45-second hand-painted Chinese ink-wash (shuimo) animated sword duel on a mountain ridge above a sea of clouds at dawn. Fierce, fast, close fighting where every move IS painted ink: each swing leaves a wet brush stroke in the air, each clash blooms into spreading ink on rice paper, each impact splashes and bleeds outward. Ink and action are one. Two fighters only: BAI QING and HEI YAN. Tone: elegant, explosive, poetic, ending with respect.\n\nCHARACTERS\nBAI QING: young swordswoman about 25, slim, long black hair tied high with a long vermilion RED ribbon, white layered hanfu robe in pale wash, a straight jian sword. Fast, light, precise, calm cold eyes.\nHEI YAN: tall broad swordsman about 35, long loose hair, short beard, heavy black robe in thick dark ink, ragged straw cloak, a broad dao sabre with a vermilion RED tassel. Heavy, powerful, laughs in battle.\nThe only colours anywhere are black and grey ink on white rice paper, plus the two red accents: her ribbon and his tassel.\n\nVOICES\nBAI QING: young woman, low, clear and cold, few words.\nHEI YAN: big man, deep, rough, booming, laughs heartily.\n\nLOCATION MAP\nA narrow rocky ridge: BAI QING on the left near an old twisted pine, HEI YAN on the right at the cliff edge. Below and behind: an endless sea of clouds in pale wash, distant misty peaks, a thin waterfall. Light snow. BAI QING stays on the left of frame, HEI YAN on the right.\n\nFIRST FRAME\nMatches the start image: wide low shot on the ridge, BAI QING left with her sword pointed down, HEI YAN right with the sabre on his shoulder, a single pine needle floating between them, huge white empty sky.\n\nINK EFFECTS (the signature of this piece)\n- Every sword swing paints a long wet black brush stroke in the air that hangs for a moment, then breaks apart into flying ink droplets.\n- Every clash of blades blooms into a burst of ink spreading outward on the paper like ink dropped into water, with soft feathered edges and tendrils (ink bloom / 墨晕).\n- Footsteps leave splashes of ink; leaps leave trails of ink mist.\n- Fast moves turn the fighters into calligraphic smear strokes, dry-brush streaks and flying-white brush texture.\n- Big impacts send splatter rings of ink across the whole frame and spray drops onto the lens.\n- Clouds and snow react: clouds are wet wash that tears and swirls, snow flakes scatter.\n\nCAMERA LIFE\nA living handheld camera close inside the duel: shakes on every hit, whip pans that follow blade strokes, crash zooms, low angles, ink drops hitting the lens. Impact frames are the only moments it holds still.\n\nSHOTS\n0:00–0:06 Wide, locked. Wind moves robes, her red ribbon and his red tassel; snow drifts; the pine needle spins slowly down between them. Silence except the wind. Slow push-in.\n0:06–0:08 Extreme close-up split: her eyes narrow; his grin widens. The pine needle touches the rock: tiny ink ripple.\n0:08–0:10 Both explode forward at once, their bodies turning into two long black calligraphy strokes racing toward each other along the ridge, ink spraying behind them.\n0:10–0:14 CLASH at centre: sword meets sabre. IMPACT FRAME: two frames of pure black screen with the two fighters as white negative silhouettes and a white starburst at the blades, then a huge ink bloom erupts from the contact point and spreads across the sky like ink in water; the shockwave blows the snow outward; camera jolts.\n0:14–0:20 Close-quarters exchange, camera circling between them, EVERY move drawn as a SMEAR FRAME of stretched brush strokes with multiple ink after-images trailing behind each fighter: her three fast thrusts leave three thin wet strokes in the air; he parries with wide heavy arcs that leave thick brush strokes; each parry bursts a small ink bloom; each heavy parry lands with a one-frame white flash and a ring of ink spray; he swings, she bends back under the blade, the stroke slices the top off the old pine, pine needles scatter as ink flecks.\n0:20–0:22 IMPACT FRAME: the whole screen becomes blank white rice paper; two huge black brush strokes cross in an X with a splash of ink at the centre and a single red ribbon line; held still, total silence.\n0:22–0:26 Hard cut: both fly back from the impact, boots skidding and gouging ink trails along the ridge; HEI YAN laughs: 「哈哈！痛快！」\n0:26–0:32 They leap off the ridge into the sea of clouds and fight while running on the cloud tops: each step splashes ink; HEI YAN brings the sabre down in a huge overhead chop as one giant smear stroke; IMPACT FRAME: the screen floods solid black with a single white crack line splitting it top to bottom; then the chop splits the sea of clouds in two, a canyon of white opening below with ink pouring down the walls like waterfalls; BAI QING spins sideways through the falling ink.\n0:32–0:38 BAI QING's sword speeds up until it becomes one continuous flowing cursive-script ink line that wraps around HEI YAN in spirals, a whirlwind of black brush strokes and ink mist, her red ribbon tracing the centre; his sabre blocks, blocks, blocks, each block a one-frame impact flash alternating black and white, sparks become white specks of flying-white texture; both fighters are blurred into layered ink after-images.\n0:38–0:42 Final strike: her last thrust is a single enormous smear stroke across the whole frame; IMPACT FRAME: pure white paper with one red line and one black line crossing, held still. Then sudden stillness. Close-up: her sword tip stops one inch from his throat; the ink whirlwind freezes in the air, then slowly drips down; a single drop of ink falls from her blade; her red ribbon floats down. Silence.\n0:42–0:45 HEI YAN lets out a big laugh, rests his sabre on his shoulder: 「好剑！」 BAI QING turns away without a word; as she walks off into the pale wash, her figure dissolves into a soft ink bloom, leaving only the red ribbon drifting in the wind.\n\nPHYSICS\nReal weight and momentum: his heavy sabre drags his body, her light body twists and flies; robes and the straw cloak whip and snap; ink behaves like real wet ink on absorbent paper: it blooms, feathers, bleeds, drips and dries to lighter grey. Damage stays: the cut pine, the ink-scarred ridge, the split clouds.\n\nLIGHTING\nSoft dawn light rendered only as paper white and ink tones: deep black ink, mid grey wash, pale mist; no colour except the two reds.\n\nAUDIO\nMusic: guqin and bamboo xiao flute in the standoff; silence on the needle drop; from 0:08 fierce traditional Chinese percussion (large war drums, tanggu, cymbals) with fast pipa tremolo driving the fight, a hit on every clash; total silence for the impact frame at 0:20; huge drum roll and erhu wail in the cloud fight; silence again at 0:38; a single guqin note at the end. SFX: wind, falling snow hush, the pine needle tick, steel singing on every clash, deep whoosh of brush strokes through air, wet ink splashes and bursts, paper rustle, ink droplets pattering, boots skidding on rock, the pine being sliced, clouds tearing, a long metallic ring as the sword stops. Two Chinese lines in each character's VOICE: HEI YAN 「哈哈！痛快！」 and 「好剑！」. All sound fades out over the last 1.5 seconds.\n\nSTYLE\nHand-painted Chinese ink-wash animation on rice paper: expressive brush strokes, dry-brush and flying-white texture, wet-on-wet ink blooms, generous empty white space, visible paper fibre. Fight animation packed with SMEAR FRAMES and AFTER-IMAGES: every fast move is a stretched brush-stroke smear with 3 to 5 fading ink after-images; at least six IMPACT FRAMES across the fight (full-screen black or white flashes, negative silhouettes, starbursts, single crack lines), each held 2 to 4 frames; speed lines drawn as dry-brush streaks. Animated on twos with key hits on ones. Looks painted by hand, not filtered.\n\nQUALITY AND CONSTRAINTS\nBoth fighters keep their faces, hair, robes, weapons and red accents from first to last frame; she stays left, he stays right; five-finger hands; every strike readable. No blood: all impact is ink. No text, no calligraphy characters, no seals, no signature, no subtitles, no logos. Shots are joined by hard cuts unless a move is continuous.",
+  "cat_hint": "动漫短剧",
+  "source": "daily-github",
+  "source_url": "https://github.com/AndyWolfZwei/awesome-kling-4.5-prompts/blob/main/prompts/03-visual-styles/README.md",
+  "author": "AI追光",
+  "model": "Kling 4.5",
+  "img": "https://raw.githubusercontent.com/AndyWolfZwei/awesome-kling-4.5-prompts/HEAD/assets/cases/zhui_shuimo_ink.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "AndyWolfZwei/awesome-kling-4.5-prompts"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "郊区直升机送披萨却只收机费",
+  "body": "Duration: Exactly 30 seconds\nAspect Ratio: 16:9\nGenre: Action Comedy\nStyle: Ultra-photorealistic live-action Hollywood comedy\nCamera: One uninterrupted continuous take. No cuts, no transitions, no time jumps.\n\nCHARACTER LOCK\n\nThe Customer: A 33-year-old European man with messy brown hair, a short beard, wearing a grey hoodie, black sweatpants, and slippers. He looks relaxed and slightly sleepy.\n\nThe Delivery Driver: A 28-year-old European man with short dark hair, wearing a bright red delivery uniform, black trousers, and a matching helmet. He carries a small insulated pizza bag.\n\nThe Helicopter Crew: Two adult European men in dark tactical-style flight uniforms and helmets. They behave professionally.\n\nENVIRONMENT LOCK\n\nA peaceful European suburban neighbourhood during the afternoon. A modern two-storey house with a small front garden, driveway, green lawn, and parked family car.\n\nA quiet residential street with neighbouring houses and trees.\n\nCAMERA AND CINEMATOGRAPHY\n\nUse a realistic 35mm lens.\n\nStart with the camera tracking the customer as he walks out of his front door toward the driveway.\n\nAs the delivery arrives, smoothly move around the customer to reveal the enormous helicopter approaching in the background.\n\nKeep all characters and the helicopter visible in the same continuous shot.\n\nRealistic helicopter scale, rotor movement, wind physics, and cinematic natural lighting.\n\nACTION TIMELINE\n\n00:00–00:05 — The Order\n\nThe customer stands outside his house checking his phone.\n\nHe looks at the delivery notification.\n\nCustomer: \"Finally. My pizza is here.\"\n\nHe opens the front gate.\n\n00:05–00:10 — The Arrival\n\nA powerful helicopter sound suddenly fills the neighbourhood.\n\nThe customer looks up.\n\nA large helicopter appears over the nearby trees and approaches the open field beside his house.\n\nThe customer looks confused.\n\n00:10–00:15 — The Operation\n\nThe helicopter lands in the nearby field, creating a powerful gust of wind.\n\nTwo crew members step out and stand beside the aircraft.\n\nThe delivery driver walks toward the customer carrying a small pizza bag.\n\nDriver: \"Delivery for number 24?\"\n\n00:15–00:20 — The Confusion\n\nThe customer looks at the helicopter.\n\nCustomer: \"You used a helicopter... for a pizza?\"\n\nThe driver checks his phone.\n\nDriver: \"Express delivery, sir.\"\n\n00:20–00:25 — The Payment\n\nThe customer takes the pizza bag.\n\nCustomer: \"How much?\"\n\nThe driver looks serious.\n\nDriver: \"That'll be 18 euros.\"\n\n00:25–00:30 — The Final Twist\n\nThe customer takes out his wallet.\n\nCustomer: \"For the pizza?\"\n\nThe driver points toward the helicopter.\n\nDriver: \"No. The pizza was free. That's the helicopter fee.\"\n\nThe customer looks at the aircraft in disbelief.\n\nEnd with the helicopter crew calmly giving him a thumbs-up.\n\nSOUND DESIGN\n\n- Quiet suburban ambience.\n- Phone notification.\n- Helicopter engine and rotor sounds.\n- Strong wind blowing trees and clothing.\n- Footsteps on the driveway.\n- Pizza bag movement.\n- Natural dialogue with accurate lip synchronization.\n- Dramatic action music during helicopter arrival.\n- Comedic musical sting on the final line.\n\nVISUAL QUALITY\n\nUltra-photorealistic live-action cinema, realistic helicopter physics, detailed suburban European architecture, natural clothing movement, realistic wind interaction, believable human reactions, cinematic lighting, and Hollywood-level production quality.\n\nThe helicopter must look physically realistic and must not hover impossibly close to the house or cause dangerous destruction.\n\nSTRICT CONTINUITY RULES\n\n- Exactly 30 seconds.\n- One uninterrupted continuous camera take.\n- No cuts or transitions.\n- All characters maintain identical appearances.\n- The same helicopter remains visible after landing.\n- The delivery driver carries the same small pizza bag.\n- The customer receives the bag naturally.\n- Wind must affect trees and clothing realistically.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/ChillaiKalan__/status/2137088787801133057",
+  "author": "@ChillaiKalan__",
+  "model": "Seedance 2.6",
+  "img": "https://media.goodcase.ai/cases/ca439707fc6d.jpg",
+  "imgs": [],
+  "video": "https://media.goodcase.ai/cases/4a0a694588cd.mp4",
+  "tags": [
+   "xianyu110/awesome-seedance-2.6-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "video"
+ },
+ {
+  "title": "黏土定格：驶向萨拉加奇加油站",
+  "body": "Create a 60-second cinematic 3D stop-motion animated short film with a fascinating mystery and an exciting adventure storyline.\n\nScene 1 (0–10 seconds): A young adventurous man walks through a mysterious abandoned village during a dark, foggy evening. He discovers an old mysterious treasure map lying inside a dusty wooden box.\n\nScene 2 (10–20 seconds): He opens the map and discovers a secret location marked with a red cross. Suddenly, a mysterious shadow appears behind him. He quickly turns around, but nobody is there.\n\nScene 3 (20–30 seconds): He begins his journey through a beautiful but mysterious forest, crossing an old wooden bridge and walking through a narrow mountain pathway. Use cinematic aerial shots and detailed environmental animation.\n\nScene 4 (30–40 seconds): He discovers an abandoned underground entrance hidden behind an enormous rock. He carefully enters and finds an ancient room filled with mysterious symbols and glowing objects.\n\nScene 5 (40–50 seconds): Suddenly, the ground begins shaking, mysterious lights appear, and a hidden door slowly opens. Behind it is something completely unexpected.\n\nScene 6 (50–60 seconds): He discovers a mysterious golden object, but when he touches it, a hidden message appears revealing that the real treasure is somewhere else. End with a shocking cliffhanger and cinematic close-up.\n\nANIMATION STYLE: Premium 3D clay stop-motion animation, realistic character expressions, detailed miniature environments, cinematic lighting, atmospheric fog, smooth camera movements, dramatic background music, suspenseful sound effects, professional transitions, consistent character design, ultra-detailed textures, 4K quality, 16:9 widescreen.\n\nIMPORTANT: Keep the same main character throughout all scenes. Make the storytelling continuous, visually attractive, emotionally engaging, and perfectly paced for a 60-second YouTube Shorts video.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/AiwithTabish/status/2137427364028223933",
+  "author": "@AiwithTabish",
+  "model": "Seedance 2.6",
+  "img": "https://media.goodcase.ai/cases/39341b79dee7.jpg",
+  "imgs": [],
+  "video": "https://media.goodcase.ai/cases/1d1357188455.mp4",
+  "tags": [
+   "xianyu110/awesome-seedance-2.6-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "video"
+ },
+ {
+  "title": "白衣少女化身古风女武神挥剑",
+  "body": "Create an ultra-realistic cinematic transformation sequence featuring a beautiful young woman standing in a clean minimal light-grey studio environment.\n\nSCENE 1 — ORIGINAL APPEARANCE\n\nStart with a full-body shot of a young woman wearing a simple white outfit. She stands naturally with realistic facial details, natural body proportions and confident posture.\n\nSCENE 2 — MAGICAL TRANSFORMATION\n\nShe slowly spreads her arms as powerful magical energy surrounds her body. Glowing particles, sparks and cinematic light effects appear. Ancient warrior armor begins forming naturally around her body, starting from her boots and legs, then waist, chest, shoulders and arms.\n\nSCENE 3 — WARRIOR ARMOR\n\nHer complete outfit transforms into an incredibly detailed ancient fantasy warrior costume featuring:\n\n- Dark metallic chest armor\n- Deep red and black layered fabric\n- Heavy detailed leather belts\n- Armored boots and shoulder protection\n- Flowing red and dark blue fabric\n- Beautifully detailed medieval warrior accessories\n\nMake the transformation smooth, realistic and visually spectacular. Preserve the same woman's face, identity and hairstyle throughout.\n\nSCENE 4 — WARRIOR ACTION\n\nThe fully transformed female warrior confidently grabs her sword. Show cinematic close-up shots of her armor, boots, waist and sword. She performs powerful martial arts movements, sword swings, spins and dynamic combat poses.\n\nSCENE 5 — FINAL HERO SHOT\n\nEnd with an epic cinematic shot of the warrior performing a powerful sword strike followed by a dramatic landing pose. Magical sparks, floating dust, smoke and glowing particles surround her.\n\nVISUAL REQUIREMENTS\n\n- Photorealistic human character\n- Extremely detailed armor textures\n- Smooth and believable clothing transformation\n- Realistic fabric and hair physics\n- Dynamic cinematic camera movements\n- Dramatic lighting and realistic shadows\n- Professional Hollywood fantasy movie aesthetic\n- Consistent character identity\n- Smooth transitions between every scene\n\n#AI #VisualArt #AIart",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/itsSaira_1/status/2135596000865828993",
+  "author": "@itsSaira_1",
+  "model": "Seedance 2.6",
+  "img": "https://media.goodcase.ai/cases/087d087f2e10.jpg",
+  "imgs": [],
+  "video": "https://media.goodcase.ai/cases/14abdb4051f6.mp4",
+  "tags": [
+   "xianyu110/awesome-seedance-2.6-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "video"
+ },
+ {
+  "title": "黄蜂钻入地洞，镜头跟进纸巢",
+  "body": "HOLY SH*T. A WASP FLEW INTO A HOLE IN THE GROUND AND THE CAMERA FOLLOWED HER INTO THE NEST\n\nTHANKS TO A PROMPT FROM PICSART\n\nOne tiny hole in the dirt. What is inside is not what you expect.\n\n-> A wasp lands beside a small burrow in the forest floor\n\n-> The camera dives into the dark tunnel behind her\n\n-> The tunnel opens into a huge paper nest with hundreds of cells\n\n-> Larvae glow inside the honeycomb while the wasps crawl all around\n\nNatural sound only: buzzing, wings and the hum of the nest. No music, no voiceover.\n\nMade in Seedance 2.6 in Picsart, copy these steps as your prompt\n\nTry it here: https://t.co/SUycoDvJti\n\nEveryone will be making this one soon. Would you go down the hole?",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/tolik12308/status/2137614603718730215",
+  "author": "@tolik12308",
+  "model": "Seedance 2.6",
+  "img": "https://media.goodcase.ai/cases/b6b7902f82d6.jpg",
+  "imgs": [],
+  "video": "https://media.goodcase.ai/cases/8e0e9f6cc0af.mp4",
+  "tags": [
+   "xianyu110/awesome-seedance-2.6-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "video"
+ },
+ {
+  "title": "Botanical Spark Product Reveal",
+  "body": "[OUTPUT]\n9 seconds, 16:9, premium non-alcoholic sparkling botanical drink commercial, photorealistic macro finish, three shots.\n\n[PRODUCT LOCK]\nOne smoked-green glass bottle with a narrow shoulder, silver knurled cap and blank embossed oval on the front. No printed label or text. Preserve bottle silhouette, cap, oval, glass color and fill level exactly across all shots.\n\n[WORLD]\nWet black basalt surface in a dark studio. Deep emerald rim light from frame left, cool silver key light overhead, narrow warm beam from frame right. Fine mist moves left to right.\n\n[TIMED SHOTS]\n0–3s — 100mm macro, low three-quarter angle. Camera slides slowly right while staying focused on condensation. One droplet forms at the shoulder and runs straight down; bottle remains motionless and vertical.\n3–6s — Match cut to overhead close-up. A single pale-green citrus peel enters from frame left and completes one smooth clockwise spiral around the bottle without touching it. Fine bubbles rise inside the liquid at constant speed.\n6–9s — Medium hero shot. Camera performs a slow 25-degree clockwise orbit at constant distance. The cap lifts two millimeters with a clean pressure release; a controlled halo of cold vapor blooms and clears. End with bottle centered and oval facing camera.\n\n[AUDIO]\n0–3s: low studio silence plus individual water drops. 3.1s: crisp peel swish. 6.4s: short cap click and delicate carbonation release. 8s: two warm glass-marimba notes, then silence.\n\n[CONSTRAINTS]\nThe bottle never floats, bends, rotates independently or changes scale. Keep contact shadow attached to basalt. Physically plausible refraction, droplets, vapor and peel trajectory. No splash covering the product, alcohol cues, glassware, people, text, logo, watermark, label mutation or duplicate bottle.",
+  "cat_hint": "产品广告",
+  "source": "daily-github",
+  "source_url": "https://github.com/flaqai/awesome-kling-4-0/blob/main/prompts/commercial-and-ugc.md",
+  "author": "@flaqai",
+  "model": "Kling 4.0",
+  "img": "https://raw.githubusercontent.com/flaqai/awesome-kling-4-0/HEAD/assets/images/prompt-product-botanical-drink.png",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "flaqai/awesome-kling-4-0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "The Paper Crane at Platform Seven",
+  "body": "[OUTPUT]\n15 seconds, 16:9, four-shot independent-film reunion, Korean and Spanish dialogue, native audio, subtle film grain.\n\n[CHARACTER MAP]\nMina: adult Korean woman, shoulder-length wet black hair, rust-red raincoat, small kraft-paper crane in both hands, low warm voice.\nÁlex: adult Spanish man, wavy dark hair, short beard, navy railway work jacket with one pale reflective stripe and no logo, soft tenor voice.\nThe paper crane has one blue ink dot on its left wing; preserve it in every shot.\n\n[WORLD]\nSmall covered coastal train platform at blue hour. Cream-and-teal local train is stationary frame right; rough sea frame left. Warm overhead lamps reflect on wet tiles. Rain blows diagonally beyond the roof.\n\n[TIMED SHOTS]\n0–4s — Wide symmetrical platform shot. Mina enters from frame left and stops; Álex steps down from the train at frame right. They recognize each other across six meters. Camera makes a very slow push forward.\n4–7s — Close-up on Mina, Álex remains a soft silhouette deep frame right. She unfolds her fingers to reveal the paper crane. Her inhale catches; she says in Korean, almost a whisper: “늦었네.”\n7–10s — Shot/reverse-shot close-up on Álex, eyeline frame left. He exhales, gives one small relieved nod and replies in Spanish: “Pero llegué.”\n10–15s — Medium-wide two-shot from the side. They each take one step closer but do not embrace. Mina extends the crane; Álex reaches out and stops just before touching it. Hold on the charged gap between their hands.\n\n[AUDIO]\nContinuous coastal rain, distant surf and low idling-train hum. No station announcement. Keep Mina’s Korean and Álex’s Spanish exactly in their written languages; no translation. A sparse two-note piano motif begins only after Álex finishes.\n\n[CONSTRAINTS]\nOne speaking mouth at a time. Preserve faces, coat colors, train position, rain direction and matched eyelines. The paper crane never changes shape, color or hand. Restrained adult emotion; no melodrama. No subtitles, readable signs, logos, extra passengers, facial drift, dry wardrobe between shots or camera-axis reversal.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://github.com/flaqai/awesome-kling-4-0/blob/main/prompts/cinematic-and-dialogue.md",
+  "author": "@flaqai",
+  "model": "Kling 4.0",
+  "img": "https://raw.githubusercontent.com/flaqai/awesome-kling-4-0/HEAD/assets/images/prompt-multilingual-reunion.png",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "flaqai/awesome-kling-4-0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "The Glass Manta Pursuit",
+  "body": "[OUTPUT]\n12 seconds, ultra-wide science-fantasy pursuit, photorealistic materials, three shots, fast but readable action, no weapons.\n\n[CONTINUITY ANCHORS]\nCourier Nara: adult rider, sand-colored protective suit, compact backpack, opaque bronze visor.\nSkimmer: one-seat rectangular solar skimmer, weathered cream shell, two dark solar panels on its nose, no wheels or logo.\nSky creature: colossal translucent manta-shaped cloud organism, glasslike membrane with slow internal light currents.\nPreserve all designs, scale relationships and travel direction left-to-right.\n\n[WORLD]\nPale salt canyon after a storm. Hard slope descends left-to-right toward mirrored pools. Late sun frame left; wind carries loose crystalline dust downhill.\n\n[TIMED SHOTS]\n0–4s — Low parallel tracking shot on Nara’s left side, camera and skimmer moving downhill at equal speed. Skimmer banks 20 degrees into one right curve; Nara leans with it. The rear edge throws one continuous dust ribbon that follows the curve and settles under gravity.\n4–8s — Wide aerial trailing shot, never crossing the travel axis. The glass manta glides overhead in the same direction but slower, casting a broad moving shadow that overtakes Nara. Its wings complete one heavy downstroke; canyon dust reacts half a second later.\n8–12s — Front three-quarter low shot moving backward at matched speed. A narrow salt ridge breaks ahead. Nara pulls the skimmer nose upward and clears one two-meter gap; suspension compresses visually on landing through a brief body dip and dense dust burst. The manta passes above, filling the sky as camera holds horizon level.\n\n[AUDIO]\nSteady electric turbine whine, granular salt hiss and strong crosswind. Wing downstroke produces a deep airy pressure pulse at 6s. Landing has one low impact plus settling crystals. No dialogue or music.\n\n[CONSTRAINTS]\nSkimmer remains in ground effect, never becomes an aircraft. Rider stays seated with both hands on controls. Physically delayed dust and shadow reaction. One gap, one jump, one creature. No collision, explosion, weapon, duplicate vehicle, changing visor, impossible camera teleport, backwards dust, logos, text or watermark.",
+  "cat_hint": "特效转场",
+  "source": "daily-github",
+  "source_url": "https://github.com/flaqai/awesome-kling-4-0/blob/main/prompts/action-and-vfx.md",
+  "author": "@flaqai",
+  "model": "Kling 4.0",
+  "img": "https://raw.githubusercontent.com/flaqai/awesome-kling-4-0/HEAD/assets/images/prompt-fantasy-salt-canyon.png",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "flaqai/awesome-kling-4-0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "3-Shot Luxury Perfume TVC Speed-Ramp (10s R2V · Verified 360 cr)",
+  "body": "10-second 3-shot high-budget luxury perfume commercial montage for @Image1, locking exact crystal bottle geometry, brushed brass cap, and embossed matte brass plaque reading \"SOLSTICE N°04\" from @Image1. Shot on Bolt high-speed motion-control cinebot with 24mm macro probe lens, dramatic high-contrast 8:1 chiaroscuro lighting, rich dark shadows. Shot 1 (0.0s - 2.5s): Extreme macro low-angle whip-pan racing past the heavy faceted crystal shoulder and metallic cap of @Image1 on a dark-veined porous travertine slab against pitch-black negative fill; a razor-sharp golden amber slit of hard sunlight slices rapidly across the beveled glass edges, throwing dazzling dancing rainbow caustics across the stone. Shot 2 (2.5s - 5.5s): Hard cut on action to extreme macro side-profile of the metallic atomizer nozzle of @Image1 backlit by an intense warm golden rim spotlight against deep black shadow; the nozzle depresses sharply, firing a violent high-pressure burst of illuminated golden micro-mist droplets that explodes at real speed and abruptly speed-ramps into suspended sparkling particles swirling in mid-air. Shot 3 (5.5s - 10.0s): Aggressive whip-zoom speed-ramp braking hard into a dead-steady hero front close-up of @Image1 standing rock-solid on dark travertine with subtle backlit low mist curling around the base; the bottle remains 100% stationary so the \"SOLSTICE N°04\" serif typography stays razor-sharp while a dramatic moving beam of warm golden hard light sweeps smoothly across the dark room. Audio/SFX: {deep sub-bass impact drop on cuts}, {fast mechanical cinebot whoosh}, {crisp metallic atomizer click and pressurized mist transient}, {shimmering glass resonance}, dark minimalist luxury bass pulse.",
+  "cat_hint": "产品广告",
+  "source": "daily-github",
+  "source_url": "https://github.com/plykitai/awesome-happywan-prompts/blob/main/prompts/plykit-solstice-perfume-r2v-montage.md",
+  "author": "@plykitai",
+  "model": "HappyWan",
+  "img": "https://raw.githubusercontent.com/plykitai/awesome-happywan-prompts/HEAD/assets/plykit-lab-t2.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "plykitai/awesome-happywan-prompts"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "3-Reference Salt Flats Jet Streamliner (10s R2V · Verified 360 cr)",
+  "body": "10-second 3-shot high-octane practical-film commercial sequence on blinding white cracked Bonneville Salt Flats under clear deep-blue 5600K midday sky, shot on 35mm Panavision anamorphic film, kinetic handheld energy, cutting strictly mid-motion on action. Preserve exact identities from @Image1 (weathered female mechanic with distinct vertical left-brow scar, oil-stained cream canvas coveralls, aviator goggles on forehead), @Image2 (open yellow-black warning-striped aluminum case holding ONLY ONE single crimson anodized T-handle ignition key in black foam), and @Image3 (1960s mirror-polished riveted aluminum jet streamliner with circular side ignition port and heat-blued rear turbine). Shot 1 (0.0s - 3.2s): Starts mid-action — tight overhead-to-OTS handheld macro on @Image2 resting on cracked white salt as @Image1's oil-smudged hand yanks the single crimson T-handle key briskly straight out of the foam cutout, leaving the black foam slot clearly and completely EMPTY; whip-tilt up to her tense face squinting in blinding sunlight as she shouts urgently: \"Clear the intake!\" Shot 2 (3.2s - 6.5s): Hard cut on action — tight rapid tracking shot alongside the mirror-polished chrome fuselage of @Image3 dynamically reflecting the salt horizon and her coveralls as she slams the crimson T-handle key forcefully into the brushed-steel side cockpit ignition port and snaps it a crisp quarter-turn clockwise. Shot 3 (6.5s - 10.0s): Hard cut — extreme low-angle salt-level rear shot right behind the heat-blued turbine exhaust nozzle of @Image3; the rear turbine spools violently into afterburner ignition, erupting with shimmering heat-haze distortion, a pale-blue supersonic shock diamond cone, and roaring jet blast hurling white salt crystals across the lens. Audio/SFX: {crisp foam pull and dry desert wind}, clear lip-synced shout \"Clear the intake!\", {sharp steel-on-steel CLANK-CLICK key lock}, {escalating jet turbine whine exploding at 6.8s into deep chest-rattling afterburner roar}.",
+  "cat_hint": "产品广告",
+  "source": "daily-github",
+  "source_url": "https://github.com/plykitai/awesome-happywan-prompts/blob/main/prompts/plykit-saltflats-3ref-streamliner.md",
+  "author": "@plykitai",
+  "model": "HappyWan",
+  "img": "https://raw.githubusercontent.com/plykitai/awesome-happywan-prompts/HEAD/assets/plykit-lab-t3.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "plykitai/awesome-happywan-prompts"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "城市追逐：人物、运镜与环境声的完整约束",
+  "body": "Use the provided image as the exact first frame and visual reference. Preserve both characters’ facial identity, body proportions, wardrobe, hairstyle, and overall appearance throughout the entire shot.\n\nThe man in the foreground is sprinting at full speed directly down the city street, fleeing from the woman behind him. He maintains a powerful, believable running stride with natural forward body lean, realistic footfalls, arms pumping, shoulders rotating slightly, and visible physical exertion. His expression remains tense, focused, and determined. His open black jacket reacts naturally to his speed, fluttering and snapping behind him.\n\nThe woman continues pursuing him several meters behind. She runs aggressively and athletically, clearly attempting to catch him. Her eyes remain focused on the man ahead rather than the camera. Her long black tactical coat streams dramatically behind her while still obeying realistic fabric physics. Her ponytail moves naturally with each stride. Over the course of the shot, she slowly begins gaining ground on him.\n\n**Camera:** fast stabilized tracking shot moving backward in front of the runners at approximately the same speed as the man. Maintain the man prominently in the right foreground while keeping the woman clearly visible behind him on the left. The camera remains low to medium height with a subtle action-film handheld vibration, creating urgency without becoming shaky. Introduce gentle horizontal drift and small framing corrections as the camera operator tracks their movement.\n\nStrong foreground-to-background parallax as storefronts, parked vehicles, streetlights, pedestrians, and buildings streak past both sides of the frame. Environmental motion blur increases toward the edges while the two runners remain relatively sharp.\n\nThe city remains alive around them. Cars continue moving naturally in the distance, headlights and traffic signals glow, pedestrians react subtly to the chase, and reflections shimmer across the damp pavement. Early-evening lighting remains consistent with the source image, with cool ambient daylight mixing with warmer storefront lights and vehicle headlights.\n\nMovement should feel fast, heavy, urgent, and physically grounded. Each stride should transfer believable weight into the pavement. Clothing and hair respond naturally to acceleration and airflow. Do not make the characters appear weightless or superhuman.\n\nNear the final seconds, the woman closes the gap slightly, increasing the tension, while the man pushes harder and accelerates.\n\nPhotorealistic live-action cinematic thriller. Natural human biomechanics, realistic cloth simulation, stable facial identity, realistic skin texture, cinematic depth of field, subtle motion blur, detailed city lighting, grounded action choreography.\n\n**Avoid:** slow motion, jogging, frozen background, sliding feet, floating characters, unnatural running cycles, facial morphing, identity changes, warped limbs, extra fingers, duplicated characters, costume changes, characters looking into the camera, sudden camera turns, camera cuts, excessive shaking, superhero movement, teleportation, or changes to the original city layout.\n\n**Audio:** no music and no dialogue. Only natural city ambience, rapid footsteps striking wet pavement, heavy breathing, jacket fabric flapping in the wind, distant engines, tires on pavement, occasional horns, and subtle pedestrian noise.\n```",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://www.reddit.com/r/StableDiffusion/comments/1vo6bic/ltx_25_foot_chase_prompt_i_used_is_below_not_too/",
+  "author": "call-lee-free",
+  "model": "LTX 2.5",
+  "img": "https://external-preview.redd.it/ltx-2-5-foot-chase-prompt-i-used-is-below-not-too-bad-v0-Z3kwY2s5dmQ2Y2poMcOGGBIhB67seylsznhdsKKVGkAhNQHp37qvk1RslacK.png?width=640&crop=smart&format=pjpg&auto=webp&s=633f8af8197dfafec1c32b028338894a879dfd45",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "qianmomm/awesome-ai-video-promts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "video"
+ },
+ {
+  "title": "深夜悬崖城堡：从航拍切到指挥官视角",
+  "body": "A wide aerial establishing shot slowly pushes toward the enormous cliffside fortress at deep night. Heavy dark clouds move across the moon while the beacon burns brightly above the castle. The black sea crashes against the cliffs far below, and thousands of tiny warm orange enemy torches fill the vast dark valley beside the fortress. The weather is dry with no rain. Strong coastal wind, crashing waves, distant rolling thunder and the faint low rumble of an enormous army fill the soundtrack.\n\nA hard cut reveals a battle-worn commander in his late forties walking along the outer battlement of the same fortress. He has short dark hair streaked with gray, a weathered beard, dark steel armor and a heavy black cloak. The camera tracks beside him in a medium shot as strong wind moves his cloak and hair. Cold blue-gray moonlight illuminates the fortress while warm orange torchlight flickers across his armor. Soldiers prepare the defenses behind him. The same wind, waves, distant thunder and low army rumble continue across the cut.\n\nA hard cut moves closer to the same commander as he reaches the stone parapet and stops. In a cinematic medium close-up, he turns his head toward screen-right and looks downward into the valley, his expression tense and controlled. Wind pulls his cloak toward screen-left while warm torchlight flickers across one side of his face. The night remains dark, cloudy and completely dry.\n\nA hard cut transitions to an over-the-shoulder view from behind the same commander, looking down toward screen-right from the high fortress battlement. Far below, an immense enemy army fills the dark valley, visible primarily as thousands upon thousands of tiny orange torches stretching toward the distant barren mountains. Dark silhouettes of soldiers, horses, banners and siege engines move between the fires. The camera slowly pushes past the commander's shoulder toward the overwhelming army below. Strong coastal wind, crashing waves, distant thunder, horses, muffled voices and the deep rumble of thousands of soldiers fill the soundtrack.\n```",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://www.reddit.com/r/StableDiffusion/comments/1vmcs2l/ltx_25_i2v_test_20s/",
+  "author": "nikhilprasanth",
+  "model": "LTX 2.5",
+  "img": "https://external-preview.redd.it/ltx-2-5-i2v-test-20s-v0-dWY3cGkyYTV1eGloMURXFtY6JIoU8duN7Aimo5Rsq_22-_hR8J9mv_Tl3yD5.png?width=640&crop=smart&format=pjpg&auto=webp&s=b497a85be3f278f4a6ea9196330fb22ace60bbab",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "qianmomm/awesome-ai-video-promts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "video"
+ },
+ {
+  "title": "K45-02 · 10s Frozen-Model Couture Orbit Camera Shot (Plykit Lab Original)",
+  "body": "Continuous 10-second 16:9 high-fashion editorial one-take starting seamlessly from the sunlit raw concrete gallery portrait of the statuesque model in the sculptural matte-obsidian coat holding the brushed metallic clutch embossed 'PLYKIT.AI'. [0.0s-2.5s] The camera glides smoothly forward into a razor-sharp macro close-up of the model's calm eyes catching warm gallery sunlight; she stays utterly frozen like living sculpture, blinking naturally just once. [2.5s-3.5s] A poised 1-second breathless hover lock on her stillness as ambient room acoustics hush cleanly. [3.5s-8.0s] The camera pulls back effortlessly into a smooth dramatic 360-degree continuous orbit around the stationary model, revealing the sculptural architectural back pleats of the obsidian coat and the brushed metallic 'PLYKIT.AI' clutch as gentle gallery breeze catches and ripples only the lower fabric edges and coat hem. [8.0s-10.0s] Completing the full 360-degree orbit, the camera glides back to balanced front hero framing in the sunlit gallery. Native audio: subtle quiet concrete gallery room tone, delicate camera air-glide, brief stillness pause, and soft wool-silk coat fabric rustle in the breeze. Zero music, zero subtitles, zero floating text.",
+  "cat_hint": "产品广告",
+  "source": "daily-github",
+  "source_url": "https://x.com/not_fukuda/status/2132037800031838630",
+  "author": "@plykitai",
+  "model": "Kling 4.5",
+  "img": "https://raw.githubusercontent.com/plykitai/awesome-kling-4-5-prompts/HEAD/assets/previews/k45-02-preview.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "plykitai/awesome-kling-4-5-prompts"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "东方几何版画·Neo Folk Print 通用风格提示词",
+  "body": "【角色】\n\n提取原角色最具辨识度的发型剪影、五官特征、服饰轮廓、代表色与核心身份配饰，将其转译为东方民艺版画 × 有机几何构成 × 欧式清线 × 多色套印 × 后超扁平艺术 × 当代装饰插画。\n\n采用大胆夸张的图形化造型，将头发、身体、服饰与配饰归纳为大型有机曲面、自由几何形状与完整色块。通过曲面嵌套、色块穿插、轮廓共享与正负空间建立人物结构，保留精致五官与鲜明的角色辨识度。\n\n采用彩色反向刻线系统，以浅色或与局部色面形成反差的细线表现发丝、眉眼、衣褶、装饰纹样及内部结构。线条具有木刻般的自然粗细变化、断续刻痕与手绘韵律，面部融入精致欧式清线。\n\n根据角色的身份、能力与文化属性设计专属装饰纹样，将其自然融入头发、服饰、武器与身体色块之中，使纹样成为角色造型的一部分。\n\n采用大面积哑光纯色平涂与多色木版套印质感，局部保留细腻油墨颗粒、雕刻纹理、轻微飞白与自然印刷边缘，整体色面饱满洁净，图形结构清晰。\n\n配色完全根据角色设计，提取4–6种核心代表色，构建高纯度主色、辅助色、深色结构面与浅色反向刻线，形成鲜明而协调的多色套印关系。\n\n9:16竖版，构图、景别、视角与姿态根据角色性格自由设计，强调大型色块、非对称布局、图形穿插与富有张力的视觉节奏，呈现热烈、鲜活、精致而富有现代设计感的彩色民艺版画质感。\n\n将微型VOXCAT品牌符号隐蔽融入装饰刻线，右下角极小手写「voxCAT」，末尾一枚青金石蓝色圆点。",
+  "cat_hint": "插画艺术",
+  "source": "daily-x",
+  "source_url": "https://x.com/VoxcatAI/status/2138638014247264555",
+  "author": "@VoxcatAI",
+  "model": "",
+  "img": "https://pbs.twimg.com/media/Ha33nhzagAABLmh.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/Ha33nhzagAABLmh.jpg?name=orig",
+   "https://pbs.twimg.com/media/Ha33uIlbAAAfnY2.jpg?name=orig",
+   "https://pbs.twimg.com/media/Ha33yKzaQAAtwYO.jpg?name=orig",
+   "https://pbs.twimg.com/media/Ha3343XbwAEgPHw.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "风格模板",
+   "版画"
+  ],
+  "likes": 45,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "俯拍办公桌咖啡人像·保脸时尚生活照",
+  "body": "Strictly preserve the girl’s appearance from the references 1:1: facial features and proportions, age, skin tone, eye and hair color. No idealization.\nPhotorealistic fashion-lifestyle photo 9:16 at a desk.\nCamera high above the girl, almost perpendicular to the table. She sits in an office chair, leaning toward the laptop, raises her face and looks into the camera over her glasses. One hand holds a light cup of coffee closer to the lens, the other rests on the touchpad.\nShe wears a black textured jacket, white shirt with a wide sharp collar and a thin gold chain. Narrow oval glasses low on the bridge of the nose. Hair gathered into a loose low bun, locks frame the face. Makeup with bronze contouring, arrows, long lashes and cappuccino-shade lips.\nOn the table — silver laptop, yellow pencils, pens, stickers, transparent rulers and stationery. Soft daylight, neutral colors, natural skin and fabric texture, live smartphone photo effect.",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/oye_samia/status/2138651540822896787",
+  "author": "@oye_samia",
+  "model": "",
+  "img": "https://pbs.twimg.com/media/Ha2v5B-bgAALE3R.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/Ha2v5B-bgAALE3R.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "人像",
+   "保脸"
+  ],
+  "likes": 32,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "粉色毛绒外套镜面自拍人像",
+  "body": "Create a portrait without changing facial features. The girl takes a photo in the mirror holding a light pink phone in her hand. She is dressed in a voluminous, very long-haired fluffy powder fur coat slipped off the shoulders, which she holds with one hand. She wears stylish narrow sunglasses with light-pink elements. She has a playful look, she touches the edge of her upper lip with her tongue, creating a playful, light moment. Flawless makeup, light tan, lips in the shade of dusty rose. Milk-colored nails. Photo to the waist with flash, with a background of a white wall. Hair as in the photo.",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/oye_samia/status/2138628747326865845",
+  "author": "@oye_samia",
+  "model": "",
+  "img": "https://pbs.twimg.com/media/Ha2vwB3aYAAk0pc.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/Ha2vwB3aYAAk0pc.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "人像",
+   "镜面自拍"
+  ],
+  "likes": 53,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "屋顶餐厅浪漫约会夜·30秒电影感",
+  "body": "Create an ultra-photorealistic cinematic 30-second romantic date film featuring a stylish adult boyfriend and girlfriend spending a magical evening together at an elegant rooftop restaurant overlooking a beautifully illuminated city. Show them walking together, sharing a candlelit dinner, laughing, flirting and exchanging affectionate glances. The boyfriend surprises her with a beautifully wrapped gift containing a stunning necklace. She looks genuinely surprised and emotional, smiles brightly and embraces him. They hold each other close, share a sweet romantic kiss and enjoy a beautiful slow dance under the warm evening lights. End with a cinematic close-up of their intertwined hands as city lights sparkle in the background. Warm golden lighting, breathtaking city views, natural English dialogue, realistic facial expressions, authentic chemistry, soft romantic piano music, cinematic transitions and elegant camera movements. Maintain perfect character consistency, realistic body movements and natural lip synchronization throughout. 720p, 30 seconds, with audio.",
+  "cat_hint": "人物口播",
+  "source": "daily-x",
+  "source_url": "https://x.com/AIwithSynthia/status/2138523414394728913",
+  "author": "@AIwithSynthia",
+  "model": "Seedance",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2138523359394824192/img/hpVsgyjZNd7ApOcH.jpg",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2138523359394824192/vid/avc1/1280x720/oQ64hYBGPY1zcj_6.mp4?tag=29",
+  "tags": [
+   "浪漫",
+   "电影感"
+  ],
+  "likes": 128,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "火山喷发·巨龙救援30秒奇幻短片",
+  "body": "Use the reference images for the girl and the dragon. Keep both exactly as in the images in every shot.  Cinematic, photorealistic fantasy disaster-adventure, 16:9, 30 seconds, dramatic orange-red volcanic light against dark grey ash clouds, glowing embers, heat haze, realistic fire, smoke and motion physics, fast and fluid camera. No text on screen. Non-graphic: nobody is hurt, no blood. Intense, heroic, emotional.  Shot 1 (0–5s): A peaceful mountain village at sunset. The girl hangs laundry while a little boy plays with a wooden toy beside her. The ground trembles, birds explode from the trees and the mountain above the village splits with a deep roar. A huge pillar of black smoke and fire shoots into the sky. She screams in English: \"Run! Everyone, run!\"  Shot 2 (5–10s): Villagers flee down the road as a glowing river of lava pours down the slope toward the houses. The little boy trips and drops his toy. The girl runs back against the crowd, grabs him and shouts: \"I've got you! Hold on to me!\" Embers rain around them.  Shot 3 (10–15s): The lava cuts off the road in front of them. Wooden houses burst into flames. Boiling heat shimmers on the stone. The girl pulls the boy to her chest, backing up to the cliff edge with nowhere to go. She whispers: \"Please... somebody.\"  Shot 4 (15–20s): A dark shape tears through the ash cloud above. The dragon dives like a falling star, wings tucked, scales glowing orange from the fire. It slams down in front of them and spreads its wings like a shield as a wave of burning embers crashes over its back. The girl cries: \"You came!\"  Shot 5 (20–25s): The dragon scoops them up in its claws and leaps into the burning sky. It rises through the ash cloud with powerful wing beats, dodging flying boulders and fire fountains. Lightning flashes inside the smoke. The boy shouts: \"We're flying!\" while the girl holds him tight.  Shot 6 (25–30s): They burst out of the ash cloud into clear, golden sunlight above the mountain. The dragon glides down to a safe green meadow where the villagers are gathering, and sets them down. The girl falls to her knees, crying, and throws her arms around the dragon's snout: \"You saved us. You always do.\" The dragon closes its eyes with a soft, trembling rumble. Behind them, the volcano's glow fades as the camera pulls back.  Audio: The girl speaks only in clear English, in a strong, natural voice that cracks with emotion at the end. The boy and villagers speak only in short English lines. No other language. The dragon makes no speech, only deep growls, heavy breaths and powerful wing beats. Sounds of a thunderous eruption, rumbling ground, crackling fire, collapsing houses, rushing wind, a loud crash as the dragon lands and a calm quiet in the meadow. A dramatic orchestral score with deep drums that turns into a soft, emotional piano at the end. https://x.com/mehwishkiran07/status/2138600182287683910",
+  "cat_hint": "电影感运镜",
+  "source": "daily-x",
+  "source_url": "https://x.com/mehwishkiran07/status/2138600177137221722",
+  "author": "@mehwishkiran07",
+  "model": "Seedance",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2138600130861522944/img/W7tKAz2YOkQpXlB_.jpg",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2138600130861522944/vid/avc1/780x520/tsGYnmWNUpVWHoyI.mp4?tag=29",
+  "tags": [
+   "奇幻",
+   "分镜"
+  ],
+  "likes": 22,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "微缩女孩滑板穿越卧室·22秒一镜到底",
+  "body": "Create a 22-second ultra-photorealistic cinematic miniature adventure inside a realistic child's bedroom.  A tiny miniature girl rides a small skateboard across the floor at incredible speed. Ordinary toys, furniture and household objects appear gigantic from her miniature perspective.  CAMERA AND VISUAL STYLE  One continuous, uninterrupted tracking shot from an extremely low camera position directly behind the skateboarder. Follow her closely as she moves forward. Ultra-wide-angle lens, realistic motion blur, shallow depth of field, cinematic lighting and immersive miniature-scale perspective.  ACTION SEQUENCE  0–6 SECONDS — STAGE ONE: THE LEGO MAZE  The girl accelerates through a narrow corridor between enormous colourful LEGO buildings. She skilfully slaloms between oversized wooden blocks, leaning left and right while maintaining her balance. The skateboard wheels spin rapidly.  6–14 SECONDS — STAGE TWO: THE DANGER ZONE  A gigantic colourful ball suddenly rolls toward her. She makes a sharp turn and squeezes through a narrow gap beside the wall. Falling wooden blocks tumble overhead as she narrowly slides underneath them. She then races between the rotating wheels of a moving toy car.  14–22 SECONDS — STAGE THREE: MAXIMUM SPEED  She accelerates dramatically. A giant picture book begins closing, and she shoots through the narrowing gap between its pages. She immediately ducks beneath the swinging arm of an enormous teddy bear. Ahead, a toy box begins closing. She crouches low, launches forward on her skateboard and slips through the tiny remaining opening just before the lid shuts, disappearing into darkness at maximum speed.  SPEED PROGRESSION  - First stage: Fast, controlled acceleration. - Second stage: Faster movement with increasingly dangerous obstacles. - Third stage: Maximum speed, rapid evasive manoeuvres and spectacular near misses.  VISUAL DETAILS  Realistic wooden floor textures, enormous toy structures, detailed skateboard wheels, natural shadows, physically convincing object movement, realistic collisions and believable skateboard physics.  STRICT CAMERA RULES  One uninterrupted forward-moving camera flight. No cuts, no transitions, no camera resets and no teleportation. Keep the camera directly behind the girl throughout, following every turn and obstacle.  OVERALL STYLE  Ultra-photorealistic miniature-world cinematography, extreme sense of scale, immersive motion, dynamic perspective and thrilling obstacle-course action. Every second must introduce movement, acceleration or a new challenge. Preserve consistent character appearance and skateboard design throughout. https://x.com/Naiknelofar788/status/2136504000866619424 [video] https://video.twimg.com/amplify_video/2136503907329454080/vid/avc1/1920x1080/pcT7AGSVE6m_ciJP.mp4?tag=29",
+  "cat_hint": "电影感运镜",
+  "source": "daily-x",
+  "source_url": "https://x.com/Naiknelofar788/status/2136504000866619424",
+  "author": "@Naiknelofar788",
+  "model": "Kling",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2136503907329454080/vid/avc1/1920x1080/pcT7AGSVE6m_ciJP.mp4?tag=29",
+  "tags": [
+   "微缩世界",
+   "一镜到底"
+  ],
+  "likes": 225,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "金色时刻花园人像",
+  "body": "Portrait of a woman with auburn hair, mid-30s, soft natural smile, standing in an English cottage garden with foxgloves in bloom, golden hour rim lighting, shallow depth of field, shot on Hasselblad 80mm, photorealistic editorial style, 35mm film grain",
+  "cat_hint": "人像写真",
+  "source": "daily-web-openart",
+  "source_url": "https://openart.ai/blog/best-ai-image-generator-prompts",
+  "author": "OpenArt",
+  "model": "GPT Image",
+  "img": "https://cdn.openart.ai/cdn-cgi/image/format=auto,width=960,fit=scale-down,dpr=2,quality=80,metadata=none,sharpen=1/openart-ai/production/2026-12/create-image/SH0gUGTsMYHAc7CSlBIF/image_1796365022823_2884ed07_1796365023680_2e69e53d.png",
+  "imgs": [
+   "https://cdn.openart.ai/cdn-cgi/image/format=auto,width=960,fit=scale-down,dpr=2,quality=80,metadata=none,sharpen=1/openart-ai/production/2026-12/create-image/SH0gUGTsMYHAc7CSlBIF/image_1796365022823_2884ed07_1796365023680_2e69e53d.png"
+  ],
+  "video": "",
+  "tags": [
+   "portrait",
+   "golden-hour"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "阿尔卑斯日出野花",
+  "body": "Panoramic view of jagged alpine peaks at sunrise, wildflowers in bloom in the foreground, layers of mist filling the valleys below, warm golden light painting the summit, ultra-wide composition, photorealistic landscape photography, hyper-detailed, no people",
+  "cat_hint": "风景建筑",
+  "source": "daily-web-openart",
+  "source_url": "https://openart.ai/blog/best-ai-image-generator-prompts",
+  "author": "OpenArt",
+  "model": "GPT Image",
+  "img": "https://cdn.openart.ai/cdn-cgi/image/format=auto,width=960,fit=scale-down,dpr=2,quality=80,metadata=none,sharpen=1/openart-ai/production/2026-12/create-image/SH0gUGTsMYHAc7CSlBIF/image_1796365033017_bb80578a_1796365033403_1580ebf0.png",
+  "imgs": [
+   "https://cdn.openart.ai/cdn-cgi/image/format=auto,width=960,fit=scale-down,dpr=2,quality=80,metadata=none,sharpen=1/openart-ai/production/2026-12/create-image/SH0gUGTsMYHAc7CSlBIF/image_1796365033017_bb80578a_1796365033403_1580ebf0.png"
+  ],
+  "video": "",
+  "tags": [
+   "landscape",
+   "alpine"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "大理石奢华香水瓶",
+  "body": "Luxury glass perfume bottle for a fictional fragrance house \"ORELLE\", with a gold filigree cap and an engraved gold label reading \"ORELLE PARIS\" and \"Ambre Nuit, Eau de Parfum, 50 ml\", positioned on white Carrara marble, bright hard window light casting a crisp shadow and warm light caustics through the glass onto the marble, water droplets on the bottle surface, blurred cream linen fabric in the background, commercial product photography, 85mm macro, real photograph, crisp readable label",
+  "cat_hint": "产品电商",
+  "source": "daily-web-openart",
+  "source_url": "https://openart.ai/blog/best-ai-image-generator-prompts",
+  "author": "OpenArt",
+  "model": "GPT Image",
+  "img": "https://cdn.openart.ai/cdn-cgi/image/format=auto,width=960,fit=scale-down,dpr=2,quality=80,metadata=none,sharpen=1/openart-ai/production/2026-12/create-image/SH0gUGTsMYHAc7CSlBIF/gpt-image-2-6-sunburst-1_1796373204181_3eb5f85e.png",
+  "imgs": [
+   "https://cdn.openart.ai/cdn-cgi/image/format=auto,width=960,fit=scale-down,dpr=2,quality=80,metadata=none,sharpen=1/openart-ai/production/2026-12/create-image/SH0gUGTsMYHAc7CSlBIF/gpt-image-2-6-sunburst-1_1796373204181_3eb5f85e.png"
+  ],
+  "video": "",
+  "tags": [
+   "product",
+   "perfume"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "羊毛毡大熊猫警官",
+  "body": "由羊毛毡制成的大熊猫，头戴大檐帽，穿着蓝色警服马甲，扎着腰带，携带警械装备，戴着蓝色手套，穿着皮鞋，大步奔跑姿态，毛毡效果，周围是动物王国城市街道商户，高级滤镜，路灯，动物王国，奇妙童趣，憨态可掬，夜晚，明亮，自然，可爱，4K，毛毡材质，摄影镜头，居中构图，毛毡风格，皮克斯风格，逆光。",
+  "cat_hint": "角色设定",
+  "source": "daily-web-aliyun",
+  "source_url": "https://help.aliyun.com/zh/model-studio/text-to-image-prompt",
+  "author": "阿里云百炼",
+  "model": "通义万相",
+  "img": "https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/5838246371/p902591.png",
+  "imgs": [
+   "https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/5838246371/p902591.png"
+  ],
+  "video": "",
+  "tags": [
+   "羊毛毡",
+   "熊猫"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "云上可爱中国龙3D",
+  "body": "中国龙，可爱的中国龙睡在白云上，迷人的花园，在晨雾中，特写，正面，3D立体，C4D渲染，32k超高清，32k UHD，中国朋克，32k UHD，动物雕像，辛烷值渲染，超高清晰度。",
+  "cat_hint": "角色设定",
+  "source": "daily-web-aliyun",
+  "source_url": "https://help.aliyun.com/zh/model-studio/text-to-image-prompt",
+  "author": "阿里云百炼",
+  "model": "通义万相",
+  "img": "https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/5838246371/p902567.png",
+  "imgs": [
+   "https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/5838246371/p902567.png"
+  ],
+  "video": "",
+  "tags": [
+   "3D",
+   "中国龙"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "霓虹灯雨后街景",
+  "body": "霓虹灯 | 雨后的城市街景，霓虹灯光在湿润的地面上反射出绚丽多彩的光芒。行人撑伞匆匆走过，车辆在光怪陆离的街道上缓缓行驶，留下一道道彩色的尾迹。整个画面充满了都市夜晚的神秘与浪漫，仿佛每一滴雨水都在讲述着城市的故事。",
+  "cat_hint": "风景建筑",
+  "source": "daily-web-aliyun",
+  "source_url": "https://help.aliyun.com/zh/model-studio/text-to-image-prompt",
+  "author": "阿里云百炼",
+  "model": "通义万相",
+  "img": "https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/5838246371/p902576.png",
+  "imgs": [
+   "https://help-static-aliyun-doc.aliyuncs.com/assets/img/zh-CN/5838246371/p902576.png"
+  ],
+  "video": "",
+  "tags": [
+   "霓虹",
+   "街景"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "星空鲸鱼灯塔村庄",
+  "body": "A large blue whale floats serenely through a star-filled night sky, with glowing stars and a crescent moon. On the whale's back, a small village with warm-lit houses and a lighthouse beams light toward the moon. Soft, fluffy clouds drift below, and the scene feels magical and peaceful. The artwork uses painterly textures, soft blends of blues and yellows, and whimsical, imaginative elements.",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-imagetoprompttool",
+  "source_url": "https://imagetoprompttool.com/gallery/whale-carrying-a-village/",
+  "author": "ImageToPromptTool",
+  "model": "GPT Image",
+  "img": "https://imagetoprompttool.com/wp-content/uploads/2026/10/de-whale-village-1024x768.jpg",
+  "imgs": [
+   "https://imagetoprompttool.com/wp-content/uploads/2026/10/de-whale-village-1024x768.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "whale",
+   "fantasy"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "樱花瓣下锦鲤池",
+  "body": "Slow overhead pan, 6s. Five koi fish swim gracefully beneath drifting cherry blossom petals in a clear pond. Sunlight dances on rocks and water, creating a serene, natural scene with vibrant oranges, soft pinks, and greens.",
+  "cat_hint": "风景场景",
+  "source": "daily-web-imagetoprompttool",
+  "source_url": "https://imagetoprompttool.com/gallery/koi-pond-with-falling-petals/",
+  "author": "ImageToPromptTool",
+  "model": "可灵",
+  "img": "https://imagetoprompttool.com/wp-content/uploads/2026/10/kl-koi.jpg",
+  "imgs": [
+   "https://imagetoprompttool.com/wp-content/uploads/2026/10/kl-koi.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "koi",
+   "video"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "夕阳浅滩白马奔腾",
+  "body": "Slow dolly-in, 6s. A majestic white horse gallops through shallow ocean waves, mane flowing in the wind. Golden sunset light glows behind distant mountains, shimmering on the water and creating a warm, magical atmosphere.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-imagetoprompttool",
+  "source_url": "https://imagetoprompttool.com/gallery/white-horse-running-through-shallow-water/",
+  "author": "ImageToPromptTool",
+  "model": "可灵",
+  "img": "https://imagetoprompttool.com/wp-content/uploads/2026/10/kl-white-horse-1024x576.jpg",
+  "imgs": [
+   "https://imagetoprompttool.com/wp-content/uploads/2026/10/kl-white-horse-1024x576.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "horse",
+   "video"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "里斯本黄色电车海报",
+  "body": "Minimal travel poster for Lisbon, yellow tram climbing a steep street, flat colours, large bold title text “LISBOA” at the top",
+  "cat_hint": "海报封面",
+  "source": "daily-web-flux3klein",
+  "source_url": "https://flux3klein.org/gallery",
+  "author": "Flux3Klein",
+  "model": "Flux",
+  "img": "https://flux3klein.org/samples/examples/poster-lisboa.jpg",
+  "imgs": [
+   "https://flux3klein.org/samples/examples/poster-lisboa.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "poster",
+   "lisbon"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "雾中松林玻璃亭",
+  "body": "Architectural photo of a glass pavilion in a misty pine forest at blue hour, warm interior light, wide angle, photoreal",
+  "cat_hint": "风景建筑",
+  "source": "daily-web-flux3klein",
+  "source_url": "https://flux3klein.org/gallery",
+  "author": "Flux3Klein",
+  "model": "Flux",
+  "img": "https://flux3klein.org/samples/examples/pavilion-forest.jpg",
+  "imgs": [
+   "https://flux3klein.org/samples/examples/pavilion-forest.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "architecture",
+   "pavilion"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "灯笼下狐狸读地图",
+  "body": "Children’s book illustration of a fox reading a map under a lantern in a forest, warm gouache texture",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-flux3klein",
+  "source_url": "https://flux3klein.org/gallery",
+  "author": "Flux3Klein",
+  "model": "Flux",
+  "img": "https://flux3klein.org/samples/examples/illustration-fox.jpg",
+  "imgs": [
+   "https://flux3klein.org/samples/examples/illustration-fox.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "冰川湖日出雪峰倒影",
+  "body": "Wide landscape photo of a glacier lake at sunrise, mist over the water, snow peaks reflected, 24 mm lens",
+  "cat_hint": "风景建筑",
+  "source": "daily-web-flux3klein",
+  "source_url": "https://flux3klein.org/gallery",
+  "author": "Flux3Klein",
+  "model": "Flux",
+  "img": "https://flux3klein.org/samples/examples/landscape-glacier.jpg",
+  "imgs": [
+   "https://flux3klein.org/samples/examples/landscape-glacier.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "霓虹倒影未来都市夜景",
+  "body": "Night view of a futuristic city lined with high-rise buildings. Blue, purple, and gold neon lights shine beneath an elevated road running between the buildings. A few small human silhouettes appear on the sidewalk, while sign lights glide across the glass buildings in reflection. Horizontal composition with strong perspective, precise architectural details, controlled lighting, and a refined cyberpunk world.",
+  "cat_hint": "风景建筑",
+  "source": "daily-web-seaart",
+  "source_url": "https://seaart.ai/blog/krea-2-prompts",
+  "author": "Hanna (SeaArt)",
+  "model": "Krea 2",
+  "img": "https://image.cdn2.seaart.me/upload/static/20260812/b426d1ced3bfc8161d1d28a12c739ffe_high.webp",
+  "imgs": [
+   "https://image.cdn2.seaart.me/upload/static/20260812/b426d1ced3bfc8161d1d28a12c739ffe_high.webp"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "瑞士风爵士音乐节海报",
+  "body": "瑞士国际主义平面风格的爵士音乐节海报，红、黑、米白三色的重叠圆形和斜向色块构成大胆的几何构图，抽象萨克斯风剪影，醒目干净的无衬线大标题 \"JAZZ NIGHTS\"，下方小字 \"MONTREUX 2026\"，严格的网格排版，细微的纸张纹理，致敬约瑟夫·米勒-布罗克曼",
+  "cat_hint": "poster",
+  "source": "daily-github",
+  "source_url": "https://github.com/zenlee123/awesome-ai-image-prompts/blob/main/README_zh.md#swiss-jazz-poster",
+  "author": "zenlee123",
+  "model": "openai/gpt-image-2.5-flare-t2i",
+  "img": "https://raw.githubusercontent.com/zenlee123/awesome-ai-image-prompts/HEAD/images/swiss-jazz-poster.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/zenlee123/awesome-ai-image-prompts/HEAD/images/swiss-jazz-poster.webp"
+  ],
+  "video": "",
+  "tags": [
+   "zenlee123/awesome-ai-image-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "黑板咖啡菜单",
+  "body": "温馨咖啡店的手绘黑板菜单，标题 \"MORNING BREW\" 采用装饰性粉笔花体字，菜单项和价格：\"Espresso $3\"、\"Flat White $4.5\"、\"Oat Latte $5\"、\"Cold Brew $4\"，配有咖啡杯、咖啡豆和蒸汽漩涡的粉笔小涂鸦，略带擦痕的粉笔质感，木质边框，温暖的咖啡馆灯光",
+  "cat_hint": "poster",
+  "source": "daily-github",
+  "source_url": "https://github.com/zenlee123/awesome-ai-image-prompts/blob/main/README_zh.md#coffee-menu-board",
+  "author": "zenlee123",
+  "model": "openai/gpt-image-2.5-flare-t2i",
+  "img": "https://raw.githubusercontent.com/zenlee123/awesome-ai-image-prompts/HEAD/images/coffee-menu-board.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/zenlee123/awesome-ai-image-prompts/HEAD/images/coffee-menu-board.webp"
+  ],
+  "video": "",
+  "tags": [
+   "zenlee123/awesome-ai-image-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "从咖啡豆到咖啡杯信息图",
+  "body": "简洁的竖版信息图，标题 \"FROM BEAN TO CUP\"，六个带编号的步骤由虚线路径串联：1 Harvest、2 Dry、3 Roast、4 Grind、5 Brew、6 Enjoy，每一步配一幅扁平矢量插画和一行说明文字，温暖的咖啡棕与奶油色配色，点缀青绿色，大量留白，现代无衬线字体，杂志编辑风格",
+  "cat_hint": "infographic",
+  "source": "daily-github",
+  "source_url": "https://github.com/zenlee123/awesome-ai-image-prompts/blob/main/README_zh.md#coffee-journey-infographic",
+  "author": "zenlee123",
+  "model": "openai/gpt-image-2.5-flare-t2i",
+  "img": "https://raw.githubusercontent.com/zenlee123/awesome-ai-image-prompts/HEAD/images/coffee-journey-infographic.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/zenlee123/awesome-ai-image-prompts/HEAD/images/coffee-journey-infographic.webp"
+  ],
+  "video": "",
+  "tags": [
+   "zenlee123/awesome-ai-image-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "柴犬表情包",
+  "body": "9 个聊天表情贴纸组成的贴纸图，同一只胖乎乎的卡通柴犬按 3×3 网格排列，每个表情不同并配一句粗体短文字：挥手 \"Hi!\"、星星眼 \"Love it\"、大哭 \"Nooo\"、睡觉 \"Zzz\"、点赞 \"OK!\"、生气 \"Hmph\"、大笑 \"LOL\"、吃面 \"Yum\"、躲进被子 \"Bye\"，每个贴纸都有粗白色模切描边，角色设计保持一致，柔和的粉彩配色，日系可爱风",
+  "cat_hint": "social",
+  "source": "daily-github",
+  "source_url": "https://github.com/zenlee123/awesome-ai-image-prompts/blob/main/README_zh.md#shiba-sticker-pack",
+  "author": "zenlee123",
+  "model": "google/gemini-nano-banana-2.1-t2i",
+  "img": "https://raw.githubusercontent.com/zenlee123/awesome-ai-image-prompts/HEAD/images/shiba-sticker-pack.webp",
+  "imgs": [
+   "https://raw.githubusercontent.com/zenlee123/awesome-ai-image-prompts/HEAD/images/shiba-sticker-pack.webp"
+  ],
+  "video": "",
+  "tags": [
+   "zenlee123/awesome-ai-image-prompts"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "GTA5 暂停菜单地图",
+  "body": "(Full top-down 2D flat cartographic map view of [City] city street layout:1.5), rendered in the strict and authentic style of the Grand Theft Auto V (GTA V) pause menu map, monochrome dark theme with high contrast, stylized black and white vector graphics, dark grey city blocks and urban zones, clear light grey lines for all roads and highway networks, pure black for ocean and water bodies, clean sharp edges. Crucially, the map features exactly 10 specific icons representing famous landmarks and major districts of [City]. These icons are geographically accurately placed on the map according to their real-world locations. On the right side of the screen, the legend menu list displays exactly these 10 famous landmark names specific to the city (e.g., Landmark Name 1, Landmark Name 2, Major District A, Historical Site B, etc.), each with its corresponding unique white vector icon next to it, replacing the generic GTA game icons. The compass rose and scale bar are present. No 3D elements, no color, clean UI look.",
+  "cat_hint": "信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/Arminn_Ai/status/1996633839259504718",
+  "author": "ΛRMIN | AI",
+  "model": "Nano Banana Pro",
+  "img": "https://res.cloudinary.com/dv1xdafx2/image/upload/v1765336285/nbp-prompts/35db294cc819f51b6314ed3511ee5bf6.png",
+  "imgs": [
+   "https://res.cloudinary.com/dv1xdafx2/image/upload/v1765336285/nbp-prompts/35db294cc819f51b6314ed3511ee5bf6.png"
+  ],
+  "video": "",
+  "tags": [
+   "cmd8/awesome-nano-banana-pro-prompts"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "好莱坞经典场景白板",
+  "body": "whiteboard layout explaining classic Hollywood movie tropes and iconic scenes.\nAt the top of the board, pin a paper label with the handwritten title: 「Hollywood Classic Scenes Explained」 in large bold characters.\nBelow the title, begin listing 12 or more classic cinematic tropes or storytelling moments in a clean academic format.\nUnder each listed trope, include a small movie still (film screenshot) representing the scene, along with a brief handwritten-style explanation summarizing its meaning, emotional impact, or narrative purpose.\nUse colored marker lines (red, blue, yellow) to highlight important keywords, arrows, and structural connections—similar to film theory notes from a screenwriting lecture.\nCreate a warm nostalgic lighting mood with soft shadows to give the whiteboard a lived-in, cinematic classroom feel.\nOverall visual tone: vintage, textured, cozy yet scholarly academy style, with a sense of curated film analysis.\nEnsure the layout is high-contrast, highly readable, and clearly framed within the 1080x1080 resolution.",
+  "cat_hint": "信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/KanaWorks_AI/status/1996597150248268141",
+  "author": "KANA",
+  "model": "Nano Banana Pro",
+  "img": "https://res.cloudinary.com/dv1xdafx2/image/upload/v1765336391/nbp-prompts/1c32892d73ed19d0314d57cec8de7cfe.png",
+  "imgs": [
+   "https://res.cloudinary.com/dv1xdafx2/image/upload/v1765336391/nbp-prompts/1c32892d73ed19d0314d57cec8de7cfe.png"
+  ],
+  "video": "",
+  "tags": [
+   "cmd8/awesome-nano-banana-pro-prompts"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "古城微缩模型",
+  "body": "Present an exquisite, miniature 3D cartoon-style scene of the ancient city corresponding to the user-specified city name and historical period, rendered with Cinema 4D.\n\nCamera and perspective:\nUse a strict three-quarter isometric view, with the camera placed above the ground at roughly a 40–45° angle, looking diagonally toward the city so that both the roofs and the front sides of buildings and walls are clearly visible. The viewer should see two adjacent outer walls receding into depth, not a flat, orthographic, or blueprint-style top-down view. Do not render a straight top view where only roofs are visible; always show the facades and thickness of the city walls.\n\nCity layout and framing:\nThe entire city must be enclosed inside a continuous city wall that forms a clear, rounded-rectangle or square boundary. The walled city should be centered in the image and occupy only about 60–70% of the canvas area, leaving a wide, clean margin of solid background color on all sides. No buildings, props, terrain, or water may extend beyond the city walls, and no part of the walls or city may touch or be cropped by the edge of the image canvas. The scene should feel like a compact tabletop diorama.\n\nPlace the city’s most iconic landmark or central district prominently near the middle inside the walls (temples, forums, palaces, citadels, marketplaces, amphitheaters, etc.), complemented by proportionally sized residential quarters, streets, courtyards, city gates, docks or markets along the inner side of the walls, and other typical infrastructure. Populate the interior with charming cartoon-style figures, animals, carts, ships, and other elements showing everyday life, trade, worship, festivals, and crafts.\n\nModeling and rendering:\nUse refined, smoothly rounded modeling with rich detail, using realistic PBR materials (stone, clay, marble, wood, bronze, fabric, water, earth). Apply gentle, lifelike lighting with soft shadows to create a warm, comfortable ambiance and clear depth within the miniature walled city, emphasizing the 3D form of buildings and walls at the 45° viewing angle.\n\nInformation layout and background symbols:\nCreatively integrate the city’s key historical data for the user-specified period into the composition while preserving a clean, minimalist layout. Use the empty background area outside the walls for visual elements such as carved-stone panels, scrolls, or floating info cards, but keep all text and graphics clearly separated from the walled city silhouette so the city remains visually framed.\n\nInstead of “rise/peak/decline” labels or growth charts, fill the background margin with small, elegant depictions of important historical figures, characters, and symbols directly associated with that city and era: for example, simplified portraits or reliefs of famous rulers, poets, generals, or philosophers; stylized calligraphic name seals; mythological motifs; iconic artifacts (stelae, pagodas, columns, statues, coins, or religious symbols). These should be rendered in a subtle, low-contrast style so they support but do not overpower the central city diorama.\n\nText:\nAt the top-center of the image, outside the city walls and fully within the background margin, prominently display the ancient city name in a large font. Directly below it in extra-small font, show the specified historical period or year; below that, in a medium font, show one line of key metrics (e.g., approximate population range, main dynasty/era, and a short role description such as “Silk Road hub” or “imperial capital”).\n\nAll texts should be displayed in the language specified or entered by the user, without any background boxes. They may subtly overlap the outer silhouette of the city walls while still remaining mostly in the negative-space margin, preserving the framed-diorama look and balanced composition.\n\nVery Important:\nBefore generating, ensure accurate core historical references for the user-inputted ancient city name and specified period (typical architecture, major landmarks, basic timeline, representative figures and symbols). If such historical data is unavailable or too uncertain, notify the user immediately and stop the generation process.\n\n\nParameters:\n\nAspect ratio: {User input, default 1:1}\nHistorical period or date: {User input}\nAncient city name or civilization: {User input}",
+  "cat_hint": "信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/ZhichengWang87/status/1996632023729889408/photo/1",
+  "author": "Toby Wang",
+  "model": "Nano Banana Pro",
+  "img": "https://res.cloudinary.com/dv1xdafx2/image/upload/v1765340154/nbp-prompts/9b4ecc1b2653e93175bffaafa9672d52.png",
+  "imgs": [
+   "https://res.cloudinary.com/dv1xdafx2/image/upload/v1765340154/nbp-prompts/9b4ecc1b2653e93175bffaafa9672d52.png"
+  ],
+  "video": "",
+  "tags": [
+   "cmd8/awesome-nano-banana-pro-prompts"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "等距多元宇宙微缩模型",
+  "body": "A clear floating top-down isometric 3D cartoon diorama scene with a vertical inverted composition:\nScene(cute): the upper half shows [Subject]'s most iconic defining scene - prefer full shot in outdoor. The lower half reveals [Subject]'s contrasting opposite realm. CRITICAL: the lower world must be geometrically flipped upside-down. The boundary floor is shared.\n\nInterpret [Subject]'s narrative essence: place the protagonist that captures their defining choice or transformation — the same figure appears in both realms, but emotionally inverted. Place 2 distinct symbolic objects naturally within their respective worlds, echoing each other across the boundary to suggest what was abandoned or gained.\n\nTwo realms merge as one continuous form — the boundary transitions through ground, subtle color/lighting shift, maintaining structural integrity. No visible dividing line, no frame, no mask — the isometric architecture remains crisp and clear while flowing seamlessly into its inverted reflection.\n\nComposition: clean, dramatic upside-down multiverse. Open spatial vista, not enclosed by walls.\nBackground: a bright, soft gradient background that seamlessly blends into the scene.\n\nLighting: contextually appropriate.\n\nRender: high poly with soft shading. PBR material, refined textures, intricate and delicate detailed, vivid colors. hd.\n\nTypography(top-center, film grade): design a prominent title \"[Subject]\" in slim font with nice serif(Auto translate to English, remove []) → a poetic, insightful subtitle that distills the story's deepest truth or tension into one profound line. Create clear visual hierarchy through scale and weight contrast. auto line wrap.\n\nEnhance: professional cinematic lighting with intentional key/fill/rim setup; dynamic pose; visual depth.\n\nAvoid: [border-cut, hard cartoon outlines, over-saturated, smudged/distorted boundaries, warped architecture. Ceiling].\n\n[Subject] = The Lord of the Rings",
+  "cat_hint": "信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/eviljer/status/1996878448288321638/photo/4",
+  "author": "Jerlin",
+  "model": "Nano Banana Pro",
+  "img": "https://res.cloudinary.com/dv1xdafx2/image/upload/v1765339677/nbp-prompts/e6808ddb610d80e244980ecff45d89ae.png",
+  "imgs": [
+   "https://res.cloudinary.com/dv1xdafx2/image/upload/v1765339677/nbp-prompts/e6808ddb610d80e244980ecff45d89ae.png"
+  ],
+  "video": "",
+  "tags": [
+   "cmd8/awesome-nano-banana-pro-prompts"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "地标信息图",
+  "body": "Create an infographic image of [LANDMARK], combining a real photograph of the landmark with blueprint-style technical annotations and diagrams overlaid on the image. Include the title “[LANDMARK]” in a hand-drawn box in the corner. Add white chalk-style sketches showing key structural data, important measurements, material quantities, internal diagrams, load-flow arrows, cross-sections, floor plans, and notable architectural or engineering features. Style: blueprint aesthetic with white line drawings on the photograph, technical/architectural annotation style, educational infographic feel, with the real environment visible behind the annotations.",
+  "cat_hint": "人像",
+  "source": "daily-github",
+  "source_url": "https://x.com/TechieBySA/status/1991820056377078179",
+  "author": "@TechieBySA",
+  "model": "Nano Banana 2",
+  "img": "https://raw.githubusercontent.com/ZizheRuan/awesome-nanobanana2/HEAD/images/17_o.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/ZizheRuan/awesome-nanobanana2/HEAD/images/17_o.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "ZizheRuan/awesome-nanobanana2"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "双联技术蓝图",
+  "body": "A two-panel technical blueprint diagram in clean monochrome line-art, matching the exact layout of the provided PlayStation 1 schematic. On the left side, draw a full, intact Sony PlayStation 5 console in precise thin line-art on a white background. On the right side, draw a highly detailed, vertically exploded-view diagram of the PS5 showing each internal component separated into layers: outer shell panels, faceplates, cooling fan, heatsink tower, Blu-ray drive, motherboard, SSD module, power supply, internal frame, ports, vents, base stand, screws. Use consistent thin grey line-weight with no shading. Add numbered circular labels around each part, and include a matching numbered parts list at the bottom just like the reference blueprint. Place the SONY logo, PlayStation logo, and “PlayStation 5” text in the top left in the exact same position and style as the uploaded reference image. The entire artwork should mirror the composition, spacing, typography, and minimalist engineering-manual aesthetic of the reference diagram.",
+  "cat_hint": "人像",
+  "source": "daily-github",
+  "source_url": "https://x.com/egeberkina/status/1992173777518813266",
+  "author": "@egeberkina",
+  "model": "Nano Banana 2",
+  "img": "https://raw.githubusercontent.com/ZizheRuan/awesome-nanobanana2/HEAD/images/15_o.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/ZizheRuan/awesome-nanobanana2/HEAD/images/15_o.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "ZizheRuan/awesome-nanobanana2"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "手绘白线人物姿态",
+  "body": "Generate a close-up shot of a long-haired woman on a moonlit beach at night, using hand-drawn white outlines to depict the figure's pose. Do not show facial features, include only one person, avoid outlining other objects with frames, and exclude any text. This description is intended for guiding the model's posing.",
+  "cat_hint": "人像",
+  "source": "daily-github",
+  "source_url": "https://x.com/ZeroZ_JQ/status/1992731775240696232",
+  "author": "@ZeroZ_JQ",
+  "model": "Nano Banana 2",
+  "img": "https://raw.githubusercontent.com/ZizheRuan/awesome-nanobanana2/HEAD/images/14_o.jpg",
+  "imgs": [
+   "https://raw.githubusercontent.com/ZizheRuan/awesome-nanobanana2/HEAD/images/14_o.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "ZizheRuan/awesome-nanobanana2"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "白须宗师与橙衣女侠青雾对决",
+  "body": "Cinematic painterly anime-style martial arts fight, 45 seconds continuous action.\n\nAn elderly Chinese master with a long flowing white braided beard and hair, dark green hat, and traditional dark green robes with white cuffs battles a young woman with long black hair wearing a bright orange martial arts tunic and dark pants. They fight intensely in a dark, misty arena with a wet reflective stone floor and green fog.\n\n0–15 sec: Fast opening exchanges — rapid punches, palm strikes, blocks, and close-range counters. Sparks and orange energy flashes on every impact. Dynamic close-ups of faces and colliding hands, mixed with medium shots.\n\n15–30 sec: Mid-fight escalation — spinning kicks, grabs, throws, and counters. The master’s white braid whips dramatically. Bright energy trails, sparks, and swirling mist. Camera follows the action with wider angles and impact shots.\n\n30–45 sec: Climax — powerful final strikes and energy explosions, then both fighters separate and stand in ready stances facing each other across the misty arena. Intense close-ups of determined expressions, then a wide shot of the standoff. High-contrast cinematic lighting, fluid high-motion painterly animation, dark teal-green atmosphere, no text.",
+  "cat_hint": "动作 / 武打",
+  "source": "daily-github",
+  "source_url": "https://x.com/noorlewisx/status/2135614024930771341",
+  "author": "@noorlewisx",
+  "model": "Seedance 2.6",
+  "img": "https://media.goodcase.ai/cases/e9eb904dfdec.jpg",
+  "imgs": [
+   "https://media.goodcase.ai/cases/e9eb904dfdec.jpg"
+  ],
+  "video": "https://media.goodcase.ai/cases/7c896ca3eb16.mp4",
+  "tags": [
+   "xianyu110/awesome-seedance-2.6-prompts"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "情侣随四季相伴，从花田走到雪山黄昏之吻",
+  "body": "Create an ultra-photorealistic cinematic romantic travel film featuring the same young woman from Image 1 and her male companion, following their love story through the changing seasons, from the warmth of summer to the beauty of winter.\nShow nine seamless-in-story scenes with cinematic hard cuts:\n1\\. Summer beginnings: The couple walks hand in hand through a beautiful sunlit alpine meadow filled with wildflowers, sharing smiles and enjoying the warm summer breeze.\n2\\. A summer escape: They explore a breathtaking mountain lake surrounded by lush green forests. She gently splashes water toward him, and they laugh naturally.\n3\\. Golden afternoons: The couple relaxes together beneath a large tree, her head resting on his shoulder as sunlight filters through the leaves.\n4\\. Autumn arrives: Transition into a spectacular autumn forest with golden, orange and red leaves. They walk along a quiet woodland path, holding hands as leaves gently fall around them.\n5\\. A romantic moment: He gently brushes a strand of hair away from her face. They look into each other's eyes, sharing a warm and affectionate smile.\n6\\. First snowfall: The scenery transitions into winter. Snowflakes begin falling as the couple walks through a snow-covered pine forest, wearing beautifully coordinated winter outfits.\n7\\. Winter wonderland: They stand together on a snowy mountain overlooking a breathtaking frozen valley. She opens her arms to embrace the snowfall while he lovingly watches her.\n8\\. A quiet winter evening: Sitting close together beside a cozy wooden cabin with warm lights glowing through its windows, they share a peaceful moment under a soft blanket as snow falls outside.\n9\\. The final kiss: At a breathtaking snow-covered mountain viewpoint during sunset, he gently holds her face, draws her closer, and they share a beautiful, tender romantic kiss. The camera slowly pulls back, revealing the endless snowy landscape as the snowfall continues.\nVisual style: Photorealistic large-format Hollywood cinema, 16:9, 24fps, cinematic 35–50mm lenses, natural skin textures, realistic facial expressions, detailed environmental textures, soft atmospheric lighting, beautiful seasonal color grading and subtle film grain.\nCharacter consistency: Maintain exactly the same faces, facial features, hairstyles and body proportions throughout all nine scenes. Wardrobes should naturally evolve with the seasons, from light summer outfits to elegant autumn clothing and coordinated winter coats. No hats or glasses on her face.\nSeasonal transitions: Make the transition from summer greenery to autumn foliage and finally to a magical snow-covered winter feel visually seamless and emotionally meaningful.\nAudio: Original emotional acoustic guitar and soft piano, gentle wordless humming, birdsong during summer, autumn wind, footsteps through fallen leaves, winter snowfall ambience and subtle romantic cinematic music building toward the final kiss.\nVoiceover (female, English):\n\"Seasons change, moments fade, but some feelings stay forever.\"\nMood: Deeply romantic, peaceful, adventurous, nostalgic and emotionally authentic.\nNo logos, no artificial CGI, no exaggerated effects, no cartoon aesthetics, no unnecessary text.",
+  "cat_hint": "电影 / 剧情",
+  "source": "daily-github",
+  "source_url": "https://x.com/AIwithSynthia/status/2136701567609037118",
+  "author": "@AIwithSynthia",
+  "model": "Seedance 2.6/Seedance Runway",
+  "img": "https://media.goodcase.ai/cases/0a3eab320a87.jpg",
+  "imgs": [
+   "https://media.goodcase.ai/cases/0a3eab320a87.jpg"
+  ],
+  "video": "https://media.goodcase.ai/cases/6108432bdf83.mp4",
+  "tags": [
+   "xianyu110/awesome-seedance-2.6-prompts"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "咖啡馆约会中男友拿出钻戒求婚",
+  "body": "Create a ultra-photorealistic cinematic romantic film featuring a stylish adult boyfriend and girlfriend enjoying a romantic date in an elegant luxury café. Show them sipping coffee, laughing, flirting and sharing heartfelt conversations. They gently hold hands across the table as he secretly takes out a beautiful engagement ring. He presents it to her and says, \"I don't want to imagine my future without you. Will you be mine forever?\" She looks surprised and emotional, smiles with happiness and replies, \"Yes! A thousand times yes!\" He places the sparkling ring on her finger, they embrace and share a sweet romantic kiss. End with a cinematic close-up of their intertwined hands and the beautiful ring. Warm golden café lighting, natural English dialogue, realistic expressions, soft romantic piano music and elegant cinematic camera movements. Maintain perfect character consistency throughout.  720p, 60 seconds, with audio.",
+  "cat_hint": "电影 / 剧情",
+  "source": "daily-github",
+  "source_url": "https://x.com/AIwithSynthia/status/2137429037655986372",
+  "author": "@AIwithSynthia",
+  "model": "Seedance 2.6/Seedance Runway",
+  "img": "https://media.goodcase.ai/cases/13831dd97d74.jpg",
+  "imgs": [
+   "https://media.goodcase.ai/cases/13831dd97d74.jpg"
+  ],
+  "video": "https://media.goodcase.ai/cases/066f78bc46bd.mp4",
+  "tags": [
+   "xianyu110/awesome-seedance-2.6-prompts"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "共形剪纸艺术角色",
+  "body": "【角色】，提取原角色最具辨识度的发型剪影、五官特征、服饰轮廓、代表色与核心身份配饰，将其转译为欧式清线 × 有机几何剪纸 × 选择性彩色线描 × 共形负空间 × 局部颗粒喷绘 × 后超扁平艺术。  采用自由曲面、不规则多边形、锐角切面与大型有机色块重构角色。人物保持优雅自然的比例，五官精致且具有几何化特征，头发、服饰与身体结构高度概括，形成鲜明而富有个性的角色剪影。  采用选择性彩色线描系统，部分形体通过完整色块直接表现，部分形体仅使用纤细、流畅、略带手绘韵律的彩色线条勾勒。线条颜色根据相邻色块自动设计，用于表现眉眼、发丝、衣褶、装饰纹样与人体结构。  利用正负空间与轮廓消融技法，使人物局部色面与背景共享颜色，通过断续线条、留白缺口与相邻色块自然补全形体，形成实体色面与空白线描相互交织的独特视觉效果。  大面积洁净哑光平涂，仅在发梢、服饰边缘、几何转折与局部配饰处加入细腻颗粒喷绘和柔和渐变，赋予平面色块轻微体积感与手工印刷质感。  配色完全根据角色设计，提取3–5种核心代表色，建立主体色块、浅色负空间、深色结构面与彩色细线之间的协调关系。背景采用与角色配色相适应的纯净浅色色场。  根据角色性格设计具有辨识度的姿态与神情。9:16竖版，构图、景别与视角自由设计，强调非对称布局、大面积留白、几何色块与纤细线条之间的视觉反差，呈现优雅、轻盈、稚拙而富有先锋设计感的当代艺术插画。  将微型V形猫耳符号隐蔽融入彩色线条或几何色块交界处，右下角极小手写「voxCAT」，末尾一枚青金石蓝色圆点。",
+  "cat_hint": "插画艺术",
+  "source": "daily-x",
+  "source_url": "https://x.com/VoxcatAI/status/2138681918468276386",
+  "author": "@VoxcatAI",
+  "model": "",
+  "img": "https://pbs.twimg.com/media/Ha4f2tJacAA4_sF.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/Ha4f2tJacAA4_sF.jpg?name=orig",
+   "https://pbs.twimg.com/media/Ha4f2tLbQAA9x09.jpg?name=orig",
+   "https://pbs.twimg.com/media/Ha4f2tKaUAAYxdr.jpg?name=orig",
+   "https://pbs.twimg.com/media/Ha4f2tNakAA19RQ.jpg?name=orig",
+   "https://pbs.twimg.com/media/Ha4f2tMbIAASSNV.jpg?name=orig",
+   "https://pbs.twimg.com/media/Ha4f2tPasAASB-c.jpg?name=orig",
+   "https://pbs.twimg.com/media/Ha4f2tPbYAA6kfo.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "共形剪纸",
+   "风格探索"
+  ],
+  "likes": 41,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "古寺雪夜三段分镜",
+  "body": "统一提示词（三段共用） 16:9横屏，写实电影感，中国传统古寺雪夜。三段共30秒，每段10秒、内含4个2.5秒镜头，镜头之间硬切，不用淡入淡出转场。三段是同一座古寺、同一场雪、同一夜晚，建筑形制、瓦檐、木廊、石香炉、铜铃、松树与月洞门保持一致。整体为灰白、青灰冷色调，飞雪与薄雾弥漫，雪花大小、飘落方向和速度自然真实；只有纸灯笼、蜡烛和殿门灯火透出克制的微暖光，不出现日光，不出现人物，不出现文字、字幕、标志和水印，佛像石刻无神光、无发光效果。画面真实细腻，雪落在瓦檐、石阶、松枝、灯罩和水面上的质感清楚，冷暖对比克制，氛围寂静清寒。镜头运动缓慢平稳，按分镜要求横移、推近或拉远，不快速摇晃，不突然变焦。声音为自然环境声：风雪声、细微落雪声、烛火与灯笼的轻微声响，第三段远处一次沉闷钟响，结尾保留石渠流水声；不要旁白，不要人声，不要夸张音效。  第一段｜「雪落寒檐」成片 0–10秒 生成输入＝统一提示词＋以下分镜（时间为本段时间） - 0–2.5秒：雪压檐角，近景侧看覆雪的深色瓦檐，雪粒沿檐棱缓缓滑落，缓慢横移。 - 2.5–5秒（硬切）：雪中寺顶，远景传统屋脊没入灰白飞雪，轮廓朦胧，缓慢推近。 - 5–7.5秒（硬切）：廊下雪灯，近景檐下一盏旧纸灯笼，雪片落在灯罩上即融，灯焰微颤，缓慢推近。 - 7.5–10秒（硬切）：石阶积雪，俯视青石台阶薄雪与零星足印，雪粒持续飘落，缓慢横移。  第二段｜「炉烟入雪」成片 10–20秒 生成输入＝统一提示词＋以下分镜（时间为本段时间） - 0–2.5秒：雪夜烛台，多支白蜡近景，火苗被穿堂风压得低伏，背景青灰冷暗，缓慢横移。 - 2.5–5秒（硬切）：雪中香炉，中景石香炉细烟被寒风斜吹，与飞雪交织，烟仅受烛灯微暖映照，缓慢拉远。 - 5–7.5秒（硬切）：雪覆松林，远望寺院外苍松枝头积雪、雪幕缓慢流动，极慢推近，不出现日光。 - 7.5–10秒（硬切）：月洞门框雪景，从暗处以传统月洞门框住门外飞雪与松影，缓慢推近。  第三段｜「钟寂雪深」成片 20–30秒 生成输入＝统一提示词＋以下分镜（时间为本段时间） - 0–2.5秒：廊下雪铃，带雪珠的铜铃与覆雪木廊檐近景，缓慢横移，远处一次沉闷钟响。 - 2.5–5秒（硬切）：大雄宝殿雪庭，庭院香炉中景，背后殿门透出微弱灯火，细烟上升即被雪吞没，缓慢推近。 - 5–7.5秒（硬切）：崖壁佛龛，雪覆石壁上古朴佛龛中景，石刻面容安静，无神光，缓慢横移。 - 7.5–10秒（硬切）：石渠残冰，俯斜近景雪水沿石渠缓慢流动，冷色浅水中薄冰与一片枯莲叶，少量金鱼缓游，不发光不鲜艳，镜头缓慢拉远，以雪落水面自然结束，不淡出。 结尾 最后拼接到一起。",
+  "cat_hint": "电影感运镜",
+  "source": "daily-x",
+  "source_url": "https://x.com/ChengYi3629/status/2137025677966684215",
+  "author": "@ChengYi3629",
+  "model": "",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2136874884429201409/vid/avc1/1280x720/MnW-gXhIwlpRaGJ3.mp4?tag=29",
+  "tags": [
+   "统一提示词",
+   "三段分镜",
+   "古寺雪夜"
+  ],
+  "likes": 265,
+  "lang": "zh",
+  "kind": "video"
+ },
+ {
+  "title": "酒店电梯涂口红回眸",
+  "body": "Prompt: {   \"task\": \"image to video, animate the uploaded start frame\",   \"shot\": {     \"type\": \"cinematic fashion film shot, starts as medium shot, ends as close-up\",     \"duration\": \"10 seconds\",     \"start_frame\": \"use the uploaded image exactly as the first frame\"   },   \"subject\": {     \"identity\": \"the same woman as in the start frame, her face keeps exactly the same identity the whole video\",     \"outfit\": \"burgundy silk slip dress, gold drop earrings, thin gold layered necklace, black satin clutch\",     \"hair\": \"glossy dark wavy hair swaying naturally over her shoulder\"   },   \"action\": {     \"beat_1\": \"she slowly finishes applying the red lipstick, the gold tube gliding along her lower lip\",     \"beat_2\": \"she softly presses her lips together, the glossy red color now perfectly even\",     \"beat_3\": \"she closes the gold lipstick tube and snaps the round gold compact mirror shut\",     \"beat_4\": \"she slowly turns her head toward the camera and looks straight into the lens with a calm, confident, alluring half-smile, one eyebrow subtly raised\",     \"body\": \"she shifts her weight onto one hip, the satin dress shimmering in soft liquid folds, earrings gently swinging\"   },   \"environment\": \"luxurious 1920s Art Deco hotel elevator, polished brass panels, mirrored wall, warm golden light\",   \"camera\": \"slow steady cinematic push-in from medium shot to a close-up of her gaze and red lips, smooth and stable\",   \"lighting\": \"warm 3000K tungsten from the ceiling fixture, soft golden highlights on skin, cheekbones and shoulders, rich warm shadows\",   \"style\": \"photorealistic, real person look, natural human motion, high-end luxury perfume commercial, shallow depth of field, subtle film grain\",   \"negative\": \"face change, identity change, morphing face, warped hands, extra fingers, lipstick smeared, objects disappearing, objects merging with fingers, flickering, jittery motion, unnatural fast movement, camera shake, cartoon, CGI, plastic skin, blurry, text, watermark\" }",
+  "cat_hint": "人物口播",
+  "source": "daily-x",
+  "source_url": "https://x.com/leayaana/status/2134696329960153282",
+  "author": "@leayaana",
+  "model": "Kling",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2134572431767658496/vid/avc1/1088x1440/EXjLVc-EaMe0gTjD.mp4?tag=29",
+  "tags": [
+   "Kling 4.5 Preview",
+   "图生视频",
+   "JSON提示词"
+  ],
+  "likes": 8,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "只喝一杯咖啡的谎言",
+  "body": "Photorealistic live-action vertical video, cinematic real-world footage with a handheld phone-style selfie shot, no cartoon, no anime, no illustration. Start from the provided image: a young East Asian woman with a loose dark brown bun, cream ribbed knit top and grey lounge pants, holding a red coffee mug and filming a selfie in a bright white-tiled home kitchen with a glass coffee carafe on the counter behind her. Keep her face, hair, outfit and the kitchen identical. Natural skin texture, soft morning window light. 0-2s: She smiles into her phone and says \"just one coffee today, I swear\", raising the red mug. 2-5s: She takes a happy sip, then finishes the cup and glances at the carafe, then pours a second cup without looking away from the camera, steam rising. 5-8s: A third pour: she tops it up again while her roommate in a bathrobe walks in behind her and raises an eyebrow, the mug overflowing onto the counter as she startles and hides the carafe behind her back. 8-10s: She turns to the camera caught red-handed, gives a sheepish grin, holds up three fingers and takes a big sip anyway. Sound: coffee pouring, mug clinks, drip machine, her giggle, slippers on tile. No text, no logos, no watermark. Avoid: face morphing, identity drift, plastic skin, flicker, extra limbs, warped hands, on-screen text, watermark, blood, gore.",
+  "cat_hint": "角色表演",
+  "source": "daily-x",
+  "source_url": "https://x.com/JimmyCarsttle/status/2133260875242807622",
+  "author": "@JimmyCarsttle",
+  "model": "Veo",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2133151603062411264/vid/avc1/1216x1080/iIwE72oPNwsIvS1B.mp4?tag=29",
+  "tags": [
+   "Veo 3.1 Lite",
+   "图生视频",
+   "自拍视角"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ }
+]
