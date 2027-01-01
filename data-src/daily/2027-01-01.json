@@ -9158,5 +9158,687 @@
   "likes": 48,
   "lang": "ja",
   "kind": "image"
+ },
+ {
+  "title": "Mountain Echo with an Axis-Locked Pullout",
+  "body": "integrated_multimodal_description: [Shot 1] Live-action, cinematic and photorealistic. The young female hiker shown in <Picture 1> remains on the narrow mountain ridge, preserving her exact facial identity, natural skin texture, brown hair, red insulated hiking jacket, backpack straps, body proportions, front-facing orientation, lighting, background mountains and initial composition.\n\nThe camera begins in the close head-and-shoulders framing established by <Picture 1>. She remains unaware of the camera and keeps her eyes fixed on one distant point in the valley ahead. A light mountain wind moves only a few loose strands of her hair and slightly shifts the fabric around her collar.\n\nShe takes one natural breath, gently raises her chin and loudly calls into the valley. The young woman with a clear, strong, natural American voice (S1) shouts with joyful energy: <d>[English] Helloooooooo!</d>\n\nHer lips, jaw, cheeks, throat and chest move naturally with the sustained call. Her arms remain relaxed beside her body. Her feet, hips, shoulders and head remain oriented in the same direction; she does not rotate, step, turn, or follow the camera with her eyes.\n\nAs she begins shouting, the camera pulls out with large amplitude at slow speed while pedestaling upward with small amplitude at slow speed. It travels directly backward along the same optical axis, progressing continuously from a close portrait to a chest-up frame, then to a full-body view, and finally to a wide view of the ridge and surrounding valley.\n\nThe camera does not orbit, truck sideways, pan around her, or use a digital zoom. Realistic parallax reveals the steep grassy slopes, distant layered mountains and deep valley while the horizon remains stable.\n\nAs the camera moves farther away, her direct voice becomes quieter and more distant. After a short natural delay, the final syllable reflects first from the left mountain wall and then more softly from the right side of the valley, creating separated stereo echoes that gradually become quieter and more diffuse.\n\nShe completes the call and remains standing in exactly the same place and orientation. By the end of the shot, she appears as a small red figure on the vast green ridge while the final distant echo fades naturally across the valley.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-minimax3",
+  "source_url": "https://minimax3.com/prompts#mountain-echo-camera-pullout",
+  "author": "PhotoGPT (@itsphotogptai)",
+  "model": "MiniMax H3",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2084584488106070016/img/c4DPQOVhR65aoJU_.jpg",
+  "video": "https://pub-871ea4759706404f93d88b247db8a25c.r2.dev/prompts/hailuo-3/videos/mountain-echo-camera-pullout.mp4",
+  "tags": [
+   "hailuo",
+   "minimax-h3"
+  ],
+  "kind": "video",
+  "imgs": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Rainy Bicycle One-Take",
+  "body": "A 15-second photorealistic cinematic video captured as one continuous unbroken shot on a rain-soaked downtown street at blue hour.\n\nA woman in a bright yellow raincoat rides a red bicycle quickly toward the camera while carrying a sealed paper coffee cup in one hand. [low-angle tracking shot]\n\nShe brakes sharply beside a glass storefront. The rear tire throws a realistic arc of rainwater across the pavement. The coffee cup slips from her hand, rotates once in the air, and she catches it cleanly without spilling. She then dismounts from the bicycle in one smooth, physically believable movement.\n\n[smooth 180-degree camera orbit]\n\nMaintain exactly the same woman, face, hairstyle, yellow raincoat, red bicycle, and coffee cup throughout the entire shot. Her body must move with realistic weight, balance, momentum, and contact with the bicycle and ground.\n\nBehind her, a bright neon storefront sign remains clearly readable and correctly spelled throughout the shot:\n\n“HAILUO 3.0 — ONE TAKE”\n\n[slow cinematic push-in]\n\nShe looks toward the camera, smiles slightly, and says naturally:\n\n“Okay... that was impressive.”\n\nPhotorealistic skin, believable hands, accurate reflections in the wet pavement and storefront glass, natural rain physics, realistic cloth and hair movement, cinematic lighting, shallow depth of field, and detailed environmental motion.\n\nNative stereo audio: steady rainfall, bicycle chain movement, tire skid through water, coffee cup catch, distant city traffic, and perfectly synchronized dialogue.\n\nNo cuts, no scene transitions, no morphing, no identity changes, no wardrobe changes, no extra limbs, no disappearing objects, no misspelled text, and no background music.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-minimax3",
+  "source_url": "https://minimax3.com/prompts#rainy-bicycle-one-take",
+  "author": "Christian Bolivar (@ChrisBolivarAI)",
+  "model": "MiniMax H3",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2084366030764216320/img/0uQCXyFslYe0udCJ.jpg",
+  "video": "https://pub-871ea4759706404f93d88b247db8a25c.r2.dev/prompts/hailuo-3/videos/rainy-bicycle-one-take.mp4",
+  "tags": [
+   "hailuo",
+   "minimax-h3"
+  ],
+  "kind": "video",
+  "imgs": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Dinosaur Multi-Style Adventure",
+  "body": "A 15-second video that begins as a photorealistic cinematic dinosaur adventure and smoothly evolves through multiple visual styles without losing story continuity.\n\nScene begins in a misty prehistoric jungle at sunrise. A massive realistic Tyrannosaurus rex slowly steps into frame, its skin textured with scars, dust, and morning moisture. The camera tracks low beside its feet as the ground trembles with each step. Cinematic live-action style, natural lighting, realistic weight, realistic muscle movement.\n\n[match cut transition]\n\nThe T. rex looks up. Its eye reflects the night sky, and the camera flies into the reflection, transitioning into outer space. The dinosaur is now floating beside a sleek silver spacecraft shaped like a fossilized bone. Earth is visible far behind it. Epic cinematic sci-fi style, dramatic lens flares, realistic stars, slow zero-gravity motion.\n\n[liquid morph transition]\n\nThe scene transforms into a vibrant 2D animated style. The T. rex now wears a tiny astronaut helmet and comically pedals a rocket-powered bicycle across Saturn’s rings. Bright colors, expressive animation, smooth exaggerated motion, playful timing.\n\n[paper rip transition]\n\nThe style changes into stop-motion clay animation. The dinosaur lands on a small asteroid, where tiny clay alien creatures offer it a glowing meteor sandwich. Tactile clay texture, handmade miniature sets, charming imperfect movement, visible stop-motion feel.\n\n[glitch transition]\n\nThe style shifts into high-energy anime. The T. rex launches through a neon wormhole, roaring silently as planets streak past in colorful speed lines. Dynamic camera movement, intense anime lighting, dramatic perspective, cosmic scale.\n\n[cinematic dissolve transition]\n\nFinal scene returns to photorealistic live-action cinema. The T. rex stands calmly on the moon in an astronaut helmet, looking at Earth. A small flag beside it clearly reads:\n\n“HAILUO 3.0 TEST”\n\nThe camera slowly pushes in as the dinosaur blinks, exhales fog inside the helmet, and gently taps the moon dust with one claw.\n\nMaintain the same dinosaur identity and recognizable silhouette across every style. Each transition should feel intentional, smooth, and visually creative. No random scene cuts. No disappearing dinosaur. No extra limbs. No unreadable text. No misspelled words. No chaotic camera shake. Make the final result feel like one connected mini-adventure through time, space, and animation styles.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-minimax3",
+  "source_url": "https://minimax3.com/prompts#dinosaur-multi-style-adventure",
+  "author": "Christian Bolivar (@ChrisBolivarAI)",
+  "model": "MiniMax H3",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2084369684141387777/img/6A0XehoeeRUanmbp.jpg",
+  "video": "https://pub-871ea4759706404f93d88b247db8a25c.r2.dev/prompts/hailuo-3/videos/dinosaur-multi-style-adventure.mp4",
+  "tags": [
+   "hailuo",
+   "minimax-h3"
+  ],
+  "kind": "video",
+  "imgs": [],
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Cinematic Car Poster",
+  "body": "A hyperrealistic vertical poster showcasing a premium vehicle. The subject is defined by Bugatti and its model Chiron Super Sport 300+. At the top of the composition, a dynamic top-down render of this specific car appears in motion under cinematic lighting. A large architectural headline spelling the brand overlaps the upper half of the car by 30–50%, cleanly integrated into the layout. Above the title, aligned left, the model name appears in smaller uppercase text.\n\nThe central section features a glossy side-profile render of the same vehicle, placed prominently in the middle. To the right, two smaller insets show close-up rear and angled front views. Below, a centered model label is followed by a short description block: Blending opulence with physics-defying power, the Chiron Super Sport 300+ is a technological masterpiece reaching unparalleled speed and luxury.\n\nThe full poster design follows a unified midnight blue visual palette that influences all lighting, reflections, accents, and background tones. The overall aesthetic is inspired by high-end editorial car photography, with crisp detailing, modern poster hierarchy, and cinematic framing. Poster aspect ratio is always 2:3.",
+  "cat_hint": "海报",
+  "source": "daily-web-promptgrabber",
+  "source_url": "https://promptgrabber.com/prompt/e8986c36-4f70-4294-bb04-200f9093921b",
+  "author": "@promptgrabber",
+  "model": "Stable Diffusion",
+  "img": "https://i.ibb.co/ynGqhjND/895a3e8cb102.jpg",
+  "tags": [
+   "stable-diffusion"
+  ],
+  "kind": "image",
+  "imgs": [],
+  "video": "",
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Tigers chasing",
+  "body": "High-impact cinematic depiction of Young indian female, (Slim fit body) featuring Short windblown dark hair, and an expression of absolute terror with mouth wide open screaming, dressed in a teal blue t-shirt and an open brown utility vest. Positioned on a dusty red dirt road in a tropical setting, he is frantically riding a vintage mint-green scooter towards the camera. The scene features him being chased by two massive, roaring tigers leaping through the air behind him with claws extended, accompanied by giant aggressive bees buzzing nearby. The scene conveys high-energy chaos and panic through bright, high-saturation daylight lighting, with dust kicking up from the road. Captured using a low-angle wide lens to exaggerate the action, shallow depth of field. Ultra-detailed textures, realistic fur rendering, professional cinematic color grading, sharp focus, HDR, ultra-high resolution, 4K, masterpiece quality. STYLE TAGS: cinematic, action shot, chase scene, hyper-realistic, vibrant colors, tropical, dynamic composition, 4K, intense, detailed fur, motion capture, wide angle NEGATIVE : low quality, blurry, flat lighting, distorted face, bad anatomy, extra limbs, oversharpening, text, watermark, logo, static, calm, deformed animals, cartoonish, low resolution",
+  "cat_hint": "电影感",
+  "source": "daily-web-promptgrabber",
+  "source_url": "https://promptgrabber.com/prompt/8cc88612-a16c-4f92-bf98-dba4027ee7c9",
+  "author": "@promptgrabber",
+  "model": "Stable Diffusion",
+  "img": "https://i.ibb.co/s9td7FCC/instagram-regen-20260122-203328.jpg",
+  "tags": [
+   "stable-diffusion"
+  ],
+  "kind": "image",
+  "imgs": [],
+  "video": "",
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Premium Die-Cut Vinyl Sticker Product Photo",
+  "body": "[BRAND_NAME = [Brand Name]] [BACKGROUND_COLOR = [Background Color]] Create a premium studio product photograph of a custom die-cut vinyl sticker for [BRAND_NAME]. Automatically identify the brand’s most recognizable official symbol, emblem, or standalone logo and use its authentic silhouette as the shape of the sticker. Preserve the mark’s characteristic proportions, geometry, internal spacing, and core color relationships. Do not redesign, simplify, or replace the identity with a generic interpretation. If the brand is primarily represented by a wordmark, reproduce the wordmark as accurately and legibly as possible. Present the logo as a real, collectible-grade laminated vinyl object. The printed brand artwork remains clearly visible underneath a transparent prismatic finish. Across the surface, create controlled spectral reflections in cyan, turquoise, magenta, violet, emerald, amber, soft gold, and pearlescent white. The iridescence should shift naturally with the curvature and lighting rather than appearing as a flat rainbow gradient. Give the material convincing physical depth: a smooth glossy laminate, subtly raised printed areas, fine vinyl grain, restrained micro-scratches, faint handling marks, realistic edge thickness, tiny surface imperfections, and crisp die-cut borders. Add one clean upper corner that is gently peeled back. The peeled corner must remain structurally unified as a single smooth curled piece, not split into multiple layers or separate flaps. It should feel neat, premium, and physically believable, with smooth curvature, subtle translucency, controlled internal reflections, and accurate shadows. Suggest the object’s laminated construction through thickness, edge behavior, and underside visibility, but do not show messy delamination, tearing, fraying, or a visibly separated multi-layer stack. The sticker should feel new and collectible, not old or worn out. Composition: one oversized sticker centered in a vertical 4:5 frame, occupying most of the image. Show it almost front-facing with a subtle three-quarter perspective so the thickness and curled corner remain visible. Keep the silhouette clean and instantly recognizable. Place the sticker isolated against a seamless solid [BACKGROUND_COLOR] studio background. The sticker should appear suspended in space, not resting on a floor or surface. Use a large diffused key light from the upper left, a narrow rim light from the opposite side, restrained frontal fill, and carefully controlled highlights. Keep the background clean and even. High-end macro product photography, 85–100mm lens character, shallow but controlled depth of field, the main logo face sharply focused, distant edges and the peeled corner falling slightly softer. High dynamic range, realistic contrast, physically accurate materials, premium collectible-object presentation, polished commercial photography, highly detailed. Do not add a poster layout, captions, slogans, social-media interface, packaging, hands, multiple stickers, decorative objects, scenery, smoke, excessive bloom, neon cyberpunk lighting, liquid deformation, melting surfaces, chrome replacing the vinyl, distorted logo geometry, invented symbols, duplicated elements, misspelled brand text, visible floor planes, pedestal surfaces, contact reflections, mirrored reflections, or grounded tabletop shadows.",
+  "cat_hint": "产品电商",
+  "source": "daily-web-imagineclip",
+  "source_url": "https://imagineclip.com/ko/prompt/214",
+  "author": "ImagineClip",
+  "model": "GPT Image",
+  "img": "https://imagineclip.com/prompt-media/catalog/gptimage/food-drink/2083647195920634201/cover.jpg",
+  "tags": [
+   "gpt-image"
+  ],
+  "kind": "image",
+  "imgs": [],
+  "video": "",
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Hyper-Realistic Fashion Editorial Color Box Room",
+  "body": "[INPUT IMAGE: USER_PHOTO] Use the person in the input image as the ONLY subject. Preserve their identity and facial features clearly. Create a hyper-realistic high-fashion editorial photo inside a surreal 3D geometric “color box” room (a hollow cube / tilted cube set). Each render MUST randomly choose: 1) a bold single-color box (monochrome environment, vivid and saturated), 2) a dynamic “cool” fashion pose (gravity-defying or extreme stretch / leap / sideways bracing against the walls), 3) a dramatic camera angle (wide-angle 24–35mm equivalent, tilted horizon, strong perspective). The subject appears full-body and sharp, wearing an avant-garde fashion styling that feels modern and editorial (clean silhouette, stylish layering, premium fabric texture). Keep clothing tasteful and fashion-forward. The subject’s pose should feel athletic, stylish, and unusual—like a magazine campaign shot. Lighting: studio quality, crisp and cinematic; strong key light with controlled soft shadows, subtle rim light; realistic reflections and bounce light from the colored walls. Ultra-detailed skin texture, natural pores, realistic fabric weave, clean edges, high dynamic range. Composition: subject centered with plenty of negative space and strong geometric lines; the box perspective frames the subject. Color: the box color is a SINGLE bold color and MUST be different each run (random vivid hue). The subject’s outfit contrasts well with the box color. Output: hyper-real, photorealistic, 8k detail, editorial campaign quality, sharp focus on subject, no motion blur, no distortion of face, natural proportions.",
+  "cat_hint": "人像写真",
+  "source": "daily-web-imagineclip",
+  "source_url": "https://imagineclip.com/ko/prompt/1554",
+  "author": "ImagineClip",
+  "model": "GPT Image",
+  "img": "https://imagineclip.com/prompt-media/catalog/gptimage/poster-design/2017598696678895882/cover.webp",
+  "tags": [
+   "gpt-image"
+  ],
+  "kind": "image",
+  "imgs": [],
+  "video": "",
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Iridescent Glass Flower Poster",
+  "body": "An editorial graphic design poster on a solid black background. The central elements are exquisite, translucent 3D glass flowers with iridescent, holographic petals in shades of electric blue, violet, and soft purple.\n\nIn the background, large, bold white sans-serif typography reads \"FLUX3 IMAGE\", elegantly layered behind and interwoven with the glass petals.\n\nThe layout is filled with clean blocks of small white placeholder body text and delicate thin white vector lines, creating a futuristic, tech-organic informational poster. High-contrast, sharp details, refractive glass textures, glossy finish, professional UI/UX design aesthetic. Do not print any company name, brand name, copyright line or \"built by\" credit anywhere; the only words allowed are \"FLUX3 IMAGE\" and generic placeholder text.",
+  "cat_hint": "海报",
+  "source": "daily-web-flux3image",
+  "source_url": "https://flux3-image.im/gallery",
+  "author": "Flux3 Image",
+  "model": "FLUX 3",
+  "img": "https://flux3-image.im/gallery/glass-flower-poster.jpg",
+  "tags": [
+   "flux"
+  ],
+  "kind": "image",
+  "imgs": [],
+  "video": "",
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Summer Night Market Festival Poster",
+  "body": "A festival poster for a summer night market, hand-painted illustration of food stalls, steam and warm paper lanterns at dusk. The headline \"Night Market\" in bold English letters at the top, the Japanese word \"ナイトマーケット\" set vertically along the right edge, and \"Mercado Nocturno\" in Spanish as a subtitle. A small info line at the bottom reads \"Fri–Sun · 6 PM – Midnight · Harbor Square\". Retro screen-print texture, spelled exactly as written.",
+  "cat_hint": "海报",
+  "source": "daily-web-flux3image",
+  "source_url": "https://flux3-image.im/gallery",
+  "author": "Flux3 Image",
+  "model": "FLUX 3",
+  "img": "https://flux3-image.im/gallery/night-market-poster.jpg",
+  "tags": [
+   "flux"
+  ],
+  "kind": "image",
+  "imgs": [],
+  "video": "",
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "The Six Teas Watercolor Infographic",
+  "body": "Infographic poster titled \"The Six Teas\" explaining the main types of Chinese tea. In the center, a delicate watercolor flavor wheel with soft gradients. Around it, top-down photos of green, white, yellow, oolong, black and dark tea leaves, each linked by thin lines to an oxidation bar and a small thermometer showing the brewing temperature. Short, clean English labels, textured handmade rice paper background, minimalist zen layout with generous white space.",
+  "cat_hint": "UI与信息图",
+  "source": "daily-web-flux3image",
+  "source_url": "https://flux3-image.im/gallery",
+  "author": "Flux3 Image",
+  "model": "FLUX 3",
+  "img": "https://flux3-image.im/gallery/tea-infographic.jpg",
+  "tags": [
+   "flux"
+  ],
+  "kind": "image",
+  "imgs": [],
+  "video": "",
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Golden-Hour Savanna Cheetah Sprint",
+  "body": "Wide anamorphic golden-hour tracking shot pacing alongside a cheetah sprinting across sunlit savanna grass after leaping impalas, warm dawn rim light, crisp dust kickup, natural telephoto motion blur.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-vidrunai",
+  "source_url": "https://vidrunai.com/prompts",
+  "author": "VidRun AI",
+  "model": "Seedance 2.5 Flash",
+  "img": "https://vidrunai.com/imgs/v2/tools/tl-018.jpg",
+  "tags": [
+   "ai-video"
+  ],
+  "kind": "video",
+  "imgs": [],
+  "video": "",
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Minimalist Dark Stage Amber Silk Waves",
+  "body": "Minimalist art-house wide shot of a lone performer in white holding vast glowing amber silk waves billowing gracefully across a pitch-black stage, dramatic warm rim lighting, fluid slow-motion fabric physics.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-vidrunai",
+  "source_url": "https://vidrunai.com/prompts",
+  "author": "VidRun AI",
+  "model": "Kling 3.0",
+  "img": "https://vidrunai.com/imgs/v2/showcase/sc-007.jpg",
+  "tags": [
+   "ai-video"
+  ],
+  "kind": "video",
+  "imgs": [],
+  "video": "",
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "100mm Macro Espresso Extraction Pour",
+  "body": "Extreme 100mm macro slow-motion close-up of dark viscous espresso dripping from a chrome portafilter spout into a warmed ceramic cup with golden crema. Synchronized audio: soft espresso hiss and gentle café clink.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-vidrunai",
+  "source_url": "https://vidrunai.com/prompts",
+  "author": "VidRun AI",
+  "model": "Kling 3.0",
+  "img": "https://vidrunai.com/imgs/v2/showcase/sc-015.jpg",
+  "tags": [
+   "ai-video"
+  ],
+  "kind": "video",
+  "imgs": [],
+  "video": "",
+  "likes": 0,
+  "lang": "en"
+ },
+ {
+  "title": "Flavor Explosion",
+  "body": "A bold, energetic advertisement scene blending real photography and playful elements, a cheerful Man [Uploaded image] holding a juice bottle as colorful fruit splashes (orange, mango, berries) explode outward in dynamic motion. The background is split orange and green, with vibrant furniture and playful decor, window showing bright cartoon sky. commercial photography, cinematic lighting, liquid splash detail, Hasselblad camera.",
+  "cat_hint": "产品广告",
+  "source": "daily-web-imaginetovideo",
+  "source_url": "https://imaginetovideo.com/prompt-gallery/flavor-explosion",
+  "author": "ImagineToVideo",
+  "model": "Kling V3",
+  "img": "https://cdn.imaginetovideo.com/prompts/thumbnails/flavor-explosion.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "kling"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Midnight Tokyo Rain Porsche 911 GT3 Rolling Shot",
+  "body": "Photorealistic automotive rolling photograph of a matte slate-grey Porsche 911 GT3 speeding along wet Tokyo expressway asphalt at midnight, cyan and amber tunnel lights reflecting across the glossy hood and rain-streaked glass, spinning forged wheels with crisp motion blur, glowing red LED taillights, shot on 50mm f/1.8 panning rig from chase car, dark moody contrast, clean frame with zero text.",
+  "cat_hint": "汽车",
+  "source": "daily-web-proaiprompts",
+  "source_url": "https://proaiprompts.com/image-prompts/cars-bikes#prompt-orig_0001_image_prompts__cars_bike",
+  "author": "Pro AI Prompts",
+  "model": "Seedream",
+  "img": "https://proaiprompts.com/images/prompts/original/image-prompts__cars-bikes__1.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "cars-bikes"
+  ],
+  "likes": 3,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Playful Futuristic Brand Kit Design",
+  "body": "Create a polished multi-page (multiple images) brand kit for a company called [YOYOYO]. The brand should feel playful, futuristic, vibrant, and design-forward, blending the energy of a toy-inspired product with the sophistication of a premium creative tech brand. Use a bold, experimental visual identity with bright color, clean geometry, modern typography, dynamic motion cues, and slightly surreal imagery. The overall mood should feel inventive, youthful, rhythmic, tactile, and high-concept, with a balance of fun consumer product culture, fashionlike presentation, and contemporary digital design. Include a sense of product obsession, visual experimentation, packaging exploration, editorial photography, immersive retail, and cross-platform brand application. Make it feel like a confident, contemporary brand world that is both accessible and art-directed, with strong graphic cohesion and a premium creative-studio aesthetic.",
+  "cat_hint": "产品电商",
+  "source": "daily-web-imagineclip",
+  "source_url": "https://imagineclip.com/ko/prompt/1542",
+  "author": "ImagineClip",
+  "model": "GPT Image",
+  "img": "https://imagineclip.com/prompt-media/catalog/gptimage/product-brand/2046682439985082441/cover.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "gpt-image"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Blind shadows spelling late on plaster",
+  "body": "Late-afternoon sunlight cuts through tall Venetian blinds onto a bare plaster wall, and two subtly bent slats warp the crisp shadow bars so they spell \"LATE\" in stretched serif capitals right above a tiny brass light switch.",
+  "cat_hint": "海报",
+  "source": "daily-github",
+  "source_url": "https://github.com/freebeatfit/awesome-qwen-image-3-5-prompts#blind-shadows-spelling-late-on-plaster",
+  "author": "freebeatfit",
+  "model": "Qwen Image 3.5",
+  "img": "https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-shadow-spells-late.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "freebeatfit/awesome-qwen-image-3-5-prompts",
+   "MIT（提示词/预览归原作者）"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Risograph midnight harbor ferry timetable poster",
+  "body": "Layout spec for a folded risograph poster advertising a nonexistent midnight harbor ferry. Top band in burnt-orange ink: huge bold condensed sans headline \"夜航\" slightly offset from the margin. Middle zone split into three hairline-ruled columns listing \"23:10\", \"00:40\", and \"02:05\" underneath three tiny stamp silhouettes of a teacup, a lantern, and a sleeping cat. Bottom strip in dark teal serif: \"末班船只等不赶时间的人\". Raw cream paper texture, visible ink grain, and slight color misregistration along the right edge.",
+  "cat_hint": "海报",
+  "source": "daily-github",
+  "source_url": "https://github.com/freebeatfit/awesome-qwen-image-3-5-prompts#risograph-midnight-harbor-ferry-timetable-poster",
+  "author": "freebeatfit",
+  "model": "Qwen Image 3.5",
+  "img": "https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-night-ferry-timetable.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "freebeatfit/awesome-qwen-image-3-5-prompts",
+   "MIT（提示词/预览归原作者）"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "Nine-domain knowledge atlas in one pass",
+  "body": "Create one landscape 3x3 educational knowledge atlas titled \"NINE WAYS TO EXPLAIN A COMPLEX WORLD.\" Every cell must be a complete mini-infographic with its own visual language while remaining part of one coherent publication.\n\nRow one: a tunnel-safety comic with numbered emergency actions; a spatial-geometry lesson explaining a plane intersecting a cube; and a literary analysis of the classical memorial Chu Shi Biao with a restrained calligraphy excerpt and rhetorical map. Row two: projectile-motion physics with a trajectory graph and equations; a parasitology life-cycle explainer; and a clinical decision diagram for right-side chest pain with clearly marked non-diagnostic educational language. Row three: an introduction to the Sylow theorems; a bank internal-control process map; and a comparison of prokaryotic and eukaryotic DNA organization.\n\nUse exact section boundaries, consistent outer margins, clear titles, concise English labels with selected Chinese terms where useful, correct mathematical notation, and distinct color coding for each discipline. Preserve small-text readability, avoid repeated icons and pseudo-text, and make the entire atlas look like one premium educational supplement rather than nine unrelated cards. 16:9, print-sharp detail.",
+  "cat_hint": "信息图",
+  "source": "daily-github",
+  "source_url": "https://github.com/imagineVid/Awesome-qwen-image-3-0-prompts-and-skills#nine-domain-knowledge-atlas-in-one-pass",
+  "author": "Qwen Team",
+  "model": "Qwen Image 3.0",
+  "img": "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen-Image/image3/update2.png",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "imagineVid/Awesome-qwen-image-3-0-prompts-and-skills",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Nested software interfaces with picture-in-picture depth",
+  "body": "Create a realistic desktop screenshot built as four nested interfaces, each visibly contained inside the previous one. The outer layer is a dark VS Code workspace with a clean project tree, open TypeScript file, terminal, and status bar. Inside its editor preview, show a Qwen chat interface answering a design question. Inside that answer, embed a mobile WeChat conversation sharing a coffee recipe. Inside the shared message, display a polished pour-over coffee poster with a brewer diagram, a 1:16 ratio, water temperature, and a four-step pouring timeline.\n\nThe nesting must read instantly from outer to inner: code editor, AI chat, messaging app, poster. Preserve realistic window chrome, spacing, typography scale, cursor states, and device proportions. Use concise, fully legible English interface copy; do not imitate private user data or real account names. Avoid impossible window overlaps, repeated controls, gibberish code, excessive reflections, and generic sci-fi dashboards. 16:9 desktop composition, neutral studio clarity.",
+  "cat_hint": "信息图",
+  "source": "daily-github",
+  "source_url": "https://github.com/imagineVid/Awesome-qwen-image-3-0-prompts-and-skills#nested-software-interfaces-with-picture-in-picture-depth",
+  "author": "Qwen Team",
+  "model": "Qwen Image 3.0",
+  "img": "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen-Image/image3/3fa25ce8ca621bc3642b431d6724ecc3.png",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "imagineVid/Awesome-qwen-image-3-0-prompts-and-skills",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Dinner-table side glance",
+  "body": "3D animated feature film still, a couple at a dinner table under a warm pendant lamp, man with wavy brown hair in a burgundy polo, woman with hair in a bun seen from behind, expressive oversized eyes, exaggerated eyebrows, soft cinematic lighting, shallow depth of field\n\nHe raises one eyebrow and smirks, then side-eyes her as she turns away, cheek on her shoulder. Same characters as the reference. Audio: soft room tone, no music.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/0xZasti/status/2111186200392335790",
+  "author": "@0xZasti",
+  "model": "Veo 3.1",
+  "img": "https://cdn.beatapi.io/prompt-gallery/veo-3-1/gf-veo31-002-33ac2a28e619.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "BeatAPI/awesome-veo-3-1-prompts",
+   "MIT（文档结构；第三方提示词/媒体归原作者，逐条回链）"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Billboard beyond the curb",
+  "body": "First Frame Image Prompt\n\nA realistic, eye-level street view of a busy New York City intersection during the day. In the background, a massive billboard covers the side of a tall, classic brown brick building with visible windows. The billboard features a high-fashion, hyper-realistic image of a handsome man with short, tousled brown hair lying on his side against a backdrop of a light blue sky with fluffy white clouds. He is wearing a white button-down shirt with blue detailing and dark denim jeans. To his right on the billboard is a dark amber glass jar with a black lid and a white label. In the foreground, a bright yellow NYC taxi is driving past, and several pedestrians in casual clothing are walking across a crosswalk. There is a green street sign and scaffolding below the billboard. Natural sunlight, photorealistic style.\n\nImage-to-Video Prompt\n\nTheme: Faux out-of-home (FOOH) CGI advertisement where a billboard model comes to life and throws a product into the real world\n\nVisuals: Busy NYC street corner, massive billboard on a brick building showing a fashion model lying against a cloudy sky backdrop with a scented candle jar beside him; yellow taxi, pedestrians, green street sign, scaffolding, photorealistic urban daylight\n\nCamera: Static POV from a pedestrian on the street, slight rack focus shift at the end toward the caught candle in the foreground\n\nStyle: Photorealistic, cinematic, hyper-realistic CGI blending 2D billboard illusion with 3D pop-out effect\n\nAction + Sound Design:\n\nThe man on the billboard remains still for a brief moment as street traffic moves naturally in the foreground — ambient city sounds, car engines, distant chatter\n\nHe seamlessly transitions from a static 2D image to a moving 3D figure, sitting up smoothly and crossing his legs left over right, revealing polished black leather boots, while smiling confidently toward the camera\n\nHe reaches down with his left hand, picks up the dark amber candle jar beside him, and holds it up as if preparing to offer it\n\nHe tosses the candle forward, out of the billboard’s frame, creating a 3D pop-out illusion as the jar flies toward the viewer\n\nA real human hand reaches up from the bottom of the frame and catches the candle; the camera pulls focus to the jar in the foreground, revealing the white label reading “SCENTED CANDLE,” “PRESS,” “No 5,” and “KEY NOTES: Ginger, Verveine, Vanilla,” while the billboard blurs softly in the background\n\nAmbient street traffic continues naturally throughout the entire sequence.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/abs_crea8or/status/2097386482587816342",
+  "author": "@abs_crea8or",
+  "model": "Veo 3.1",
+  "img": "https://cdn.beatapi.io/prompt-gallery/veo-3-1/gf-veo31-010-31826086cbe7.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "BeatAPI/awesome-veo-3-1-prompts",
+   "MIT（文档结构；第三方提示词/媒体归原作者，逐条回链）"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "A07 · Street Swordswoman Form Practice",
+  "body": "Kling 4.5 Preview Prompt Share:\n\nCinematic 30-second sequence of a woman practising her sword skills in the middle of an empty suburban street intersection at dusk. She has freckled sun-kissed skin, pale blue-green eyes, full lips and voluminous wavy blonde hair inside an ornate copper astronaut-style bubble helmet with a clear glass visor. The helmet is studded with rivets and crowned with a jewelled ornament of turquoise, coral-red gems, pearls and tiny gold trinkets, with matching jewelled hair clips inside. She wears a burnt-orange silk spacesuit with a high collar, heavily embellished with turquoise, coral, pearl and gold beadwork in ornate baroque patterns. She wields a long steel sword with a dark blade engraved in ornate black-and-gold filigree and a carved bronze crossguard. Behind her is a vintage mint-green 1950s car with glowing round headlights, under hanging traffic lights, telephone poles and power lines, with retro storefronts, glowing street lamps and soft neon signs against a dusky blue-grey sky. 0:00–0:03: a close-up through the visor as her calm blue-green eyes focus, her breath faintly fogging the glass, the sword held upright beside her face. 0:03–0:06: a low-angle wide shot as she steps forward into the intersection and swings the sword in a smooth figure-eight, the blade catching the warm street lights. 0:06–0:09: a side tracking shot following a fluid sequence of slashes and spins, the jewelled embroidery shimmering with every movement. 0:09–0:12: a slow-motion macro shot of the engraved blade slicing through the air, light glinting along the filigree, dust particles swirling. 0:12–0:15: an over-the-shoulder shot from behind her helmet as she lunges toward the camera, the vintage car's headlights blazing in the background. 0:15–0:18: a close-up on her gloved hand twisting the bronze grip, then a whip-pan to her feet pivoting on the asphalt. 0:18–0:22: a fast orbit around her as she performs a spinning strike, the blade sweeping in a wide arc while the street lights and traffic signals blur around her. 0:22–0:25: an overhead drone shot looking straight down at the intersection as she moves through a precise series of footwork drills on the painted road lines. 0:25–0:28: a low ground-level shot as she finishes with a powerful downward strike, the blade stopping inches above the asphalt, and holds the pose. 0:28–0:30: a slow push-in on her face through the visor as she raises the sword upright again, the traffic light changing to green behind her, and she gives a confident stare into the lens. Photorealistic editorial fashion-film look, 35mm film grain, 8K detail, 24fps, anamorphic lens, shallow depth of field, slow motion on key strikes, a dusky teal-and-copper colour grade with warm orange street-light glow, cool and stylish yet powerful. Audio: the sharp whoosh of the blade, metallic rings, footsteps on asphalt, a faint helmet breathing echo, a distant traffic hum and buzzing street lamps, and a moody, driving synth-and-percussion score. Avoid changes to her face or identity, distorted hands or extra fingers, a warped sword or helmet, morphing jewellery, flicker, on-screen text, watermarks and jittery camera.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/aiIgnatius/status/2131774813974696376",
+  "author": "AndyWolfZwei",
+  "model": "Kling 4.5",
+  "img": "https://raw.githubusercontent.com/AndyWolfZwei/awesome-kling-4.5-prompts/main/assets/cases/previews/a07_street_sword.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "AndyWolfZwei/awesome-kling-4.5-prompts",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "A02 · Rust-Town Western Duel Escalating into Superpower Clash",
+  "body": "SCENE CONTEXT\n45-second hand-drawn 2D anime western duel that escalates into a brutal close-quarters fight on the main street of a post-apocalyptic scrap town at high noon. Exactly two fighters: GREY CROW and TUSK. Three gang members only watch from the saloon doorway. Tone: tense, heavy, explosive, one dry joke.\n\nCHARACTERS\nGREY CROW: woman about 30, slim, short messy black hair, aviator goggles on her forehead, scar on her left cheek, amber eyes, long tattered brown duster coat, scarf, worn brown boots, heavy revolver at the hip. LEFT ARM: copper-and-brass mechanical prosthetic with pistons that glows orange at the joints when hit.\nTUSK: 2.2 m raider boss, bald with burn scars, glowing red monocle over his left eye, spiked rusted shoulder armour, bandoliers. RIGHT ARM: a huge rusty chainsaw spitting sparks and blue smoke.\n\nVOICES\nGREY CROW: woman about 30, low, chest resonance, cool and dry, slow and quiet, slight rasp.\nTUSK: man about 45, very deep, gravelly, booming, mocking, drags out the last word, laughs between words.\n\nLOCATION MAP\nDusty main street between rusted aircraft-fuselage shacks. Screen-left: rain barrels, a hitching rail, a shack with a tin awning. Screen-right: the saloon with swinging doors and three gang members. Centre background: a rusty fuel-tank water tower. Two suns, amber sky. GREY CROW always on the left of frame, TUSK always on the right.\n\nFIRST FRAME\nMatches the start image: ground level, 16 mm, horizon tilted 12°. GREY CROW left third pulling her revolver, coat whipping; TUSK lunging on the right third, chainsaw revving at camera; tumbleweed blurred in the foreground.\n\nCAMERA LIFE\nA living handheld operator inside the fight: shake in every fight shot, a hard jolt on every impact, whip pans that overshoot, crash zooms, dust and sparks hitting the lens. Impact frames are the only moments it holds perfectly still.\n\nSHOTS\n0:00–0:03 Ground level 16 mm. The tumbleweed rolls into the lens and clears. TUSK revs twice, sparks bounce off the lens. Slow push-in.\n0:03–0:06 Locked 85 mm split screen: her eye narrowing, a sweat drop past the scar; his monocle whirring, lip curling into a sneer.\n0:06–0:08 Macro on her hand; she draws in one orange smear frame.\n0:08–0:10 Over TUSK's shoulder, chainsaw blurred in the foreground. Three muzzle flashes; he blocks with the blade, bullets spark off; whip pan with the ricochets as they punch holes in the water tower and water jets out. Low angle on him: 「就这？」\n0:10–0:13 Camera rushing backward in front of TUSK charging at the lens; hard cut to the reverse, GREY CROW sprinting at the lens, coat flying.\n0:13–0:15 Top-down overhead on the collision: the chainsaw comes down on her mechanical forearm. IMPACT FRAME: two frames of solid red, black silhouettes, a white starburst; a ring shockwave blows the dust outward. Frame shakes, sparks shower into the lens.\n0:15–0:18 Camera squeezed between them at 24 mm, spinning with each exchange: her hook to his ribs; his head-butt; her knee to his stomach; his elbow whooshes past the lens as she ducks; her mechanical fist cracks his monocle in a glass-splinter close-up.\n0:18–0:20 Crash zoom, dutch angle: ink-black spit flies, his shock turns into a booming laugh.\n0:20–0:23 Ground level down the street, 16 mm. He hurls her; she flies at the lens as a smear, lands on her back and SLIDES boots-first straight at camera, stopping inches away; behind her barrels explode into planks and water, a porch post snaps and a tin awning collapses.\n0:23–0:25 Camera on the ground beside her face, water drops on the lens. Mechanical arm sparking. Her eyes snap open: 「这件外套……是新买的。」\n0:25–0:28 Whip pan, very low. He charges; the red-hot blade sweeps RIGHT ACROSS THE LENS as a blurred streak and slices a hitching post and a tin sign in half.\n0:28–0:31 Fast 180° orbit as she rises and flings her duster; it covers the lens like a curtain, then wraps his head and is shredded into strips.\n0:31–0:34 Five micro-shots: worm's-eye as she slides between his legs over camera; his chainsaw carves open a corrugated shack wall in a fountain of sparks; she leaps off the rail, silhouetted against the suns; her knee hits the back of his head; he staggers into the water jet and the hot blade bursts into a steam cloud that rolls over the lens.\n0:34–0:36 Inside the steam, silhouettes only, slow push-in; the red monocle searches.\n0:36–0:38 Over his shoulder: her silhouette behind him; she draws with the mechanical hand; the barrel turns to the lens.\n0:38–0:40 IMPACT FRAME: pure white, two black silhouettes, held still. Cut: the chainsaw engine shatters, the blade spins at camera and whizzes past the lens, then thuds into the saloon door frame between the three gang members, a hinge flying off.\n0:40–0:43 Low wide, steam clearing, slow crane up: TUSK on one knee staring at his stump, GREY CROW standing over him, revolver smoking, no coat; the wrecked street behind them.\n0:43–0:45 Locked close-up: the corner of her mouth lifts: 「下一个。」 Wide: the gang raise their hands; the tumbleweed rolls back.\n\nPHYSICS\nReal weight: the chainsaw drags his body, boots dig grooves, every hit throws a ring of dust. Damage accumulates and stays: cracked monocle, smashed barrels, collapsed awning, cut post, peeled wall, leaking water tower, missing coat, snapped blade.\n\nLIGHTING\nHarsh white noon from two suns, short hard shadows, amber sky, heat haze; sparks add orange-red on faces; inside the steam only the monocle and the orange joints glow.\n\nAUDIO\nTheatrical sound design, every effect synced to its frame, deep sub-bass on impacts. Music: lonely harmonica and twangy guitar in the standoff; silence on the draw; from 0:10 driving western rock with heavy toms, every hit on a drum beat; silence 0:34–0:38; one huge guitar chord at 0:38; soft harmonica to close. SFX: desert wind and rattling tin, idling and screaming two-stroke chainsaw, gunshots with long desert echo, ricochet pings, bullets clanging through the tank and water hissing, chain screeching on metal, distinct punches, head-butt crack, grunts, barrels splintering and water splashing, tin awning crashing, steam blasting, the spinning blade whirring and thunking into wood, the engine coughing dead. Only three Chinese lines, each in the character's VOICE. All sound fades out over the last 1.5 seconds.\n\nSTYLE\nHand-drawn 2D anime action film: clean confident line art, two-tone cel shading, painted backgrounds with depth, bold smear frames, after-images, speed lines, hand-drawn dust, sparks and debris. Animated on twos, key hits on ones. Impact frames as full-screen colour floods with black silhouettes. Rust orange, sand yellow, burnt umber, neon-red accents.\n\nQUALITY AND CONSTRAINTS\nCrisp lines, stable faces, hair, outfits and mechanical arm from first to last frame, five-finger hands, consistent screen direction, every hit readable. Every frame asymmetric with a blurred foreground object for depth. Blood and spit are glossy ink-black. Signs show only abstract colour blocks. Hard cuts unless a move is continuous.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://github.com/AndyWolfZwei/awesome-kling-4.5-prompts/blob/main/prompts/01-action-combat/README.md#a02",
+  "author": "AndyWolfZwei",
+  "model": "Kling 4.5",
+  "img": "https://raw.githubusercontent.com/AndyWolfZwei/awesome-kling-4.5-prompts/main/assets/cases/zhui_rust_v2.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "AndyWolfZwei/awesome-kling-4.5-prompts",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "猴面包树图书馆人像",
+  "body": "adult Nigerian man, forest-green velvet blazer, cream turtleneck, inside giant hollow baobab library, lanterns, carved shelves, golden dust, cinematic, 3:4, no text/jewellery/women/animals.",
+  "cat_hint": "人像",
+  "source": "daily-github",
+  "source_url": "https://x.com/createwithabs/status/2135723321966960673",
+  "author": "@createwithabs",
+  "model": "Nano Banana 3",
+  "img": "https://awesome.raphael.app/materials/715b3b75-4973-4765-9fc0-fcb2251fc1b1.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+   "MIT（媒体不在 MIT 内，逐条回链原作者）"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "虚构日本新闻节目四格截图",
+  "body": "日本の報道番組のスクリーンショット画像を作成、16:9で4枚が同じ画像に入っている。タイトルは「立川ハラスメント炸裂！」「青梅線と中央線の接続が酷い」インタビューの様子、緑色のツインテールの髪をした人が「毎日走って乗り換えてます」と答えている。黒髭に赤縁メガネのコメンテーター（名前：国立　ジロー）が「青梅線は青梅電鉄、南武線は南武鉄道に戻すべきだと思いますよね」とコメントしている。",
+  "cat_hint": "人像",
+  "source": "daily-github",
+  "source_url": "https://x.com/SeasideExp/status/2130442245635821934",
+  "author": "@SeasideExp",
+  "model": "Nano Banana 3",
+  "img": "https://awesome.raphael.app/materials/30dfb244-d6fb-4c48-91b7-a7c41e9f3f99.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+   "MIT（媒体不在 MIT 内，逐条回链原作者）"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "Vertical Slice Glitch",
+  "body": "{\n\"style\": {\n  \"name\": \"vertical_slice_glitch\",\n  \"description\": \"High-fashion portrait with vertical slice distortion, glitch splitting, and analog-style grain.\",\n  \"elements\": {\n    \"subject\": {\n      \"type\": \"fashion_portrait\",\n      \"framing\": \"tight_face_centered\",\n      \"expression\": \"neutral_or_intense\",\n      \"lighting\": \"soft_diffused_studio\",\n      \"skin_texture\": \"realistic_with_blush\",\n      \"wardrobe\": \"minimal_solid_colors\"\n    },\n    \"distortion\": {\n      \"effect\": \"vertical_slit_scan\",\n      \"slice_count\": \"40-80\",\n      \"slice_thickness\": \"thin\",\n      \"displacement_amount\": \"medium\",\n      \"alignment\": \"center_weighted\",\n      \"smooth_blend_edges\": false,\n      \"random_offset\": true,\n      \"direction\": \"vertical\"\n    },\n    \"texture\": {\n      \"grain\": \"medium_heavy\",\n      \"noise\": \"fine_digital_noise\",\n      \"compression_artifacts\": \"subtle\",\n      \"film\": \"matte_fashion_editorial\"\n    },\n    \"color_palette\": {\n      \"background\": \"#F2F2F2\",\n      \"tones\": \"muted_neutral\",\n      \"accent\": \"deep_red\",\n      \"contrast\": \"medium_high\"\n    },\n    \"camera\": {\n      \"lens\": \"85mm_portrait\",\n      \"depth_of_field\": \"shallow\",\n      \"focus\": \"eyes\",\n      \"angle\": \"straight_on\"\n    }\n  }\n},\n\"output\": {\n  \"format\": \"high_fashion_glitch_portrait\",\n  \"aspect_ratio\": \"3:4\",\n  \"resolution\": \"high\"\n}\n}",
+  "cat_hint": "信息图",
+  "source": "daily-github",
+  "source_url": "https://x.com/gizakdag/status/1996288172624634336",
+  "author": "@gizakdag",
+  "model": "Nano Banana Pro",
+  "img": "https://res.cloudinary.com/dv1xdafx2/image/upload/v1765335958/nbp-prompts/2033bca5b8d5aa580fae7bec28b9635c.png",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "cmd8/awesome-nano-banana-pro-prompts",
+   "CC0 1.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Tabby Cat Ramen Stall on a Rainy Night",
+  "body": "A tabby cat runs a tiny ramen stall on a rainy night and proudly serves a steaming bowl to a tired dog in a yellow raincoat.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/minchoi/status/2132517559983276157",
+  "author": "@minchoi",
+  "model": "Kling 4.5",
+  "img": "https://raw.githubusercontent.com/BeatAPI/awesome-kling-4-5-prompts/main/assets/readme-previews/rainy-night-tabby-cat-ramen-stall.webp",
+  "imgs": [],
+  "video": "https://media.beatapi.io/prompt-gallery/kling-4-5/rainy-night-tabby-cat-ramen-stall/video-d03dbe2f0c53ec05.webm",
+  "tags": [
+   "BeatAPI/awesome-kling-4-5-prompts",
+   "CC BY 4.0（文档；第三方提示词/媒体归原作者）"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Strict first-person POV, male hero, face never visible. Only the hands…",
+  "body": "Strict first-person POV, male hero, face never visible. Only the hands, fingers, forearms, and brief body recoil appear when needed. Strong masculine hands, pale skin, sharp knuckles, dark sleeves with subtle black-violet runic details, thin glowing poison-like magic lines along the wrists and forearms. One continuous cinematic combat shot, no cuts, vertical dark fantasy action, realistic body-driven camera motion, aggressive close-range choreography, heavy physical impacts, premium Hollywood creature-combat style.  Inside a ruined subterranean temple corridor opening into a larger ritual chamber, wet black stone floors, broken pillars, hanging chains, cracked walls, green-violet toxic mist near the ground, scattered bones, and shallow pools reflecting dim cursed light. The atmosphere is damp, claustrophobic, venomous, and ancient. A wave of smaller monsters rushes forward through the mist, low and fast, twisted humanoid creatures with sharp limbs and erratic predatory movement.  In the hero’s hand is a tiny orb the size of a cherry, glossy black with a deep violet core, the Scorpio symbol glowing inside like a poisonous rune. The orb is dense, smooth, semi-transparent, with dark liquid-like energy moving under the surface. The hero crushes the Scorpio orb between his fingers. It collapses inward and instantly forms a chained weapon in his hand: a dark segmented chain-whip with a bladed scorpion stinger at the end, black metallic spine sections, glowing violet toxin veins, and a curved razor tip like a living venomous tail.  The first small monster leaps from the front left. The hero whips the scorpion chain across its throat, slicing it open in one fast toxic arc. A second creature lunges directly at the camera. The hero snaps the chain forward and drives the stinger through its chest, then rips it back violently, throwing the body into the stone floor. Poison-colored sparks and droplets trail through the air.  Then the boss enters the chamber: a towering armored executioner-beast, larger than the rest, with thick plated limbs, a broad chest, horned head, glowing violet eyes, and one massive cleaver-like blade arm reinforced with dark armor and spikes. It charges straight in with brutal speed for its size. The boss swings in a savage horizontal strike. The hero ducks under it at the last second, the blade roaring past the camera. The boss immediately follows with a second crushing downward attack that slams the stone floor, throwing fragments and toxic dust into the air. The hero is knocked backward by the impact wave, sliding across wet stone, briefly losing full control of the chain weapon.  Now the ultimate awakens. The hero plants one hand to the ground and raises the scorpion-chain weapon. A giant glowing Scorpio sigil spreads beneath the boss in black-violet light. From the darkness behind and above the chamber, a colossal spectral scorpion manifests out of venomous energy and segmented shadow armor, enormous, ancient, and terrifying, with multiple glowing eyes, massive claws, and a huge arched tail crackling with toxic violet light. The spectral scorpion is not soft or ghostly; it feels heavy, predatory, and divine.  The giant spectral tail strikes first. It spears downward through the boss’s upper torso from above with catastrophic force, pinning and rupturing the body. At the same moment, dark chain-like energy coils around the boss’s limbs and chest. The boss is still alive, writhing and roaring, body half-broken and leaking violet light. Then the spectral scorpion tightens the chains and drives a second venom surge through the impaled body. The entire boss tears apart from within, armor splitting, toxic energy erupting through every crack, until the body detonates into black fragments, violet poison light, ash, and shattered armor.  End on the wet ritual chamber floor with the boss completely destroyed, poison mist swirling low, the hero still holding the scorpion-chain weapon in first-person view, and the giant spectral scorpion slowly dissolving into violet smoke above the ruined chamber.  Lighting: dim cursed temple light, cold reflections in wet stone, black-violet poisonous glow from the orb, weapon, Scorpio sigil, and spectral ultimate. Cinematic texture: anamorphic look, subtle film grain, wet stone reflections, realistic chain dynamics, believable close-range impacts, strong body knockback, toxic mist displacement, premium dark fantasy horror action, no cartoon poison magic. Sound design: dripping water, low temple rumble, monster shrieks in the corridor, sharp crack as the orb breaks, metallic rattle as the scorpion-chain forms, two fast close-range kills, huge boss blade sweeps, stone-shattering impact, hero sliding across wet floor, rising venom resonance from the Scorpio sigil, colossal spectral tail impalement, chain constriction, toxic internal rupture, then fading hiss, dripping venom, and low cursed after-hum. No dialogue, no music.  Voice-over: a low dark male voice, intimate, dangerous, venomous, with restrained menace and ritual weight. He says: “Scorpio... one strike, and the poison decides.” The line lands right as the cherry-sized orb with the Scorpio symbol appears in the hero’s hand. No extra narration after that. a low dark male voice-over with a venomous ritual tone saying, “Scorpio... one strike, and the poison decides.”",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/KrevixAi/status/2095591743207227691",
+  "author": "@KrevixAi",
+  "model": "Seedance",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2095591111372738568/img/bbD_mBD0v9cFZwID.jpg",
+  "imgs": [],
+  "video": "https://talented-lioness-5423.edgespark.app/api/public/media/seedance/videos/2095591743207227691.mp4",
+  "tags": [
+   "renoise-ai/awesome-seedance-prompts",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Seedance iPhone GRWM比赛日15秒",
+  "body": "Style & Mood: Authentic iPhone GRWM + match-day experience reel with raw handheld realism, warm bedroom daylight evolving into bright stadium energy. Feels like a genuine Instagram/TikTok story — natural, candid, slightly imperfect, zero production gloss. Soft dewy skin, realistic iPhone HDR, autofocus breathing, tiny handheld shake throughout, subtle motion blur, natural audio texture.  Shot 1 (0–3s): Front-facing iPhone selfie in a softly lit bedroom during warm morning daylight. Young woman with long voluminous wavy dark brown hair smiles into camera while holding an iced coffee. She playfully raises her eyebrows and mouths something casual to follower. White football jersey with black trim lies on the bed behind her. Warm sunlight through curtains creates soft glow on her face. Tiny handheld tremble, ice clinking in cup.  Shot 2 (3–6s): Tight handheld bathroom mirror close-up. She applies clear lip gloss while filming the reflection. Frosted daylight softly lights her face and pearl choker. Gloss catches highlights as the applicator slowly pulls away. Slight bathroom echo and natural iPhone exposure shifts.  Shot 3 (6–8s): Full-body mirror selfie. She now wears a white football jersey with black trim and a small black crossbody bag. Hair loose and wavy. She does a small approving spin while smiling naturally at herself in the mirror. Slight motion blur during movement.  Shot 4 (8–10s): Fast beauty-detail montage. Extreme close-ups of the football crest, pearl choker against pale skin, glossy lips, jersey fabric folds, fingertips brushing hair back. Handheld drift and shallow digital depth feel.  Shot 5 (10–13s): Rear POV inside a crowded stadium tunnel. Blue flooring, concrete overhang, fans in white numbered jerseys surrounding her, yellow hi-vis stewards at edges. Her dark wavy hair lifts slightly from tunnel airflow. Bright vivid green pitch glows ahead through the tunnel opening beneath an overcast sky. Crowd ... loudly.  Shot 6 (13–15s): Front-facing selfie from packed stadium stands. She grins widely into camera, eyes crinkling naturally, pearl choker catching diffused daylight. Massive stadium bowl and vivid green pitch fill the background while fans in white jerseys surround her. She tilts the phone upward slightly to reveal the stadium scale and holds the smile until the final frame.  Character: Young woman with long voluminous wavy dark brown hair, porcelain-fair dewy skin, large dark almond-shaped eyes, full glossy warm-rose lips, youthful soft features, double-strand pearl choker necklace, oversized white football jersey with black trim, small black crossbody bag.  Camera: Simulated iPhone 14 Pro, 26mm equivalent, 24fps, f/1.8, ISO 400, 1/50 shutter. Natural handheld shake, no stabilization, warm boosted indoor shadows, cool outdoor highlights, punchy green pitch saturation. Total runtime 15 seconds.  Audio: Ice clinking, lip gloss application, fabric rustle, apartment ambience evolving into loud stadium crowd roar/chants, footsteps, tunnel reverb, and wind brushing the phone microphone.",
+  "cat_hint": "人物口播",
+  "source": "daily-x",
+  "source_url": "https://x.com/ZunairaSaeedAi/status/2097870562349744351",
+  "author": "@ZunairaSaeedAi",
+  "model": "Seedance",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2097870337002311680/vid/avc1/848x478/KLxt0L8upMefIGyn.mp4?tag=29",
+  "tags": [],
+  "likes": 76,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Seedance韩国夜市美食vlog七镜",
+  "body": "7-shot cinematic handheld smartphone food vlog, ultra-photorealistic, authentic travel VLOG aesthetic. Natural handheld movement with subtle focus breathing, casual framing, realistic exposure shifts, warm evening lantern lighting, shallow depth of field, soft film grain, immersive documentary realism.  A young woman (reference image) explores a lively Korean night market and sits at a small outdoor street-food stall. The reference image determines only her facial identity and hairstyle. Outfit: oversized cream linen shirt with sleeves rolled to the forearms, dark relaxed-fit trousers, white sneakers, simple canvas shoulder bag. She stays seated at the same counter facing the camera throughout the meal. No other faces are visible—only the vendor's hands occasionally enter the frame while preparing food.  The counter is filled with a sizzling black stone plate of Korean cheese dakgalbi (spicy chicken, melted mozzarella, cabbage, rice cakes, sweet potatoes, sesame seeds, green onions), chilled barley tea, stainless chopsticks, wooden spoon, pickled radish, kimchi, and paper napkins. The background features glowing neon Korean signs, hanging lanterns, rising steam, distant conversations, food stalls, and a vibrant summer evening atmosphere.  Shots  1. The sizzling dakgalbi arrives with steam rising dramatically. She smiles excitedly and says: \"와... 냄새 진짜 좋다!\"  2. Close overhead shot as the vendor stretches the melted cheese across the pan with metal tongs.  3. She wraps cheesy chicken around a rice cake, takes a big bite, laughs, and fans her mouth playfully from the heat.  4. She sips cold barley tea, exhales with relief, then quietly says: \"이 조합 최고다.\"  5. She picks up kimchi and pickled radish between bites while enjoying the smoky flavors.  6. Nearly finished meal. She gives a satisfied nod and says: \"다음에 또 와야겠다.\"  7. Empty sizzling plate remains on the counter. She leans back smiling while colorful neon reflections glow behind her as the bustling night market continues.  Audio Design  Only authentic environmental sound: sizzling grill, bubbling cheese, chopsticks, metal utensils, tea pouring, distant market chatter, footsteps, soft breeze, and ambient city nightlife. No background music, subtitles, logos, watermarks, duplicate reference images, or artificial sound effects.",
+  "cat_hint": "人物口播",
+  "source": "daily-x",
+  "source_url": "https://x.com/SimplyAnnisa/status/2085185518774685846",
+  "author": "@SimplyAnnisa",
+  "model": "Seedance",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2085185160220184576/vid/avc1/2560x1440/4UgQ_s84aspNvzDl.mp4?tag=29",
+  "tags": [],
+  "likes": 122,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Seedance韩国一日旅行音乐短片",
+  "body": "Create a photorealistic cinematic travel music video of a young Korean woman exploring South Korea through one spontaneous day. Use the uploaded image as her exact identity reference and maintain the same face, hairstyle, skin tone and body proportions throughout. She wears white wired earphones in every shot.  She begins in a quiet Seoul neighborhood wearing a red Adidas track jacket, walking past small cafés, residential buildings, bicycles and local shops while listening to music and checking her phone.  Hard cut to Seoul’s busy city center. She changes into a black Adidas outfit and walks through a crowded pedestrian crossing surrounded by neon signs, buses and glowing storefronts. She looks toward the camera and smiles as people naturally move around her.  Cut to a traditional Korean market. She appears in a cream Adidas jacket, exploring food stalls filled with colorful signs, steaming dishes and busy vendors. She stops at a street-food stall, tries a small snack and smiles naturally.  Hard cut to a traditional Korean palace. She changes into a forest-green Adidas outfit and walks through the palace courtyard beneath traditional tiled roofs. She climbs stone steps, pauses beneath a wooden gate and looks around peacefully.  Cut to a quiet Han River viewpoint at golden hour. She wears a white Adidas jacket, walks along the riverside with the Seoul skyline behind her, then briefly spins as the wind naturally moves her hair and clothing.  Hard cut to a cozy nighttime neighborhood in Seoul. She wears a blue Adidas jacket and walks beneath warm Korean streetlights, passing cafés, convenience stores and small restaurants.  She meets a female friend outside a brightly lit café. They laugh, walk together, take a few playful dance steps and naturally move with the music.  End with both friends walking away together through the glowing Seoul street as the camera slowly pulls back. Bold yellow “KOREA” appears over the final scene.  Style: Premium cinematic travel music video, photorealistic live-action, 35mm/50mm cinematic portraits, 24mm environmental shots, subtle film grain, natural skin texture, realistic hair and clothing movement, handheld camera, authentic Korean locations, warm neighborhood tones, vibrant Seoul nightlife, soft golden-hour light, natural motion blur, 24fps, smooth transitions with hard cuts between locations.  Audio: Upbeat Korean-inspired electronic music mixed with natural Seoul traffic, pedestrian ambience, market sounds, café ambience, river breeze and nighttime city sounds. No dialogue.  Negative: No CGI look, plastic skin, identity drift, inconsistent clothing, distorted anatomy, extra limbs, warped architecture, unrealistic crowds, floating objects, random text, subtitles, watermark or artificial-looking motion.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-x",
+  "source_url": "https://x.com/AIwithSynthia/status/2095727374319186009",
+  "author": "@AIwithSynthia",
+  "model": "Seedance",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2095727114091921409/vid/avc1/1280x720/OQiIQjojVPu3KIHw.mp4?tag=29",
+  "tags": [],
+  "likes": 94,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Veo 3.1碎玻璃变水晶花园8秒",
+  "body": "{   \"video\": {     \"duration\": \"8 seconds\",     \"title\": \"Glass Garden\",     \"description\": \"Cracked glass mends itself and grows into a shimmering crystal garden of luminous blossoms.\",     \"sections\": [       {         \"time\": \"0:00 - 0:02\",         \"visual\": {           \"scene_setup\": \"Macro shot of cracked glass on a smooth surface. Light refracts through the fractures.\",           \"key_action\": \"Tiny sparks of light trace along each crack.\",           \"camera_movement\": \"Close-up pan across the glowing lines.\"         },         \"sound\": {           \"ambient\": \"Delicate crystalline hum, faint tinkling.\"         }       },       {         \"time\": \"0:02 - 0:05\",         \"visual\": {           \"transformation\": \"Cracks seal themselves as glass reshapes into translucent stems and petals.\",           \"camera_movement\": \"Slow tilt upward as the glass forms into a miniature garden.\"         },         \"sound\": {           \"music\": \"Soft ambient tones layered with bell-like notes.\",           \"effects\": \"Subtle crackling and crystalline resonance.\"         }       },       {         \"time\": \"0:05 - 0:08\",         \"visual\": {           \"reveal\": \"A full glass garden shimmers, catching the light in prismatic colors.\",           \"camera_movement\": \"Wide shot pulling back to reveal the full crystalline landscape.\"         },         \"sound\": {           \"crescendo\": \"Bright chime cluster fading into a serene glassy hum.\"         }       }     ],     \"technical_specifications\": {       \"resolution\": \"8K\",       \"frame_rate\": \"60 FPS\",       \"lighting\": \"Soft diffused light with prismatic color dispersion.\",       \"camera_lens\": \"Macro lens with focus tracking for refraction details.\"     },     \"mood_atmosphere\": {       \"mood\": \"Tranquil wonder\",       \"atmosphere\": \"Elegant and luminous — merging fragility with rebirth.\"     }   } }",
+  "cat_hint": "特效转场",
+  "source": "daily-x",
+  "source_url": "https://x.com/MrDasCreates/status/1981684853709078805",
+  "author": "@MrDasCreates",
+  "model": "Veo",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/ext_tw_video/1981684807634464768/pu/vid/avc1/1280x720/iXsgHXGEABrp8Swo.mp4?tag=12",
+  "tags": [],
+  "likes": 47,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "PixAI雪人小伙伴冬日插画",
+  "body": "winter, snowy park, (close-up of character and snowman:1.4), (their faces side by side at the same height:1.3), (both facing the camera:1.3), (character leaning cheek to cheek with the snowman:1.3), looking at viewer,  (snowman resembling the character:1.3), twig hair matching the character's hairstyle, button eyes matching the character's eye shape, mouth matching the character's expression, (snowman wearing a [목도리 색상] scarf:1.3), snowflakes on character's eyelashes, tiny winter doodles, soft blue background blur,  soft pastel colors, white and baby blue palette, messy sketch lineart, thick white outline, kawaii, maximalist, dense composition, many small objects  #PixAI #PixAITsubakiV3 #PixAI_kr",
+  "cat_hint": "动漫二次元",
+  "source": "daily-x",
+  "source_url": "https://x.com/bad_sajang/status/2127754588082389326",
+  "author": "@bad_sajang",
+  "model": "PixAI",
+  "img": "https://pbs.twimg.com/media/HYdMM81asAAyAsY.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HYdMM81asAAyAsY.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYdMbEIaQAA2NmC.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYdMc92aQAA2SNJ.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYdMf6TagAAKj4d.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYdMo55aQAE330i.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYdMyRUb0AA1-YE.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 338,
+  "lang": "ko",
+  "kind": "image"
+ },
+ {
+  "title": "GPT Image地标微缩模型场景",
+  "body": "Create a whimsical handcrafted miniature diorama featuring [ICONIC STRUCTURE] as the main focal point. Place the structure in a cozy, highly detailed tiny world with miniature streets, trees, flowers, lamps, benches, small shops, seasonal decorations and subtle objects that represent the location. Use a soft warm color palette, realistic handmade textures, tiny imperfections, paper-craft and clay-like details. Everything should feel physically miniature and lovingly hand-built. Set the entire scene against a clean white textured paper background with generous negative space. Add small elegant typography reading “[CITY / COUNTRY]” and a few tiny location-inspired signs. Soft diffused studio lighting, gentle shadows, charming storybook atmosphere, premium collectible miniature art, highly detailed, vertical 4:5 composition, no people, no photorealistic background.",
+  "cat_hint": "插画艺术",
+  "source": "daily-x",
+  "source_url": "https://x.com/Naiknelofar788/status/2095336325977444847",
+  "author": "@Naiknelofar788",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HRQhRqibwAA03l5.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HRQhRqibwAA03l5.jpg?name=orig",
+   "https://pbs.twimg.com/media/HRQhRqpbYAA1Ewm.jpg?name=orig",
+   "https://pbs.twimg.com/media/HRQhRqjaoAAcElO.jpg?name=orig",
+   "https://pbs.twimg.com/media/HRQhRqkaYAAs4u_.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 433,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Nano Banana微缩工人修墨镜",
+  "body": "\"Ultra-realistic macro photograph of luxury gold-framed aviator sunglasses placed on a clean white surface. The left lens has a subtle dark green tint with a stylish white handwritten logo in the top corner. Tiny miniature construction workers are building and polishing the sunglasses using wooden scaffolding and ladders positioned directly against the lens surface. Some workers are climbing ladders, others standing on platforms adjusting and cleaning the glass. Highly detailed miniature human figures wearing casual work clothes and helmets. The gold metal frame has realistic reflections and smooth curves. Extremely shallow depth of field with soft background blur. Warm natural studio lighting, soft shadows, photorealistic metal textures, tilt-shift effect, hyper-detailed miniature diorama style, 8K resolution, professional macro lens photography.\",   \"negative_prompt\": \"blurry, low resolution, cartoon style, exaggerated proportions, distorted frame, messy composition, oversaturated colors, harsh lighting, noise, watermark, extra logos, text artifacts\",   \"settings\": {     \"resolution\": \"1024x1024\",     \"lighting\": \"soft warm studio lighting\",     \"camera\": \"macro lens 100mm\",     \"depth_of_field\": \"very shallow\",     \"style\": \"photorealistic miniature diorama\",     \"quality\": \"ultra high detail\",     \"aspect_ratio\": \"2:3\"   } }",
+  "cat_hint": "产品电商",
+  "source": "daily-x",
+  "source_url": "https://x.com/Strength04_X/status/2021837761607782838",
+  "author": "@Strength04_X",
+  "model": "Nano Banana",
+  "img": "https://pbs.twimg.com/media/HA8Cs2fbsAEuVAV.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HA8Cs2fbsAEuVAV.jpg?name=orig"
+  ],
+  "video": "https://video.twimg.com/ext_tw_video/2021837727122206720/pu/vid/avc1/720x1080/unMC-uPjyc9ES7ZO.mp4?tag=19",
+  "tags": [],
+  "likes": 136,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "即梦寒夜公交站全身人像",
+  "body": "生成一幅超写实风格、4K画质的夜间全身人像摄影作品，主角是一位23岁的中国年轻美丽女性，肤色白皙细腻，长直的黑发柔顺地别在一侧耳后。她站在寒夜中布满霜冻的城市公交车站，双臂交叉抱紧以抵御寒冷。她的神情包含70%的轻微烦躁与30%的无奈而自嘲，仿佛正在重读一条令她后悔发送的消息。  人物服饰： -上半身依次穿着黑色西装外套、深蓝色运动卫衣、整洁笔挺的白色衬衫与一条细长的黑色领带； -下半身穿着极短的黑色百褶裙； -腿部穿着全新的白色及膝袜； -脚上穿着擦拭得光亮如镜的黑色皮鞋。  场景环境： -夜晚城市的公交站台，地面铺满冰霜，远处车灯的倒影映射于冰冷潮湿的路面； -上方三分之一的画面笼罩着浓厚的雾气； -公交候车亭的玻璃上覆盖着蒸汽，有人用手指随意画了一个笑脸图案，这个笑脸的痕迹明显比周围的水汽消退得更快； -场景灯光呈现电影级别的冷调蓝白色，明暗对比鲜明。  隐藏细节： -女孩左脚鞋面上的倒影中，隐约可见一辆模糊的红色双层巴士，但无法确定它是否即将到达。  拍摄视角及风格： - 镜头采用低眼平视角，将人物完整呈现于画面之中； -使用模拟PhaseOne中画幅相机的真实质感； -景深效果：清晰聚焦在人物主体上，远处的灯光呈现柔和唯美的散景虚化效果； -整体视觉风格呈现电影般的高级冷色调，极致逼真且富有戏剧感。",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/dotey/status/1967121570645615005",
+  "author": "@dotey",
+  "model": "即梦",
+  "img": "https://pbs.twimg.com/media/G0yeekcXcAA4oHm.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/G0yeekcXcAA4oHm.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 516,
+  "lang": "zh",
+  "kind": "image"
  }
 ]
