@@ -7739,5 +7739,711 @@
   "likes": 65,
   "lang": "en",
   "kind": "video"
+ },
+ {
+  "title": "等距城市街区",
+  "body": "Isometric illustration of a small city block with a corner cafe, bookstore, bakery and a pocket park with trees and benches, pastel palette, clean vector shapes, soft shadows, bird's-eye view, no text.",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-thepromptindex",
+  "source_url": "https://thepromptindex.com/image-database.php",
+  "author": "thepromptindex.com",
+  "model": "Midjourney V7",
+  "img": "https://thepromptindex.com/images/6b2f872a5de3f6fd413b26288.webp",
+  "imgs": [
+   "https://thepromptindex.com/images/6b2f872a5de3f6fd413b26288.webp"
+  ],
+  "video": "",
+  "tags": [
+   "thepromptindex",
+   "Isometric City Block"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "抱盆栽的黏土机器人",
+  "body": "Cute 3D clay-style robot holding a small potted plant, soft pastel colors, rounded shapes, gentle studio lighting, simple plain background, friendly expression, high detail, no text.",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-thepromptindex",
+  "source_url": "https://thepromptindex.com/image-database.php",
+  "author": "thepromptindex.com",
+  "model": "Midjourney V7",
+  "img": "https://thepromptindex.com/images/6b2f86c6e2b8644bce71eec2d.webp",
+  "imgs": [
+   "https://thepromptindex.com/images/6b2f86c6e2b8644bce71eec2d.webp"
+  ],
+  "video": "",
+  "tags": [
+   "thepromptindex",
+   "Clay Robot with Plant"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "绘本风森林小狐狸",
+  "body": "Children's picture book illustration of a curious fox in a mossy forest, watercolor and gouache texture, soft morning light, ferns and mushrooms, gentle warm palette, storybook charm, no text.",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-thepromptindex",
+  "source_url": "https://thepromptindex.com/image-database.php",
+  "author": "thepromptindex.com",
+  "model": "Midjourney V7",
+  "img": "https://thepromptindex.com/images/6b2f8687610bb8d3d355f4282.webp",
+  "imgs": [
+   "https://thepromptindex.com/images/6b2f8687610bb8d3d355f4282.webp"
+  ],
+  "video": "",
+  "tags": [
+   "thepromptindex",
+   "Storybook Fox"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "剪纸珊瑚礁",
+  "body": "A layered paper-cut illustration of an underwater coral reef seen as a deep shadow box: many overlapping layers of hand-cut paper in turquoise, navy, coral and sunny yellow. A sea turtle glides through the middle, schools of small striped fish swirl around branching corals, rays of light fall from the surface, subtle drop shadows between layers show real depth, crisp paper edges and fine texture, playful and calm.",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-anytoprompt",
+  "source_url": "https://anytoprompt.net/prompts/paper-cut-coral-reef",
+  "author": "anytoprompt.net",
+  "model": "",
+  "img": "https://anytoprompt.net/gallery/paper-cut-coral-reef.webp",
+  "imgs": [
+   "https://anytoprompt.net/gallery/paper-cut-coral-reef.webp"
+  ],
+  "video": "",
+  "tags": [
+   "anytoprompt"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "等距街角面包房",
+  "body": "An isometric 3D render of a tiny two-storey corner bakery on a floating square of cobblestone street: pastel mint walls, a red and white striped awning, loaves and croissants in the shop window, flower boxes on the upstairs windows and a delivery bicycle leaning by the door. Soft studio lighting, gentle ambient occlusion, smooth rounded low-poly shapes, a clean pale peach background, charming miniature diorama feel.",
+  "cat_hint": "3D/产品",
+  "source": "daily-web-anytoprompt",
+  "source_url": "https://anytoprompt.net/prompts/isometric-corner-bakery",
+  "author": "anytoprompt.net",
+  "model": "",
+  "img": "https://anytoprompt.net/gallery/isometric-corner-bakery.webp",
+  "imgs": [
+   "https://anytoprompt.net/gallery/isometric-corner-bakery.webp"
+  ],
+  "video": "",
+  "tags": [
+   "anytoprompt"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "发光蘑菇森林小径",
+  "body": "A narrow mossy path winding through an ancient forest at night, lit only by bioluminescent mushrooms glowing cyan and violet along the roots of giant twisted trees. Glowing ferns, drifting fireflies and faint mist between the trunks, a soft pool of light far ahead, deep teal shadows, fantasy concept art, highly detailed, low camera angle close to the ground, mysterious and enchanting mood.",
+  "cat_hint": "风景建筑",
+  "source": "daily-web-anytoprompt",
+  "source_url": "https://anytoprompt.net/prompts/bioluminescent-forest-path",
+  "author": "anytoprompt.net",
+  "model": "",
+  "img": "https://anytoprompt.net/gallery/bioluminescent-forest-path.webp",
+  "imgs": [
+   "https://anytoprompt.net/gallery/bioluminescent-forest-path.webp"
+  ],
+  "video": "",
+  "tags": [
+   "anytoprompt"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "屋顶共享花园",
+  "body": "创作原创编辑插画，主体轮廓清晰，配色克制协调，画面能讲述一个完整故事。等距视角公寓屋顶，邻居照料各自高架菜床，绿叶与金色番茄，奶油色建筑，小工具尺度合理，柔和午后阴影，亲切手绘质感。材质和细节保持一致，不要水印、署名、真实品牌标志或额外文字，输出单张完整图片而非多格拼贴。",
+  "cat_hint": "插画与内容封面",
+  "source": "daily-web-picshik",
+  "source_url": "https://picshik.com/zh/prompts/illustration-community-garden",
+  "author": "picshik.com",
+  "model": "",
+  "img": "https://picshik.com/imgs/prompts/catalog/zh-illustration-community-garden-thumb.webp",
+  "imgs": [
+   "https://picshik.com/imgs/prompts/catalog/zh-illustration-community-garden-thumb.webp"
+  ],
+  "video": "",
+  "tags": [
+   "picshik"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "城市绿屋顶建筑",
+  "body": "创作虚构地点的写实摄影，透视、尺度、天气和光线方向保持一致。虚构现代图书馆，种植缓坡屋顶与落地窗，28mm街面视角，明亮阴天光，两个人形小剪影为虚构成年人用于尺度，无标志。材质和细节保持一致，不要水印、署名、真实品牌标志或额外文字，输出单张完整图片而非多格拼贴。",
+  "cat_hint": "建筑与风景摄影",
+  "source": "daily-web-picshik",
+  "source_url": "https://picshik.com/zh/prompts/places-green-roof",
+  "author": "picshik.com",
+  "model": "",
+  "img": "https://picshik.com/imgs/prompts/catalog/zh-places-green-roof-thumb.webp",
+  "imgs": [
+   "https://picshik.com/imgs/prompts/catalog/zh-places-green-roof-thumb.webp"
+  ],
+  "video": "",
+  "tags": [
+   "picshik"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "口袋旅行手记",
+  "body": "创作原创编辑插画，主体轮廓清晰，配色克制协调，画面能讲述一个完整故事。折叠地图变成有灯塔、小船和橄榄树的迷你海岸村庄，水彩铺色与细墨线，斜俯视角，有触感的米白纸张。材质和细节保持一致，不要水印、署名、真实品牌标志或额外文字，输出单张完整图片而非多格拼贴。",
+  "cat_hint": "插画与内容封面",
+  "source": "daily-web-picshik",
+  "source_url": "https://picshik.com/zh/prompts/illustration-travel-journal",
+  "author": "picshik.com",
+  "model": "",
+  "img": "https://picshik.com/imgs/prompts/catalog/zh-illustration-travel-journal-thumb.webp",
+  "imgs": [
+   "https://picshik.com/imgs/prompts/catalog/zh-illustration-travel-journal-thumb.webp"
+  ],
+  "video": "",
+  "tags": [
+   "picshik"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "狐狸吉祥物广告牌",
+  "body": "The fox mascot on a big city billboard advertising a juice brand, holding an orange juice bottle, blue sky, street-level perspective, no readable text",
+  "cat_hint": "角色设定",
+  "source": "daily-web-hiapi",
+  "source_url": "https://hiapi.ai/en/blog/ideogram-v3-character-prompt-guide",
+  "author": "hiapi.ai",
+  "model": "Ideogram 3.0",
+  "img": "https://static.hiapi.ai/gallery/2026/10/12ee0146ce799dc6.webp",
+  "imgs": [
+   "https://static.hiapi.ai/gallery/2026/10/12ee0146ce799dc6.webp"
+  ],
+  "video": "",
+  "tags": [
+   "hiapi",
+   "ideogram-v3-character"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "阁楼里发现藏宝图",
+  "body": "The same boy kneeling in an attic, discovering an old treasure map inside a dusty wooden chest, beam of light from a small window, watercolor storybook illustration, no text",
+  "cat_hint": "角色设定",
+  "source": "daily-web-hiapi",
+  "source_url": "https://hiapi.ai/en/blog/ideogram-v3-character-prompt-guide",
+  "author": "hiapi.ai",
+  "model": "Ideogram 3.0",
+  "img": "https://static.hiapi.ai/gallery/2026/10/60dc2f2bed1de4ef.webp",
+  "imgs": [
+   "https://static.hiapi.ai/gallery/2026/10/60dc2f2bed1de4ef.webp"
+  ],
+  "video": "",
+  "tags": [
+   "hiapi",
+   "ideogram-v3-character"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "地铁站超人类格斗",
+  "body": "Generate a cinematic live-action superhuman fight scene.\nMAIN CHARACTER:\nUse image1 as the only main character.\nA superhuman fighter with extreme speed, strength, and reflexes.\nCalm expression.\nPrecise martial artist.\nEvery movement is controlled and powerful.\nOPPONENTS:\nUse image2 and image3 as main enemies.\nAdd multiple opponents surrounding the main character.\nAggressive street fighters.\nLOCATION:\nModern subway station underground.\nLarge platform.\nConcrete pillars.\nSubway signs.\nMetal structures.\nTrain tracks in background.\nBright artificial lighting.\nPassengers watching from a safe distance.\nFIGHT STYLE:\nSuperhuman close combat.\nFast boxing combinations mixed with Taekwondo.\nContinuous flow.\nNo pause between attacks.\nEvery move transitions naturally.\n0–2 seconds:\nOpponents rush from different directions.\nImage1 instantly moves forward.\nFast combo:\nleft jab → right cross → body punch → spinning back fist.\nBefore the opponent reacts:\nlow kick → side kick → jumping knee strike.\nCamera follows every impact.\n2–5 seconds:\nThe fight becomes extremely fast.\nImage1 chains:\ndouble punch combination,\nelbow movement,\nhook punch,\nroundhouse kick,\nspinning heel kick,\nflying kick.\nEvery hit creates powerful cinematic impact.\nOpponents are pushed backward by the force.\nDust and small debris fall from damaged pillars.\n5–8 seconds:\nMultiple enemies attack together.\nImage1 uses superhuman reflexes:\ndodges,\ncounters,\nredirects attacks.\nCombination:\nblock → counter punch → sweep kick → aerial kick → instant landing.\nThe camera rotates around the action.\nMotion blur from extreme speed.\n8–10 seconds:\nFINAL MOVE:\nImage1 charges energy through movement.\nExplosive combo:\nrapid punches followed by a powerful spinning kick.\nA shockwave pushes opponents away.\nThey crash into the environment.\nWalls crack.\nDust fills the subway platform.\nFinal shot:\nImage1 stands alone in the center.\nDamaged station.\nDust floating.\nEnemies scattered.\nCalm expression.\nCAMERA:\nDynamic blockbuster camera.\nHandheld action style.\nFast tracking.\nLow angles.\n360° movement.\nSlow motion on strongest impacts.\nSTYLE:\nUltra realistic live action.\nHigh budget action movie.\nSuperhero cinematic quality.\nRealistic physics.\nSOUND:\nPunch impacts.\nKick impacts.\nFootsteps echoing in subway.\nAir whoosh.\nMetal vibrations.\nCrowd reactions.\nNEGATIVE:\ncartoon,\nanime,\nCGI look,\nplastic skin,\nfake physics,\nstatic camera,\nblood,\ngore,\ngraphic injury,\nweapons,\ncomedy,\nlow quality,",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-hailuoaivideo",
+  "source_url": "https://hailuoaivideo.com/prompts/superhuman-subway-fight-scene-0ldfzx",
+  "author": "@Meem",
+  "model": "Seedance 2.0",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2105851722807873536/img/q66qRVlrC9mrj7rW.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/amplify_video_thumb/2105851722807873536/img/q66qRVlrC9mrj7rW.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "hailuoaivideo",
+   "video"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "水火双武者元素对决",
+  "body": "Created a 15-second cinematic fantasy battle scene in a ruined ancient city at sunset, with dramatic golden skies, burning buildings, smoke, and destroyed stone structures. A powerful blue-clad female warrior with dark hair faces a fierce female fire warrior with pale pink hair and small red horns. The blue warrior controls massive waves of glowing water while the fire warrior creates intense orange flames around her hands and body. Show them charging toward each other with fast, dynamic combat movements, magical energy trails, flying sparks, smoke, and debris. Build the action from a close-up confrontation into a wide cinematic shot of both elemental powers colliding in the center of the battlefield. End with an enormous blue water wave crashing against a giant fire explosion, creating steam, glowing particles, and a spectacular energy shockwave. Use realistic cinematic lighting, detailed characters, smooth camera movement, epic fantasy atmosphere, high-quality VFX, dramatic depth of field, and a powerful movie-trailer style ending.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-hailuoaivideo",
+  "source_url": "https://hailuoaivideo.com/prompts/epic-fantasy-elemental-battle-video-prompt-9gbdno",
+  "author": "@Maha",
+  "model": "Seedance 2.0",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2104754359011840000/img/2nMLHjTAV9rXdUwk.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/amplify_video_thumb/2104754359011840000/img/2nMLHjTAV9rXdUwk.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "hailuoaivideo",
+   "video"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "黎明时灯塔前的男孩",
+  "body": "The same woman browsing tall wooden bookshelves in a quiet old library, holding an open book, soft afternoon light through arched windows, photorealistic, no text",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-hiapi",
+  "source_url": "https://hiapi.ai/en/blog/ideogram-v3-character-prompt-guide",
+  "author": "hiapi.ai",
+  "model": "Ideogram 3.0",
+  "img": "https://static.hiapi.ai/gallery/2026/10/80a14913ce08b15b.webp",
+  "imgs": [
+   "https://static.hiapi.ai/gallery/2026/10/80a14913ce08b15b.webp"
+  ],
+  "video": "",
+  "tags": [
+   "hiapi",
+   "ideogram-v3-character"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "饭团吉祥物角色",
+  "body": "お弁当屋さんのマスコットキャラクター。おにぎりの形の丸い体に小さな手足があり、にこにこ笑っている。白い背景に全身。文字は入れない。",
+  "cat_hint": "角色设定",
+  "source": "daily-web-nolang",
+  "source_url": "https://no-lang.com/learn/image-prompt-use-cases",
+  "author": "no-lang.com",
+  "model": "NoLang",
+  "img": "https://assets.no-lang.com/learn/p660kphf66nu/images/i01-mascot.webp",
+  "imgs": [
+   "https://assets.no-lang.com/learn/p660kphf66nu/images/i01-mascot.webp"
+  ],
+  "video": "",
+  "tags": [
+   "no-lang",
+   "ja"
+  ],
+  "likes": 0,
+  "lang": "ja",
+  "kind": "image"
+ },
+ {
+  "title": "北约克郡暴风夜救生站 45 秒一镜到底",
+  "body": "INT. AND EXT. A LIFEBOAT STATION ON THE NORTH YORKSHIRE COAST, NIGHT, A WINTER GALE. One continuous shot, 45 seconds, no cuts. A handheld camera operator moves with the crew the whole way, at chest height on a 28mm lens, never more than three meters from the nearest person.\n\nBEFORE: Inside the boathouse under hard white strip lights. An orange all-weather lifeboat sits on its carriage at the top of a steep wet slipway, its bow facing a pair of tall closed doors. No lettering or logos anywhere. Yellow waterproof jackets and helmets hang on pegs along the wall.\n\n0-6s: The side door bangs open and four crew run in out of the rain, two men and two women of mixed ages, in jeans and hoodies, soaked. A pager on one belt is still beeping. One of them says, once: \"Go.\"\n6-14s: They pull on the yellow jackets and lifejackets at the pegs, fast and practiced: zips up, buckles clipped, helmets on, chin straps fastened. The camera stays among them and their hands fill the frame.\n14-20s: The coxswain, a woman in her fifties with a gray plait, climbs the ladder into the wheelhouse and the others follow. The tall doors start to rise, and wind and rain blow straight in across the floor. Beyond the doors: black sea, white breaking waves, the end of the slipway.\n20-28s: The camera climbs aboard behind the last crew member and stays on the open deck behind the wheelhouse. A loud clang as the carriage releases, and the boat slides down the slipway, gathering speed, the boathouse lights falling away behind.\n28-36s: The bow hits the water and drives into the first wave. A wall of white water rises over the bow and crashes down across the deck and over the camera. Water streams off the lens.\n36-42s: The boat climbs the next wave, engines roaring. The coxswain at the wheel, her face lit green by the instruments, jaw set, shouts once over her shoulder: \"Hold on!\"\n42-45s: A searchlight on the wheelhouse roof snaps on and sweeps across the black water ahead, its beam full of driving rain.\n\nAFTER: The lifeboat climbing a black sea, the searchlight cutting through the rain, the crew braced on deck, the boathouse a small square of light far behind.\n\nEXPOSURE: Inside, exposed for the faces under the strip lights. Outside, exposed for the white water and the yellow jackets. The black sea stays black with detail in the wave faces. Only the searchlight itself and its reflections may burn out.\n\nPhysics: one boat. Every zip, buckle and strap closes the way it does in life. The water that comes over the bow runs off the deck and back to the sea, never upward. The doors rise straight up. Outside, every face and every head of hair is wet.\n\nSound: rain on the roof, the pager, boots on concrete, zips and buckles, the door motor, the wind, the carriage clang and the rush down the slipway, the engines, the crash of the wave, the two spoken lines once each. No music. No subtitles.",
+  "cat_hint": "电影 / 剧情",
+  "source": "daily-github",
+  "source_url": "https://x.com/HBCoop_/status/2132219841314787612",
+  "author": "@HBCoop_",
+  "model": "Kling",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2132219762658914304/img/WurKx7ECQTBO2568.jpg",
+  "imgs": [
+   "https://pbs.twimg.com/amplify_video_thumb/2132219762658914304/img/WurKx7ECQTBO2568.jpg"
+  ],
+  "video": "https://github.com/genspark-ai/awesome-kling-4.5-prompts/releases/download/videos/kl-033.mp4",
+  "tags": [
+   "xianyu110/awesome-kling-prompts",
+   "MIT（上游逐条标注，提示词/图归原作者）"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "《最终召唤》暗黑宇宙恐怖短片",
+  "body": "Genre: Cinematic dark fantasy, cosmic horror\nVisual language: Photorealistic dark fantasy with monumental scale, grounded physicality and atmospheric storytelling. Shot on ARRI Alexa 65 with vintage anamorphic lenses, subtle film grain, organic lens breathing, restrained halation and deep, textured shadows.\n\nThe entire sequence maintains the visual identity of the reference image. Desaturated sage-green skies, weathered ivory bones, charcoal-black fabrics, pale golden sunlight and supernatural emerald luminescence. Every magical phenomenon interacts physically with the environment, affecting light, gravity, dust, fabric and living matter.\n\nNo dialogue. No narration. The story is told entirely through imagery, performance, sound design and scale.\n\n[00:00 - 00:05] - The Eclipse\n\nCamera: 35mm anamorphic, slow forward dolly, slightly below shoulder height.\n\nBegin with the exact composition of the reference image.\n\nThe hooded necromancer stands motionless in the middle of a devastated settlement, facing the impossibly large black sphere hanging above the horizon. His enormous crescent-shaped staff remains firmly held in his skeletal right hand.\n\nThe camera begins an almost imperceptible forward movement.\n\nStrong lateral winds drag the long, deteriorated strips of his black cloak toward the left side of the frame. Individual threads flutter independently. Torn banners snap violently against their wooden poles.\n\nBehind the sphere, two colossal spiraling columns of dust slowly rotate against the pale green sky.\n\nThe incandescent circumference of the eclipse produces a delicate warm rim light around the necromancer's hood and shoulders. Tiny particles of ash drift across the lens, becoming briefly incandescent as they pass in front of the corona.\n\nThe emerald stones embedded along his exposed ornamental spine begin illuminating sequentially, from the bottom upward.\n\nSound design: Violent wind, distant collapsing structures, wooden beams creaking under pressure and an almost subliminal low-frequency vibration.\n\n[00:05 - 00:09] - The Awakening\n\nCamera: Hard cut to an extreme close-up, 100mm macro lens.\n\nThe necromancer's skeletal fingers tighten around the dark, weathered shaft of his staff.\n\nFine cracks run through the ancient bones of his hand. Small fragments of dried skin cling to the joints. Tarnished metal rings are engraved with almost imperceptible symbols.\n\nA thin stream of emerald energy travels beneath the surface of his bones, illuminating them from within.\n\nThe camera slides vertically along the staff, following the ascending energy until reaching the suspended human skull inside its enormous metallic crescent.\n\nRack focus from the engraved metal in the foreground to the skull.\n\nThe skull slowly rotates toward the necromancer, despite being untouched.\n\nIts lower jaw opens a few centimeters.\n\nA faint green flame ignites deep inside one empty eye socket, followed by the other.\n\nThe wind abruptly stops.\n\nEvery hanging thread beneath the crescent falls vertically.\n\nSound design: Dry bone articulation, a delicate metallic resonance and a sharp supernatural inhalation followed by absolute environmental silence.\n\n[00:09 - 00:14] - The Ritual\n\nCamera: 50mm lens, low-angle lateral tracking shot transitioning into a controlled 90-degree orbit.\n\nCut to the necromancer's right side.\n\nThe camera moves around him, gradually revealing his profile beneath the hood. Most of his face remains concealed in darkness, although the faintest outline of an ancient skeletal jaw becomes visible.\n\nHe slowly raises his staff above his head using both hands.\n\nHis movements are heavy, deliberate and ceremonial. The enormous weight of the staff is evident in the displacement of his shoulders and the tension of his arms.\n\nAs the staff rises, scattered fragments of bone, small stones and loose pieces of debris begin lifting from the ground around him.\n\nThe camera continues its orbit, keeping the glowing skull aligned with the eclipse in the background.\n\nFor a brief instant, the skull perfectly eclipses the black sphere from the camera's perspective.\n\nThe necromancer tilts his head upward.\n\nInside the enormous sphere, the scattered points of light suddenly begin moving toward its center.\n\nLighting: The golden corona gradually loses intensity as emerald reflections spread across the necromancer's robes. His silhouette becomes increasingly defined against the darkening sky.\n\nSound design: A deeply pitched, reversed orchestral choir slowly emerges, accompanied by the sound of hundreds of distant voices whispering in unison.\n\n[00:14 - 00:17] - The Impact\n\nCamera: Extreme low-angle close-up, 24mm lens, positioned just above the ground.\n\nThe necromancer violently drives the base of his staff into the earth.\n\nThe impact happens with tremendous physical force.\n\nThe ground compresses beneath the staff before fracturing outward. A circular shockwave violently displaces dust, bones and broken fragments of stone.\n\nThe camera experiences a brief, physically motivated vibration.\n\nBrilliant emerald light erupts through the newly formed cracks, traveling rapidly in every direction like an expanding network of veins beneath the settlement.\n\nA nearby skull rolls across the foreground, stopping directly in front of the lens.\n\nFor half a second, everything becomes still.\n\nThen the skull turns by itself.\n\nIts empty eye sockets ignite.\n\nSound design: A massive, bass-heavy impact followed by cracking rock, rattling bones and a sudden high-frequency ringing that temporarily muffles the surrounding world.\n\n[00:17 - 00:23] - Rise of the Forgotten\n\nCamera: Continuous ground-level tracking shot, 28mm wide-angle lens, rapidly accelerating backward.\n\nFollow the emerald energy as it races beneath the ruined settlement.\n\nThe camera travels inches above the ground, passing beneath collapsed wooden structures and between abandoned market stalls.\n\nAs the luminous fractures reach the scattered remains of the dead, the bones begin responding.\n\nA skeletal hand violently emerges from beneath the dirt and grips the ground.\n\nA second hand appears farther away.\n\nDetached vertebrae lift into the air and assemble into a spinal column. Ribs rotate into their anatomical positions. A skull snaps into place as an ancient skeleton pulls itself upright, shedding centuries of accumulated soil.\n\nThe camera narrowly passes between its legs as it rises.\n\nMore bodies begin emerging in the background.\n\nDozens.\n\nThen hundreds.\n\nSome retain fragments of deteriorated clothing, others wear remnants of ancient ceremonial garments and oxidized armor. Each rises with a different rhythm, creating an unsettling sense of individuality within the growing crowd.\n\nAs the camera accelerates backward, the entire street fills with towering silhouettes emerging through dense clouds of dust.\n\nLighting: Emerald light shines upward through the dust, creating volumetric shafts beneath the skeletal figures. The warm eclipse remains visible through the gaps between their bodies.\n\nSound design: An overwhelming cascade of bones locking into place, soil breaking apart, dragging metal and the collective first breath of thousands of dead souls.\n\n[00:23 - 00:28] - The Army\n\nCamera: Seamless crane movement transitioning from ground level into a monumental aerial establishing shot, 18mm lens.\n\nThe camera suddenly rises above the resurrected crowd.\n\nIt continues ascending at increasing speed, revealing the true scale of the devastation.\n\nEntire districts of the ruined city are awakening simultaneously.\n\nThousands upon thousands of skeletal figures emerge from the earth, from collapsed buildings, from beneath ancient roads and from the surrounding desert.\n\nThe emerald fractures form an enormous circular pattern across the city, with the necromancer standing at its precise center.\n\nFrom this altitude, the pattern resembles an ancient summoning sigil several kilometers wide.\n\nThe camera reaches its highest point and begins a slow downward tilt toward the horizon.\n\nThe black sphere dominates the sky.\n\nEvery resurrected figure simultaneously turns toward the necromancer.\n\nThen, in perfect synchronization, they fall to one knee.\n\nA colossal wave of displaced dust spreads outward across the city.\n\nSound design: The enormous synchronized impact of thousands of knees against the ground, followed by a deep orchestral brass note that sustains beneath the scene.\n\n[00:28 - 00:33] - Something Is Wrong\n\nCamera: Hard cut to an intimate frontal close-up, 85mm anamorphic lens, shallow depth of field.\n\nFor the first time, we see the necromancer from the front.\n\nHis ancient skeletal face is partially illuminated beneath the heavy black hood. Fragments of desiccated flesh stretch across his cheekbones. Two small emerald flames burn inside the darkness of his eye sockets.\n\nBehind him, the kneeling army disappears into soft, atmospheric bokeh.\n\nHe slowly raises his chin with an expression of quiet satisfaction.\n\nThen something changes.\n\nThe green flames inside his eyes flicker.\n\nHis head tilts slightly.\n\nA single skeletal figure in the blurred background slowly stands up.\n\nRack focus toward the figure.\n\nAnother stands.\n\nThen hundreds more.\n\nThe necromancer remains completely still as the entire army begins rising behind him without his command.\n\nEvery skeleton turns its back on him and looks toward the eclipse.\n\nThe camera slowly pushes closer to his face as he realizes he has lost control.\n\nLighting: The emerald illumination begins fading from his face. A much stronger, warmer light gradually spills across the edge of his hood.\n\nSound design: The orchestral score cuts out. The audience hears the necromancer's strained breathing and an immense, distant sound resembling stone sliding across stone.\n\n[00:33 - 00:38] - The Eye\n\nCamera: Cut back to the original rear composition, 35mm lens, with a much wider field of view.\n\nThe necromancer stands surrounded by his resurrected army.\n\nEvery figure is staring upward.\n\nThe two colossal spiraling columns of dust suddenly reverse their direction of rotation.\n\nThe atmosphere begins flowing toward the black sphere. Loose fabric, ash and debris are pulled upward. Entire wooden structures groan under the changing pressure.\n\nThe incandescent corona contracts.\n\nDeep within the black sphere, an enormous vertical fissure appears.\n\nIt slowly widens.\n\nAs it opens, intricate radial structures become visible beneath the darkness. Thousands of organic fibers expand and contract around an immense vertical pupil.\n\nThe audience finally understands what they have been looking at.\n\nThe eclipse is an eye.\n\nA living eye of impossible dimensions.\n\nThe pupil contracts sharply as it focuses directly on the necromancer.\n\nA powerful wave of pale golden illumination washes across the entire landscape, projecting impossibly long shadows behind every standing skeleton.\n\nSound design: An immense, organic, subterranean rumble accompanied by a wet, fibrous stretching sound. The sheer scale makes it feel as though the sky itself is moving.\n\n[00:38 - 00:42] - The True Master\n\nCamera: Rapid dolly backward, 24mm lens, maintaining the necromancer at the center of the frame.\n\nThe eye blinks for the first time.\n\nFor a fraction of a second, the world is plunged into complete darkness.\n\nWhen the eye opens again, every emerald flame across the settlement has turned pale gold.\n\nThe resurrected army immediately kneels toward the colossal entity in the sky.\n\nThe necromancer is the only figure left standing.\n\nHe looks down at his staff.\n\nThe suspended skull has turned to face him.\n\nIts golden eyes burn intensely.\n\nA thin fracture spreads across the metallic crescent. The ancient ornament breaks apart under its own weight, falling in slow, heavy fragments.\n\nThe emerald stones along the necromancer's back extinguish one after another.\n\nHis shoulders collapse slightly.\n\nThe enormous black cloak that once moved with supernatural authority now hangs lifelessly from his fragile skeletal frame.\n\nSound design: Cracking metal, the isolated sound of the skull striking the ground and a single, impossibly deep heartbeat.\n\n[00:42 - 00:45] - The Last Summoning\n\nCamera: Extreme wide shot, 18mm anamorphic lens, perfectly symmetrical and completely static.\n\nThe necromancer stands alone among millions of kneeling dead.\n\nAbove him, the colossal golden eye occupies almost the entire sky.\n\nThrough the atmospheric haze surrounding it, the faint contours of an unimaginably large face begin to emerge. Mountain-sized folds of ancient skin become visible beyond the clouds.\n\nThe eye was only a tiny part of something much larger.\n\nThe necromancer releases what remains of his staff.\n\nIt falls beside him.\n\nAfter a brief hesitation, he slowly drops to his knees.\n\nThe instant his knees touch the ground, the colossal pupil contracts.\n\nCUT TO BLACK.\n\nOne final, deafening heartbeat continues over black.\n\nSilence.\n\nUnderlying narrative: A necromancer performs an ancient ritual believing he is summoning an army powerful enough to conquer death itself. In reality, the dead were never his to command. His ritual has merely awakened their true master.\n\nThe entire sequence is built around a progressive transfer of power. The necromancer begins as the most imposing figure in the frame and ends as the smallest, most insignificant creature in existence.",
+  "cat_hint": "电影 / 剧情",
+  "source": "daily-github",
+  "source_url": "https://x.com/techhalla/status/2132687098834829537",
+  "author": "@techhalla",
+  "model": "Kling",
+  "img": "https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-summoning-cosmic-horror/poster-b50e80432467e71c.webp",
+  "imgs": [
+   "https://media.beatapi.io/prompt-gallery/kling-4-5/the-last-summoning-cosmic-horror/poster-b50e80432467e71c.webp"
+  ],
+  "video": "https://video.twimg.com/amplify_video/2132646096602038272/vid/avc1/480x270/21NSd7xOxI7a9_gT.mp4?tag=29",
+  "tags": [
+   "xianyu110/awesome-kling-prompts",
+   "MIT（上游逐条标注，提示词/图归原作者）"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Steampunk Scientist Inventor Character",
+  "body": "A character concept for a steampunk scientist inventor: an elderly man with a thoughtful expression, slightly wiry build, and neatly combed but slightly unkempt white hair. He wears round brass-rimmed spectacles with faint reflections, and a worn long lab coat layered over a leather utility vest filled with small tools, vials, and mechanical instruments. One arm is a refined mechanical prosthetic with elegant gears, pistons, and engraved brass detailing, designed with precision rather than rough construction.",
+  "cat_hint": "插画",
+  "source": "daily-github",
+  "source_url": "https://github.com/tejasashinde/awesome-image-prompts#steampunk-scientist-inventor-character",
+  "author": "tejasashinde",
+  "model": "",
+  "img": "https://raw.githubusercontent.com/tejasashinde/awesome-image-prompts/main/assets/charecter-scientist.png",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "tejasashinde/awesome-image-prompts",
+   "Apache-2.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Cute AI Mascot with 6 poses",
+  "body": "Cute AI mascot character design of a round, friendly artificial intelligence avatar with a softly glowing core, smooth minimal features, and large expressive digital eyes. Color scheme: mint green body with coral accents. Shown in 6 different poses: waving, thinking, celebrating, sleeping, confused, and running. Flat vector style with simple shading, suitable for app icons and stickers.",
+  "cat_hint": "插画",
+  "source": "daily-github",
+  "source_url": "https://github.com/tejasashinde/awesome-image-prompts#cute-ai-mascot-with-6-poses",
+  "author": "tejasashinde",
+  "model": "",
+  "img": "https://raw.githubusercontent.com/tejasashinde/awesome-image-prompts/main/assets/ai_mascot.png",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "tejasashinde/awesome-image-prompts",
+   "Apache-2.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Rain-soaked neon megacity sci-fi assassin chase",
+  "body": "Create an 8-second, ultra-photorealistic Hollywood sci-fi action movie shot in vertical 9:16 format. MAIN CHARACTER — LOCKED DESIGN: One athletic adult male futuristic assassin, approximately 6 feet tall, wearing identical matte-black tactical armor, a fitted black armored suit, black tactical gloves, black combat boots, and a smooth featureless black helmet with one thin horizontal electric-blue glowing visor. No visible skin, no hair, no cape, no costume changes. Preserve this exact character design throughout the entire sequence. SCENE: A futuristic megacity at midnight during heavy rain. Wet black asphalt reflects blue and red neon lights. The assassin stands in the middle of an empty street. From the very first frame, a massive orange explosion erupts behind him, illuminating the rain and throwing sparks, smoke, and debris into the air. ACTION AND CAMERA: 0–2 seconds: Dramatic low-angle close-up of the assassin's helmet as the explosion ignites behind him. 2–5 seconds: He instantly turns and sprints directly toward the camera. The camera rapidly tracks backward, keeping his entire upper body clearly visible. 5–8 seconds: He runs past the camera and continues down the neon street. The camera whip-pans behind him and ends in a rear tracking shot, with the same assassin running toward a narrow street filled with smoke and blue neon light. End while he is still running forward. VISUAL STYLE: Big-budget Hollywood action cinematography, photorealistic textures, physically believable movement, realistic heavy rain, practical explosion effects, volumetric smoke, anamorphic lens, dramatic blue-orange color grading, subtle film grain, sharp subject detail, natural motion blur.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/zakiraicoder/status/2109839429431152745",
+  "author": "@zakiraicoder",
+  "model": "Veo 3.1 Lite",
+  "img": "https://raw.githubusercontent.com/freebeatfit/awesome-veo-3-prompts/main/previews/x-2109839429431152745.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "freebeatfit/awesome-veo-3-prompts",
+   "MIT（提示词/预览归原作者）"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Scarlet Trench Coat in a Chrome Elevator",
+  "body": "Hyperreal street-fashion photograph of a 33-year-old Afro-Colombian woman stepping out of an empty chrome elevator at dawn. She wears a sculptural scarlet leather trench over dark indigo denim, with short natural twists and brushed silver studs. The camera catches her front foot meeting the floor as she spots someone just beyond the lens, mid-laugh. Knee-up framing with a 40mm lens at f/4, straight architectural lines, face clearly in focus. Cool elevator light draws one thin highlight along the leather seam; warm daylight from the lobby reveals freckles, pores and the soft texture of her cheeks. Muted steel, rich scarlet, candid energy. --no text, watermark, logo --chaos 15 --ar 9:16 --raw --stylize 60 --v 9",
+  "cat_hint": "人像",
+  "source": "daily-github",
+  "source_url": "https://x.com/MathisYanis/status/2132547812411736159",
+  "author": "@MathisYanis",
+  "model": "v9",
+  "img": "https://raw.githubusercontent.com/freebeatfit/awesome-midjourney-v9-prompts/main/previews/x-2132547812411736159.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "freebeatfit/awesome-midjourney-v9-prompts",
+   "MIT（提示词/预览归原作者）"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "黑白漫画线稿人物改造",
+  "body": "一张干净的黑白漫画线稿插画，全身年轻女性角色，优雅的墨线轮廓、流畅的线条、细微的灰阶阴影、极简单色美学、时装速写风格、准确的解剖结构、高细节的衣褶、写实比例、专业角色设定表、纯白背景、柔和的地面投影、现代编辑插画、日系漫画风格、清晰的矢量般线条、高细节、高对比、超干净的呈现。在画面一角加入一张小的圆角彩色参考图。高级概念美术风格，8K 分辨率，杰作品质。",
+  "cat_hint": "案例提示词",
+  "source": "daily-github",
+  "source_url": "https://github.com/Lizhizhiyi/awesome-ai-image-prompts/blob/main/data/prompt-image-index.json#example-368",
+  "author": "Lizhizhiyi",
+  "model": "gpt-image-2",
+  "img": "https://media.githubusercontent.com/media/Lizhizhiyi/awesome-ai-image-prompts/main/assets/e5dc8033197ce4d8c47d.png",
+  "imgs": [
+   "https://media.githubusercontent.com/media/Lizhizhiyi/awesome-ai-image-prompts/main/assets/e5dc8033197ce4d8c47d.png"
+  ],
+  "video": "",
+  "tags": [
+   "Lizhizhiyi/awesome-ai-image-prompts",
+   "CC BY-NC-SA 4.0"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "Cyclist at Sunrise",
+  "body": "Flat vector illustration of a cyclist riding through a city park at sunrise, bold geometric shapes, teal, coral and mustard palette, clean edges, no gradients, no text.",
+  "cat_hint": "海报",
+  "source": "daily-github",
+  "source_url": "https://github.com/freebeatfit/awesome-recraft-prompts#freebeat-vector-illustration",
+  "author": "Freebeat",
+  "model": "Recraft V4.1",
+  "img": "https://raw.githubusercontent.com/freebeatfit/awesome-recraft-prompts/main/previews/freebeat-vector-illustration.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "freebeatfit/awesome-recraft-prompts",
+   "MIT（提示词/预览归原作者）"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Tech Conference Keynote Poster",
+  "body": "Horizontal 16:9 modern tech conference keynote poster. Background is a vibrant abstract gradient mesh of deep indigo, electric purple and magenta. Centered silhouette of a single speaker mid-gesture against the gradient, lit from below by a small bright square stage light. Bold all-caps sans-serif headline at the top reads \"BUILD 2026\". Smaller subhead beneath reads \"ARTIFICIAL · APPLIED · AGENTIC\". Bottom of the poster shows a thin neon line and the date \"OCT 14 — SF\" in monospaced text. Horizontal poster composition. No real company name, no logo, no watermark. Premium conference design quality, crisp typography rendering.",
+  "cat_hint": "海报",
+  "source": "daily-github",
+  "source_url": "https://github.com/HiAPIAI/awesome-gpt-image-2-prompts/blob/main/cases/poster-illustration.md#case-174-tech-conference-keynote-poster",
+  "author": "@hiapi_ai",
+  "model": "GPT Image 2",
+  "img": "https://raw.githubusercontent.com/HiAPIAI/awesome-gpt-image-2-prompts/main/images/poster_illustration_case58/output.png",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "HiAPIAI/awesome-gpt-image-2-prompts",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Y2K Cute Style Poster With Jelly Texture",
+  "body": "Create a poster based on my sketch. I want a Y2K cute style with transparent jelly-textured elements and an overall translucent light blue color palette",
+  "cat_hint": "Poster Design",
+  "source": "daily-github",
+  "source_url": "https://github.com/AtlasCloudAI/awesome-seedream-5-pro-prompts#no-1-y2k-cute-style-poster-with-jelly-texture",
+  "author": "AtlasCloudAI",
+  "model": "Seedream 5.0 Pro",
+  "img": "https://static.atlascloud.ai/prompt/seedream-5-0-pro/images/M75obSWkXoiE51xElVNc39e2nIo.jpg?v=20260720fix",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "AtlasCloudAI/awesome-seedream-5-pro-prompts",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Photorealistic cinematic 4K 16:9 | Hero vs World Engine | Man of Steel beam…",
+  "body": "Photorealistic cinematic 4K 16:9 | Hero vs World Engine | Man of Steel beam sequence adaptation | Full 30s continuous\n\nCHARACTER :\n\nMale 27 years 1.90m athletic muscular build short black wavy hair, golden amber eyes bioluminescent, skin olive, face jaw clenched exertion. Costume: matte black tactical bodysuit armor plates chest shoulders thighs, bright golden yellow bioluminescent circuit lines: chest Y-shaped central, shoulders circular, forearms vertical lines, gloves knuckles, knees. Circuits overload bright flickering, no damage intact. No cape. No helmet.\n\nWORLD ENGINE — :\n\nLeg height 120-150m visible cropped beyond frame top, leg diameter 18-22m each, two legs visible left and right beyond frame edges, curved inward like quadruped arches, distance between legs 80-100m at base. Material: black obsidian-metallic wet layered adaptive plating, modular megastructure with horizontal segmentation, internal moving components, golden yellow energy channels glowing inside cracks along legs. Underside: massive circular ring structure right side frame with golden channels, central belly dark metallic with debris. Upper core: not fully visible cropped off top, only bright white light source. Environment: cracked rocky ground dark desaturated, radial fractures 12-15m from fists, debris rocks suspended floating upward small to medium size, dust smoke atmospheric haze, near-darkness stormy, distant fire embers orange faint.\n\nBEAM — ACCURATE:\n\nSolid white atmospheric column 25-35m diameter, 35% frame width in close-up, 15% in wide, vertical center, overexposed white core with lightning-like ionized edges, volumetric light scattering, dust particles illuminated, not laser. Generates upward lift debris.\n\nSEQUENCE — FULLY ACCURATE TO VIDEO 0-30s:\n\n[0.0-1.5s] START KNEELING NO IMPACT — Low angle ground level — the man on both knees, both fists punched deep into cracked earth, head DOWN looking at ground, cracks spreading radially from fists and knees forward, golden circuits bright on arms and chest, debris beginning to lift, beam white pillar behind as backlight center, legs massive sides beyond edges left and right.\n\n[1.5-4.0s] HEAD UP RESISTING — Same low angle — slowly lifts head up to look into beam, face visible jaw clenched brow compressed, hair blown backward by beam pressure, neck tendons visible, fists still planted cracks deepening 12-15m, dust ring expanding outward, debris floating higher.\n\n[4.0-7.0s] CAMERA PUSH IN TO FACE + STAND PREP — Type B extreme close traveling from fist up arm across chest to face, gold circuits pulsing at ground contact, arrives at face golden eyes focused upward into white column.\n\n[7.0-10.5s] RISE TO STANDING + SCREAM CHARGE — Drives up from both knees to standing, ground fractures deeper radial, dust blast ring expanding, gold circuits maximum overload bright, body leaning 30 degrees into beam, accelerating forward towards beam base, mouth open exertion scream, cheeks taut hair blown flat backward, arms pumping, feet driving compression marks.\n\n[10.5-14.0s] WIDE SCALE PULL — Type A wide — camera pulls back rapidly showing tiny silhouette charging into beam base, legs fill sides beyond edges, beam center 35% width solid white, debris field suspended, figure swallowed by white light at base.\n\n[14.0-19.0s] ASCEND ALL LIGHT — the man launches upward into beam column vertically accelerating, inside all white column swallowed, silhouette visible with gold glow inside white, legs massive sides beyond frame, camera tilt up following ascent, debris falling away downward, speed lines motion blur, beam overexposed white enveloping everything.\n\n[19.0-21.0s] ENTER FROM BELOW — Type C low angle underneath — two leg segments vertical frame, beam between legs white column, silhouette enters machine belly from below into core underside, circular ring structure right side with gold channels visible, 1-frame pure white flash at breach moment.\n\n[21.0-25.0s] CORE DETONATION SHATTER — White spherical blast expands from core center, shockwave ring expanding 30m diameter, leg golden channels flickering erratically then dying one by one, cracks spreading across legs black plating, energy crown above flares orange then blows out, beam flickering white to grey to black, debris blast outward in all directions, camera shake.\n\n[25.0-30.0s] EXIT RIGHT SHUTDOWN 2x SPEED — Silhouette ejected out right side outside machine at high speed 2x motion blur exiting frame RIGHT, machine behind powered off legs dark channels dead no gold, beam dead grey to black empty column, circular ring structure dark, dust suspended settling slowly, final frame: machine dark dead, beam black empty sky where light was, ground dust settling, silence, sub-bass hum cuts to silence.\n\nLIGHTING & GRADE:\n\nKey light = white beam overexposed from behind/above, fill = faint golden glow from circuits and leg channels, rim light = white beam edge on hair and armor, environment near-darkness steel-blue desaturated crushed blacks, white beam bloom overexposed then dying to black, gold circuit burn bright, heavy wet physical texture, 35mm film grain, atmospheric haze smoke, no clean surfaces, no lens flare artifacts, cinematic contrast.\n\nCAMERA:\n\nType B: kneeling low ground level intimacy, fist to face travel, scream charge medium low\n\nType A: wide scale reveal legs beyond edges, human tiny\n\nType C: leg detail vertical, low angle underneath circular ring\n\nNo drone wide establishing — keep intimate 120m framing to imply scale, crop legs beyond frame, core never fully visible.\n\nSTYLE: Photoreal, Zack Snyder Man of Steel World Engine, no CGI plastic, no cartoon, no anime, intact armor, no injury blood.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/Israa_Ali2077/status/2095544277707190540",
+  "author": "@Israa_Ali2077",
+  "model": "Seedance",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2095349266109861888/img/39uoujwQrnIOsWoU.jpg",
+  "imgs": [],
+  "video": "https://talented-lioness-5423.edgespark.app/api/public/media/seedance/videos/2095544277707190540.mp4",
+  "tags": [
+   "renoise-ai/awesome-seedance-prompts",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "治愈全家福插画",
+  "body": "可爱治愈系简笔插画，一家三口合照风格，白色纯背景，妈妈长发，爸爸短发，宝宝坐在中间偏上位置，戴着黄色卡通小怪兽帽子，宝宝穿黑白条纹衣服，妈妈穿浅绿色上衣，爸爸穿深蓝色上衣，爸爸右手比耶，一家人都带着淡粉色腮红和微笑表情，黑色粗线条勾勒，五官极简，圆润脸型，韩系手绘头像风，扁平化卡通插画，干净留白，温馨家庭感，儿童绘本风，简洁柔和配色，正面构图，人物半身合照，治愈、可爱、温暖。",
+  "cat_hint": "playful_character",
+  "source": "daily-github",
+  "source_url": "https://github.com/xigua222/prompt-gallery/blob/HEAD/projectnext/prompts.json#00010",
+  "author": "xigua222",
+  "model": "Nano Banana 2",
+  "img": "https://raw.githubusercontent.com/xigua222/prompt-gallery/HEAD/public/images/00010.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "xigua222/prompt-gallery",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "Minimalist Monochrome Portrait",
+  "body": "{\n  \"description\": \"A cinematic, ultra-realistic monochrome portrait of a young woman with expressive eyes and a calm, intense gaze.\",\n  \"subject\": {\n    \"gender\": \"female\",\n    \"appearance\": \"Strictly guarantee consistency with the face and hairstyle of the image\",\n    \"clothing\": {\n      \"outfit\": \"black attire with a white textured collar creating strong contrast\"\n    }\n  },\n  \"environment\": {\n    \"background\": \"smooth monochrome gradient, minimalist, draws focus to the face\"\n  },\n  \"lighting\": {\n    \"style\": \"soft but high-contrast monochrome lighting\",\n    \"details\": \"gentle highlights on facial features, subtle shadow depth\",\n    \"effect\": \"cinematic, clean, refined\"\n  },\n  \"camera\": {\n    \"type\": \"close-up portrait\",\n    \"quality\": \"ultra-realistic, high-resolution, fine tonal range\",\n    \"focus\": \"sharp on eyes and facial details, smooth background gradient\"\n  },\n  \"aesthetic\": {\n    \"tone\": \"minimalist, artistic, elegant\",\n    \"qualities\": \"high texture detail, crisp monochrome rendering, premium realism\"\n  }\n}",
+  "cat_hint": "人像写真",
+  "source": "daily-github",
+  "source_url": "https://x.com/aleenaamiir/status/1991765428985876879",
+  "author": "@aleenaamiir",
+  "model": "Nano Banana Pro",
+  "img": "https://raw.githubusercontent.com/cuigh/awesome-nano-banana-prompts/main/images/case55_1_result.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "cuigh/awesome-nano-banana-prompts",
+   "Apache-2.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "雨夜森林撑伞职业女性电影感人像",
+  "body": "Create an ultra-realistic cinematic scene of a professional young woman walking alone through a vast, deserted and terrifying forest during heavy rainfall.  She is wearing an elegant, premium designer-style formal suit with a sophisticated, professional look. She carries a simple black umbrella above her head as she slowly walks along a narrow, muddy forest path.  The forest is extremely dense, isolated and mysterious, with enormous ancient trees, tangled branches, thick dark green vegetation and faint mist covering the ground. Heavy rain falls continuously, with visible raindrops hitting the umbrella and wet leaves. Water droplets glisten on the foliage and small puddles reflect the dim light.  The atmosphere should feel eerie, lonely and suspenseful, as if she is completely alone deep inside an unknown forest. Subtle fog surrounds the trees, distant shadows disappear into the darkness, and the background feels endless and abandoned.  Use dramatic cinematic lighting, cool muted tones, realistic wet textures, natural skin details, realistic fabric, volumetric fog, deep shadows, atmospheric depth and a slightly horror-inspired mood.  The woman should remain the clear focal point, walking naturally and confidently while holding the umbrella. Full-body composition, wide cinematic framing, photorealistic photography, highly detailed environment, realistic rain, 9:16 vertical composition, no text, no logo, no watermark.",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/ZunairaSaeedAi/status/2106562055948083691",
+  "author": "@ZunairaSaeedAi",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HTwC8ZNagAAxFyF.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HTwC8ZNagAAxFyF.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 15,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "奢华时尚杂志封面人像",
+  "body": "Create a hyper-realistic luxury editorial portrait for inspired by modern high-fashion magazine aesthetics with a completely original composition.  An exceptionally beautiful young woman with flawless porcelain glass skin, naturally symmetrical facial features, mesmerizing emerald-green eyes, long voluminous lashes, perfectly sculpted eyebrows, glossy ruby-red lips, and elegant Korean + Douyin soft-glam makeup. She wears a sophisticated white wide-brim hat, a luxurious white high-fashion outfit, oversized silver hoop earrings, and silky crimson satin opera gloves. Her expression is confident, elegant, and effortlessly captivating.  Design a clean, premium split-layout with bold oversized typography integrated into the composition. On the right side, display the word:  ICONIC  Arrange the letters vertically in extra-large modern outlined typography with subtle transparency so parts of the portrait naturally overlap the text, creating a striking editorial effect. Use a refined red and white color palette with luxurious spacing and minimalist design.  At the bottom, add the headline:  STYLE • CONFIDENCE • ELEGANCE  in bold premium sans-serif typography with a subtle luxury accent line beneath it.  Soft ivory and warm beige background, cinematic studio lighting, glossy skin highlights, ultra-realistic fashion photography, 85mm lens, shallow depth of field, HDR, 8K, razor-sharp focus, photorealistic, luxury editorial aesthetic, completely original composition, no logos, no watermarks, no copyrighted branding.",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/Naiknelofar788/status/2078878327826456948",
+  "author": "@Naiknelofar788",
+  "model": "Seedream",
+  "img": "https://pbs.twimg.com/media/HNmoz-pbgAA9bjH.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HNmoz-pbgAA9bjH.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 43,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "密集小字杂志封面排版压力测试",
+  "body": "Premium magazine cover design titled “THE FUTURE OF CREATIVE TOOLS”, with a realistic portrait of a stylish creative director in the lower third. Dense small cover lines around the edges: “Issue 24”, “AI Workflows”, “Design Systems”, “Cinematic Image Making”, “Inside the Studio”, “November 2026”. Clean modern serif masthead, precise kerning, crisp letterforms, editorial grid, muted cream background, subtle paper texture, high-end print-design layout. All text must be spelled exactly as written, no distorted letters, no duplicated words, no gibberish.  Test for: dense small text, spelling, kerning and layout discipline. This is one of Seedream 5.5’s headline improvements.seed.bytedance  Prompt 6  multilingual signage  Photorealistic street scene in a multicultural London neighbourhood at night. A shopfront sign reads exactly “OPEN LATE” in English, with a smaller hanging sign reading exactly “欢迎光临” in simplified Chinese and another small poster reading exactly “Bienvenue” in French. Realistic neon glow, legible typography, correct character shapes, no duplicated letters, no warped glyphs, natural perspective on the signs, cinematic night photography, wet pavement reflections, no extra invented text.  Test for: multilingual text, complex character shapes and sign perspective.  Prompt 7  packaging mock-up  Minimalist skincare packaging mock-up on a pale stone pedestal. A frosted-glass serum bottle has a clean label reading exactly “LUMEN — BARRIER REPAIR SERUM”, with smaller text beneath: “30 ml / 1.0 fl oz”. Elegant sans-serif typography, perfectly straight label alignment, crisp small print, realistic glass refraction, soft studio lighting, subtle shadow, premium cosmetic advertising photography, no misspelled words, no extra branding, no watermark.  Test for: small label text, straight typography and commercial product layout.  Prompt 8  poster typography  Bold gig poster for an underground electronic music night. Large headline reads exactly “NIGHT SIGNAL”, with supporting text: “Friday 27 November”, “Warehouse 9, London”, “Doors 10PM”. Experimental Swiss-style layout, high-contrast black, off-white and electric blue, grainy risograph texture, sharp geometric typography, intentional negative space, screen-print aesthetic. All words spelled exactly as specified, no extra text, no warped letters, no AI artefacts.",
+  "cat_hint": "海报封面",
+  "source": "daily-x",
+  "source_url": "https://x.com/Dheepanratnam/status/2119767938173387065",
+  "author": "@Dheepanratnam",
+  "model": "",
+  "img": "https://pbs.twimg.com/media/HWrtLnVW4AA4Wez.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HWrtLnVW4AA4Wez.jpg?name=orig",
+   "https://pbs.twimg.com/media/HWrtM2yXkAAeyYv.jpg?name=orig",
+   "https://pbs.twimg.com/media/HWrtN2jWAAAONfs.jpg?name=orig",
+   "https://pbs.twimg.com/media/HWrtO-uWUAA8CYr.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 4,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "真实照片转安静艺术书封面",
+  "body": "Create a sophisticated 3:4 vertical editorial art poster with GPT Image 2.5, using the uploaded photograph as the primary visual reference.  Divide the composition into two perfectly balanced horizontal halves.  Upper 50% — Original Photograph Keep the uploaded image almost completely untouched. Preserve the exact identity, facial features, pose, styling, clothing, objects, composition, lighting, colors, proportions, and natural photographic texture. The image should still look like the original photograph, enhanced only with subtle high-end editorial color grading.  Lower 50% — Artistic Interpretation Transform the key visual elements of the photograph into a tiny, centered handmade-paper artwork. Reduce the scene into a few recognizable shapes and imperfect hand-drawn lines, as if created for an independent contemporary art publication.  Use:  - warm off-white handmade paper - delicate imperfect ink-like outlines - simple flat acrylic-inspired shapes - organic uneven edges - subtle natural paper fibers and grain - maximum 4 colors sampled from the original photograph  The miniature artwork should occupy only 10–20% of the lower half, leaving most of the space intentionally empty. Keep it understated and poetic rather than detailed.  Add optional tiny editorial typography only if it naturally complements the composition. Typography should be minimal, elegant, and secondary to the artwork.  Visual direction: contemporary art book, quiet luxury, gallery editorial, handmade print, refined minimalism, poetic negative space, sophisticated composition.  Do not make it: cartoonish, childish, watercolor, colored-pencil, 3D, glossy, overly digital, highly detailed, colorful, busy, or commercial-looking.  The final result should feel like a limited-edition independent art-book cover where a real photograph and its handmade artistic memory coexist in one composition.",
+  "cat_hint": "海报封面",
+  "source": "daily-x",
+  "source_url": "https://x.com/saniaspeaks_/status/2103453485496668450",
+  "author": "@saniaspeaks_",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HTD3x-TbsAEEUHz.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HTD3x-TbsAEEUHz.jpg?name=orig",
+   "https://pbs.twimg.com/media/HTD3ynUbUAA0zkc.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 145,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "三格 candid 手机自拍拼贴",
+  "body": "Create an aesthetically pleasing vertical collage composed of three candid smartphone selfies of the same young woman, each capturing a different charming mood and personality. Her appearance should feel fresh, distinctive, and naturally attractive, with delicate facial features, captivating hazel-green eyes, long curled lashes, a petite nose, and soft, plump lips with a sheer rosy gloss. Add subtle freckles and a few tiny beauty marks naturally scattered over her nose and cheeks for a realistic touch.  Hair & Styling: Long, dense chocolate-brown hair with naturally flowing layers, soft volume, and wispy face-framing curtain bangs. Minimal everyday makeup, delicate silver mini-hoop earrings, and a relaxed, effortlessly pretty aesthetic.  Three Selfie Moments:  - Top Frame: An intimate face-close selfie, her head slightly tilted, gazing into the lens with a gentle, dreamy expression. A few loose strands casually fall over her forehead and cheeks. - Middle Frame: A playful candid shot, making a subtle teasing expression with her fingertips resting near her lower lip while maintaining eye contact with the camera. - Bottom Frame: A cozy selfie with her face leaning into one palm, lips slightly puckered, and a calm, adorable expression.  Composition & Quality: Arrange the three photographs as equally sized, full-width horizontal strips, stacked neatly from top to bottom. Keep the same facial structure, hairstyle, skin tone, and identity in every frame while allowing natural variations in expression and pose. Use realistic front-camera smartphone photography, soft natural lighting, authentic skin texture, gentle imperfections, and subtle photographic grain. The final collage should feel like three genuine selfies from the same personal photo album, not a staged photoshoot or artificial AI portrait.",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/john_my07/status/2117623266735239650",
+  "author": "@john_my07",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HWNPIgwakAAh41N.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HWNPIgwakAAh41N.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 140,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "韩国丛林隐藏河流30秒冒险短片",
+  "body": "Create a 30-second cinematic 3D adventure short film featuring a young Korean woman exploring a remote, untouched jungle river in South Korea. Visual style: Ultra-detailed cinematic 3D animation with realistic environments, natural skin and hair, believable water physics, realistic vegetation, atmospheric lighting, subtle film grain, detailed textures, and premium adventure-film quality. The woman should remain visually identical throughout the entire video. No cartoonish appearance, no plastic skin, no fantasy creatures, no excessive CGI.  [0:00–0:05] — INTO THE JUNGLE  Open with a wide cinematic aerial shot of a dense Korean mountain forest after light rain.  A young Korean woman wearing a practical outdoor adventure outfit, hiking boots, a small backpack, and a waterproof jacket walks through thick vegetation.  She hears the sound of rushing water and looks toward the trees.  Slowly follow her from behind as she discovers a narrow river hidden deep inside the forest.  [0:05–0:11] — THE RIVER  She reaches the riverbank.  Crystal-clear water flows between large moss-covered rocks, surrounded by dense green vegetation and tall trees.  She carefully steps into the shallow water and begins walking upstream.  Use low-angle water-level shots showing her boots entering the flowing water, followed by smooth tracking shots beside her.  Keep the water movement physically realistic.  [0:11–0:18] — THE CANYON  The river becomes narrower as she continues.  She enters a spectacular natural canyon surrounded by enormous rock walls covered with moss and small plants.  Sunlight breaks through the trees above, creating natural beams of light across the water.  She notices a small opening behind a waterfall and approaches it carefully.  [0:18–0:24] — THE HIDDEN CAVE  She moves behind the waterfall and discovers a hidden natural cave.  Inside, the walls are covered with beautiful mineral textures and tiny droplets of water.  She shines her flashlight around the cave and discovers an underground stream continuing deeper into the mountain.  Her expression changes from curiosity to amazement.  [0:24–0:30] — THE REVEAL  She follows the underground stream toward the cave entrance.  Suddenly, the camera moves past her and reveals a breathtaking hidden valley on the other side.  A larger river flows through the valley, surrounded by untouched Korean mountains and mist.  She stands silently at the entrance, looking at the landscape.  End with a slow cinematic pull-back revealing the woman as a tiny figure surrounded by the enormous natural landscape.  CONSISTENCY & QUALITY CONTROL  Maintain exactly the same woman, face, hairstyle, clothing, backpack, body proportions, and accessories throughout every shot.  Maintain consistent geography and spatial relationships between the jungle, river, canyon, waterfall, cave, and valley.  No character morphing, identity changes, duplicated characters, extra limbs, distorted hands, warped face, disappearing objects, floating objects, texture flickering, water glitches, unnatural physics, sudden lighting changes, camera jumps, frame interpolation artifacts, or temporal instability.  Use simple, physically believable actions and smooth camera transitions.  Camera: Cinematic aerial shots, stabilized tracking shots, water-level shots, macro environmental details, smooth dolly movement, natural depth of field.  Lighting: Soft overcast jungle light transitioning into warm sunlight and subtle atmospheric rays.  Mood: Mysterious, adventurous, peaceful, awe-inspiring.  Duration: 30 seconds Aspect ratio: 16:9 Quality: Premium cinematic 3D animation, highly realistic environment and physics.",
+  "cat_hint": "风景场景",
+  "source": "daily-x",
+  "source_url": "https://x.com/SyntheSarah/status/2100856145250332889",
+  "author": "@SyntheSarah",
+  "model": "Seedance",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2100856059946483714/vid/avc1/1920x1080/AXUGlp-MEVBSPc_b.mp4?tag=29",
+  "tags": [],
+  "likes": 74,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "炸鸡广告15秒分镜视频",
+  "body": "Cinematic photorealistic KFC spec ad, ultra-detailed crispy fried chicken, golden crunch texture, steam rising, sauce dripping in slow motion, vibrant warm color grading (rich reds, oranges, deep browns), high-energy dynamic camera, shallow depth of field, dramatic lighting, premium commercial quality, hyper-realistic, 16:9 vertical format.  🎬 CUT SCENES  0:00–0:03 — Hero Macro Intro Extreme close-up of crispy fried chicken, golden crust sparkling, steam rising slowly. Macro tracking shot with dramatic light highlights and soft lens flare.  0:03–0:06 — Crunch & Break Chicken piece pulled apart in slow motion, revealing juicy inside. Crunch particles burst outward, crumbs flying, intense texture detail.  0:06–0:09 — Sauce Impact Thick sauce drips and pours over chicken in slow motion, glossy reflections, liquid splashes with cinematic particle effects.  0:09–0:12 — Flavor Explosion Spices, crumbs, and flavor particles explode around the chicken in stylized VFX, orbiting camera movement, dramatic lighting pulses.  0:12–0:15 — Final Hero Shot Perfectly plated chicken in center frame, steam rising, camera performs slow orbit + push-in. Clean composition with leading lines.  END FRAME KFC logo reveal with bold red background, soft glow, premium commercial finish.",
+  "cat_hint": "产品广告",
+  "source": "daily-x",
+  "source_url": "https://x.com/Just_sharon7/status/2045097502060519817",
+  "author": "@Just_sharon7",
+  "model": "Wan",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/ext_tw_video/2045097465414930432/pu/vid/avc1/1280x720/xxKWQH-n-7dDIF6p.mp4?tag=19",
+  "tags": [],
+  "likes": 112,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "剑客一刀切蛋糕动作喜剧15秒",
+  "body": "Create a 15-second action-comedy video with synchronized audio. Use the selected aspect ratio. Serious sword-action buildup, one spectacular stroke, an ordinary cake-cutting reveal, then A's familiar stunned face.  REFERENCES A = the black-haired heroine in Image 1. B = the white-haired heroine in Image 2. Preserve their exact faces, hairstyles, costumes, accessories, proportions and original 2D anime art style. Appearance references only; new poses and background. Keep identities and character scale consistent. A's voice timbre references Audio 1. Use its vocal identity, not its recorded words. B has no voice reference and remains completely silent, with closed lips. SETTING AND STYLE Empty rooftop above Shibuya at dusk. Photorealistic rooftop and distant skyline; hand-drawn 2D anime characters with clean lines and cel shading. Match lighting and contact shadows while preserving anime faces. A stays screen-left, B screen-right. One sturdy table stands between them toward the foreground. Maintain screen direction. A holds one katana throughout. One plain round white-frosted cake rests on one wooden cutting board, initially on B's side of the table and visible from the first frame. One fork rests on a ceramic saucer beside B. B uses A's serious sword technique to cut her cake. Shot 1 (0.0-4.0 seconds): THE FINISHER Low-angle medium-wide two-shot showing both characters, table and cake. A plants her feet and raises the katana overhead with a two-handed grip. Bright teal energy coils around the blade. Wind lifts her hair and costume edges; one circular light ripple spreads beneath her feet. Keep her face, hands and sword clearly visible. B looks from the raised blade to the cake and remains still during the line. Dialogue, 0.3-1.8 seconds: A says: \"これで、おわりだ！\" Voice timbre reference Audio 1. Lip sync. Speak once in Japanese, confidently and clearly. Finish before 2.0 seconds, then close A's mouth. Instrumental low strings and percussion build beneath a magical hum. Hard cut. Shot 2 (4.0-10.0 seconds): THE CAKE CUT One uninterrupted three-quarter medium shot. Show A's grip and sword, B's hands, the entire cake and tabletop together. Steady camera. 4.0-6.5 seconds: A holds the sword overhead. B pushes the cutting board's edge, sliding board and cake together to the center of the table, directly beneath the blade. The table remains fixed. 6.5-7.2 seconds: B releases the board and withdraws both hands fully to her side. Briefly hold with her hands clearly outside the blade's path. 7.2-8.5 seconds: Only after B's hands are clear, A performs exactly one powerful downward stroke. Feet planted, two-handed grip consistent. A short, brilliant teal arc follows the blade. Show the blade physically contacting the cake before it separates. The blade cuts through the cake's center and stops at the board. Exactly two equal semicircular halves remain upright on the board, with a narrow gap and visible fresh sponge cross-sections. The board and table stay intact. 8.5-10.0 seconds: A lifts the blade slightly to reveal the clean cut, then holds still. The teal light fades. B calmly admires the neatly divided cake. Audio: one sharp sword whoosh, then a soft cake-slicing sound. Stop the dramatic music and magical hum abruptly when the two halves are revealed. No dialogue. Hard cut. Shot 3 (10.0-12.0 seconds): JUST DESSERT Medium two-shot, A left and B right. Keep both cake halves visible. B casually picks up the fork from the saucer. A small ceramic clink. She looks at the cake with her usual calm expression and closed lips. A looks from the cake to B's fork. Her confidence disappears. Her sword points downward beside her body. No dialogue. Fork clink and faint rooftop ambience only. Hard cut. Shot 4 (12.0-15.0 seconds): THE FAMILIAR FACE Close-up of A, preserving Image 1's facial design. Eyes widen, pupils become small, eyebrows rise. Lips part slightly once, then remain still. Her familiar stunned, uncomprehending expression. A short, controlled push-in. Hold her face for the final full second, with only tiny shoulder trembling. No dialogue or vocal reaction. End directly on A.  AUDIO CONTROL Exactly one spoken sentence: A's line in Shot 1. After 2.0 seconds, both characters produce zero vocal sound. Keep the specified instrumental music, sword effects, fork clink and ambient wind. No improvised speech, narration, inner monologue, gasps, grunts, screams, laughter, vocal breaths, choir or vocal samples. Never replay Audio 1's recorded words. NEGATIVE PROMPT Extra characters, duplicate bodies, mixed identities, costume changes, realistic character faces, 3D game-CG, chibi, extra limbs or fingers, fused hands, unstable props, repeated swings, detached energy beams, crushed or exploding cake, extra cake pieces, broken table, building destruction, injury, wedding staging, subtitles, readable text, logos, watermarks, HUD, end card, canned laughter, comedy sting, excessive camera shake.",
+  "cat_hint": "角色表演",
+  "source": "daily-x",
+  "source_url": "https://x.com/tokyo_Valentine/status/2107393927154397221",
+  "author": "@tokyo_Valentine",
+  "model": "Wan",
+  "img": "https://pbs.twimg.com/media/HT729LMbsAAXzgl.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HT729LMbsAAXzgl.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 11,
+  "lang": "en",
+  "kind": "video"
  }
 ]
