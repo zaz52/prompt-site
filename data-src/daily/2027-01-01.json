@@ -2776,5 +2776,758 @@
   "likes": 6,
   "lang": "zh",
   "kind": "image"
+ },
+ {
+  "title": "冰柠气泡饮料广告海报",
+  "body": "Drink advertising poster. Subject: a bottle of citrus sparkling water with orange slices and ice. Palette: orange yellow and ice blue. Product centered, surrounded by dynamic splashes and fresh ingredients; main title \"冰柠气泡\" (Iced Lemon Fizz) in a rounded handwritten font. Commercial photography mixed with a few hand-drawn lines, fresh and clear. Vertical 4:5, high detail, no watermark, no real brands or logos; only the text specified in this prompt may appear, and it must be clear and accurate.",
+  "cat_hint": "产品广告海报",
+  "source": "daily-web-promptkite",
+  "source_url": "https://promptkite.com/ja/gallery/g-b01-drink-01",
+  "author": "PromptKite",
+  "model": "GPT Image",
+  "img": "https://promptkite.com/static/assets/gallery/b01-drink-01.webp",
+  "imgs": [
+   "https://promptkite.com/static/assets/gallery/b01-drink-01.webp"
+  ],
+  "video": "",
+  "tags": [
+   "poster",
+   "drink",
+   "open-sample"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "高山湖泊黄金日出",
+  "body": "Breathtaking travel landscape photograph of an emerald alpine lake mirroring snowy peaks and pine forests, at sunrise with golden light washing the land and a peach-pink sky. Layered depth from foreground to horizon, natural colors, rich detail and a sense of quiet wonder. No text, no logos, no watermark. Vertical 4:5.",
+  "cat_hint": "风景",
+  "source": "daily-web-promptkite",
+  "source_url": "https://promptkite.com/ja/gallery/g-b02-landscape-01a",
+  "author": "PromptKite",
+  "model": "GPT Image",
+  "img": "https://promptkite.com/static/assets/gallery/b02-landscape-01a.webp",
+  "imgs": [
+   "https://promptkite.com/static/assets/gallery/b02-landscape-01a.webp"
+  ],
+  "video": "",
+  "tags": [
+   "landscape",
+   "travel",
+   "open-sample"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "金毛幼犬黄金逆光",
+  "body": "Charming animal photograph of a golden retriever puppy tilting its head with soft floppy ears, in golden evening backlight with glowing fur edges and a soft blurred background. Tack-sharp focus on the eyes, finely detailed fur or feathers, natural behavior and gentle storytelling. No text, no logos, no watermark. Vertical 4:5.",
+  "cat_hint": "动物",
+  "source": "daily-web-promptkite",
+  "source_url": "https://promptkite.com/ja/gallery/g-b02-animals-01a",
+  "author": "PromptKite",
+  "model": "GPT Image",
+  "img": "https://promptkite.com/static/assets/gallery/b02-animals-01a.webp",
+  "imgs": [
+   "https://promptkite.com/static/assets/gallery/b02-animals-01a.webp"
+  ],
+  "video": "",
+  "tags": [
+   "animal",
+   "dog",
+   "open-sample"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "羊群中的未来机器人",
+  "body": "A photorealistic wide shot of a peaceful flock of sheep grazing in a green field, and in the middle of them stands a sleek futuristic humanoid robot, perfectly still. Soft natural daylight, high realism, surreal contrast. high snowy mountain peak in the back, very beautiful landscape scene, play of shadow and light",
+  "cat_hint": "超现实场景",
+  "source": "daily-web-recraft",
+  "source_url": "https://recraft.ai/recraft-image-generation-examples#sheep-robot",
+  "author": "Recraft",
+  "model": "Recraft V4",
+  "img": "https://cdn.prod.website-files.com/655727fe69827d9a402de12c/6995d736a0e7ae2b2a7c77cb_a-photorealistic-wide-shot-of-a-peaceful-flock-of-.png",
+  "imgs": [
+   "https://cdn.prod.website-files.com/655727fe69827d9a402de12c/6995d736a0e7ae2b2a7c77cb_a-photorealistic-wide-shot-of-a-peaceful-flock-of-.png"
+  ],
+  "video": "",
+  "tags": [
+   "surreal",
+   "robot",
+   "showcase"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "后院烧烤里的潜水员",
+  "body": "A photorealistic suburban backyard barbecue with friends in summer clothes, and among them a person in a full deep-sea diving suit holding a plate of food. Warm evening light, everyday documentary realism, absurd but believable moment.",
+  "cat_hint": "生活场景",
+  "source": "daily-web-recraft",
+  "source_url": "https://recraft.ai/recraft-image-generation-examples#backyard-diver",
+  "author": "Recraft",
+  "model": "Recraft V4",
+  "img": "https://cdn.prod.website-files.com/655727fe69827d9a402de12c/6995d736a965090eeb672d54_a-photorealistic-suburban-backyard-barbecue-with-f%20(2).png",
+  "imgs": [
+   "https://cdn.prod.website-files.com/655727fe69827d9a402de12c/6995d736a965090eeb672d54_a-photorealistic-suburban-backyard-barbecue-with-f%20(2).png"
+  ],
+  "video": "",
+  "tags": [
+   "surreal",
+   "lifestyle",
+   "showcase"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "企鹅群中的火烈鸟",
+  "body": "A photorealistic winter landscape with a group of penguins on ice, and one bright tropical flamingo standing awkwardly among them. Crisp cold atmosphere, ultra-detailed feathers, surreal humor.",
+  "cat_hint": "动物",
+  "source": "daily-web-recraft",
+  "source_url": "https://recraft.ai/recraft-image-generation-examples#penguins-flamingo",
+  "author": "Recraft",
+  "model": "Recraft V4",
+  "img": "https://cdn.prod.website-files.com/655727fe69827d9a402de12c/6995d736bc9ed1123991df94_a-photorealistic-winter-landscape-with-a-group-of-.png",
+  "imgs": [
+   "https://cdn.prod.website-files.com/655727fe69827d9a402de12c/6995d736bc9ed1123991df94_a-photorealistic-winter-landscape-with-a-group-of-.png"
+  ],
+  "video": "",
+  "tags": [
+   "animal",
+   "surreal",
+   "showcase"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "宇航员猫凝望地球",
+  "body": "A realistic cat in a micro-spacesuit looking out at Earth from a spacecraft window.",
+  "cat_hint": "动物",
+  "source": "daily-web-spaceprompts",
+  "source_url": "https://spaceprompts.com/gallery#astronaut-cat-gazing-at-earth",
+  "author": "@spaceprompts_",
+  "model": "",
+  "img": "https://cdn.spaceprompts.com/images/2546/full/astronaut-cat-gazing-at-earth.webp",
+  "imgs": [
+   "https://cdn.spaceprompts.com/images/2546/full/astronaut-cat-gazing-at-earth.webp"
+  ],
+  "video": "",
+  "tags": [
+   "cat",
+   "astronaut"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "霓虹小巷遛猫",
+  "body": "A man and his cat on a neon-lit urban street at night.",
+  "cat_hint": "城市夜景",
+  "source": "daily-web-spaceprompts",
+  "source_url": "https://spaceprompts.com/gallery#neon-alley-walk-with-a-cat",
+  "author": "@spaceprompts_",
+  "model": "",
+  "img": "https://cdn.spaceprompts.com/images/2544/full/neon-alley-walk-with-a-cat.webp",
+  "imgs": [
+   "https://cdn.spaceprompts.com/images/2544/full/neon-alley-walk-with-a-cat.webp"
+  ],
+  "video": "",
+  "tags": [
+   "cat",
+   "neon"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "黑卫衣男子俯拍长影",
+  "body": "Man in a black hoodie seen from above, with a long shadow on a pale studio floor",
+  "cat_hint": "人像",
+  "source": "daily-web-seedancelive",
+  "source_url": "https://seedance.live/gallery#2040745533858574471",
+  "author": "Seedance.live",
+  "model": "Seedance",
+  "img": "https://cdn.seedance.live/ex/i/2040745533858574471.webp",
+  "imgs": [
+   "https://cdn.seedance.live/ex/i/2040745533858574471.webp"
+  ],
+  "video": "",
+  "tags": [
+   "portrait",
+   "studio"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "微缩东京纸地图",
+  "body": "Miniature Tokyo with its red tower, trains and cherry trees, rising from a paper map",
+  "cat_hint": "微缩场景",
+  "source": "daily-web-seedancelive",
+  "source_url": "https://seedance.live/gallery#2019618076246090053",
+  "author": "Seedance.live",
+  "model": "Seedance",
+  "img": "https://cdn.seedance.live/ex/i/2019618076246090053.webp",
+  "imgs": [
+   "https://cdn.seedance.live/ex/i/2019618076246090053.webp"
+  ],
+  "video": "",
+  "tags": [
+   "miniature",
+   "tokyo"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "深蓝香水瓶与鸢尾花瓣",
+  "body": "Deep blue perfume bottle beside iris petals, in soft studio light",
+  "cat_hint": "产品",
+  "source": "daily-web-seedancelive",
+  "source_url": "https://seedance.live/gallery#2049866543174205755",
+  "author": "Seedance.live",
+  "model": "Seedance",
+  "img": "https://cdn.seedance.live/ex/i/2049866543174205755.webp",
+  "imgs": [
+   "https://cdn.seedance.live/ex/i/2049866543174205755.webp"
+  ],
+  "video": "",
+  "tags": [
+   "product",
+   "perfume"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "雨夜夜市里的宇航员",
+  "body": "An astronaut in a scuffed white suit walks through a crowded, rainy street-food market at night. Steam rises from the stalls, lantern glow reflects on wet pavement, handheld camera moving backward, 35mm film look.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-sora2app",
+  "source_url": "https://sora2.app/examples/astronaut-night-market/",
+  "author": "Sora2.app",
+  "model": "Sora",
+  "img": "https://sora2.app/assets/img/v-astronaut-market-270.jpg",
+  "imgs": [
+   "https://sora2.app/assets/img/v-astronaut-market-270.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "cinematic",
+   "night-market"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "冲浪金毛",
+  "body": "A happy golden retriever surfs a glassy turquoise wave at sunset. Low angle from the water, slow-motion spray flying off the board, camera tracking alongside, warm sun flare.",
+  "cat_hint": "动物",
+  "source": "daily-web-sora2app",
+  "source_url": "https://sora2.app/examples/surfing-dog/",
+  "author": "Sora2.app",
+  "model": "Sora",
+  "img": "https://sora2.app/assets/img/v-surf-dog-270.jpg",
+  "imgs": [
+   "https://sora2.app/assets/img/v-surf-dog-270.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "animal",
+   "surfing"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "云端巨型锦鲤",
+  "body": "Giant translucent koi swim through golden clouds above a misty mountain village at sunrise. Their tails ripple like silk as the camera tilts up and floats forward. Dreamlike but photoreal.",
+  "cat_hint": "奇幻场景",
+  "source": "daily-web-sora2app",
+  "source_url": "https://sora2.app/examples/koi-in-the-clouds/",
+  "author": "Sora2.app",
+  "model": "Sora",
+  "img": "https://sora2.app/assets/img/v-koi-sky-270.jpg",
+  "imgs": [
+   "https://sora2.app/assets/img/v-koi-sky-270.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "fantasy",
+   "koi"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "黄金时刻城市竖屏跟拍",
+  "body": "Vertical 9:16 shot of a creator walking through golden-hour city light, smooth tracking camera, natural stride, clean background bokeh.",
+  "cat_hint": "人物跟拍",
+  "source": "daily-web-madeapp",
+  "source_url": "https://www.made.app/models/wan-2.2-turbo/prompts#9-16-social-draft-brief",
+  "author": "Made",
+  "model": "Wan 2.2 Turbo",
+  "img": "https://www.made.app/images/tools/ai-video-generator-hero.jpg",
+  "imgs": [
+   "https://www.made.app/images/tools/ai-video-generator-hero.jpg"
+  ],
+  "video": "",
+  "tags": [
+   "vertical",
+   "tracking"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Luxury Fur-Lined Loafer Lifestyle Photo",
+  "body": "A warm, editorial-style lifestyle product photo shot indoors from a low close-up angle, focused on a woman's lower legs and feet as she tries on 1 pair of black leather backless loafers with tan faux-fur lining. One loafer is worn on the right foot and the left foot is bare, hovering just above the textured cream shag rug, while the second matching loafer lies on the rug in the lower left foreground. The shoes have smooth black leather uppers, a rounded almond toe, open mule-style heel, plush brown fur spilling out around the opening, and a small polished gold horsebit hardware detail across the vamp. The model wears cropped medium-blue denim jeans with a raw frayed hem. The setting is a cozy minimalist interior with a cream rug featuring 2 thin irregular black lines, a neutral wall, and a leaning rectangular mirror with a medium wood frame in the upper right background, softly reflecting the rug and part of the scene. Use soft natural window light, shallow depth of field, subtle film grain, realistic skin texture, muted beige and black palette, relaxed candid composition, premium fashion catalog mood, high detail, photorealistic.",
+  "cat_hint": "product-ecommerce",
+  "source": "daily-github",
+  "source_url": "https://x.com/dynamicwangs/status/2047580984342925545",
+  "author": "@DynamicWang",
+  "model": "GPT Image",
+  "img": "https://cdn.gptimagehub.com/prompts/ec60a5c438f67ccfed46cc65.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "jqy-yo/awesome-gpt-image-2-prompts",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Luxury Perfume Ad on Marble Vanity",
+  "body": "A luxury e-commerce advertising photo of a premium perfume bottle on a polished gray-and-white marble vanity, shot in a warm cinematic studio style with soft golden lighting, shallow depth of field, and elegant reflections. The composition is square and high-end, with the perfume bottle centered slightly right of frame and promotional text on the left. The bottle is a tall sculpted hourglass-shaped glass flacon with smoky transparent gray glass fading darker at the base, a glossy gold spherical cap, a gold collar engraved with fine branding, and a large metallic gold interlocking monogram on the front. Keep the branding-inspired feel but do not add extra products. In the foreground left, include 1 cut-crystal bowl with a gold rim, partially cropped. In the background right, include 1 brushed gold cylindrical vase holding 1 bouquet of soft white flowers, blurred. Behind the bottle, add 1 black marble rectangular box with subtle white veining and gold trim. In the lower right foreground, include 1 draped piece of champagne-colored satin fabric, softly out of focus. The background should be dark, luxurious, and softly blurred, with rich brown-black tones and a vertical shadowed panel on the left to support typography. Add elegant serif headline text on the upper left reading {argument name=\"headline text\" default=\"Premium Perfume,\"} in large warm beige letters, with a smaller serif subheading beneath reading {argument name=\"tagline\" default=\"Subtlety and Elegance\"}, plus a thin short gold horizontal line below the subheading. Place a small white logo in the top-right corner reading {argument name=\"brand logo\" default=\"Pollo.ai\"}. Emphasize premium materials, realistic glass refraction, gold metallic highlights, luxury product photography, refined composition, soft bokeh, and upscale beauty-ad aesthetics.",
+  "cat_hint": "product-ecommerce",
+  "source": "daily-github",
+  "source_url": "https://x.com/MiguelMaestroIA/status/2047555836252151831",
+  "author": "@Miguel Ángel | Educador en IA",
+  "model": "GPT Image",
+  "img": "https://cdn.gptimagehub.com/prompts/0cb8784f5ab7ac3144fda06a.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "jqy-yo/awesome-gpt-image-2-prompts",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Golden Cocktail in Greenhouse Bar",
+  "body": "A cinematic vertical photo of a hand holding up a large balloon wine glass filled with a sparkling golden-yellow citrus cocktail in a lush indoor greenhouse bar. The drink is backlit by warm late-afternoon sunlight, making it glow translucent amber. Inside the glass there is 1 visible citrus wedge, and at the rim there is 1 fresh mint garnish cluster. The hand enters from the lower left, delicately gripping the stem, wearing 1 chunky translucent amber bracelet. The setting is dense with tropical greenery, hanging ferns, and vine-covered walls, with a bright greenhouse roof structure visible overhead and 2 warm exposed hanging bulbs softly glowing in the background. Use shallow depth of field with creamy bokeh, strong sun rays filtering through leaves, soft haze, and rich green-and-gold color contrast. Add a blurred foreground leaf or plant along the right edge to frame the composition. The lower background should suggest a busy café or cocktail lounge with indistinct people, but keep them heavily out of focus. Photorealistic, elegant lifestyle photography, moody yet sun-drenched, shot from a low angle looking upward at the raised glass, high detail on condensation, glass reflections, and the luminous drink.",
+  "cat_hint": "social-media",
+  "source": "daily-github",
+  "source_url": "https://x.com/FernandesK47117/status/2048183925294371147",
+  "author": "@Kaique Fernandes",
+  "model": "GPT Image",
+  "img": "https://cdn.gptimagehub.com/prompts/96a822d54738d560dc3b8f45.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "jqy-yo/awesome-gpt-image-2-prompts",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "新中式产品商业图",
+  "body": "专业级商业产品摄影，新中式东方美学风格，整体呈现温暖、高级且富有质感的视觉氛围。采用中长焦定焦镜头，以略微仰视的角度拍摄，使用侧逆光配合柔和的轮廓光，营造出通透的琥珀色瓶身与深褐枯木的明暗层次。画面采用非对称平衡构图，主体为一瓶洗发水产品，以倾斜45度角的姿态置于风化的枯木沉木枝干表面。枯木表面呈现粗糙皲裂的肌理，背景为渐变的暖棕至浅米色调，实现极致的浅景深效果，使背景完全虚化以突出主体。主体紧致水瓶身颜色以智能参考图为准，整体色彩以暖棕、深褐为主色调，以及枯木的沧桑肌理。",
+  "cat_hint": "object_display",
+  "source": "daily-github",
+  "source_url": "https://github.com/xigua222/prompt-gallery/blob/HEAD/projectnext/prompts.json#00013",
+  "author": "xigua222",
+  "model": "Qwen-Image",
+  "img": "https://raw.githubusercontent.com/xigua222/prompt-gallery/HEAD/public/images/00013.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "xigua222/prompt-gallery",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "天气城市微缩卡片",
+  "body": "Present a clear, 45° top-down isometric miniature 3D cartoon scene of [Shenzhen]featuring its most iconic landmarks and\narchitectural elements. Use soft, refined textures with realistic PBR materials and gentle, lifelike lighting and shadows. Integrate the current\nweather conditions directly into the city\nenvironment to create an immersive atmospheric mood. Use a clean, minimalistic composition with a soft, solid-colored background. At the\ntop-center, place the title “[ShenzhenlJ”in\nlarge bold text, a prominent weather icon beneath\nit, then the date (small text) and temperature (medium text). All text must be centered with consistent spacing, and may subtly overlap the tops of the buildings. Square 1080×1080\ndimension.",
+  "cat_hint": "spatial_build",
+  "source": "daily-github",
+  "source_url": "https://github.com/xigua222/prompt-gallery/blob/HEAD/projectnext/prompts.json#00020",
+  "author": "xigua222",
+  "model": "Seed",
+  "img": "https://raw.githubusercontent.com/xigua222/prompt-gallery/HEAD/public/images/00020.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "xigua222/prompt-gallery",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "新海诚失焦动漫海报",
+  "body": "帮我生成图片：这是一张采用新海诚日漫风格的动漫海报，画面有着极其精致的细节刻画，色彩明亮。以夸张的视角呈现，营造出朦胧的橙黄色与白色氛围。近景处是模糊隐约的女孩人像剪影，呈现动态模糊、迷幻的效果，运用了多重曝光、暗调与高曝、拖影、失焦以及近景失焦虚化等手法，带有强烈的胶片颗粒感，与远处清晰的场景多重完美融合重叠，形成奇幻的超现实意境。画面中还以模糊笔触的英文信息进行点缀解析，整体具有光朦的朦胧美学和光影美学，且有着大面积留白，尽显抽象、漫延的梦核风格，宛如电影场景般，充满高级感，似摄影获奖作品般的杰作。比例 9:16.",
+  "cat_hint": "cinematic_narrative",
+  "source": "daily-github",
+  "source_url": "https://github.com/xigua222/prompt-gallery/blob/HEAD/projectnext/prompts.json#00019",
+  "author": "xigua222",
+  "model": "General",
+  "img": "https://raw.githubusercontent.com/xigua222/prompt-gallery/HEAD/public/images/00019.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "xigua222/prompt-gallery",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "IMAX 变形宽银幕，低角度硬光打在湿地上",
+  "body": "Prompt 👇\n\nJan: tall slim, round red glasses, earpiece right ear, gloves, harness.\nTone: IMAX anamorphic 2x, golden hour. Hard low sun on wet concrete, deep blue shadows, backlight, horizontal blue flares, saturated epic grade. Never grey or flat.\nCAMERA: low angle nearly every beat. Crash zooms, straight tracking, tilts. NEVER orbit or arc. Smooth motion, natural blur, 24fps, no stop motion. Jan never looks into the lens.\nAUDIO: Renteria only by radio, thin, tinny, filtered, click each side. Jan answers out loud. SFX only: wind, rotor, rope, fabric. NO MUSIC, no subtitles.\n0-6s Ground-level low angle, sun flare on puddles. Crash zoom to Jan's hands snapping the case shut, tilt up to earpiece and face, front to camera. Renteria, urgent: \"Treinta segundos, Jan. Cincuenta referencias. Una sola toma. Tienes que mandarlo ya.\"\n6-9s Low angle into the sun, camera tracks back ahead of Jan. He lifts the case: \"Enterado. Voy por el.\" and runs.\n9-12s Water-level low angle. Jan sprints over the camera, jumps a duct, gold spray on the lens. Renteria: \"Cuando te subas, abres tu Capcot y lo generas ya.\"\n12-15s Low angle on Duarte, rim lit. Crash zoom: \"Pense que llegabas mas tarde.\"\n15-18s Low angle, helicopter drops into a low hover, rotor wash blasting gold spray. Jan steps up through the door.\n18-21s Cabin, over the shoulder behind Jan. He opens the case revealing the laptop, screen square to camera. Push in as he presses Generate.\n21-25s Jan clips a rappel line to his harness, grips it with both gloved hands, kicks off the skid and swings out over the facade. Camera whips down with him into a fast controlled descent, boots striking the glass, sunlight tearing past.\n25-30s Epic finale. Mid descent Jan yanks a second rope hard. The giant banner bursts open beside him and unrolls floor by floor, snapping taut. He lands on his feet in the plaza. Crash zoom out to a vast skyline wide, the full banner reading ESTO ES SEEDANCE 2.5 above him, helicopter rising into the sunburst.3f",
+  "cat_hint": "电影感与特效",
+  "source": "daily-github",
+  "source_url": "https://x.com/janmexico/status/2083592314132271585",
+  "author": "@janmexico",
+  "model": "Seedance",
+  "img": "https://pbs.twimg.com/ext_tw_video_thumb/2083592215478091777/pu/img/XWiSvSlW2FCfRq4f.jpg",
+  "imgs": [],
+  "video": "https://video.twimg.com/ext_tw_video/2083592215478091777/pu/vid/avc1/640x360/P537rmv46M6SmYRF.mp4?tag=12",
+  "tags": [
+   "apimodels/awesome-seedance2.5-prompts",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "复古太空歌剧，实拍特效质感",
+  "body": "Style: cinematic retro sci-fi, inspired by grand 1970s/80s space films, practical effects, symmetrical compositions, slow deliberate camera movement, cream-and-chrome spaceship interiors, big buttons, glowing panels, analog readouts, subtle film grain, soft haze, dramatic but thoughtful mood. Captain HaHaa has charm, swagger, and warmth. He walks through his ship while delivering a reflective monologue in a confident Australian accent. The tone is philosophical but grounded, ending hopeful and personal.\n\nSHOT 1 - 0:00-0:05\n\nVisual: Wide symmetrical shot of a long cream-and-chrome spaceship corridor with glowing wall panels, blinking buttons, and retro consoles built into the walls. Captain HaHaa walks slowly toward camera from the far end, hands loosely behind his back at first, calm and reflective.\n\nCamera: Slow centered dolly backward, very smooth, stately and elegant.\n\nDialogue: “Well, here we are, mates, a brand-new age.”\n\nSHOT 2 - 0:05-0:10\n\nVisual: Side-profile tracking shot as Captain walks past a row of large retro computer stations, reel-to-reel style panels, switches, and glowing instrument clusters. He lightly brushes a hand across the edge of a chrome console as he passes. Soft practical reflections shimmer across his black uniform and silver trim.\n\nCamera: Lateral tracking shot, smooth and measured.\n\nDialogue: “Longer models, bigger worlds, and enough artificial intelligence to make the universe feel rather small.”\n\nSHOT 3 - 0:10-0:15\n\nVisual: Captain stops at a large observation window or glowing circular display. He looks out thoughtfully, half in silhouette, ship lights glowing behind him. This should feel like a classic contemplative sci-fi image. He turns slightly back toward camera with a knowing expression.\n\nCamera: Medium-wide, slow push in from behind and to the side.\n\nDialogue: “But don’t get too dazzled. Without a proper story, all that power is just pretty lights doing tricks in the dark.”\n\nSHOT 4 - 0:15-0:20\n\nVisual: Medium close-up as Captain resumes walking, now moving through a control room doorway with large blinking panels and oversized buttons in the foreground. He points lightly toward camera as he talks, casual and assured, like he’s sharing hard-earned wisdom.\n\nCamera: Front-facing tracking medium close-up, slight handheld softness but still controlled.\n\nDialogue: “A machine can build the world… but it can’t tell us why we should care about it.”\n\nSHOT 5 - 0:20-0:25\n\nVisual: Captain enters the main bridge in a low-angle hero shot. The bridge is spacious, practical, and beautifully retro: cream consoles, chrome rails, oversized lit buttons, glowing instrument panels, and soft haze in the air. As he steps through the doorway, Fishman Mike and Ron are already there waiting for him near their stations. They both look toward him and give him a friendly thumbs up. Captain gives a small acknowledging grin as he keeps moving forward. After the thumbs up, Fishman Mike and Ron turn and begin working at the bridge controls in the background, adding life and movement behind him.\n\nCamera: Low-angle slow push in, slightly epic, widening just enough to include Fishman Mike and Ron in the bridge space.\n\nDialogue: “That’s our job.” “And right now, when almost anything can be made, the rarest thing you can bring to it is yourself.”\n\nSHOT 6 - 0:25-0:30\n\nVisual: Tight medium close-up of Captain HaHaa near or beside the captain’s chair as he finishes his speech. Behind him, slightly out of focus, Fishman Mike and Ron continue working at their stations, pressing buttons, checking readouts, and moving with purpose. The bridge feels alive but never distracts from Captain. He leans toward camera slightly with a cheeky half-smile, warm eyes, full Captain HaHaa charisma.\n\nCamera: Subtle push in, intimate and strong, with shallow depth of field so Captain stays dominant while Mike and Ron remain visible in the background.\n\nDialogue: “So be weird. Be honest. Make the thing only you would make.” “What a bloody good time to be alive.”47:T34c9,生成一段完整30秒、16:9横屏、24fps、写实电影级质感的现代近身",
+  "cat_hint": "电影感与特效",
+  "source": "daily-github",
+  "source_url": "https://x.com/captainhahaa/status/2083525930992247050",
+  "author": "@CaptainHaHaa",
+  "model": "Seedance",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2083522282551664640/img/BiHDrhF7OGaQA2sV.jpg",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2083522282551664640/vid/avc1/640x360/Q2MUIPmKBSEJqRDj.mp4",
+  "tags": [
+   "apimodels/awesome-seedance2.5-prompts",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Deep-Sea Coral Reef Jellyfish Scene",
+  "body": "A deep-sea coral reef scene in a tropical underwater world with a blue overall tone. Large areas of healthy, thriving colorful living coral, including branching coral, brain coral, plate coral, and soft sea-fan coral. Schools of tropical fish swim naturally through the reef. The foreground is clear and vivid; the background gradually shifts blue-gray with reduced contrast. Natural light from above is filtered through seawater, forming soft volumetric beams. Tiny suspended particles and slight water movement are visible. Soft coral sways gently and fish movement is smooth and coordinated. Add a group of translucent pale-purple glowing jellyfish, 8 to 12 in total, slowly appearing in different sizes. Their umbrella bodies pulse gently with flowing tentacles, moving elegantly through the coral reef while the whole scene stays calm, realistic, and dreamlike.",
+  "cat_hint": "后期特效",
+  "source": "daily-github",
+  "source_url": "https://github.com/kinovi-ai/awesome-seedance-2-5-prompts#no-6-deep-sea-coral-reef-jellyfish-scene",
+  "author": "kinovi.ai",
+  "model": "Seedance",
+  "img": "https://raw.githubusercontent.com/kinovi-ai/awesome-seedance-2-5-prompts/HEAD/images/06-deep-sea-coral-reef-jellyfish-scene.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "kinovi-ai/awesome-seedance-2-5-prompts",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Silk Road Pomegranate Folk Animation",
+  "body": "Overall style: mineral-pigment flat animation with Eastern and Silk Road decorative aesthetics. Use cinnabar red, ochre, malachite green, ultramarine, and gold accents, with paper and mural textures. Keep the image layered and flat; do not use live-action photography or 3D realism. The rhythm moves from stillness to motion and back to stillness, emphasizing the abundant journey \"from land to cup\" with lively Western-Regions-style music.\nShot 1, first fruit on the branch, abundant opening (0-4s): Ochre and cinnabar color blocks bloom across a Silk Road painting surface. A pomegranate branch stretches in from the right. Leaves and fruit are outlined with decorative linework. A ripe pomegranate slowly appears, and gold dust glints around it.\nShot 2, fruit splitting and seeds flowing (4-9s): The pomegranate gently opens. Red seeds pour out like jewels, forming rhythmic patterns across the paper. The movement is decorative rather than realistic, with mineral-pigment particles and mural texture.\nShot 3, Silk Road journey (9-16s): The seeds become a flowing red path. Camels, merchants, patterned fabrics, and distant city silhouettes appear as flat decorative motifs. The camera pans horizontally like a handscroll, with layered mountains, clouds, and gold outlines.\nShot 4, harvest and sharing (16-23s): The red path returns to an orchard and a table. Hands place pomegranates, cups, and fruit plates in a symmetrical composition. The palette becomes richer and warmer, creating a festive sense of abundance.\nShot 5, final stillness (23-30s): Pomegranate juice fills a cup. The surface of the liquid reflects gold ornament patterns. The whole image slowly settles into a mural-like poster composition, with fruit, leaves, cups, and Silk Road motifs arranged around the center.",
+  "cat_hint": "科普",
+  "source": "daily-github",
+  "source_url": "https://github.com/kinovi-ai/awesome-seedance-2-5-prompts#no-12-silk-road-pomegranate-folk-animation",
+  "author": "kinovi.ai",
+  "model": "Seedance",
+  "img": "https://raw.githubusercontent.com/kinovi-ai/awesome-seedance-2-5-prompts/HEAD/images/12-silk-road-pomegranate-folk-animation.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "kinovi-ai/awesome-seedance-2-5-prompts",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Cinematic Drive",
+  "body": "Shot 1: Low tracking shot alongside [1] as it drives along a winding coastal road at golden hour, the sea and cliffs behind, sunlight flaring off the paint.\nShot 2: [1] passes slowly close to the camera on the same road, the warm light running along its body from front to back, then drives on toward the sunset.",
+  "cat_hint": "产品广告",
+  "source": "daily-github",
+  "source_url": "https://github.com/refvid/awesome-reference-to-video-prompts#cinematic-drive",
+  "author": "RefVid",
+  "model": "Kling 3.0 Omni",
+  "img": "https://raw.githubusercontent.com/refvid/awesome-reference-to-video-prompts/main/media/car-cinematic-drive/poster.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "refvid/awesome-reference-to-video-prompts",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Food Commercial",
+  "body": "Shot 1: Slow-motion macro: the hot drink or dish made with [1], glossy and steaming, pours into a white ceramic cup or bowl, steam curling up through warm side light against a dark background.\nShot 2: [1] stands next to the steaming cup or bowl on a wooden counter, a few of its ingredients scattered around, the camera pushing in until the label fills the frame.",
+  "cat_hint": "产品广告",
+  "source": "daily-github",
+  "source_url": "https://github.com/refvid/awesome-reference-to-video-prompts#food-commercial",
+  "author": "RefVid",
+  "model": "Kling 3.0 Omni",
+  "img": "https://raw.githubusercontent.com/refvid/awesome-reference-to-video-prompts/main/media/food-pour-steam/poster.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "refvid/awesome-reference-to-video-prompts",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Perfume Reveal",
+  "body": "[1] stands on glossy black glass wrapped in slowly drifting soft mist; a single fine puff of perfume spray bursts from the top and catches a warm golden backlight, then the mist clears and a beam of light passes through the glass, ending on the label sharp and centred. Low-key, luxurious, slow push-in.",
+  "cat_hint": "产品广告",
+  "source": "daily-github",
+  "source_url": "https://github.com/refvid/awesome-reference-to-video-prompts#perfume-reveal",
+  "author": "RefVid",
+  "model": "Kling 4",
+  "img": "https://raw.githubusercontent.com/refvid/awesome-reference-to-video-prompts/main/media/perfume-reveal/poster.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "refvid/awesome-reference-to-video-prompts",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "模块化图腾构成主义角色徽记",
+  "body": "【角色 / 动物 / 神兽】，保留最核心的轮廓、姿态、物种特征、发型、角、耳朵、尾巴、武器或身份符号，将其转译为模块化图腾构成 × 构成主义平面设计 × 极简符号插画 × 负空间造型。  将主体拆解为少量几何构件：长矩形、短条、三角形、圆弧、尖角、梯形、圆点与不规则块面。头部、躯干、四肢、尾部或服饰结构不完全连续，而是通过断裂、错位、悬空、穿插和留白重新组装，在高度抽象的同时保持角色一眼可辨。  主体内部加入少量黑色或深色编码符号，如十字、短划、圆点、网格、锯齿、刻度、细线和简化图腾纹样。这些元素不用于写实纹理，而作为视觉编码和身份标记，使画面带有原始图腾 × 当代信息设计的混合气质。  大量使用负空间，让主体内部、关节之间、身体与尾部之间保留明显空白；通过“画出来的色块”与“没有画出来的白色区域”共同完成轮廓。  配色根据【角色】自动设计：从角色代表色、服装、瞳色、属性或武器中提取 1 个高识别主色作为大面积主体色，再使用黑色或深色表现内部符号和细节，背景保持纯白、暖白或极浅色。整体控制为 2–3 色，保持强对比、平面化和高识别度。  构图采用明显的斜向主轴、竖向图腾式构图或横向延展构图，主体整体像一个被拆解后重新拼装的现代符号。中部结构较稳定，两端逐渐拉长、变尖或外扩，形成清晰的视觉节奏。  整体无真实光影、无复杂渐变、无写实材质，以纯色平涂、锐利几何边界、断裂模块、负空间和符号系统建立视觉冲击。最终呈现：单色几何构件 × 断裂角色轮廓 × 负空间 × 编码符号 × 极简白底 × 当代图腾感，像一枚被放大的角色徽记、文化图腾或先锋视觉标识。  固定 VOXCAT 元素：左上角加入极小 V 猫图形 logo，采用与主体协调的低存在感单色设计；右下角加入极小手写 voxCAT 签名，末尾一枚青金石蓝色小圆点。两处位置固定，尺寸克制，与整体极简图形系统协调。",
+  "cat_hint": "插画艺术",
+  "source": "daily-x",
+  "source_url": "https://x.com/VoxcatAI/status/2127679207602086055",
+  "author": "@VoxcatAI",
+  "model": "",
+  "img": "https://pbs.twimg.com/media/HYcI9EEbsAAts-6.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HYcI9EEbsAAts-6.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYcI9EHbUAAhF3O.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYcI9EEbEAAWrYP.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYcI9EFacAApGF6.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYcI9EDbMAAPjzD.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "图腾",
+   "构成主义",
+   "负空间",
+   "极简符号"
+  ],
+  "likes": 6686,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "极光深渊人物壁纸 Midjourney",
+  "body": "aurora borealis light HD wallpaper | digital painting | a character standing on the edge of the abyss | frozen movement | luminescent [color] scheme --s 750 --ar 7:4 --style raw --v 6.0",
+  "cat_hint": "风景建筑",
+  "source": "daily-x",
+  "source_url": "https://x.com/techhalla/status/1754808764929015820",
+  "author": "@techhalla",
+  "model": "Midjourney",
+  "img": "https://pbs.twimg.com/media/GFpU41JWcAAJhHH.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/GFpU41JWcAAJhHH.jpg?name=orig",
+   "https://pbs.twimg.com/media/GFpU-FrXMAAJtnl.jpg?name=orig",
+   "https://pbs.twimg.com/media/GFpVF_6XsAAk2jc.jpg?name=orig",
+   "https://pbs.twimg.com/media/GFpVMspXQAAYhLy.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "壁纸",
+   "极光",
+   "Midjourney"
+  ],
+  "likes": 166,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "摩天楼天线塔横幅广告大片",
+  "body": "Create a hyper-realistic vertical 9:16 editorial advertising photograph of a dramatic rooftop campaign in a modern high-rise city.  SCENE: A very tall antenna tower platform on top of a skyscraper. The scene is photographed from another nearby high-rise using a telephoto lens, creating dramatic compressed perspective and realistic urban scale.  SUBJECTS: [CHARACTER DESCRIPTION]  The subjects should be naturally interacting with the antenna platform and each other. Their poses, body language, and expressions should reflect: [MOOD / ACTION]  BANNER: A massive black fabric banner is attached to the platform and flows dynamically in the wind. The fabric must show realistic folds, tension, weight, and natural movement.  Render this exact text on the banner in very large bold white letters:  \"[TEXT]\"  The text must remain highly legible while naturally following the fabric surface.  ENVIRONMENT: Show the antenna structure, maintenance platform, railings, cables, and warning beacon lights clearly. Background consists of a realistic modern skyscraper facade with repeating windows and subtle atmospheric depth.  STYLE: Hyper-realistic editorial advertising photography, premium campaign aesthetic, dramatic scale, realistic daylight, ultra-detailed materials, telephoto compression, cinematic urban atmosphere, no watermark, no extra text.",
+  "cat_hint": "海报封面",
+  "source": "daily-x",
+  "source_url": "https://x.com/opener_ai/status/2074294702107758912",
+  "author": "@opener_ai",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HMlgCTNbQAAo5En.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HMlgCTNbQAAo5En.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "广告摄影",
+   "横幅",
+   "天台"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "随手拍转玻璃背画双生海报",
+  "body": "把我上传的一张生活照片做成一张独立的 3:4 竖版「玻璃背画」双生海报。上下各占约一半。上半直接放原照片，等比适配，不重绘、不调色、不改人物和构图；工具不能原样放入时，预留上半位置，只生成下半，后续再合成。没有上传照片时，可按【场景】模拟一张自然的手机随拍作为对照。  下半把同一幕画到一块厚厚的透明晶玻背面，从玻璃正面观看。保留原照的主体身份、动作、方向、取景和关键物件的前后关系，让人一眼认出是同一张照片。用扁平的手绘颜料重塑画面：主体用少量不透明色块和细笔收形，次要区域用半透明的薄色。玻璃四周留一圈没上色的边，背景也留几块不规则的透明空处，让人能透过玻璃看到台面。配色优先从原照提取；如给出【配色】，用它调整画面的冷暖和重点色。  把晶玻板放在深色哑光台面上，用微微斜俯的近景拍摄。玻璃占下半画面的主体位置，露出至少一条完整的长边和厚度截面。让定向侧光照出三个肉眼可见的效果： 1. 斜切边够宽，能看见厚度、棱面的转折和两道略微错开的高光。 2. 一两道清楚的窗形反光只掠过透明留白，不盖住脸、眼睛、关键动作或标题。 3. 一小片有方向的蓝金折射亮斑越过玻璃边缘，落到深色台面上；一角可见轻微色散，不把整块玻璃做成彩虹。  突出透明玻璃与哑光台面的反差。不要做厚涂油画、浮雕、塑料板、镶铅彩窗、裂纹、满屏高光或霓虹光晕。玻璃上的画和玻璃本身的反光要分得清：近看能看到笔触，缩到手机屏幕也能先看出玻璃的厚度。  【标题】填「无」时，整张不新增文字。填写中英文时，只在下半的安静留白里排指定标题：中文用有粗细变化、收笔利落的手绘招牌字；英文用窄体小型大写，字高约为中文三分之一。两行沿同一基线组织为一组，避开主体、倒角和反光。不加序号、额外说明、Logo 或水印。每张照片单独输出，不做多图拼贴。",
+  "cat_hint": "海报封面",
+  "source": "daily-x",
+  "source_url": "https://x.com/derek_wall90176/status/2127944961807229414",
+  "author": "@derek_wall90176",
+  "model": "",
+  "img": "https://pbs.twimg.com/media/HYf6J01bsAA9y1R.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HYf6J01bsAA9y1R.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYf6J06aUAAowcl.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYf6J05bIAAlOoz.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYf6J05bcAAsgZe.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "玻璃背画",
+   "照片转海报",
+   "手绘"
+  ],
+  "likes": 15,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "青苹果汽水罐广告产品图 JSON提示词",
+  "body": "{   \"meta\": {     \"title\": \"Hyper-Realistic Appy Fizz Product Shot\",     \"version\": \"1.0\",     \"type\": \"text-to-image-prompt\"   },   \"prompt_structure\": {     \"subject\": {       \"main_object\": \"Classic Appy Fizz aluminum can\",       \"orientation\": \"Standing upright, slightly forward-facing\",       \"details\": \"Appy Fizz logo perfectly centered and fully legible\",       \"surface_texture\": \"Ice-cold aluminum surface covered in dense micro-condensation droplets, natural gravity streaks, crisp specular highlights emphasizing freshness\"     },     \"environment\": {       \"elements\": \"Fresh green apple slices and apple wedges bursting outward in slow motion\",       \"fluids\": \"Sparkling apple soda splashes frozen mid-air, fizzy bubbles suspended within translucent liquid arcs, fine mist droplets catching light\",       \"background\": \"Large softly blurred green apple cross-section forming a luminous background halo, adding depth and brand color harmony without distraction\"     },     \"lighting\": {       \"style\": \"Dramatic and premium\",       \"backlight\": \"Warm golden-green backlight glowing through apple slices and soda splashes\",       \"rim_light\": \"Cool rim light outlining the can edges, bubbles, and condensation droplets\",       \"fill_light\": \"Soft frontal fill to maintain crystal-clear logo visibility\"     },     \"camera_settings\": {       \"depth_of_field\": \"Shallow depth of field with smooth cinematic bokeh\",       \"focus\": \"Ultra-sharp focus on the can surface, condensation droplets, and fizz bubbles\",       \"contrast\": \"High contrast with rich highlights and controlled shadows\"     },     \"composition\": {       \"type\": \"Clean studio setup\",       \"constraints\": [         \"No visible supports\",         \"No text overlays\",         \"No graphic elements\",         \"No borders\"       ]     },     \"aesthetic\": {       \"style_tags\": [         \"Hyper-realistic\",         \"Cinematic\",         \"Photorealistic materials\",         \"Advertising-grade composition\",         \"High-end beverage commercial aesthetic\",         \"Frozen-action splash photography\",         \"Premium soda realism\"       ],       \"color_palette\": [         \"Fresh apple green\",         \"Golden highlights\",         \"Cool silver aluminum tones\",         \"Soft neutral background shades\"       ]     }   },   \"full_prompt_string\": \"Hyper-realistic cinematic product photograph of a classic Appy Fizz aluminum can, logo perfectly centered and fully legible, standing upright and slightly forward-facing, the can ice-cold and covered in dense micro-condensation droplets with natural gravity streaks and crisp specular highlights. Surrounding the can, fresh green apple slices and apple wedges burst outward in slow motion, with sparkling apple soda splashes frozen mid-air, fizzy bubbles suspended inside translucent liquid arcs, and fine mist droplets catching the light. A large softly blurred green apple cross-section forms a glowing background halo, adding depth and brand color harmony without distracting from the can. Lighting is dramatic and premium: warm golden-green backlight shining through apples and soda, cool rim light defining the can edges, bubbles, and droplets, and a subtle front fill to preserve logo clarity. Shallow depth of field with creamy cinematic bokeh, high contrast, ultra-sharp focus on the can surface, condensation, and fizz texture. Clean studio setup with no visible supports, no text overlays, no graphic elements, and no borders. Color palette dominated by fresh apple green, golden highlights, cool silver aluminum tones, and soft neutral backgrounds. Photorealistic materials, advertising-grade composition, high-end beverage commercial aesthetic, frozen-action splash photography, cinematic realism.\" }",
+  "cat_hint": "产品电商",
+  "source": "daily-x",
+  "source_url": "https://x.com/john_my07/status/2020365904996102620",
+  "author": "@john_my07",
+  "model": "Nano Banana",
+  "img": "https://pbs.twimg.com/media/HAnIFIqawAADfwG.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HAnIFIqawAADfwG.jpg?name=orig",
+   "https://pbs.twimg.com/media/HAnIFM8acAE06zo.jpg?name=orig",
+   "https://pbs.twimg.com/media/HAnIFMCacAEJJaa.jpg?name=orig",
+   "https://pbs.twimg.com/media/HAnIFQVaAAA5E3C.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "产品摄影",
+   "饮料广告",
+   "JSON"
+  ],
+  "likes": 77,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "雨夜天台克隆军团格斗15秒视频",
+  "body": "“Matrix: HARIN vs Smith Clone Army” (15s)  Ultra-realistic IMAX cinematic rooftop fight in heavy rain, Matrix-inspired grey-green cyberpunk tone, wet reflective concrete, glass skyscrapers, stormy atmosphere, 35mm film look, no background music — only natural rain, impacts, debris, and wind sounds.  HARIN: black leather long coat, black fitted outfit, oval sunglasses. Agent Smith clones: identical black suits, emotionless, hundreds of copies.  Scene opens with HARIN flying violently across the rooftop and crashing into a concrete wall, creating cracks, dust, and rain shockwaves. She slowly stands, adjusts sunglasses, calm and focused.  Rapid montage of hundreds of Smith clones flooding the rooftop through rain and puddles. Rooftop becomes fully covered by the clone army.  Main fight sequence: HARIN launches into ultra-high-speed combat with superhuman martial arts. Flying kicks, spinning attacks, aerial strikes, shockwave punches, bullet-time rain ripples, clones thrown into AC units and off the rooftop. Black lightning motion trails, cinematic motion blur, dynamic aerial camera movement.  The clone army overwhelms her, piling into a massive black-suited human mountain. Rain pounds the surface.  A glowing white energy begins building from inside the mass. Concrete cracks, rainwater reverses upward, pressure intensifies.  HARIN briefly appears through the glowing gap, sunglasses intact, exhales sharply: “하!!”  Massive spherical energy explosion erupts outward, launching clones across the rooftop. Concrete tears apart, rain forms a temporary vacuum sphere before crashing back down.  Final ultra-wide aerial shot: HARIN standing alone calmly in the destroyed rooftop under heavy rain, coat slowly settling, surrounded by storm and skyscrapers.  Constraints:  - Single rooftop environment only - No blood or gore - No costume changes - Sunglasses never break - No subtitles or text - No background music - Total duration: 15 seconds",
+  "cat_hint": "电影感运镜",
+  "source": "daily-x",
+  "source_url": "https://x.com/iam_mian7/status/2056254716225737051",
+  "author": "@iam_mian7",
+  "model": "",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/ext_tw_video/2056254669375115265/pu/vid/avc1/1280x720/sxZp-jPNnJKUEoIi.mp4?tag=25",
+  "tags": [
+   "动作",
+   "克隆军团",
+   "天台格斗"
+  ],
+  "likes": 262,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "控火转场双人换脸视频替换提示词",
+  "body": "将【视频1】中的前5s的人物替换为【图片1】，第5s开始的人物替换成【图片2】，准确还原参考人物的五官、脸型、发型及外貌特征，保持人物身份统一。严格保留【视频1】的动作、表情、姿态、运镜、构图、场景、光影、特效、转场、时长及音频，不改变任何原有内容。确保人物与视频自然融合，动作连贯，画面稳定，无变形、闪烁或面部漂移。除人物外，所有元素保持不变",
+  "cat_hint": "特效转场",
+  "source": "daily-x",
+  "source_url": "https://x.com/ibigbigbang/status/2136728600355500472",
+  "author": "@ibigbigbang",
+  "model": "可灵",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2136728537608720384/vid/avc1/1080x1920/qr6HhkeGvk_DznpN.mp4?tag=29",
+  "tags": [
+   "转场",
+   "人物替换",
+   "控火术"
+  ],
+  "likes": 176,
+  "lang": "zh",
+  "kind": "video"
+ },
+ {
+  "title": "圣诞雪夜客厅lo-fi动画20秒",
+  "body": "Animate this cozy 4:3 Christmas living room illustration into a serene, calm 20-second lo-fi animated scene keeping the exact hand-inked anime illustration style and deep blue-and-amber palette intact:  - **Camera:** Completely **static, locked-off wide high-angle shot** (zero zoom, zero pan, zero shake). - **Person(s) on the Sofa:** Completely **still, peaceful, and cozy** under the brick-red blanket (keep faces, hair, and likeness frozen in the exact serene pose). - **Snowfall Outside Windows:** Continuous gentle **diagonal snowfall drifting from top-right to bottom-left** outside both panoramic windows—mixing **larger softly blurred foreground snowflakes** passing close to the glass with **smaller distant crisp flakes** across the dark night sky. - **Mug Steam:** A **continuous, delicate wavy column of translucent white steam** gently rising upward from the hot mug(s) on the coffee table and dissolving softly into the dim air. - **TV Screen:** The TV on the left plays a **gentle animated snowy anime scene with subtle soft scene cuts**, emitting calm soft screen light (while painted reflections on the table, rug, and floor stay steady and natural). - **Indoor Lights:** The tiny **Christmas tree lights** and **golden fairy string lights** along the sofa back, TV console, and window frame **twinkle and pulse softly and asynchronously** at relaxed irregular intervals. The **cream floor lamp maintains a steady warm amber glow**. - **Subtle Sky Surprise:** Between **0:04 and 0:08**, a tiny subtle **red silhouette of Santa's sleigh and reindeer** glides smoothly from **left to right high across the upper-right snowy night sky**, disappearing softly past the edge of the window while the town's cottage and skyline lights remain steady. - **Indoor Atmosphere:** A few faint **tiny glowing warm dust particles** drift very slowly through the dimly lit room air. - **Ending & Audio:** Calm, peaceful, cozy lo-fi mood ending with a **gentle slow fade to black** (no abrupt cut). Optional audio: **soft, slow, warm solo instrumental piano music**—no talking, no crackling, no harsh sound effects.",
+  "cat_hint": "动漫短剧",
+  "source": "daily-x",
+  "source_url": "https://x.com/keepgoingAnnie/status/2136496654060818910",
+  "author": "@keepgoingAnnie",
+  "model": "Grok Imagine",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2136496613359292416/vid/avc1/1104x832/5z7dVauMaoUaLzSF.mp4?tag=25",
+  "tags": [
+   "圣诞",
+   "lo-fi",
+   "动画",
+   "雪夜"
+  ],
+  "likes": 5,
+  "lang": "en",
+  "kind": "video"
  }
 ]
