@@ -3421,5 +3421,718 @@
   "likes": 5,
   "lang": "en",
   "kind": "video"
+ },
+ {
+  "title": "Neon Alley Chase",
+  "body": "A hooded runner sprints through a rain-soaked neon alley, low-angle tracking shot, fast pace, reflective puddles, cinematic contrast, 4K",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-seedance2tech",
+  "source_url": "https://seedance2.tech/explore/video/1",
+  "author": "Seedance2.tech",
+  "model": "Seedance 2.0",
+  "img": "https://seedance2.tech/_next/image?url=%2Fprompts-previews%2Fposters%2FP001.jpg&w=3840&q=75",
+  "imgs": [
+   "https://seedance2.tech/_next/image?url=%2Fprompts-previews%2Fposters%2FP001.jpg&w=3840&q=75"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Slow Burn Portrait",
+  "body": "Close-up portrait, slow dolly-in, soft practical lights, subtle breathing motion, shallow depth of field, film grain",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-seedance2tech",
+  "source_url": "https://seedance2.tech/explore/video/2",
+  "author": "Seedance2.tech",
+  "model": "Seedance 2.0",
+  "img": "https://seedance2.tech/_next/image?url=%2Fprompts-previews%2Fposters%2FP002.jpg&w=3840&q=75",
+  "imgs": [
+   "https://seedance2.tech/_next/image?url=%2Fprompts-previews%2Fposters%2FP002.jpg&w=3840&q=75"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Desert Hero Shot",
+  "body": "Lone hero on dune ridge at sunset, wide anamorphic frame, wind trails, dramatic backlight, epic mood",
+  "cat_hint": "电影感运镜",
+  "source": "daily-web-seedance2tech",
+  "source_url": "https://seedance2.tech/explore/video/3",
+  "author": "Seedance2.tech",
+  "model": "Seedance 2.0",
+  "img": "https://seedance2.tech/_next/image?url=%2Fprompts-previews%2Fposters%2FP003.jpg&w=3840&q=75",
+  "imgs": [
+   "https://seedance2.tech/_next/image?url=%2Fprompts-previews%2Fposters%2FP003.jpg&w=3840&q=75"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Giant Maine Coon cat leaping over Rockefeller Center",
+  "body": "A giant Maine Coon cat leaping over Rockefeller Center in NYC at golden hour",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-brainbaby",
+  "source_url": "https://brainbaby.ai/i/bb0giantca",
+  "author": "Brainbaby",
+  "model": "Brainbaby Image Studio",
+  "img": "https://brainbaby.ai/images/prompt-gallery/giant-cat-rockefeller.webp",
+  "imgs": [
+   "https://brainbaby.ai/images/prompt-gallery/giant-cat-rockefeller.webp"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Floating islands with cherry blossoms and waterfalls",
+  "body": "Floating islands with cherry blossoms and waterfalls cascading into clouds",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-brainbaby",
+  "source_url": "https://brainbaby.ai/i/bb0islands",
+  "author": "Brainbaby",
+  "model": "Brainbaby Image Studio",
+  "img": "https://brainbaby.ai/images/prompt-gallery/floating-islands-cherry-blossoms.webp",
+  "imgs": [
+   "https://brainbaby.ai/images/prompt-gallery/floating-islands-cherry-blossoms.webp"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Blue ceramic cup on pale stone in window light",
+  "body": "A blue ceramic cup on pale stone, soft window light, no text or logos.",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-brainbaby",
+  "source_url": "https://brainbaby.ai/i/bb0bluecup",
+  "author": "Brainbaby",
+  "model": "Brainbaby Image Studio",
+  "img": "https://brainbaby.ai/images/examples/studio-blue-cup-20261005.webp",
+  "imgs": [
+   "https://brainbaby.ai/images/examples/studio-blue-cup-20261005.webp"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "早教卡片",
+  "body": "早教卡片：纯白背景中央放置卡通'猫'字，笔画分解为猫咪轮廓，右下角拼音'mao'字号为汉字1/3大小，四角圆角半径5%",
+  "cat_hint": "海报封面",
+  "source": "daily-web-volcengine",
+  "source_url": "https://developer.volcengine.com/articles/7537170222206484499#zaojiao",
+  "author": "火山引擎开发者社区",
+  "model": "即梦 3.0",
+  "img": "https://p6-volc-community-sign.byteimg.com/tos-cn-i-tlddhu82om/92ceebcc832845c2ae679836cac13676~tplv-tlddhu82om-image.image?=&rk3s=8031ce6d&x-expires=1798851616&x-signature=UjSaNx7W9IsZoB5HL3%2F5xnscqJc%3D",
+  "imgs": [
+   "https://p6-volc-community-sign.byteimg.com/tos-cn-i-tlddhu82om/92ceebcc832845c2ae679836cac13676~tplv-tlddhu82om-image.image?=&rk3s=8031ce6d&x-expires=1798851616&x-signature=UjSaNx7W9IsZoB5HL3%2F5xnscqJc%3D"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "操作指南",
+  "body": "操作指南：从上至下排列咖啡豆研磨→萃取→拉花三步骤，每个环节图标配简明文字'15秒研磨''92℃热水''30°倾斜'，使用Futura字体",
+  "cat_hint": "海报封面",
+  "source": "daily-web-volcengine",
+  "source_url": "https://developer.volcengine.com/articles/7537170222206484499#coffee-steps",
+  "author": "火山引擎开发者社区",
+  "model": "即梦 3.0",
+  "img": "https://p6-volc-community-sign.byteimg.com/tos-cn-i-tlddhu82om/d7ff8004bc7b416c9ce01c1ebf9ea439~tplv-tlddhu82om-image.image?=&rk3s=8031ce6d&x-expires=1798851616&x-signature=O474WKTccnO4YTC6LJBsvyiLOtM%3D",
+  "imgs": [
+   "https://p6-volc-community-sign.byteimg.com/tos-cn-i-tlddhu82om/d7ff8004bc7b416c9ce01c1ebf9ea439~tplv-tlddhu82om-image.image?=&rk3s=8031ce6d&x-expires=1798851616&x-signature=O474WKTccnO4YTC6LJBsvyiLOtM%3D"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "横版促销海报",
+  "body": "横版促销海报：浅粉渐变背景，中央悬浮珍珠奶茶杯模型，杯身粗体白字'第二杯半价'，底部标注'4月18-25日限定'，无衬线字体排版，留白区域占画面40%",
+  "cat_hint": "海报封面",
+  "source": "daily-web-volcengine",
+  "source_url": "https://developer.volcengine.com/articles/7537170222206484499#milktea-poster",
+  "author": "火山引擎开发者社区",
+  "model": "即梦 3.0",
+  "img": "https://p6-volc-community-sign.byteimg.com/tos-cn-i-tlddhu82om/74185d657c0042d8906973c674351f3f~tplv-tlddhu82om-image.image?=&rk3s=8031ce6d&x-expires=1798851616&x-signature=Jd%2FyZkfamAPzLAQRQiMTD1fkabw%3D",
+  "imgs": [
+   "https://p6-volc-community-sign.byteimg.com/tos-cn-i-tlddhu82om/74185d657c0042d8906973c674351f3f~tplv-tlddhu82om-image.image?=&rk3s=8031ce6d&x-expires=1798851616&x-signature=Jd%2FyZkfamAPzLAQRQiMTD1fkabw%3D"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "日式动漫胜丼烹饪视频",
+  "body": "Create a 30-second fast-paced cinematic Japanese anime cooking video showing the preparation of authentic katsudon, entirely from the text description below. IMPORTANT: Do not display, recreate, trace, reference, or imitate any storyboard, sketch, reference image, panel, annotation, or source material. Generate only original anime-style animation. STYLE High-quality Japanese anime film style, cinematic summer lighting, ultra-detailed food textures, realistic cooking physics, visible steam and moisture, shallow depth of field, macro close-ups, smooth camera movement, warm Japanese kitchen atmosphere. Fast rhythmic editing with natural match cuts based on movement, shape, texture, and composition. TIMELINE 0–2.5s — Prepare Pork Close-up of hands pounding a thick pork loin with a wooden mallet on a cutting board. The meat gradually flattens and its fibers loosen. Sprinkle salt and pepper evenly. Crisp rhythmic impacts. 2.5–5s — Bread the Pork Quick match cuts: press the pork into flour, dip into beaten egg, then firmly coat with coarse panko breadcrumbs. Show realistic egg dripping and breadcrumbs adhering to the surface. 5–7.5s — Fry Lower the breaded pork into hot golden oil. Intense bubbling surrounds the cutlet as the crust turns golden brown and crispy. Warm cinematic lighting and detailed oil movement. 7.5–9.5s — Slice Place the fried tonkatsu on a wooden board. A sharp knife cuts it into even strips. The crispy crust cracks naturally, revealing juicy white pork with gentle steam escaping. 9.5–12s — Simmer Dashi & Onion Thinly sliced onions gently simmer in amber dashi inside a shallow pan. Small bubbles rise while the onions become translucent. Chopsticks gently move them through the broth. 12–14s — Add Tonkatsu Place the sliced tonkatsu carefully over the simmering onions using chopsticks. The broth begins soaking into the crispy edges while steam rises. 14–16.5s — Pour Egg Slowly pour beaten golden egg over the tonkatsu and onions. The egg spreads naturally through the gaps and begins setting around the hot edges. 16.5–19s — Set the Egg Close-up of the egg gently coagulating over low heat. Edges become soft and golden while the center remains glossy, slightly runny, and trembling. No stirring. 19–21s — Prepare Rice A white ceramic donburi bowl receives a generous mound of steaming Japanese short-grain rice. The rice looks fluffy and slightly glossy. 21–24s — Assemble Carefully slide the egg-and-tonkatsu mixture from the pan onto the rice. The egg settles naturally in a soft wave while dashi lightly absorbs into the rice. 24–26s — Final Close-Up The finished katsudon rests on the counter. Glossy egg slowly settles over the tonkatsu and rice, gently trembling. Slow cinematic push-in. 26–30s — Hero Reveal Present the finished katsudon in a traditional blue-and-white ceramic bowl on a wooden surface. Golden egg covers crispy tonkatsu over glossy rice, topped with fresh mitsuba. Steam rises as the camera slowly arcs around the bowl for a beautiful anime-food-film ending. AUDIO Bright 1980s-inspired Japanese city-pop instrumental, 110–120 BPM, with subtle koto and light chime percussion. Synchronize realistic ASMR cooking sounds: mallet impacts, knife slicing, frying sizzle, bubbling dashi, chopsticks, egg pouring, steam, and a soft ceramic clink. End with one delicate wind-chime tone during the final reveal. NEGATIVE No storyboard, reference image, sketch, panels, borders, numbers, arrows, annotations, subtitles, captions, UI, logos, or text overlays. No unrelated ingredients or dishes. Katsudon only. Keep the food, hands, utensils, lighting, and environment visually consistent throughout.",
+  "cat_hint": "动漫短剧",
+  "source": "daily-web-fluxaipro",
+  "source_url": "https://fluxaipro.art/prompt/meigen-video-2098845134326808734",
+  "author": "Saul Goodman (@Goodmanprotocol)",
+  "model": "Seedance",
+  "img": "https://images.fluxaipro.art/videos/2098845134326808734/0.jpg",
+  "imgs": [
+   "https://images.fluxaipro.art/videos/2098845134326808734/0.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "面包师编辑角色海报",
+  "body": "Create a finished editorial character poster, 9:16, edge-to-edge warm off-white paper. Flat geometric illustration, exaggerated asymmetric proportions, soft airbrushed shading, fine print grain. One adult character built from a few oversized, asymmetric shapes: small head, long capsule limbs, simple mitten hands. One large object is part of the pose and changes the silhouette. Black cut-paper facial features: crescent eyes, minimal mouth. The emotion reads from the whole-body gesture. Palette: off-white #F3F1EB, near-black #10100F, hot pink #F553D2, warm red #F42726, cobalt #293EA1, emerald #13785D. Flat color blocks with crisp edges; soft dark-to-color spray gradients where shapes overlap. Fine stipple grain sits mostly inside the ink areas, barely visible on the paper. One short caption in small bold black uppercase sans-serif, set in an open paper pocket. Not a headline. Caption: \"MAKE IT RISE\" Character & Object: A smiling baker in a cobalt apron with huge pink mitten hands; the oversized object is one long pale dough ribbon stretched above a large emerald bowl. Gesture & Emotion: Both huge pink hands pull the single pale dough strip up and apart so it sags into a deep U over the bowl; warm, patient pride in the craft. Shape Idea: The cream dough becomes the main white form between the hands and the bowl. No extra text, no logos, no outlined cartoon look, no glossy 3D, no realistic skin, no coarse canvas texture, no busy background, no extra limbs.",
+  "cat_hint": "海报封面",
+  "source": "daily-web-fluxaipro",
+  "source_url": "https://fluxaipro.art/prompt/2105644398990266649",
+  "author": "Vigo Zhao (@vigocreativeai)",
+  "model": "",
+  "img": "https://images.fluxaipro.art/tweets/2105644398990266649/0.jpg",
+  "imgs": [
+   "https://images.fluxaipro.art/tweets/2105644398990266649/0.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "A penguin chick wearing a tiny tuxedo",
+  "body": "A penguin wearing a tiny tuxedo to a penguin wedding",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-freewebimage",
+  "source_url": "https://freewebimage.com/gallery#penguin-wedding",
+  "author": "Black Forest Labs (via FreeWebImage)",
+  "model": "FLUX.2-klein-4B",
+  "img": "https://freewebimage.com/gallery/penguin-wedding.jpg",
+  "imgs": [
+   "https://freewebimage.com/gallery/penguin-wedding.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Phone-edge product advertisement with an 'Ultra-strong titanium' headline",
+  "body": "Samsung Galaxy S25 Ultra product advertisement, 'Ultra-strong titanium' headline, 'Shielded in a strong titanium frame, your Galaxy S25 Ultra always stays protected' subtext, close-up of phone edge showing titanium frame, dark gradient background, clean minimalist tech aesthetic, professional product photography",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-freewebimage",
+  "source_url": "https://freewebimage.com/gallery#phone-ad-typography",
+  "author": "Black Forest Labs (via FreeWebImage)",
+  "model": "FLUX.2-klein-9B",
+  "img": "https://freewebimage.com/gallery/phone-ad-typography.webp",
+  "imgs": [
+   "https://freewebimage.com/gallery/phone-ad-typography.webp"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "A misty sunrise farmers market in the Norman countryside",
+  "body": "Un marché alimentaire dans la campagne normande, des marchands vendent divers légumes, fruits. Lever de soleil, temps un peu brumeux",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-freewebimage",
+  "source_url": "https://freewebimage.com/gallery#french-market",
+  "author": "Black Forest Labs (via FreeWebImage)",
+  "model": "FLUX.2-klein-9B",
+  "img": "https://freewebimage.com/gallery/french-market.jpg",
+  "imgs": [
+   "https://freewebimage.com/gallery/french-market.jpg"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Photorealistic scenes",
+  "body": "A photorealistic close-up portrait of an elderly Japanese ceramicist with deep, sun-etched wrinkles and a warm, knowing smile. He is carefully inspecting a freshly glazed tea bowl. The setting is his rustic, sun-drenched workshop. The scene is illuminated by soft, golden hour light streaming through a window, highlighting the fine texture of the clay. Captured with an 85mm portrait lens, resulting in a soft, blurred background (bokeh). The overall mood is serene and masterful. Vertical portrait orientation.",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-nanobananaprompt",
+  "source_url": "https://nanobananaprompt.org/gallery#nano-banana-inspiration-1",
+  "author": "Nano Banana Prompt",
+  "model": "Nano Banana",
+  "img": "https://nanobananaprompt.org/nano-banana-inspiration-1.webp",
+  "imgs": [
+   "https://nanobananaprompt.org/nano-banana-inspiration-1.webp"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Comic",
+  "body": "A single comic book panel in a gritty, noir art style with high-contrast black and white inks. In the foreground, a detective in a trench coat stands under a flickering streetlamp, rain soaking his shoulders. In the background, the neon sign of a desolate bar reflects in a puddle. A caption box at the top reads \"The city was a tough place to keep secrets.\" The lighting is harsh, creating a dramatic, somber mood. Landscape.",
+  "cat_hint": "插画艺术",
+  "source": "daily-web-nanobananaprompt",
+  "source_url": "https://nanobananaprompt.org/gallery#nano-banana-inspiration-6",
+  "author": "Nano Banana Prompt",
+  "model": "Nano Banana",
+  "img": "https://nanobananaprompt.org/nano-banana-inspiration-6.webp",
+  "imgs": [
+   "https://nanobananaprompt.org/nano-banana-inspiration-6.webp"
+  ],
+  "video": "",
+  "tags": [],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "4-Panel Japanese Digital Ad Banner Grid",
+  "body": "{\n  \"type\": \"2x2 grid of Japanese digital advertisement banners\",\n  \"layout\": {\n    \"structure\": \"4 equal quadrants\",\n    \"quadrants\": [\n      {\n        \"position\": \"top-left\",\n        \"theme\": \"Travel\",\n        \"subject\": \"A couple holding hands on a white sand beach, looking out at turquoise ocean water under a bright blue sky.\",\n        \"elements\": [\"red hibiscus flower in bottom left corner\"],\n        \"text_labels\": [\n          \"今年こそ、解き放て。\",\n          \"{argument name=\\\"travel destination\\\" default=\\\"沖縄旅行\\\"}\",\n          \"3日間の癒やし旅\",\n          \"航空券＋ホテル\",\n          \"39,800円〜\",\n          \"絶景、グルメ、体験 ぜんぶ叶う!\"\n        ],\n        \"icons\": {\n          \"count\": 3,\n          \"descriptions\": [\"airplane\", \"hotel building\", \"car\"]\n        }\n      },\n      {\n        \"position\": \"top-right\",\n        \"theme\": \"Skincare\",\n        \"subject\": \"Close-up portrait of a young woman with glowing, dewy skin, eyes closed, gently touching her cheeks.\",\n        \"elements\": [\n          \"soft pink gradient background\",\n          \"dynamic water splash effects\",\n          \"pink cosmetic jar labeled '{argument name=\\\"skincare product name\\\" default=\\\"LUMIÈRE\\\"} Brightening Gel'\"\n        ],\n        \"text_labels\": [\n          \"毛穴・くすみ卒業！\",\n          \"透明感あふれる\",\n          \"水光肌へ\",\n          \"新感覚スキンケア\",\n          \"初回限定 78%OFF\",\n          \"{argument name=\\\"discount price\\\" default=\\\"1,980円\\\"}\"\n        ],\n        \"badges\": {\n          \"count\": 3,\n          \"style\": \"gold circular\",\n          \"labels\": [\"毛穴ケア\", \"高保湿\", \"ハリ・ツヤ\"]\n        }\n      },\n      {\n        \"position\": \"bottom-left\",\n        \"theme\": \"Gourmet Food\",\n        \"subject\": \"Thick, sliced, medium-rare steak sizzling on a dark grill plate.\",\n        \"elements\": [\n          \"garlic chips\",\n          \"rosemary sprig\",\n          \"dark background with smoke and glowing embers\"\n        ],\n        \"text_labels\": [\n          \"とろける旨さ！\",\n          \"{argument name=\\\"food item\\\" default=\\\"黒毛和牛\\\"}\",\n          \"贅沢ステーキ\",\n          \"期間限定\",\n          \"特別価格\",\n          \"通常価格 8,980円\",\n          \"4,980円\"\n        ],\n        \"badges\": {\n          \"count\": 1,\n          \"style\": \"red circular\",\n          \"labels\": [\"A4 A5等級\"]\n        }\n      },\n      {\n        \"position\": \"bottom-right\",\n        \"theme\": \"Online Education\",\n        \"subject\": \"Young man in a blue shirt studying at a desk, writing in a notebook next to an open laptop.\",\n        \"elements\": [\"bright indoor lighting\", \"desk environment\"],\n        \"text_labels\": [\n          \"スキマ時間で\",\n          \"{argument name=\\\"education goal\\\" default=\\\"最短合格！\\\"}\",\n          \"オンライン資格講座\",\n          \"スマホで完結\",\n          \"効率学習で差がつく！\",\n          \"今だけ！ 受講料 20%OFF\"\n        ],\n        \"badges\": {\n          \"count\": 1,\n          \"style\": \"blue circular\",\n          \"labels\": [\"受講者数 10万人 突破！\"]\n        },\n        \"icons\": {\n          \"count\": 2,\n          \"descriptions\": [\"smartphone\", \"open book\"]\n        }\n      }\n    ]\n  }\n}",
+  "cat_hint": "social-media",
+  "source": "daily-github",
+  "source_url": "https://x.com/makaneko_AI/status/2045764016858087720",
+  "author": "@まかねこ| AI×仮想通貨",
+  "model": "GPT Image",
+  "img": "https://cdn.gptimagehub.com/prompts/d330b451aa6900ae4a781c7f.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "jqy-yo/awesome-gpt-image-2-prompts",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "Cinematic Chicken Momos Ad Poster",
+  "body": "A hyper-realistic cinematic street-food advertisement poster for {argument name=\"brand name\" default=\"Licious\"} frozen {argument name=\"product name\" default=\"Chicken Momos\"}, shot in a dark premium studio with dramatic moody lighting, deep navy-black background, glossy black tabletop, and high contrast commercial food photography styling. The composition is a square social-media ad layout with oversized bold condensed white sans-serif headline text on the left reading {argument name=\"headline text\" default=\"PERFECTLY MADE.\"} stacked across two lines, and a smaller white subheadline beneath it reading {argument name=\"tagline text\" default=\"PRECISION IN EVERY BITE.\"}. Along the far left edge, add thin vertical small caps text reading “FRESH • CLEAN • CONTROLLED”. Across the upper-right background, repeat the phrase “CUT / STEAM / SERVE / REPEAT” in a subtle dark gray pattern, and faintly repeat “CUT / STEAM / SERVE / REPEAT” again near the bottom-left floor area as perspective text. Feature exactly 6 momos total: 5 intact steamed chicken momos floating and arranged dynamically across the center and right side, and 1 split-open momo in the center revealing juicy orange-brown chicken filling with herbs, with a glossy red-orange sauce droplet dripping downward from the opened dumpling. Scatter small chili flakes, herb bits, and seasoning particles suspended in the air around the momos for explosive motion. Place exactly 3 retail product boxes on the right side, staggered in depth, black packaging with the {argument name=\"brand name\" default=\"Licious\"} logo and red product title “CHICKEN MOMOS,” including food photography of the dumplings on the box front. At the bottom right foreground, place 1 small black bowl filled with bright red dipping sauce. Add a thin footer line of small white text across the bottom reading “CHICKEN MOMOS • FRESHLY PREPARED • 2026 EDITION” and place “licious.com” in the lower-right corner. Use premium ad design, ultra-detailed food texture, glossy highlights on the dumplings, subtle steam sheen, crisp typography, shallow depth of field, and a polished high-end commercial campaign aesthetic.",
+  "cat_hint": "product-ecommerce",
+  "source": "daily-github",
+  "source_url": "https://x.com/Diplomeme/status/2048060325925470358",
+  "author": "@ᴍᴜʀᴘʜʏ",
+  "model": "GPT Image",
+  "img": "https://cdn.gptimagehub.com/prompts/0fa56299c3d1025d2ec06bfb.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "jqy-yo/awesome-gpt-image-2-prompts",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "水彩野餐静物",
+  "body": "帮我生成图片：艺术水彩画法，大片白色小雏菊花丛，有一组复古音响装置，复古相机、堆叠的书籍、黑底白点花盆里的绿植、黑胶唱片机、水果盘、水壶，还有一个盒子装着橙色郁金香，有点异国风情，复古艺术气感觉，配色优雅，活泼",
+  "cat_hint": "narrative_scene",
+  "source": "daily-github",
+  "source_url": "https://github.com/xigua222/prompt-gallery/blob/HEAD/projectnext/prompts.json#00026",
+  "author": "xigua222",
+  "model": "Seed",
+  "img": "https://raw.githubusercontent.com/xigua222/prompt-gallery/HEAD/public/images/00026.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "xigua222/prompt-gallery",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "小猫追蝴蝶国风插画",
+  "body": "grass with a white cute cat, chasing a butterfly, It is in the style of traditional Chinese landscape painting, with dark cyan and purple colors, light gray, green leaves, a cat's eye view, rich details, high-definition images, and a flat composition.The overall color tone is soft and elegant, featuring exquisite lines and clear texture,",
+  "cat_hint": "oriental_aesthetics",
+  "source": "daily-github",
+  "source_url": "https://github.com/xigua222/prompt-gallery/blob/HEAD/projectnext/prompts.json#00043",
+  "author": "xigua222",
+  "model": "Qwen-Image",
+  "img": "https://raw.githubusercontent.com/xigua222/prompt-gallery/HEAD/public/images/00043.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "xigua222/prompt-gallery",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "洞石台面与晨光树影",
+  "body": "Keep the product exactly as it is, including its shape, label and colors. Place it on a raw-cut beige travertine block with a few dried botanical stems beside it. Soft morning window light casts dappled leaf shadows across the scene. Warm, organic mood, shallow depth of field, editorial lifestyle photo.",
+  "cat_hint": "产品电商",
+  "source": "daily-github",
+  "source_url": "https://github.com/lygerone/awesome-nano-banana-prompts#lifestyle-travertine-stone",
+  "author": "YepShot",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/lygerone/awesome-nano-banana-prompts/main/images/lifestyle-travertine-stone-after.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "lygerone/awesome-nano-banana-prompts",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "大理石台面与水珠",
+  "body": "Keep the product unchanged. Place it on a polished white Carrara marble bathroom vanity with fine water droplets on the surface. Soft light through a frosted window, a blurred luxury spa bathroom in the background. Fresh, clean skincare advertising look with crisp focus on the product.",
+  "cat_hint": "产品电商",
+  "source": "daily-github",
+  "source_url": "https://github.com/lygerone/awesome-nano-banana-prompts#lifestyle-marble-bathroom-dew",
+  "author": "YepShot",
+  "model": "Nano Banana",
+  "img": "https://raw.githubusercontent.com/lygerone/awesome-nano-banana-prompts/main/images/lifestyle-marble-bathroom-dew-after.webp",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "lygerone/awesome-nano-banana-prompts",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "空中动作大场面",
+  "body": "30-second cinematic aerial action spectacle, breathtaking high-budget feature film, ultra-dynamic editing, fluid aerial choreography, premium cinematic visuals, seamless kinetic camera movement, aggressive speed ramps, rapid match cuts, whip pans, rotating camera moves, dramatic perspective shifts, cinematic lens distortion, volumetric storm clouds, ocean spray, glowing tracer lights, smoke trails, sparks, flying debris, colossal scale, emotionally epic, no dialogue.\n\n0–5s\nDark storm clouds gather above a vast open ocean.\nA colossal armored battleship cuts through enormous waves.\nFar above, a lone high-performance fighter aircraft emerges from the clouds.\nExtreme close-ups.\nPilot visor.\nHands on the controls.\nJet intake vibrating.\nRadar display glowing.\nThe camera alternates between immense aerial vistas and intimate cockpit shots.\nComplete silence.\n\n5–10s\nThe fighter rolls onto its wing and dives toward the ocean.\nThe camera races only meters from the aircraft before instantly switching to first-person cockpit views, impossible wing-mounted perspectives, sweeping aerial fly-bys and dramatic low-angle shots skimming above the waves.\nThe ship rapidly grows larger.\nThe engines reach full power.\n\n10–15s\nA breathtaking aerial montage.\nThe fighter slices between towering smoke columns and dense clouds.\nBright streams of tracer light streak across the sky.\nThe aircraft performs impossible barrel rolls, high-G turns and vertical climbs while the camera continuously rotates around the fuselage.\nSpeed ramps amplify every maneuver.\n\n15–20s\nThe fighter skims just above the ocean surface.\nTowering walls of spray rise behind it.\nIt climbs sharply over the battleship's deck in one uninterrupted shot.\nThe camera dives beneath the aircraft, then whips upward through drifting smoke, sparks and sunlight breaking through the storm.\nEverything feels impossibly fast.\n\n20–25s\nThe sequence reaches maximum intensity.\nThe aircraft circles the massive vessel at incredible speed.\nTowering water plumes erupt around the ship.\nClouds swirl overhead.\nThe camera jumps between ultra-wide aerial compositions, intimate cockpit close-ups, spinning chase shots, dramatic slow-motion fly-bys and impossible orbiting movements around both aircraft and ship.\nEvery cut increases the spectacle.\n\n25–30s\nEverything suddenly slows.\nThe fighter climbs vertically through the storm clouds into brilliant sunlight.\nFar below, the gigantic battleship disappears beneath drifting mist and shimmering ocean reflections.\nThe camera pulls rapidly upward into an immense aerial shot revealing endless sky and sea stretching to the horizon.\n\nHard cut to black.\n\nSound design: soaring cinematic orchestra, thunderous percussion, deep brass, roaring jet engines, rushing wind, ocean waves crashing against steel, atmospheric echoes, powerful fly-by whooshes, subtle sonic booms, cinematic bass swells, brief silence before the final climb, overwhelming orchestral finale.40:T12c8,Use",
+  "cat_hint": "动作与格斗",
+  "source": "daily-github",
+  "source_url": "https://x.com/artedeingenio/status/2083573043322814869",
+  "author": "@Artedeingenio",
+  "model": "Seedance",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2083572782818840576/img/3ipYEFZJ_EOksDdw.jpg",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2083572782818840576/vid/avc1/640x360/t0BbwIE6NDYX3GjV.mp4",
+  "tags": [
+   "apimodels/awesome-seedance2.5-prompts",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "十八张参考素材拼出的赛博武侠预告",
+  "body": "基础设定：一段25S史诗赛博武侠风格的美剧的预告片。\n角色/场景/道具设定：\n黑衣女子，夜刃：image1，武器为短刀。\n听渊：image2，武器为长剑。\n西部猫：image3\n闪电丧尸机器人：image4\n青衣射箭女：image5\n红衣女，南宫无双：image6，image18 ，南宫无双的手下 image7。\n巨型沙虫：image8，高度有几十米，上百米。\n粉短发女：image9，image 17\n秦昭宁：image10，全身形象image11，武器image12。\n楚霸王：image13。\n北境的丧尸机器人：image14\n酒吧内部：Image 15\n沙漠场景：image 16\n视觉基调： 好莱坞史诗奇幻美剧与末世废土大片融合质感，整体参考美剧史诗大片的沉重史诗感与美国大片预告片的强视觉冲击。画面具有粗粝胶片颗粒感、。世界观呈现中式武侠、古代战争、赛博北境、沙漠废土，巨型怪物并存的混合异世界。整体质感荒凉、危险、宏大、硬核，带有强烈的末世生存感和宿命感。\n光影色调： 用高反差电影光影，强逆光、侧逆光和局部冷光结合。沙漠酒馆线以昏黄油灯、破窗夕阳、琥珀色沙尘光为主，暗部压深，人物轮廓被暖光勾出。北境雪山线以冷白、铁青、蓝灰色为主，暴雪漫反射形成冰冷压迫感。整体调色保持青橙对撞，高光偏琥珀与焦土黄，阴影偏铁青与褪色蓝灰。\n摄影机参数与运镜基调： 采用电影级全画幅数字摄影机质感，ARRI Alexa 65 / RED V-Raptor 级别画面，16:9 横版画幅，24fps 主体电影帧率，部分动作镜头使用 60fps / 120fps 升格慢动作。镜头语言以 24mm、35mm、50mm 电影定焦为主，人物压迫感使用 35mm 近景手持跟拍，史诗大场面使用 24mm 广角低角度仰拍与航拍大全景，人物情绪特写使用 50mm 浅景深镜头。景深控制明显，背景虚化自然，焦点在人物眼神、武器、箭矢、飞针、机械电弧之间快速切换。\n其他设定：动作凌厉。画面强烈的视觉冲击。画面带有强烈的冲击力和打击感。整个画面有节奏感和电影感，仅生成环境的音效，不要配背景音乐。真人写实史诗电影风格。画面禁止出现任何字幕和任何白色的字体；画面出现文字，采用透明字体。完全真人实拍质感。\n画面内容：\n0-4秒：画面建立在一间沙漠废土酒馆内部。中景环绕运镜，听渊、夜刃、西部猫被一圈敌人围住，敌人中混杂着赛博改造打手和闪电丧尸机器人带来的机械手下。听渊穿青衣，单手持长剑，剑尖微微下垂，眼神冷静但紧绷；夜刃黑衣站在阴影中，手持短刃半出鞘，脸上没有表情；西部猫站在桌面上，牛仔帽压低，爪子慢慢摸向腰间武器。。\n4-8秒：硬切北境雪地。画面骤然变冷，风雪呼啸。秦昭宁从厚厚积雪中猛然睁眼苏醒，面部特写，睫毛和发丝结着冰霜，脸上带着伤口和血迹。远处暴雪深处，隐约出现数双红色眼睛，忽明忽暗，像有什么东西在雪雾中盯着她。音效只保留风暴声和低沉丧尸嘶吼。突然，几个塞外丧尸从雪地里破雪而出，身上挂着残破甲片，动作僵硬却极快，挥舞弯刀冲向秦昭宁。镜头采用手持近距离跟拍，雪粒猛烈撞击镜头，压迫感极强。\n8-11秒：硬切回沙漠酒馆内部。，一支箭从二层廊台方向破空射下，带着尖锐风声击中闪电丧尸机器人的胸口装甲，电光爆裂，火星四溅。整个酒馆短暂陷入半秒静止。听渊、夜刃、西部猫和敌人同时抬头看向楼上。镜头快速上摇，二层青衣射箭女出现，长弓拉满，。她不说话，只是冷静地瞄准第二个目标。镜头强调箭矢、弓弦、她的眼神和楼下众人的震惊反应。\n11-16秒：硬切北境场景，紧接秦昭宁被围攻。秦昭宁从雪地中翻身而起，抓起红缨长枪，低角度镜头捕捉枪尖划破积雪的瞬间。几个塞外丧尸扑到她面前，她挥动长枪横扫，枪杆带着沉重破风声击碎丧尸兵器，枪尖刺穿冰雪与残甲。动作干净、狠、带有古代女将军的力量感。危机仍未解除，更多塞外丧尸和半机械化丧尸机器人从风雪中冲来。就在秦昭宁被逼退半步时，远处传来战马嘶鸣。风雪深处，楚霸王骑着黑马冲出，巨型武器拖出一道雪雾。他从秦昭宁身侧掠过，低角度跟拍马蹄踏碎冰层，随后巨刃横扫，多个丧尸机器人被直接劈飞，机械零件、冰屑和黑血同时炸开。秦昭宁回头看向他，脸上第一次出现震惊表情，像是无法判断这个突然出现的人究竟是救兵还是更大的怪物。\n16-20秒：硬切沙漠天空，南宫无双站在飞船甲板前端，红衣金纹在狂风中翻动，姿态极稳，像整个沙漠都在她脚下。她缓缓抬手，周围无数金属碎片、飞针、断裂兵器和机械零件悬浮起来，形成一个危险的金属环。镜头环绕她半圈，突出她冷静、华丽、强势的压迫感。远处沙海开始下陷，巨型沙虫从地下缓缓升起，没有完全露出全貌，只显现出巨大背脊、鳞片和吞噬沙丘的阴影。沙虫低下头，像在向南宫无双臣服。飞船下方，她的巨人手下站在沙漠中，仰望她和沙虫，脸上是近乎膜拜表情。画面安静但极度危险。\n20-25秒：硬切高速沙漠车内视角。粉色短发女子驾驶一辆越野车的车内画面，粉色短发女子单手握方向盘，另一只手猛地拉动档杆，车身贴着沙丘猛烈抖动，几乎要翻车。听渊表情紧张，夜刃依旧冷静，但手已经按住车门边缘。粉色短发女子回头看她们一眼，带着不合时宜的轻松和疯劲，用中文大声说：“坐稳了，侠女，这车没有刹车！” 越野车猛然加速，非常猛的惯性，后座的听渊和夜刃往后座猛的后躺。切换车外航拍视角，越野车快速行驶在沙漠中。54:T29b2,全局摄影与风格指导： 高质量、惊悚的真人电影级恐怖风格。宽高比为 1:1 正方形。灯光营造出一种压抑、令人产生幽闭恐惧的混合氛围，交织着闪烁的中性白色 LED 灯与刺眼、脉冲式的琥珀色及血红色应急频闪灯，极力凸显深夜地铁站环境中的恐惧与孤立感。视觉美学优先考虑深邃、漆黑的阴影，以及银色金属装置和浅中性灰色瓷砖墙上高对比度的湿润反光。摄影完全避免停滞、重复的背部跟拍，而是采用高度动态、充满动感的手法，不断改变速度、屏幕方向和摄像机位置，以营造一种不可预测、令人恐惧的动作起伏感。快速移动时的物理运动模糊、大气雾感以及极具冲击力的照片级逼真水体物理效果至关重要。主角是 @image1（一位金发女性）。在所有镜头中，请保持完全相同的人物和发型，不可有任何偏差。\n场景 1 (Scene 1)： 高角度对角线俯视全景，捕捉地下灾难瞬间爆发的庞大规模。一股巨大、骇人的浑浊洪水——夹杂着翻滚的黑色泥浆、看不见的碎片和白色泡沫——从左后方的地铁站台猛烈喷涌而出，将车站的死寂瞬间粉碎。在画面的中左侧，@image1 立即做出反应，带着绝对的、双眼圆睁的绝望，向远处最右侧漆黑的应急竖井全速狂奔。该镜头在一个极具不祥预兆的混乱画面中，瞬间确立了压倒性的环境威胁、主角的脆弱性以及唯一一条极其危险的逃生路线。\n场景 2 (Scene 2)： 沿着 @image1 平行移动的低角度对角线跟拍，捕捉她以极高速度、惊恐万分地冲向一排金属闸机。她没有盲目地用身体撞击障碍物；相反，完全凭借肾上腺素的爆发，她将脚重重地踩在湿滑的瓷砖上猛力蹬起，完成了一个极其拼命的、全身越过闸机的腾空动作。摄像机在起跳至跳跃最高点的过程中运用了短暂而高度风格化的慢动作效果，在闪烁的红色应急灯背景下清晰地定格了她悬空的姿态。就在她即将落地的前一瞬，画面猛然恢复实时速度，极大地强调了她落地时那沉重、震颤的物理冲击力。就在她双脚触地的瞬间，身后汹涌的浑浊洪水彻底吞噬了闸机，狂暴地扭曲并折断了沉重的金属。\n场景 3 (Scene 3)： 极具威胁感地贴近地面的低角度固定镜头，直指一扇沉重、正在快速下降的钢制防水卷帘门。@image1 从惊慌失措的狂奔完美过渡为在被水淹没的地板上进行低姿态、摩擦式的滑铲，拼命将自己推过迅速缩小的缝隙。就在她的脚尖掠过门槛的绝对瞬间，巨大的钢制卷帘门带着毁灭性的最终冲击力猛砸在混凝土地面上，暂时将恐怖封锁在了门后。\n场景 4 (Scene 4)： 短促的近乎头顶上方的跟拍。车站的结构完整性全面崩溃。混凝土地板在她的脚后跟后方仅几英寸处不断碎裂、塌陷，坠入黑暗咆哮的深渊。@image1 突然改变轨迹，从画面的左下角转向右上角，极其惊险地斜向跃至一块暂时稳定的残存地板上。她刚刚蹬地的那个位置立刻崩塌，被黑暗无情吞没。\n场景 5 (Scene 5)： 一块巨大、沉重的天花板指示牌从其加固支架上撕裂，斜向砸向地面，眼看就要将她压碎并彻底封死通道。在完全没有减速或打破狂奔节奏的情况下，@image1 在即将遭受致命撞击的前一刻完成了一个极其利落的 90 度急转，将全身抛入一条狭窄、令人窒息的侧面维修通道。摄像机在她穿过镜头的瞬间执行了一个暴烈的快速甩镜头（whip-pan），极具侵略性地强调了方向的突变以及这条黑暗新隧道的强烈幽闭恐惧感。几分之一秒后，巨大的指示牌在她身后重重砸在地上，将主通道彻底埋葬在黑暗和浓重的灰尘之中。\n场景 6 (Scene 6)： 涵盖垂直应急竖井整个底部的低角度固定全景。就在 @image1 抵达生锈爬梯的瞬间，她刚才避开的那扇钢制卷帘门在极度反常的巨大水压下发生扭曲并向外炸裂。一堵巨大的浑浊水墙，夹杂着咆哮的白色水花和毁灭性的力量，疯狂涌入这个狭窄的维修空间。她拒绝放弃，利用最后一步冲刺的惯性，将自己猛地抛向生锈的金属横档。洪水猛烈地撞击她下方的墙壁，翻滚的水面极度危险地逼近她的脚部，仿佛一个活着、挣扎着的怪物，企图将她拖入深渊。\n场景 7 (Scene 7)： 极高角度俯拍，从上方出口处垂直向下俯视深邃、黑暗的应急竖井。@image1 保持着疯狂向上的势头，以极其消耗体力的极速攀爬着垂直爬梯。摄像机随着她的进度快速向上后退，而下方黑暗中反常且快速上涨的水位正狂暴地追赶着她，在骇人的巨浪中吞没了一根又一根横档。她终于够到了上方唯一一个敞开的矩形维修舱口，拼命用双手死死抓住湿滑的混凝土边缘。镜头在她头部和肩膀破水而出、突破地表的那一确切瞬间切断。\n场景 8 (Scene 8)： 深夜里一条荒凉、被雨水打湿的柏油路的低角度广角镜头。这里的灯光与地下的环境形成强烈对比，清晰地分离了背光的明亮白色雨滴与头顶路灯散发的温暖却病态的光晕。@image1 带着绝望的惯性从那个矩形维修舱口猛冲而出，将身体狠狠地摔在湿滑的路面上。她立即连滚带爬地站起来，头也不回地冲进倾盆大雨中，保持着极度惊恐的逃生姿态。就在这千钧一发之际，一道高压、巨大的黑色水柱从她身后的同一个舱口垂直喷发，在夜空下的道路上猛烈爆炸成巨大的、反常的白色水雾间歇泉。她迅速跑出画面，向着黑暗、多雨的阴影处斜向狂奔。\n场景 9 (Scene 9)： 缓慢的跟拍全景。@image1 在一条废弃、昏暗的城市小巷中气喘吁吁地狂奔，倾盆大雨将她浑身湿透。她终于放慢了脚步，重重地靠在一堵潮湿、斑驳的砖墙上，大口喘息着，似乎以为自己已经逃脱了那场地下的噩梦。突然，她脚边深深的水坑开始剧烈震动，泛起一种极其反常频率的涟漪。一个巨大且令人窒息的阴影笼罩了整条小巷。摄像机充满恐惧地、缓慢地向上倾斜，揭示出从舱口喷发出的巨大水柱并没有落回地面——它在半空中凝聚并冻结，完全违背了地心引力。这团庞大的液体开始缓慢地扭曲、拉伸、变形，最终化作一个参差不齐、没有面孔的人形怪物，数百英尺高地耸立在城市天际线之上。这个实体缓慢地低下它巨大的、水构成的头颅，将其不可见、充满恶意的目光直接锁定在瘫痪、极度恐惧的 @image1 身上，随后缓缓举起一只巨大的手，企图将整个街区碾成粉末。\n音效与对话 (AUDIO \\u0026 DIALOGUE)：\n全局音频指导： 音频环境的基调是一段快速、极具攻击性的电影级打击乐配乐，它随着局势的不断恶化而无情地增强。声音设计刻意将特定、具有强烈冲击力的音效推至混音的最前台，在关键动作（落地、撞击、汹涌的洪水）发生时大幅压过音乐，以极大地提升主角那种发自肺腑的恐慌、震惊与孤立感。\n场景 1 音效 (Scene 1 SFX)： 远处传来金属结构因受力而发出的不祥呻吟声，紧接着是震耳欲聋、爆炸般的轰鸣——巨大的主水管破裂，混凝土在巨大的压力下猛烈碎裂。\n场景 2 音效 (Scene 2 SFX)： 湿鞋在光滑瓷砖上打滑时发出的急促、疯狂的吱吱声。在短暂的慢动作跨越期间，音频音量极具侵略性地骤降，只剩下 @image1 沉重、沉闷且充满恐惧的心跳声。落地时，一声极其清脆、震荡的沉闷“砰”声回荡开来，紧接着是金属闸机被汹涌的洪水连根拔起时发出的极其暴烈、撕裂般的金属尖啸。\n场景 3 音效 (Scene 3 SFX)： 身体在潮湿、布满沙砾的地板上滑行时发出的刺耳、令人痛苦的金属摩擦声。该场景结束于一声极其可怖、震耳欲聋的回声巨响（SLAM）——沉重的钢制卷帘门砸向地面，引发了一阵震动低频的深沉轰鸣。\n场景 4 音效 (Scene 4 SFX)： 持续、深沉、灾难性的隆隆声震动着整个声场。厚重的混凝土像脆弱的骨头一样断裂并发出的清脆断裂声，随后是它们坠入似乎无底深渊的声响。\n场景 5 音效 (Scene 5 SFX)： 天花板上固定金属螺栓断裂时发出的高频尖啸声。指示牌砸在地板上引发了一阵仿佛能震碎骨头的巨大撞击声（CRASH），彻底主导了混音，并粗暴地切断了她身后回荡的车站环境音，取而代之的瞬间是狭窄维修通道里那种紧绷、死寂且令人幽闭恐惧的声学环境。\n场景 6 音效 (Scene 6 SFX)： 加固卷帘门发生灾难性失效时发出的一声突兀、爆炸性的轰鸣（BOOM）。高压水流涌入狭小封闭空间时那种震耳欲聋、汹涌澎湃的轰隆声，被严重扭曲，听起来几乎像是某种巨大野兽从喉咙深处发出的咆哮。她的手脚拼命抓住金属梯子横档时发出的尖锐、疯狂的铿锵声。\n场景 7 音效 (Scene 7 SFX)： 回荡着的急促呼吸声和 @image1 因体力透支而发出的疯狂、恐慌的喘息声。不断上涨的洪水在混凝土竖井向上回荡时产生的极其恐怖的极速奔涌声，每一秒钟都在以指数级变得更响亮、更具压迫感，仿佛要淹没所有其他的物理声音。\n场景 8 音效 (Scene 8 SFX)： 倾盆大雨重重砸在坚硬柏油路面上发出的沉重打击声。主角猛烈、绝望地吸入新鲜空气的声音，紧接着是湿润路面上疯狂、水花四溅的脚步声。一次突然的、雷鸣般的喷发——一声低频的深沉轰鸣，伴随着高压水柱猛烈喷射进寒冷夜空时的狂暴嘶嘶声。\n场景 9 音效 (Scene 9 SFX)： 混乱、富有驱动力的打击乐配乐缓慢而充满不祥预兆地完全淡出，只剩下大雨的孤立声响和 @image1 靠在砖墙上那断断续续、充满恐惧的喘息声。环境雨声开始极其反常地扭曲，变形并降调成一种低沉、震动且令人毛骨悚然的嗡嗡声。整个场景结束于一声震耳欲聋、扭曲现实的电影级重低音下潜——这种声音如此低沉、不自然且充满压迫感，暗示着某种极其庞大、不可名状的邪恶降临——",
+  "cat_hint": "参考素材与一致性",
+  "source": "daily-github",
+  "source_url": "https://x.com/tanluai/status/2083384465611800985",
+  "author": "@TanLuAI",
+  "model": "Seedance",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2083333256024571904/img/Fl3JGscHEwSZzpet.jpg",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2083333256024571904/vid/avc1/640x360/O-nTAJbA1pB27Xg_.mp4",
+  "tags": [
+   "apimodels/awesome-seedance2.5-prompts",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "zh",
+  "kind": "video"
+ },
+ {
+  "title": "Floating Desert Museum Cinematic Film",
+  "body": "Cinematic and premium. A golden desert at dawn. A minimalist white art-museum building floats above the dunes, with delicate stone texture and soft reflections on its surface. Sunlight passes through windblown sand to form volumetric rays, and distant dunes have clear layers. The shot begins with an ultra-wide desert panorama and slowly pushes forward through drifting sand into the floating building. Inside are suspended sculptures, translucent silk installations, and a character wearing a white robe, with the fabric moving naturally in the wind. The camera performs a smooth orbit around the character. At the end, the building walls slowly open, revealing a huge sunrise and a silent desert horizon.",
+  "cat_hint": "影视",
+  "source": "daily-github",
+  "source_url": "https://github.com/kinovi-ai/awesome-seedance-2-5-prompts#no-7-floating-desert-museum-cinematic-film",
+  "author": "kinovi.ai",
+  "model": "Seedance",
+  "img": "https://raw.githubusercontent.com/kinovi-ai/awesome-seedance-2-5-prompts/HEAD/images/07-floating-desert-museum-cinematic-film.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "kinovi-ai/awesome-seedance-2-5-prompts",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Mechanical Flower Bloom Brand Film",
+  "body": "Theme: \"Mechanical Flower Bloom\". Highlight the video-generation model's strengths in lighting, art detail, realism, camera movement, and cinematic character. The overall style is a high-end technology brand advertisement with strong visual impact. Use a one-shot macro push-in: begin with a metal flower bud in darkness, gradually enter the precision mechanical structure inside the petals, and end with the mechanical flower fully blooming as light spreads outward in a climactic frame. Require realistic physical lighting, refined metal and glass materials, delicate mechanical motion, stable composition, cinematic color grading, and no text.",
+  "cat_hint": "影视",
+  "source": "daily-github",
+  "source_url": "https://github.com/kinovi-ai/awesome-seedance-2-5-prompts#no-11-mechanical-flower-bloom-brand-film",
+  "author": "kinovi.ai",
+  "model": "Seedance",
+  "img": "https://raw.githubusercontent.com/kinovi-ai/awesome-seedance-2-5-prompts/HEAD/images/11-mechanical-flower-bloom-brand-film.jpg",
+  "imgs": [],
+  "video": "",
+  "tags": [
+   "kinovi-ai/awesome-seedance-2-5-prompts",
+   "MIT"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "A solitary traveler sails aboard a tiny paper boat, crossing a vast fantasy…",
+  "body": "A solitary traveler sails aboard a tiny paper boat, crossing a vast fantasy ocean made entirely of layered paper and intricate papercut art. As the boat continues forward, the surrounding world constantly transforms: rolling sculpted-paper waves gradually rise into towering mountain peaks, enormous paper whales leap from the sea, and distant floating islands hidden within layers of mist slowly unfold into view.\n\nThe traveler keeps sailing toward the edge of the ocean, passing through seas of clouds, shifting light, and immense dreamlike landscapes. Eventually, the small paper boat heads toward a gigantic vermilion sun on the horizon, arriving in an Eastern fantasy world illuminated by the first light of dawn.\n\nVisual Style: Japanese ukiyo-e × layered paper-cut art × Eastern fantasy scroll painting. Deep indigo sculpted-paper oceans, a monumental vermilion sun, warm ivory layered-paper textures, handcrafted papercut details, and dimensional paper structures. Emphasize the dramatic contrast in scale between the tiny lone traveler and the vast natural world, creating the feeling of an Eastern fantasy pop-up storybook slowly unfolding into life.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/renoiseai/status/2095140976541184324",
+  "author": "@renoiseai",
+  "model": "Seedance",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2095140293914120192/img/Bots6u1fmUe7L-GN.jpg",
+  "imgs": [],
+  "video": "https://talented-lioness-5423.edgespark.app/api/public/media/seedance/videos/2095140976541184324.mp4",
+  "tags": [
+   "renoise-ai/awesome-seedance-prompts",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "Create a cinematic, highly realistic vertical travel-poster style video…",
+  "body": "Create a cinematic, highly realistic vertical travel-poster style video celebrating San Diego, California, designed to feel like a premium tourism campaign mixed with a classic vintage travel film.\n\nOPENING SHOT:\nStart with a breathtaking cinematic aerial view of San Diego from high above the coastline during warm golden hour. The camera slowly glides forward over the deep blue Pacific Ocean toward the city, revealing the beautiful coastline, sandy beaches, palm trees, harbor, marina, boats, and the recognizable downtown skyline in the distance. The ocean should have realistic waves and shimmering sunlight reflections.\n\nCITY TRANSITION:\nSmoothly transition from the coastline into an elevated panoramic view of downtown San Diego. Showcase modern skyscrapers, waterfront buildings, bridges, streets, palm-lined roads, and the busy but elegant atmosphere of the city. Use a slow cinematic camera movement with subtle parallax between the foreground, middle ground, and distant skyline.\n\nLANDMARK & CULTURE SHOTS:\nMove through a beautiful visual sequence featuring San Diego's iconic coastal lifestyle, historic architecture, palm trees, harbor boats, beach boardwalks, surfers, outdoor cafés, and relaxed California atmosphere. Include recognizable elements of the city without making any single landmark dominate the entire composition.\n\nSUNSET SEQUENCE:\nTransition into a spectacular San Diego sunset. The sky gradually changes from warm orange and golden yellow to pink, purple, and deep blue. The sun reflects beautifully across the ocean and harbor while the city skyline becomes softly silhouetted. Add subtle lens flare, realistic atmospheric haze, and cinematic depth.\n\nNIGHT TRANSITION:\nAs daylight fades, smoothly transition into blue hour and then nighttime. Downtown buildings begin to glow with warm window lights, streetlights illuminate the roads, boats move through the harbor, and reflections of the city lights shimmer naturally across the water. The camera slowly pulls back to reveal the entire illuminated coastline and skyline.\n\nTYPOGRAPHY & POSTER DESIGN:\nThroughout the sequence, incorporate elegant vintage travel-poster typography. Display “SAN DIEGO” prominently near the top of the composition in large sophisticated uppercase lettering. Add a subtle secondary line such as “CALIFORNIA” beneath it. The typography should feel integrated into the environment rather than looking like a random digital overlay.\n\nVISUAL STYLE:\nPremium cinematic travel advertisement, vintage-inspired California tourism poster, photorealistic environments, realistic human movement, natural ocean physics, detailed architecture, atmospheric perspective, subtle film grain, soft cinematic glow, realistic reflections, sophisticated composition, rich visual depth, and polished professional color grading.\n\nCAMERA & MOTION:\nUse slow aerial drone movements, smooth forward glides, gentle camera rotations, cinematic push-ins, wide establishing shots, subtle zoom-outs, and seamless match-cut transitions. Avoid sudden camera movements or artificial-looking motion. Every transition should feel smooth, elegant, and professionally filmed.\n\nLIGHTING:\nNatural golden-hour sunlight transitioning gradually into sunset, blue hour, and nighttime. Preserve realistic shadows, highlights, reflections, atmospheric haze, and changing color temperature throughout the sequence.\n\nFINAL SHOT:\nEnd with a majestic wide aerial view of the illuminated San Diego coastline and downtown skyline at night. The ocean fills the foreground while the glowing city stretches across the horizon. Hold the final composition for a moment with “SAN DIEGO — CALIFORNIA” elegantly visible, creating the feeling of a classic collectible travel poster brought to life.\n\nFORMAT:\nVertical 9:16, cinematic composition, ultra-realistic, highly detailed, premium travel commercial aesthetic, smooth motion, realistic physics, natural human proportions, seamless transitions, professional cinematography, immersive atmosphere, no distorted architecture, no flickering, no warped text, no unnatural movements.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/Alina_with_Ai/status/2095091333727973734",
+  "author": "@Alina_with_Ai",
+  "model": "Seedance",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2095090952025395200/img/ocMFPvLkMuSwh_05.jpg",
+  "imgs": [],
+  "video": "https://talented-lioness-5423.edgespark.app/api/public/media/seedance/videos/2095091333727973734.mp4",
+  "tags": [
+   "renoise-ai/awesome-seedance-prompts",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "High-energy 2.5D stylized anime animation, cel-shaded painterly texture…",
+  "body": "High-energy 2.5D stylized anime animation, cel-shaded painterly texture inspired by Arcane, bold hand-drawn outlines, dramatic action lighting with warm sunlight filtering through green trees. An outdoor park concrete basketball court on a bright sunny day, orange hoop with a torn net, park benches and autumn leaves on the ground. Two athletic young men in an intense basketball match. Player 1 wears a black tank top, gold chain, orange headband, and green shorts. Player 2 wears a grey hoodie tied at the waist, white sneaker-fit tee, and grey joggers. Fast-paced cinematic montage of an epic basketball duel. Starts with a low-angle ground shot of sneakers stepping onto the court. Cuts to a dramatic split close-up of both players staring intensely at each other. Rapid whipping camera movement following a glowing orange basketball in extreme slow motion with heavy motion blur. Dust clouds, speed lines, and wind effects erupting as players pivot and drive. Includes a dramatic worm's-eye camera angle looking up as Player 2 jumps high into the air against a bright lens-flare sunburst to dunk the ball, finishing with a fast court-level camera tracking the final low crossover move.",
+  "cat_hint": "电影感运镜",
+  "source": "daily-github",
+  "source_url": "https://x.com/Strength04_X/status/2095464440476893666",
+  "author": "@Strength04_X",
+  "model": "Seedance",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2095464199669645312/img/oHcPlB62yy-CfPrP.jpg",
+  "imgs": [],
+  "video": "https://talented-lioness-5423.edgespark.app/api/public/media/seedance/videos/2095464440476893666.mp4",
+  "tags": [
+   "renoise-ai/awesome-seedance-prompts",
+   "CC BY 4.0"
+  ],
+  "likes": 0,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "东方年轻女性影棚证件肖像捏脸提示词",
+  "body": "9:16竖幅，    东方年轻女性正面肖像，专业人像摄影棚单反相机标准正面近景特写照，镜头平视水平正对人物面庞，构图绝对端正居中、左右严谨对称，整张软萌小圆脸与古典发髻饱满填满画面，呈现专业影棚证件肖像的端庄仪式感与大特写面部主导感。    人物气质娇憨、纯净、端庄、温婉，带有一丝古典画中小仙女的天然娇美与减龄福相，神态安静沉着，眼神纯真如水，不做现代硬朗棱角感，不做过度成熟攻击感，不做刻板僵硬摆拍感。    脸型为极其纯正标致的东方娇憨软萌小圆脸，脸部纵向偏短，脸宽匀称圆融，面部轮廓呈现极度柔和圆润的弧线，毫无任何骨骼棱角与线条收窄，骨肉贴合极度饱满紧实，头包脸结构优越。额头圆润饱满光洁，额前被整齐轻薄的空气齐碎刘海自然遮拂修饰。太阳穴极其充盈平顺毫无凹陷，颧骨完全内收不外扩，两腮与苹果肌极其充沛饱满、挂着软糯天然且胶原蛋白充沛的少女饱满肉肉感，面中平整饱满，正面视角下鼻基底平顺微饱满，无任何法令纹与凹陷沟壑。下颌线条极度圆润柔滑，下颌骨完全隐没在丰厚柔软的皮肉之下，下巴极其短小、圆钝、圆润微收，完全没有尖锐感与拉长感，下巴与肉嘟嘟的面颊弧线自然连成一气，整体骨相极度圆润柔美，是毫无攻击性的天然娇憨小圆脸。    五官极其清秀娇憨且左右对称。眉毛为自然深灰黑柔雾平细短秀眉，毛流根根分明，眉身平直舒展微带极轻柔弧度，眉尾柔和收细，左右眉形对称端正，温婉舒展。双眼为极具灵秀美感的大眼睛，外眼角自然舒展微下垂呈无辜圆杏眼型，双眼皮为细腻清晰流畅的大开扇形折痕，上眼皮平整饱满，下眼睑弧度圆润下至，卧蚕饱满鼓胀立体如玉蚕，卧蚕阴影线极度自然。瞳孔为纯净深黑咖啡色琉璃大眼珠，视线水平直视单反相机镜头，眼神清澈、单纯、安静从容带一丝娇憨专注神采，视线坚定聚焦，不散光，无死鱼眼，无翻白眼。睫毛纤细自然卷翘，根根分明，下睫毛细致分立。鼻子为精巧玲珑的水滴直翘鼻，山根平缓自然衔接印堂，鼻梁骨节挺拔细直且骨肉兼备，鼻背平滑干净，鼻头小巧圆润微带圆翘，鼻尖点缀微弱自然高光，鼻翼窄小收紧规整，正面视角下鼻孔完全不外露，中轴极其端庄俏皮。嘴唇为小巧丰满的花瓣果冻唇，上唇呈清晰立体的M形峰带精巧微凸唇珠，下唇圆润微厚饱满多汁，唇色呈现水润通透的蜜桃豆沙朱红，嘴角自然平直微闭微翘，不露齿，神态平静端庄放松，娇柔欲滴。    皮肤为白皙温润的极品冷白玉瓷肌，肤质如凝脂美玉般细腻无瑕，底妆呈现高级半哑光丝绒与柔光奶油肌质感，毛孔完全隐形，毫无假面厚重粉感。面中苹果肌、鼻梁中轴与鼻尖带有极其克制温润的珍珠微光提亮，修容极淡极干净，立体感完全源于本身饱满的小圆脸轮廓与柔和漫射光。    妆容为标志性的重腮红白开水微醺兔系仙气妆，浓淡相宜，仙气扑鼻。眼妆以极淡的大地暖棕与浅珊瑚粉在眼窝及眼下自然柔和晕染，内眼线纤细隐形于睫毛根部。腮红选用极其抓眼的大面积膨胀蜜桃粉与珊瑚粉色，从眼下苹果肌大面积轻扫并横贯连接至鼻梁中部，鼻尖与短圆小下巴尖均点缀同色系明显粉红晕染，白里透红，极具楚楚动人的清纯柔美感。唇妆为水光饱满的花瓣果冻唇，色彩浓郁饱和，向唇边缘自然晕染，娇艳端庄。    发型为一头乌黑浓密光泽的古典双环盘发高髻，发丝乌黑发亮隐透自然冷光，盘绕出发髻立体圆润的优美轮廓，额前带有整齐轻薄的空气齐碎刘海，两侧各有一缕轻盈微卷的龙须长碎发顺垂于耳前脸颊。发髻两侧对称佩戴一对极其华丽精致的银质细密瀑布垂珠流苏发排簪饰，多排细小密集的银色流苏珠串从发髻两侧对称垂直垂落，在耳侧发丝间闪烁点点银色流光。    颈部线条优雅温润，锁骨隐约平直，肤质纯净无杂质。    服饰为端庄对称的浅米白色真丝抹胸古风长裙，外搭半透淡香槟色软烟罗轻纱披帛，端正对称穿戴于双肩，上围前襟边缘平齐规整，大面积露出白皙修长的颈项与对称锁骨线条，风格纯美优雅、端庄如画。    光线为专业人像影棚三点式布光，正面大八角柔光箱漫射均匀暖白柔光，两侧柔和补光消除生硬阴影，圆润面庞受光均匀透亮，双眼瞳孔中映出对称清晰的方形影棚眼神光斑。背景为大光圈极致柔焦虚化的极简暗调暖褐色室内无缝背景纸，彻底消除多余现代家具、屏风杂花与字幕弹幕。真实单反相机超清商业肖像摄影质感，细节纤毫毕现，右下角自然手写微小签名\"voxcat\"。非卡通插画，非二次元平涂，非生硬3D渲染。    画面仅聚焦于人物正面超近景头部、小圆脸五官骨相、皮肤质感、端庄妆容、银流苏双环发髻与上围轻纱领口本身，画面几乎被脸部完全填满，人物端正居中，双手完全不入镜，双手自然垂放于身体两侧，不出现手部摸脸或抓握上围衣襟动作，不出现界面UI与杂乱水印。    在画面右下角加入专属签名\"voxcat\"，签名形式为小型自然手写英文签名，笔触干净轻巧，尺寸较小，不抢主体，不破坏整体构图，签名颜色为低饱和灰白色。\nquoted:\n@VoxcatAI (2102818263638102376)  [likes=194 reposts=19 replies=65 bookmarks=198 Wed Sep 23 17:51:57 +0000 2026]\n捏脸，模型gpt-image2.5 完整提示词👇 9:16竖幅。  东方成年女性正面证件照，影棚人像摄影，近景特写，镜头与眼睛平齐；人物端正面对相机，头部不偏转、不仰俯，双眼平视镜头，脸部居中并占据画面主要区域，肩部仅少量入镜，呈现标准、清晰的证件照构图。  气质清雅、沉静、端庄、略带疏离感，像一位克制而坚韧的古典女性；神情自然平静，眼神清醒而坚定，不带夸张情绪，不做妩媚摆拍感、甜妹感或凌厉攻击感。  脸型为偏长的窄鹅蛋脸，脸长略大于脸宽，额头至颧部线条舒展，下半脸逐渐收窄。额头中等偏高、轮廓平顺，发际线自然；太阳穴平滑不凹陷，颧弓略高但不向两侧突出；苹果肌平顺，仅有轻微饱满感。面中比例略长，鼻基底自然，法令区干净；下颌线纤细流畅但轮廓清楚，下颌角柔和弱化；下巴中等偏长、尖圆收口，不过分锐利。整体骨相清瘦、立体而柔和，避免夸张削骨感。  眉毛为深棕黑色，眉形偏直而略有弧度，眉峰不高，眉尾细长自然收束，眉头保留轻微毛流，眉眼距离适中。眼睛为细长杏眼，横向眼裂较长、纵向开合适中，左右自然对称；内眼角清晰，外眼角轻微上扬，上眼皮线条干净，双眼皮窄而自然，下眼睑平顺，卧蚕不突出，深色瞳孔比例自然。目光平静、专注、克制，带一点坚毅感，不空洞、不瞪视。睫毛纤长自然，不做浓密夸张的扇形睫毛。鼻梁细直、山根清晰但不过高，鼻背顺滑，鼻头小巧且略圆，鼻尖收束自然，鼻翼窄而匀称，鼻孔不外露，正面中轴端正。嘴唇中等偏薄，唇峰清楚但不尖锐，上唇略薄于下唇，唇线自然，嘴角平直放松，不抿嘴、不微笑、不露齿。  皮肤为冷调自然白肤色，保留细腻真实的皮肤纹理；底妆轻薄均匀、柔雾干净，不遮成平面。面中、鼻梁与眼下只有轻微提亮，高光克制；鼻侧和颧侧用柔和阴影体现自然骨点，下颌修容清淡，不做强烈阴影，不做惨白、油亮或塑料磨皮质感。  妆容为清淡、端正的证件照妆感。眼妆使用低饱和灰棕色轻轻加深睫毛根部，眼线细而贴近眼缘，眼尾只顺着眼型微微延长，不画明显上扬粗眼线；下眼睑保持干净，卧蚕不刻意强调。眉妆自然整齐，保留眉毛纹理；腮红极淡或不明显；唇妆为低饱和玫瑰豆沙色，柔雾质地，唇边清晰自然，不做浓艳红唇或玻璃唇。  头发为黑色或深黑棕色，发际线自然，采用简洁偏分并整齐收至耳后，发丝顺滑，发量自然；额头、眉眼、颧部、耳朵和下颌轮廓完整清楚，不留遮眼刘海，不保留参考图中的头纱、复杂头饰与垂坠装饰。耳饰不佩戴，避免遮挡面部或分散注意力。  服饰为简洁深色或中性色上衣，领口端正、结构简单，肩颈区域整洁；不使用古装、礼服、刺绣、披帛或复杂装饰，整体符合正式影棚证件照的克制感。  使用影棚柔和正面主光，辅以轻微两侧补光，额头、眼睛、鼻梁与嘴唇清晰可见，面部受光均匀，阴影浅而自然。背景为纯净浅灰或灰蓝色无缝背景，画面色调中性偏冷，肤色自然，整体呈现真实相机拍摄的清晰证件照质感，不使用戏剧化轮廓光、电影滤镜或强烈景深。  画面仅呈现人物正面头肩证件照，不加入侧脸、仰头、闭眼、手部、动作、场景道具、海报排版或任何额外文字；保持五官比例自然，不拉长鼻子，不扩大眼睛，不收窄脸宽过度，不尖削下巴，不制造不对称五官，不添加头纱和复杂饰品。非卡通，非插画，非二次元，非夸张三维渲染。  在画面右下角加入低调的专属签名“voxcat”，使用小型自然手写英文签名，颜色为浅灰白色，尺寸较小，不遮挡人像；同时在衣领边缘加入极淡的“voxcat”暗纹，不放置在脸部区域。",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/VoxcatAI/status/2103096660318630331",
+  "author": "@VoxcatAI",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HS-zOT8asAAHmwt.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HS-zOT8asAAHmwt.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "盯号",
+   "捏脸",
+   "证件照"
+  ],
+  "likes": 43,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "新黑色漫画×色面侵蚀主义角色海报通用提示词",
+  "body": "【角色】，保留标志性发型、五官特征、代表色与核心身份符号，转译为新黑色漫画 × 色面侵蚀主义 × 当代表现主义平面艺术。  精致成熟的漫画人物造型，修长优雅的颈肩关系，细长眼型，克制而富有情绪张力的神态。采用粗细交替的墨色线条、开放式轮廓与大面积图形化发束，内部保留少量方向性笔触。  将角色的服饰与身体局部解构为不规则抽象色面，根据角色性格、能力与身份设计专属侵蚀形态，使背景色自然侵入人物轮廓，形成色彩穿插、边界消融与负空间补全。  配色完全根据角色设计，提取 2–4 种核心颜色，线条颜色随角色色彩系统变化。采用高纯度色场、洁净数字平涂、锐利色面边缘与局部自由笔触。  9:16 竖版，极简背景，强烈图底关系，少量与侵蚀色面相互融合的表现主义字体，呈现冷艳、叛逆、克制而富有视觉冲击力的当代先锋漫画海报。  右下角极小手写 voxCAT，末尾一枚青金石蓝色圆点。",
+  "cat_hint": "海报封面",
+  "source": "daily-x",
+  "source_url": "https://x.com/VoxcatAI/status/2126488750293434416",
+  "author": "@VoxcatAI",
+  "model": "",
+  "img": "https://pbs.twimg.com/media/HYI2AWzaEAE2Rg6.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HYI2AWzaEAE2Rg6.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYI2AW9aEAAlULt.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYI2AaLakAAIMgE.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYI2AZ9bcAApaHH.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "盯号",
+   "通用提示词",
+   "漫画海报"
+  ],
+  "likes": 999,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "CCD相机氛围感特写自拍（保脸换装）提示词",
+  "body": "以上传的照片为唯一五官身份参考，请让人物的脸型、眼睛、眉毛、鼻子、嘴唇、五官比例和身份特征保持完全不变；即使有手部贴近脸颊或广角透视，也严禁瘦脸、磨皮或重绘角色，仅改变以下手势动作、穿搭场景与摄影介质风格： 使用 2000 年代 佳能 IXUS 130 CCD 相机（28mm f/2.8，钨丝灯白平衡）拍摄的写实级 3:4 竖幅氛围感特写自拍。在昏暗的中性色墙面背景前，一位气质清冷的 22 岁韩国年轻女性留着蓬松黑色波浪卷发，身穿奶油白仿皮草毛绒外套，佩戴银色六芒星项链。她涂着米色美甲、五指完整的右手贴近伸向镜头，五指自然张开形成柔和的前景虚化，指缝间露出一只冷冽深邃的眼睛锐利地注视镜头。裸灯正面直闪，带有清晰可见微细毛孔的冷白皮，低饱和蓝紫色调暗部偏色，5% CCD 颗粒，无塑料感假滑皮肤。",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/Alexvhyn/status/2129202882620604423",
+  "author": "@Alexvhyn",
+  "model": "",
+  "img": "https://pbs.twimg.com/media/HYxr50NaUAAjCKK.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HYxr50NaUAAjCKK.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYxr508bUAEyQL5.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYxr51ObcAEYr0H.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYxr50RaMAAubko.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "盯号",
+   "CCD",
+   "自拍"
+  ],
+  "likes": 229,
+  "lang": "zh",
+  "kind": "image"
+ },
+ {
+  "title": "白色旗袍优雅人像摄影提示词（含负面词）",
+  "body": "Prompt: photorealistic, ultra realistic, highly detailed, 8k, professional photography, 1girl, beautiful asian woman, dark brown hair in an elegant updo with loose strands, looking to the side, slightly parted lips, calm and alluring expression, large soft natural breasts, shiny skin, modest traditional white cheongsam with high collar, long sleeves, ankle-length hem, subtle lace embroidery on the edges, long tassel earrings, soft purple-pink lighting, side lighting creating gentle highlights on skin and fabric, clean gradient background, realistic skin texture with visible pores, detailed skin texture, elegant atmosphere, mature beauty Negative Prompt: sheer fabric, revealing cutouts, thin straps, deep neckline, short hem, extra fingers, extra arms, poorly drawn hands, poorly drawn face, deformed face, bad anatomy, blurry, low quality, worst quality, text, watermark, logo, oversized breasts, huge breasts, overexposed, underexposed, bad proportions, unnatural body, AI face, plastic skin, airbrushed skin, doll face, mannequin face, uncanny valley, beauty filter, CGI face, fake skin, poreless skin",
+  "cat_hint": "人像写真",
+  "source": "daily-x",
+  "source_url": "https://x.com/rexxarbpk/status/2114191643498746172",
+  "author": "@rexxarbpk",
+  "model": "",
+  "img": "https://pbs.twimg.com/media/HVceEyaXUAAUcTP.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HVceEyaXUAAUcTP.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "盯号",
+   "旗袍",
+   "负面提示词"
+  ],
+  "likes": 21,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "9格电影分镜信息图海报：印尼鸡粥烹饪",
+  "body": "Create a wide 9-panel cinematic storyboard infographic poster showing a young Western woman cooking authentic Indonesian bubur ayam in a cozy street-food inspired kitchen. The storyboard must feel like a professional film-production previsualization sheet used for commercial shoots. STRICT STORYBOARD RULES  EXACTLY 9 PANELS ONLY  Layout MUST be a clean 3x3 grid Each panel MUST be clearly separated with thin black borders Every panel MUST contain: panel number bold cinematic scene title 1–3 short production bullet points Follow the sequence EXACTLY from Panel 1 to Panel 9  Maintain the SAME girl throughout all panels Keep consistent wardrobe, lighting, hairstyle, kitchen environment, and food appearance Use smooth cinematic continuity between frames NO random extra objects NO anime/cartoon style NO text outside storyboard layout Maintain realistic food proportions and cooking actions Make it look like a premium Netflix food documentary mixed with luxury commercial cinematography VISUAL STYLE Realistic photography aesthetic Warm cinematic morning lighting Soft golden highlights  Indonesian street-food atmosphere blended with modern Western kitchen styling  Shallow depth of field Steam and food textures highly visible Natural kitchen realism High-end food-commercial composition Rich warm color palette: golden browns creamy whites rich reds fresh greens warm wood tones Ultra detailed food textures 4K realism Smooth cinematic storytelling STORYBOARD SEQUENCE  PANEL 1 — “Morning Preparation” Young blonde Western woman enters a cozy Indonesian-inspired kitchen carrying fresh ingredients. warm sunrise light ingredients on wooden counter cinematic establishing shot PANEL 2 — “The Bubur Pot” Close-up of large steaming pot of chicken porridge cooking slowly. The woman stirs the thick porridge with a metal ladle. dramatic steam  macro food detail  warm kitchen glow  PANEL 3 — “Careful Seasoning”  The woman adds spices and seasoning into the bubbling porridge. focused cooking expression shallow depth of field  cinematic hand close-up  PANEL 4 — “Pouring the Porridge” Slow-motion cinematic shot of thick porridge being poured into a white ceramic bowl.  glossy texture steam rising beautifully smooth pouring motion  PANEL 5 — “Preparing Toppings”  Close-up montage of the woman preparing toppings: shredded chicken, chopped scallions, fried shallots, crackers, soybeans.  organized ingredients premium food styling vibrant colors  PANEL 6 — “Topping Assembly”  Dynamic cinematic shot of toppings dropping into the bowl one by one.  slow-motion ingredients floating food particles luxurious commercial framing  PANEL 7 — “Golden Broth Finish”  Golden chicken broth poured over the bowl while sambal is added carefully on the side. rich liquid ripples  warm reflections cinematic rotation feel PANEL 8 — “Final Food Presentation”  The completed bubur ayam placed on a wooden table. The woman proudly adjusts the bowl presentation.  beautiful steam  crispy textures visible elegant food-commercial composition PANEL 9 — “Hero Shot”  Final cinematic hero frame. The Western woman sits beside the finished bubur ayam smiling softly toward camera in warm morning light.  premium advertisement feel  shallow depth of field luxurious Netflix documentary aesthetic dramatic focus pull  clean cinematic ending frame  DESIGN NOTES Wide infographic aspect ratio  Clean white or light cream background around grid Thin black storyboard borders Bold black typography  Minimal elegant production-design layout  Each panel should visually connect smoothly like film scenes Make the storyboard feel professionally directed and strictly planned  Highly cinematic and realistic, not cartoonish Premium food-advertisement atmosphere throughout",
+  "cat_hint": "海报封面",
+  "source": "daily-x",
+  "source_url": "https://x.com/Just_sharon7/status/2053381568488755296",
+  "author": "@Just_sharon7",
+  "model": "GPT Image",
+  "img": "https://pbs.twimg.com/media/HH8TnYQbMAA5Vq8.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HH8TnYQbMAA5Vq8.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "分镜",
+   "信息图",
+   "美食"
+  ],
+  "likes": 14,
+  "lang": "en",
+  "kind": "image"
+ },
+ {
+  "title": "15秒日式动作喜剧短片Seedance提示词",
+  "body": "Create a 15-second Japanese action-comedy with synchronized sound. Spectacular speed, huge effects, readable collisions. B's spinning kick topples a column of giant monsters through Shibuya like dominoes while A is still charging her ultimate sword attack. End on A's familiar silent, stunned face. Use the selected aspect ratio.  REFERENCES A = black-haired heroine from @Image 1; voice = @Audio 1. B = white-haired heroine from @Image 2; voice = @Audio 2. All monsters use @Image 3, approximately 100 meters tall. Preserve exact faces, hair, costumes, accessories, proportions and reference art styles. Identity references only; no sheet layouts. Exactly ONE A and ONE B, equal standing height excluding ornaments. Replicate ONLY the monster. Heroines remain clean-lined, cel-shaded 2D anime. Monsters retain their reference style. Photorealistic Shibuya, debris and reflections; scene-matched lighting on illustrated faces. VOICE ONE spoken line. A uses @Audio 1 at 0.3–1.1s and says: 「いくよ！」 Natural Japanese pronunciation, accurate lip sync. Audio references define voices, not scripts; never replay recordings. B is silent; @Audio 2 is unused. After this line: no dialogue, narration, screams, grunts, gasps, laughter or audible character breaths. Music and effects continue. GEOGRAPHY Nighttime Shibuya Scramble Crossing after rain. Zebra stripes, commercial towers, neon reflections. Screens show abstract colors, no readable text. No civilians or traffic. EIGHT giant monsters advance in ONE straight file along the avenue. All face the heroines. Half-height spacing lets each falling body hit the next. First monster nearest the crossing; others recede behind it. Establish this immediately. All falls travel backward along the column, AWAY from the heroines. Both heroines finish on the intact near side of the crossing. Ruins persist. ACTION RULES Fast travel, visible contact, a brief impact slowdown, then explosive follow-through. A's energy is teal-white; B's is violet. Use sharp light trails, air rings, road spray, sparks and heavy debris. Keep faces and body silhouettes readable; never replace them with glowing shapes or duplicate afterimages. A has one katana and one waist scabbard. B's katana stays sheathed; she attacks with a kick. A charges but NEVER fires her finisher after the opening slash. B kicks ONLY the first monster. Every later monster falls ONLY AFTER physical contact from the preceding body. Shock rings emphasize local contact; they do not topple untouched monsters. No simultaneous group collapse, teleporting enemies or transformation into literal domino tiles. Bodies remain intact; fallen monsters stay down. 0.0–3.0s — WALL LAUNCH AND AIRBORNE SLASH Begin mid-action. A kicks off a building facade and rockets across the crossing, teal trail behind her and concrete chips bursting from the launch point. Low tracking reveals the monster column. The first monster punches. A twists past its fist and delivers ONE huge teal crescent slash against its upper torso. Show contact, sparks and a pressure ripple. The monster staggers but stays upright; the chain reaction has not begun. A speaks the opening line in the specified window. She lands on the near crossing, slides briefly, plants her feet and begins charging her katana. Teal light gathers around the unchanged metal blade. B prepares to accelerate nearby. 3.0–5.0s — VIOLET DASH AND SPINNING KICK Track B in a full-body side view. She accelerates low along the road, violet trail and water spray behind her, then plants one foot and makes a powerful violet-assisted leap toward the first monster's chest. Show the leap continuously. ONE controlled spinning kick: torso rotates, one leg extends, the other stays bent. Her heel visibly strikes the chest around 4.5s. Briefly slow this contact, preserving the foot and target outlines. A huge violet pressure ring bursts from behind the monster's back; nearby windows shatter. Resume speed as its upper body snaps backward toward the second monster. It falls into, not over, the column. B rebounds toward the near crossing. Show her landing near A. 5.0–8.5s — MONSTER-TO-MONSTER COLLISIONS Side-oblique tracking along the avenue. The first monster initially tips backward with visible weight. Its upper back strikes the second monster's chest BEFORE the second begins falling. A local air ring and bass impact punctuate contact. The second hits the third, then the third hits the fourth. Continue sequentially along the column. Accelerate the pacing after the first clear collision. Track beside the chain, showing each next monster upright before contact. Falling bodies smash empty buildings beside the road. Facades fracture, steel bends, floors break and asphalt buckles beneath each landing. Heavy debris bursts outward. Keep body contacts visible above the dust. Body collisions cause every successive fall.  8.5–11.0s — CITY-SCALE CHAIN REACTION Rise into a high oblique wide view. The remaining monsters fall in order. The last crashes down with the largest debris plume through the far buildings. Entire column defeated; show its continuous destruction path. Keep the two heroines as separate small silhouettes on the intact near crossing. A's charging glow stays visible: her unused finisher still builds. 11.0–12.5s — READY TOO LATE Stable medium two-shot: A left, B right. A completes her charge and holds a dramatic two-handed sword stance. A towering teal aura rises from the blade, but no attack leaves it. B calmly brushes her empty hands together once, looking satisfied. A looks toward the defeated column; her confident expression fades. The sword stays unchanged inside its huge luminous aura. Stop the music. Leave the quiet charging hum and distant rubble. 12.5–15.0s — THE FAMILIAR FACE Frontal close-up of A, exact reference face and hair. Wide eyes, small pupils, raised brows; lips part ONCE and hold still. Her familiar stunned, uncomprehending expression. She looks toward camera. No blush, crying or scream face. A faint teal glow from the still-unused sword lights her face. Short push-in; hold the final full second. End on A without firing the attack or adding another gag. SOUND Instrumental percussion, strings and brass. No choir or vocal samples. Synchronize every launch, slash, kick and collision. Brief musical drop before the kick, then a sharp crack and deep bass at contact. Separate each heavy impact from the following concrete and glass crashes. Music stops at the final two-shot. End with wind, settling rubble and the awkwardly persistent charging hum. No laughter, comedy sting or monster vocals. EXCLUDE Subtitles, captions, readable text, logos, watermarks, HUD, hero clones, mixed identities, costume changes, extra limbs or fingers, fused bodies, morphing weapons, photorealistic heroine faces, 3D/chibi redesign, blood, dismemberment, injury to heroines, uncontrolled camera spins, flashes hiding contact, premature group collapse or A firing her charged finisher.",
+  "cat_hint": "角色表演",
+  "source": "daily-x",
+  "source_url": "https://x.com/tokyo_Valentine/status/2105621411477983517",
+  "author": "@tokyo_Valentine",
+  "model": "Seedance",
+  "img": "https://pbs.twimg.com/media/HTipxLabMAAJdPl.jpg?name=orig",
+  "imgs": [
+   "https://pbs.twimg.com/media/HTipxLabMAAJdPl.jpg?name=orig"
+  ],
+  "video": "",
+  "tags": [
+   "动作喜剧",
+   "怪兽",
+   "同步声音"
+  ],
+  "likes": 10,
+  "lang": "en",
+  "kind": "video"
+ },
+ {
+  "title": "首帧锁定3秒安静情绪近景镜头提示词（首段）",
+  "body": "第一段 中文提示词（3.00秒｜单镜头｜首帧图锁定｜画幅按首帧图比例，默认9:16竖屏｜1080×1920｜30fps）  【首帧与主体锁定】 首帧：视频第一帧完全使用【首帧参考图】作为画面第一帧，第一帧的构图、人物位置、背景、光线、色调必须与首帧图一致，不得改变。 人物脸部：完全按【首帧参考图】的五官、脸型、发际线、发色为准，本镜头保持同一张脸。 发型：完全按【首帧参考图】的发型、发色、头发长度和分缝；头发只允许轻微飘动，不允许改变发型结构。 服装与配饰：完全按【首帧参考图】的服装款式、颜色、材质、配饰和身材比例，全程不换装、不增减配饰。 一致性：3秒内脸、发型、服装、配饰、背景、光线方向、色温都不能变；只有手、肩膀、头发做提示中的轻微动作。  【道具】 不新增任何道具。画面中只保留首帧图已有的物品，不出现首帧图以外的物体。  【场景】 完全按【首帧参考图】的背景和空间关系，不换场景、不增加人物、不增加家具或装饰，背景保持稳定不闪烁。  【光线】 完全按【首帧参考图】的光线方向、明暗关系和色温；保持柔和、均匀、低对比，真实手机直出质感；不改变主光方向，不增加电影滤镜和暗角。  【机位与运镜】 9:16竖屏（如首帧图为横屏则按首帧图比例），固定三脚架，正前方平视，近景或中近景，取景从头到胸口/肩颈区域，人物在画面中间。 全程镜头完全固定：不推近、不拉远、不横移、不摇镜、不手持晃动、不变焦；画面稳定，只有人物动作和轻微头发飘动。  【分镜时间轴｜单镜头｜0.00–3.00秒】 0.00–0.60：起始姿态。人物保持首帧构图，眼神始终直视镜头，表情平静克制，嘴唇微闭；一只手停在后颈处，手指自然贴住颈侧，肩膀放松，身体不动。 0.60–1.40：手从后颈缓慢滑下。手沿颈侧→肩前→锁骨方向缓慢、连贯地滑下，动作轻、慢、克制，手指自然不僵硬；头不转，眼神始终锁定镜头，表情不变。 1.40–2.10：左肩起伏一次。左肩缓慢抬起再缓慢落下，幅度小，像自然呼吸；头发因轻微气流轻轻飘动，幅度很小；手停在肩前或锁骨附近，眼神不离开镜头。 2.10–3.00：右肩起伏一次。右肩缓慢抬起再缓慢落下，幅度小；头发继续轻微飘动后自然回落；眼神始终看镜头，表情保持平静克制，动作收住到3.00秒结束。 动作要求：全程慢速、克制、自然；肩膀先左后右各起伏一次，不能同时起伏，不能幅度过大；手从后颈滑下必须连贯、不穿模、不多指；头发只轻微飘动，不能乱飞；眼神全程看镜头，不转头、不频繁眨眼；镜头完全固定。  【风格】 写实真人质感，手机实拍自然感，安静克制的近景情绪镜头；色调按首帧图，保持真实皮肤质感和自然光影；不加电影滤镜、不加暗角、不过度磨皮、不要AI塑料感。  【音频】 只保留轻微环境音或静音；不生成人声、旁白、画外音、字幕、文字水印、UI界面元素。  【参数】 3.00秒，画幅按首帧图比例（默认9:16竖屏），1080×1920，30fps。  【负面提示词】 换脸、五官变形、脸型改变、发型改变、发色改变、头发乱飞、服装颜色或款式变化、配饰消失或变形、手从后颈滑下穿模、手穿过身体、多手指、手部畸形、手指僵硬、手臂扭曲、肩膀同时起伏、肩膀起伏过大、动作过快、动作幅度过大、眼神离开镜头、频繁眨眼、表情夸张、镜头推拉、镜头横移、镜头摇晃、手持晃动、变焦、背景变化、背景人物闪烁、光线突变、画面闪烁、过度美颜、过度磨皮、过曝、电影滤镜、暗角、文字水印、UI界面元素、画面内生成乱码字幕、生成人声、生成旁白、生成画外音。",
+  "cat_hint": "人物口播",
+  "source": "daily-x",
+  "source_url": "https://x.com/sinvlo233/status/2120914366317146523",
+  "author": "@sinvlo233",
+  "model": "",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/amplify_video/2120914309291364353/vid/avc1/1080x1914/zhJJXzLSgIYQ4hTu.mp4?tag=29",
+  "tags": [
+   "首帧锁定",
+   "固定机位",
+   "情绪镜头"
+  ],
+  "likes": 8,
+  "lang": "zh",
+  "kind": "video"
+ },
+ {
+  "title": "Veo 3旅行蒙太奇JSON视频提示词",
+  "body": "{    \"scene_description\": \"0-3 sec: A wide-angle drone shot races along an emerald coastline, waves exploding against jagged cliffs in golden hour light. \\n\\n3-6 sec: Match cut to golden desert dunes; camera glides low over rippling sand as a caravan moves in the distance. \\n\\n6-9 sec: Motion match to a bustling market square; camera arcs overhead revealing vibrant stalls and weaving pedestrians. \\n\\n9-12 sec: Match cut to a paraglider cresting over snow-capped mountains bathed in cool twilight. \\n\\n12-15 sec: Close pass over an alpine village, ending on a warm-lit street café.\",    \"visual_style\": \"Epic, sweeping travel montage. Photorealistic, time-lapse feel. Seamless motion transitions. Lush natural detail and atmospheric lighting changes.\",    \"camera_movement\": \"Continuous aerial and crane-like moves, lateral glides, forward pushes. Match cuts on motion motifs. Rule-of-thirds composition in each frame.\",    \"main_subject\": \"Changing landscapes and human activity: rugged cliffs, desert caravan, bustling market, paraglider over mountains, cozy alpine café.\",    \"background_setting\": \"Natural wonders and cultural hubs across diverse biomes — coastlines, deserts, markets, mountain ranges, and villages — each rich with local textures and environmental details.\",    \"lighting_mood\": \"Adventurous and uplifting. Golden hour warmth, harsh desert noon, vibrant market daylight, and serene twilight over snowy peaks.\",    \"audio_cue\": \"Layered environmental sounds: ocean surf, gull cries, desert wind, camel bells, market chatter in various languages, distant bells, crunching snow. Uplifting orchestral score with swelling strings and rhythmic percussion.\",    \"color_palette\": \"Emerald green, deep blue, golden yellow, burnt orange, sapphire twilight, and snow white. Hex codes: [\\\"#006B3C\\\", \\\"#1E90FF\\\", \\\"#FFD700\\\", \\\"#CC5500\\\", \\\"#0F52BA\\\", \\\"#FFFFFF\\\"]\",    \"dialog\": \"None\",    \"subtitles\": \"OFF\"  }",
+  "cat_hint": "风景场景",
+  "source": "daily-x",
+  "source_url": "https://x.com/LudovicCreator/status/1954513111467069462",
+  "author": "@LudovicCreator",
+  "model": "Veo",
+  "img": "",
+  "imgs": [],
+  "video": "https://video.twimg.com/ext_tw_video/1954513094132051969/pu/vid/avc1/1280x720/FiRDR5Fm701Xalxa.mp4?tag=12",
+  "tags": [
+   "JSON",
+   "旅行",
+   "蒙太奇"
+  ],
+  "likes": 168,
+  "lang": "en",
+  "kind": "video"
  }
 ]
